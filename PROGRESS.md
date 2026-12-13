@@ -1230,3 +1230,9 @@ The terms with at least one principal column are controlled before taking absolu
 The [three-slot edge sieve](notes/terminal-prime-edge-sieve.md) counts actual terminal triples opposite rough integers divisible by \(fr\), with \(r\) prime and \(fr\) near the original cutoff. It keeps the exact relation \(m+n=N\), applies three-dimensional Poisson summation modulo \(r\), and accounts for all auxiliary residue classes before summing the positive sieve.
 
 For \(f\le N^{O(\sigma)}\) and a log-exponent window of width \(o(\sigma)\), the resulting absolute count is \(o(H)\) in the stated order of limits. Width comparable to \(\sigma\) gives only \(O(H)\) without another restriction. The regular branch at that natural width is therefore not removed by this bound.
+
+### The directed transfer can also keep the entire opposite small part
+
+The [two-label transfer](notes/joint-small-part-transfer.md) keeps both the actual complementary integer \(h=m/P^-(m)\) and the entire small-prime part \(s\) of the reflected integer. It allows separate prime intervals for every \(h,s\) and gap bin. The proof sieves the remaining cofactor through the full window, rather than just requiring \(s\mid n\); if an auxiliary sieve divisor shares a prime with \(s\), the resulting modulus and local rate are retained.
+
+For at least \(k\) small-part primes the directed strip estimate gains the factor \(\rho^k\), where \(\rho=\eta^{.998}\), in the stated range of the least prime. This does not permit an arbitrary mask on the remaining large factors, separate the prime payment from its compensating column, or delete the transposed term.
