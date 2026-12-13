@@ -1154,3 +1154,13 @@ Both signs occur on true fixed-target rows in the newly cleared subregion before
 On the [actual fixed-cutoff terminal pairs](notes/terminal-exceptional-zero.md), suppose a primitive real character of conductor \(r\mid N\) has a real zero \(\beta\) close to one. A single-zero log-derivative bound and a two-root sieve show that, apart from an error controlled by \((1-\beta)\log N+\log(2r)/\log N\), the Möbius signs of the two genuine rough values obey the character parity. For an odd character the terminal triple forces an even Möbius sign on the other endpoint; the physical cutoff then leaves only a thin divisor band. The same sign relation separates the two label types at a common cofactor for either parity.
 
 In particular a uniform positive lower bound, at one fixed roughness parameter, on the specified terminal triple times the true negative column would imply a bound \(\beta\le1-c/\log(2r)\) for odd real primitive characters. A corresponding bound on the actual same-cofactor overlap would imply it for both parities. This is an implication for those particular subproblems, **not** a proof that exceptional zeros exist, a contradiction to binary Goldbach, or a consequence stated for all Riemann zeros.
+
+### The full moving right-column debit persists by actual cofactor
+
+A [balanced two-lift estimate](notes/shrinking-lift.md) compares a residue modulo the full modulus with the compatible residue modulo the base modulus. It does not replace the base progression by a global principal term. A separate base-modulus estimate and a true absolute payment for the remaining unlifted edge let the [full compensation calculation](notes/moving-full-compensation.md) return to the original moving roughness cutoff on the same actual good labels. The prime term plus the entire original signed right column on those labels is \(O(\mathcal M(\log N)^{-.25})=o(H)\), with both squarefree projections retained.
+
+A [cofactor refinement](notes/moving-fibre-cancellation.md) proves
+\[
+              \sum_v |L_v-P_v-G_v|\ll H(\log N)^{-.0125},
+\]
+where \(P_v\) is the true prime amount, \(G_v\) the signed high-gap amount, and \(L_v\) the opposite of the signed low-gap amount, all over good labels with that actual cofactor \(v\). This permits arbitrary selection or parity weights on \(v\), not arbitrary weights on the left label's free prime. It is stronger in resolution than the aggregate estimate, with a different error, and is not an additional debit to add to it. Both statements concern the designated moving-parameter labels only. They do not import the fixed-parameter global identity or establish a Goldbach lower bound.
