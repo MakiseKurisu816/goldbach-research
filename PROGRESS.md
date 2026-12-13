@@ -223,3 +223,19 @@ The sign neighborhoods can be realized by actual integer pairs if the target is 
 Aggregate cancellation can be refined to a matching on actual rows. Label a row by the least prime on each marked endpoint, using a separate class when only one endpoint is marked. In the original range $N^{0.00001}<p\le N^{0.000018}$, the sum of absolute imbalances in the individual classes is less than $10^{-6}H_N$ for each sufficiently large even $N$. Thus matching never requires a positive row in one class to offset a negative row in another. In a class with both ends marked, the matched rows preserve both least-prime labels and the exact sum $N$.
 
 A real factorization template makes this matching nontrivial. It gives distinct rows whose original weights are exactly $+1$ or $-1$, with no splitting of an expanded divisor expression. Joint sieve lower bounds give more than $0.002H_N$ matched row pairs within these classes. With the alternative fixed thresholds $W=N^{e^{-K}}$ and $X=N^{0.0001/K}$, for each fixed integer $K\ge50$ and then $N$ sufficiently large, the corresponding matching gives more than $0.003K^2H_N$ pairs for that choice of weight. Different choices of $K$ are not additive. This cancels a marked portion of the calculation; it does not increase the retained tensor capacity or give the remaining signed lower bound.
+
+### A fixed-cutoff transfer using only composites with at least three prime factors
+
+Let $B=\sqrt N/(\log N)^A$ for a sufficiently large fixed $A$ and define
+$$
+M_B(n)=\mu^2(n)\sum_{d\mid n,\ d\le B}\mu(d),\qquad
+V_B(n)=1_{\Omega(n)\ge3}M_B(n).
+$$
+No roughness cutoff or polynomial degree limit is needed. On the central interval, $M_B=P+S_B+V_B$, where $S_B$ indicates squarefree semiprimes with both factors above $B$. Ordinary Bombieri–Vinogradov, its fixed-rank two-prime convolution form, and direct integer CRT with a short squarefree cutoff show that the pairings of $M_B$ with $P$, $S_B$, and itself are all negligible. The semiprimes in $S_B$ occupy a thin logarithmic band and their remaining nonnegative correction can be upper-sieved. For the full ordered representation count this gives
+$$
+g(N)=\langle V_B,V_B\rangle+
+ O_A\!\left(\mathfrak S(N)\frac{N\log\log N}{(\log N)^3}\right),
+$$
+uniformly for sufficiently large even $N$.
+
+The weight vanishes on primes and semiprimes. If a nonzero row has a prime factor above $B$, that factor is unique and below $N/B$; the complementary divisor sum only reads factors below $(\log N)^{2A}$. This leaves a single explicit signed correlation, with three-factor rows nonpositive and some five-factor rows positive. Controlling the signed total at every target, rather than just counting one factor class, remains open.
