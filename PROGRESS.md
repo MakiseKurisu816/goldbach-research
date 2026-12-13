@@ -499,3 +499,16 @@ $$
 The proof extends the joint upper sieve and the reciprocal small-divisor moment from the earlier small-side bound. A prime dividing $N$ in this rough gate must be handled by removing the actual common-large-prime exception before the sieve, not by declaring the corresponding rows empty.
 
 Put $Q_\circ=Q-G$. One may replace $Q$ by $Q_\circ$ **simultaneously** in the rough square, the mixed term with $F$, and the signed scalar $4\lambda b_Q$, with normalized error $O_K(\eta^{0.0069})$ in the same order of limits. The change from the scalar cancels the corresponding sharp-cutoff cross contribution; it is not separately discarded or assumed positive. With the thinner upper cutoff $h=\eta^{0.9995}$ the same argument retains the $O_K(\eta^{0.036})$ normalized error. These estimates do not control the other rough rows or the sign of the full remaining sum.
+
+### A moving-threshold negative-row deletion on W alone
+
+Keep exactly the full-window column $W=V_B-L-E_0$ and put $Y_1=\exp((\log N)^{0.99})$. Define
+$$T_{\rm mov}(m)=\min(W(m),0)1_{\{m<N/2,\ P^-(m)>Y_1\}}.$$
+Without a fixed bound on the number of prime factors of these rows, the fixed-target identity is
+$$
+g(N)=\langle W-T_{\rm mov},W-T_{\rm mov}\rangle
+     +2\langle |T_{\rm mov}|,P+S_B\rangle+o(H_N).
+$$
+The progressions for the nonlinear negative selection use the difference of two lifts of a reduced class, with a power gain from [Maynard's Lemma 13.1](https://arxiv.org/pdf/2006.08250) when the two lift factors are coprime. The signed low-band scalar is kept until after estimating the absolute mass of the actual negative rows. A separate absolute estimate controls their pairing with the genuine exceptional marker $E_0$, including without any fixed rank restriction. Strict half support makes $\langle T_{\rm mov},T_{\rm mov}\rangle=0$ exactly.
+
+This gives a moving least-prime threshold and an $o(H_N)$ error on **$W$ itself**. It does not give the same identity on $W-X_\eta$: an additional reflected cross term against $X_\eta$ remains. Neither the retained nonnegative count nor the surviving signed square has a proved strictly positive lower bound.
