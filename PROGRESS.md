@@ -1248,3 +1248,9 @@ This is not a sign bound for the original marked square, and it does not show th
 The [direct prime-band calculation](notes/direct-finite-prime-band.md) applies to the smooth weighted count \(g(N)\) of actual prime pairs \(p+p'=N\), not a labeled terminal proxy. Under RH and primitive Dirichlet GRH, it gives \(g(N)=B_N+E-2Y+O(N(\log N)^{-D})\), with \(B_N\) the explicit singular-series main term. The finite nonnegative energies \(E,Y\) are formed from the same high-conductor prime sums, and the total energy is \(E=NI\log P/(\log N)^2+O(N/(\log N)^2)\), where \(I=\int f^2\).
 
 A sufficient inequality is \(Y/E\le 1/2+(1-\rho)\mathfrak S(N)/(2\log P)\) for some fixed \(\rho>0\). That inequality has **not** been proved. In the signed pairing alone one can additionally discard low conductor of the product character and large shared gcd with \(N\); these cuts do not bound the imbalance of the two energies.
+
+### The central two-high portion of the regular branch can be deleted
+
+The [Hecke fourth-moment estimate](notes/hecke-fourth-lift.md) combines a short fourth moment with a single long coefficient at the same level. The [regular application](notes/regular-two-high-centre.md) uses it on the actual terminal triple and the original two-high divisor family \(d=f r_x r_y\) for \(x\ge k_1\). After recombining the actual signs of \(f\), the normalized cost is \(O_{\rm ls}(\delta)\).
+
+The omitted \(x<k_1\) region has genuine examples of both signs. Their local counts do not determine the full signed contribution. The one-high branch is also outside this deletion, and no global lower bound follows.
