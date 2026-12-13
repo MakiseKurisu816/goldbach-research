@@ -1378,3 +1378,9 @@ The bound requires \(.01<\alpha\le .16\), a giant free slot on the modulus arm a
 The [endpoint test](notes/real-marked-pair.md) checks the literal support of the OpenAI prime-predecessor estimate. Replacing its shift by \(N-\text{product}\) multiplies the determinant displacement by \(N\), outside the original compact cutoff. The original small endpoint marks also miss the specified prime and semiprime pairs.
 
 On the true line the note constructs two Boolean surrogate columns that agree with the genuine prime column on every marked row, preserve the specified progression bounds below one half, and give different unmarked prime and semiprime counts. Preservation of a larger fixed level for this exact-trace variant would require a stronger progression bound for the genuine prime column. These are surrogate columns, not counterexamples for actual primes, and the calculation does not rule out a reformulation that changes the arithmetic variables.
+
+### Fixed-rank factor windows under a stronger reflected-distribution hypothesis
+
+The [all-rank calculation](notes/all-rank-reflected.md) applies the asymptotic-sieve parity mechanism to the specified fixed-\(N\) reflection. Assuming its explicit progression discrepancy bound through \(N^{1-\epsilon}\), it evaluates each fixed-degree prime-factor moment up to a displayed finite-level error. With the assumption for every sufficiently small fixed \(\epsilon\), the result also gives counts in fixed windows away from the axes.
+
+The quarter-rough triple count then equals \(0.14722067696\ldots\) times the normalized prime count, up to an additive \(o(1)\). A strict upper saving in just one fixed semiprime sector would force positivity under this assumption. Neither the strong distribution input nor that saving is proved here; the formula in particular does not force a positive prime count by itself.
