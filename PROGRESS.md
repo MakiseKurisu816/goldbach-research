@@ -609,3 +609,15 @@ One can therefore drop an unordered pair once if either orientation qualifies, k
 Let $\varepsilon=\eta^{0.6}$. In the extended rough-strip transfer, for $0.098<\gamma(n)\le0.1-\varepsilon$ group the actual reflected rows by $t\le0.1-\gamma(n)<2t$. Retain the full divisor-slot predicate on the $m$ side with moving endpoints $a=0.1-t+10\theta$ and $b=0.1-t/2$. The reflected mass of each band is $O(t)$; the signed strip scalar is $O(\delta/t^2)$. The proof bounds the moving split-density and its Lipschitz constant uniformly through the small-prime split at $t/4$, rather than allowing a dependence exponential in $1/t$. The accumulated cost is $O(\delta/\varepsilon)$ at the normalized scale.
 
 When $\gamma(n)>0.1-\varepsilon$, the positive rank-five rows have all five prime exponents close to $0.2$. Keeping two of their actual prime factors in a joint CRT upper sieve gives an absolute normalized strip contribution $O(\delta\varepsilon^2/\eta^2)$. Both steps together cost $O(\eta^{0.199})$ and preserve the existing transfer error. The only unrestricted far strip term now has true rank-three weight $-2$ on the strict right. Rank-five rows in the new near bins have not all vanished; they are handled by the moving slot restriction. No sign is proved for the other endpoint of the far strip or for the entire remainder.
+
+### A cancelling shell of main-order energy for the original residual
+
+Assume primitive Dirichlet GRH, including the zeta function. Unlike the earlier prime-only shell estimate, this one uses the actual $R=V_B-C_2(a_*)$ and the original whole-row mark. Let $L=\log N$, $Q_0=\sqrt N/L^{2500}$, $Q_2=\sqrt N/L^{200}$, and $\mathcal U$ the complement of the earlier parabolic arcs. Let $\mathcal B$ be the union of the reduced bands $a/q+\beta$ with $Q_0<q\le Q_2$, $|\beta|\le1/N$, clipped to $\mathcal U$. Then
+$$
+\sum_{Q_0<q\le Q_2}\int_{-1/N}^{1/N}
+\left|\sum_{a\bmod q}^{*}1_{\mathcal U}(a/q+\beta)
+  \widehat R(a/q+\beta)^2e(N(a/q+\beta))\right|d\beta\ll N/L^{100}.
+$$
+The absolute value is taken **after** summing the reduced numerators at fixed denominator and offset. Nevertheless, the projected squared norms of the symmetric and antisymmetric parts of $R$ on $\mathcal B$ are each $\gg N/L$.
+
+For signed cancellation, keep the exact principal Ramanujan model of $P+S_B+C_2$ and use a restricted-offset character estimate over the extended conductor range. For the energy lower bound, build a Ramanujan packet from denominators containing the actual marked five-prime product; control the partial hits, and pay explicitly for the difference between the witness count and the actual signed mark. The sharp-cutoff leakage estimates transfer both conclusions to $R$. Consequently this shell contributes negligible net sign despite substantial energy in each part. This still does not prove the needed strict one-sided bound on the remaining frequencies.
