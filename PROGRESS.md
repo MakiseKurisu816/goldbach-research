@@ -950,3 +950,11 @@ The [reflected-prime window calculation](notes/prime-parity-windows.md) finds tr
 There is a different two-factor marker family that is not suppressed: primes in the exponent windows \((.034,.035]\) and \((.074,.075]\) give unconditional weighted mass greater than \(1.8\cdot10^{-6}S\) with multiplicity, \(S=2H\), by a genuine two-slot progression estimate and Cauchy–Schwarz. But the many-pool portion has negligible weighted mass; the whole lower bound can remain in the few-pool portion where the parity proof only used **unweighted** rarity.
 
 This identifies a real missing signed quantity: the original square-weighted odd/even split on the few-pool rows in the two-slot marker family. The conditional unweighted result and unconditional weighted mass cannot be combined into an estimate of that quantity or of the global \(8S\) threshold.
+
+### An exact two-arm obstruction for continuous profile data
+
+The [two-arm profile construction](notes/two-arm-profile-zero-coupling.md) strengthens the continuous marginal test without claiming anything about realizability on the integers. It preserves ordinary conditional observations of any divisor union of exponent at most .55 on one endpoint against **every** bounded test of the complete opposite profile, in both directions. It also leaves the entire joint density unchanged wherever either endpoint has rank at least five or has a prime exponent at most \(1/40\).
+
+Nevertheless the same data are consistent with prime-pair mass zero or two (ordinary independent mass is one), with both joint densities between zero and twice ordinary. The construction perturbs only profiles of ranks one through four. A signed partition kernel has prime mass \(-1\), absolute density at most the ordinary measure, and zero observable marginal; adding or subtracting its tensor square gives the two couplings. The [standard-library rational verifier](notes/verify-odd-tail-zero-coupling.py) checks the density bound over all cells, not just sampled points.
+
+This is an information limitation of the specified **continuous** tests. It does not impose true residues or the equality \(m+n=N\) on actual integers, and is not a counterexample to Goldbach. Information that distinguishes the joint low-rank cells or exploits exact reflection is still needed.
