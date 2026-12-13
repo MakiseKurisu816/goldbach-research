@@ -918,3 +918,21 @@ In the matched asymmetric comparison, the [full low-prime band](notes/full-low-a
 The [Boolean composite-slot extension](notes/boolean-composite-band.md) also allows specified products of primes in fourteen disjoint constituent intervals. Take a single canonical coprime factorization when both slots exist; the count does not depend on how many presentations a divisor has. The added divisors themselves have a **negative** one-orientation net, between \(-9.3\) and \(-7.1\) in units \(10^{-17}H\) in the iterated limits. The expanded union remains positive, between \(1.95\) and \(2.14\) in units \(10^{-16}H\). The exact rational certificate encloses both derivatives and their difference.
 
 The enlargement shrinks the untested divisor class but reduces, rather than increases, the positive amount. What remains inside the band includes divisors that fail all listed thresholds on at least one side; in particular, some mixed-interval composite factorizations are still not covered. The original term outside the low-prime band is unchanged.
+
+### A single prime-divisor interval carries the negative assignment
+
+In a separate completion of the original retained-pair comparison, define \(X=B/N^{\delta/2}\), \(T=X^{\exp(-\epsilon/\tau)}\), with \(\epsilon=\eta^{.9995}\) and the original cluster threshold \(\tau\). This prime-divisor interval lies strictly inside the old strip. The [one-interval formula](notes/unit-prime-shoulder.md) uses a nonnegative left arm \(A_0\). On the strict right, the negative unit assignment is
+\[
+ \Theta(m)=1_{\mu^2(m)=1,\ P^-(m)>N^\epsilon}
+                1_{\{\text{some prime }p\mid m\text{ lies in }(T,X]\}},
+\]
+where a double hit still counts once. The positive assignment is \(J_0=\rho_\tau-P-S_B\). Their supports are disjoint on those retained pairs by the original unordered gate. This assigns a new sign in an identity of **sums**; it does not assert that each original row had that sign.
+
+If \(\mathscr P,\mathscr N\) are the actual positive and negative products against \(A_0\) on that set, then
+\[
+ \frac{\mathscr N}{H}=\frac{2e^{-\gamma_E}}{\tau}b_{A_0}
+                       +O_{\rm ls}(\eta^{.0015}),\qquad
+ \frac{\mathscr P-\mathscr N}{H}
+       =-\frac{\langle P,A_0\rangle}{H}+O_{\rm ls}(\eta^{.0015}).
+\]
+Here \(b_{A_0}\) is the full one-variable left mean. The genuine prime payment \(\langle P,B_0\rangle\) is only \(O(\tau)\) of the negative mass. The proof counts the unit prime interval with the original rough quotient, removes actual double hits, and pays both orientations of the old gate. Thus the nonnegative rows away from the prime interval are not a free gain: their contribution is of the same main size as the negative interval. The difference on the scale needed for Goldbach is still unresolved.
