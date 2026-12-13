@@ -205,3 +205,15 @@ $$
 g(N)=\langle T_{\mathrm{even}},T_{\mathrm{even}}\rangle+O\!\left(\frac{N}{(\log N)^{2.01}}\right).
 $$
 This removes the explicit prime/composite cross term from the previous reduction. The weight is positive on semiprimes, nonpositive on four-factor rows, and can take either sign on six-factor rows. The reflected pairing is not a positive-definite inner product; a fixed-target positive lower bound is still missing.
+
+### A wider doubly marked region
+
+In the least-prime cancellation result, keep $W=N^{0.00001}$ but raise the upper marking threshold to $Z=N^{0.0004}$. For every sufficiently large even target, the total signed contribution of the doubly marked rows in the original composite-only correlation is less than $4\cdot10^{-13}H_N$ in absolute value. The proof groups the small-prime assignments by the counts in each sieve band, so the moduli can be treated in two separate coefficient sequences in the inverse-sum estimate. It still counts the exact sum $N$.
+
+This does not give the same conclusion for all rows marked on only one side. With $Y=N^{0.4995}$, the unresolved one-arm term is, up to $2\cdot10^{-11}H_N$, the pairing of $1_{P^-\ge Y}$ with the $Z$-rough Möbius divisor sum restricted to $N^{0.492}\le d<Y$. There is also no positive estimate yet for the unmarked remainder.
+
+### An obstruction to pointwise positivity for polynomial weights
+
+For any nonzero fixed polynomial $F$ with $F(0)=0$, the squarefree composite weight $A_F$ takes both signs on open sets of prime-factor log proportions at the same number of factors. A finite-difference proof takes a set of small exponents and varies two large exponents at fixed total: the resulting weight has integral zero along this segment but is not identically zero. For a fixed degree cap, two possible factor counts and a finite set of sample points suffice. These one-variable tests span the dual polynomial space, so any genuinely nonzero bilinear combination of the corresponding two-endpoint weights also takes both signs in the proportion space, even at a single ordered pair of factor counts.
+
+The sign neighborhoods can be realized by actual integer pairs if the target is set after choosing the endpoints. This does not ensure that every fixed target has both signs, and it does not rule out a positive lower bound for the total. It rules out making the algebraic weight pointwise nonnegative on all possible composite pairs using only a nonzero finite bilinear combination of these polynomial weights.
