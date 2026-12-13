@@ -172,3 +172,11 @@ $$
 \left|g_J-\langle O,O\rangle-2\langle E,P\rangle\right|<10^{-10}H_N.
 $$
 This removes the even–even branch in the exact reflection. The odd–odd correlation and the mixed even-composite/prime term are still signed and uncontrolled at the required scale. No lower bound for their sum has been proved.
+
+### A reciprocal matrix made from short prime-factor prefixes
+
+For a genuine composite endpoint, list its prime factors in decreasing order, with multiplicity. Retain the endpoint if its first prefix exceeding $N^{0.5001}$ uses at most three factors. For each prefix product $d$, let $K_d$ be the independently generated set of complementary factors belonging to such endpoints. For coprime $d,e$, put $A_{de}=1$ if the least nonnegative residue of $N d^{-1}$ modulo $e$ lies in $K_d$, and put $A_{de}=0$ otherwise.
+
+Both $A_{de}$ and $A_{ed}$ are required. The two complementary factors are shorter than the opposite moduli, and $de>N$, so the simultaneous congruences force the exact sum $N$. Thus $\operatorname{tr}(A^2)$ counts actual retained rows, not all nonzero entries of $A$. A rational simplex calculation and a fixed-target sieve bound show that the missing rows cost less than $0.0145H_N$. Even after the original deletion budget $Q_0$, the trace retains more than $K_{0.4995}+0.0045H_N$. The same conclusion holds for the real part of the trace after deleting at most $N^{1/12000}$ arbitrarily selected Fourier frequencies in each matrix entry. This follows from the uniform per-entry bound and the divisor bound for the number of nonzero reciprocal entries.
+
+This is a compact description of already counted rows, not additional capacity. The stronger trace inequality needed to meet the tensor threshold remains open; a bound on one-sided degrees or on the Frobenius norm alone cannot replace the reciprocal trace.
