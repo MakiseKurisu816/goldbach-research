@@ -1024,3 +1024,15 @@ In three disjoint pairs of families both signs separately have normalized mass a
 In the prime-reflected left comparison, the [whole-row shoulder calculation](notes/whole-row-dickman-shoulder.md) isolates integers \(m<N/2\) for which \(N-m\) is prime and \(m\) has a prime divisor in \((D/N^{\eta L},D]\), where \(L=(\delta/\eta)^{1/80}\) and \(D=B/N^\delta\). Taking all signed contributions at each such integer, counted once, gives net \(2H+o(H)\).
 
 The [composite completion](notes/whole-row-dickman-completion.md) keeps the same interval, same prime reflection, and same whole-row weight. It also admits squarefree divisors \(d\) whose prime factors all exceed \(N^a\). The signed mass on the enlarged set divided by \(H\) is \(2\rho(1/(2a)-1)+o(1)\), with \(\rho\) the Dickman function. This is \(2+o(1)\) for \(a=1/4\), when only a prime divisor can qualify, and \(o(1)\) at \(a=(\delta/\eta)^{-1/500}\). The added rows therefore contribute \(-2H+o(H)\). Both sides of the comparison retain large unsigned contributions; only their difference cancels. A separate partition by largest divisor prime is not an additional payment. This gives no lower bound on the rows outside the enlarged set.
+
+### A fixed proportion of all four absolute costs can be removed together
+
+In the original retained unit-shoulder comparison, the [weighted-rank transfer](notes/critical-rank.md) and [peak decomposition](notes/peak-rank.md) show that each of the two normalized prime payments and each of the two normalized products after multiplication by \(\tau\) has order
+\[
+        X_*=\eta^{-f}/L^{3/2},\qquad
+        L=\log(1/\eta),\quad \beta=1/\log 2,\quad
+        f=\beta(1-\log\beta).
+\]
+A bounded number of integer ranks centered at \(\beta L\) contains any fixed prescribed fraction, with a corresponding choice of width. These are upper and lower bounds on actual fixed-target integer sums, not a claimed asymptotic constant or a claim that the omitted amounts are absolutely small.
+
+A [joint fixed-fraction removal](notes/fractional-packet-removal.md) uses the same two translations, but weights quotients by a nonnegative finite sieving polynomial. Its common factor is computed on both sides, not discarded as an unpriced relative error. The same excess \(E\) is charged to both columns and cancels exactly in their signed difference. Each of the four total absolute costs drops by a positive fixed proportion; another family shows the remaining costs still have order \(X_*\) in the stated normalization. The two original gates remain and the normalized signed comparison changes by at most the stated \(O(\eta^{.0015})\) error. This is a replacement for the earlier packet adjustment, not a second subtraction from it. It gives no sign to the remaining imbalance.
