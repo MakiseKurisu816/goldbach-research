@@ -1224,3 +1224,9 @@ On this small-least-prime arm the signed prefix has arbitrarily high powers of t
 For the same actual labels, the [finite dissection](notes/terminal-delta-band.md) uses an exact divisor identity for \(m+n-N\). Under RH and primitive Dirichlet GRH, the same singular-series pulse remains, and the remaining term is a finite sum on the square-root denominator band, with no continuous frequency integral. Both character conductors in that term exceed \(q/(\log X)^J\).
 
 The terms with at least one principal column are controlled before taking absolute values of the true signed divisor sum, including the possible common primes. The total error is \(O_{\eta,K,J}(X(\log X)^{-2.04})\). No estimate of the sign of the two high-conductor columns is obtained.
+
+### A positive sieve bounds an ultra-narrow single-prime part of the regular branch
+
+The [three-slot edge sieve](notes/terminal-prime-edge-sieve.md) counts actual terminal triples opposite rough integers divisible by \(fr\), with \(r\) prime and \(fr\) near the original cutoff. It keeps the exact relation \(m+n=N\), applies three-dimensional Poisson summation modulo \(r\), and accounts for all auxiliary residue classes before summing the positive sieve.
+
+For \(f\le N^{O(\sigma)}\) and a log-exponent window of width \(o(\sigma)\), the resulting absolute count is \(o(H)\) in the stated order of limits. Width comparable to \(\sigma\) gives only \(O(H)\) without another restriction. The regular branch at that natural width is therefore not removed by this bound.
