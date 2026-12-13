@@ -1182,3 +1182,9 @@ The [terminal covering argument](notes/terminal-four-cover.md) applies this esti
 On the [three-marker subfamily](notes/marked-beyond-half.md), the original two prime-marker windows and Selberg square are unchanged, but the reflected endpoint carries one further prime marker in \((N^{.004},N^{.006}]\). The unsigned prime-weighted mass is bounded below by a fixed positive multiple of the singular-series scale, so the restriction is not negligible in that measure.
 
 For this subfamily the signed divisor average extends unconditionally to \(q\le N^{.503}\) on the same target \(N\). After the squarefree projection and exact divisor pairing this removes the full \(N^{.498}<d<\sqrt n\) band from the even-rank residual, with arbitrarily strong logarithmic savings. This is not an absolute deletion of individual rows and does not extend the estimate to the full original two-marker family. The surviving signed product still has no established sign.
+
+### Moving-label compensation survives independent weights on the two factors
+
+The [two-factor estimate](notes/moving-cut-cancellation.md) uses the actual split \(m=xy\) on each good label box. It allows arbitrary independent weights \(a(x)b(y)\) of modulus at most one, chosen separately in each box; the sum over boxes of the resulting suprema is \(O(H(\log N)^{-.0125})\). In particular this allows arbitrary weights on the factor containing the free prime. A sparse-support Selberg Gram bound keeps the small characters, whose sieve factors then recombine against the same signed divisor sum.
+
+This extends the available tests within the selected moving label family. It does not permit joint masks on \((x,y)\), control the unselected rows, or provide a fixed-parameter Goldbach lower bound.
