@@ -1304,3 +1304,9 @@ The addendum extends the designated reflected-class estimate to \(d\le N^\varthe
 The [common-residue trilinear estimate](notes/trilinear-variable-lift.md) uses the entire modulus, rather than assuming a favorable prime factor in it. On the [remaining two-high boxes](notes/complete-regular-two-high.md), choose the smaller free slot from a split block and pair it with the other entire block. This handles all four- and five-slot discrepancy boxes left in the earlier entry.
 
 After reassembling the genuine prime triples and the signed roughness brackets, the normalized cost on the **whole regular two-high branch** is \(O_{\rm ls}(\eta^{.8})\). This supersedes its earlier partial deletions; it is not a bound on individual signs. The separate regular one-high branch and the complete fixed-target lower bound remain open.
+
+### Near the square-root cutoff the linear tests constrain capped columns
+
+The [near-root stability bound](notes/direct-near-root-rigidity.md) applies to an arbitrary column \(0\le b\le1\). With sufficiently accurate linear grid data near \(\sqrt N\), it bounds the **sum of absolute changes** to the actual weighted reflected pairs by \(o(\mathfrak S(N)N/(\log N)^2)\). The proof uses one positive Selberg square for both the missing primes and the extra composites; the extra rough composites are only semiprimes in a short factor range.
+
+The stability comparison follows from classical Bombieri--Vinogradov once the column passes the stated test. Proving the full near-root test for the true prime column via the earlier spectral argument uses its RH and primitive Dirichlet GRH inputs. Stability alone does not construct a column with a positive count or give the sought lower bound.
