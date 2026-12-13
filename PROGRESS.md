@@ -1384,3 +1384,9 @@ On the true line the note constructs two Boolean surrogate columns that agree wi
 The [all-rank calculation](notes/all-rank-reflected.md) applies the asymptotic-sieve parity mechanism to the specified fixed-\(N\) reflection. Assuming its explicit progression discrepancy bound through \(N^{1-\epsilon}\), it evaluates each fixed-degree prime-factor moment up to a displayed finite-level error. With the assumption for every sufficiently small fixed \(\epsilon\), the result also gives counts in fixed windows away from the axes.
 
 The quarter-rough triple count then equals \(0.14722067696\ldots\) times the normalized prime count, up to an additive \(o(1)\). A strict upper saving in just one fixed semiprime sector would force positivity under this assumption. Neither the strong distribution input nor that saving is proved here; the formula in particular does not force a positive prime count by itself.
+
+### A genuine disjoint contribution from the large-prime tail
+
+The [mixed Selberg certificate](notes/composite-tail-gain.md) uses a downward-closed extension of the divisor support, with a single largest tag to separate each long modulus. The actual two-direction test, after paying their overlap, proves a contribution exceeding \(0.00187B\) from the specified prime-times-prime tail. It is disjoint from the earlier encoded rows and does not assume a prime-pair lower bound.
+
+This recovers part of an explicitly bounded composite loss; the combined numerical floor is still below \(8B\). The new true tail estimate is independent, but the existing bound for the retained bulk had already used the identity involving the unknown prime-pair count, so the recovered tail does not force positivity.
