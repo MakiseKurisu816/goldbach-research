@@ -77,3 +77,9 @@ $$
 The proof calibrates the lower thresholds by Mertens' formula and Bombieri–Vinogradov and controls nearly balanced semiprimes at the higher cutoff by a two-linear-form sieve. This improves the earlier constant-width comparison by moving the factor cutoff close to $\sqrt N$.
 
 **Open step:** a uniform lower bound of, for example, $-0.49H_N$ for the left-hand side would force a true prime pair in the window. The calibration itself does not give that lower bound.
+
+### Spectral comparison: a finite sum of Dirichlet zero ordinates
+
+Under GRH for primitive Dirichlet $L$-functions, a checked antidiagonal calculation reduces a weighted central Goldbach count to a finite sum over zeros belonging to the same primitive character, averaged over odd characters modulo $N$. For $T=(\log N)^6$ the calculation only needs ordinates $|\gamma|,|\gamma'|\le(\log N)^8$. The finite sum is the negative of a nonnegative weighted count of genuine prime pairs with $|p-N/2|\ll N/(\log N)^3$, up to $O((\log N)^{-4})$. Prime powers and non-target congruence branches are included in the error estimate.
+
+**Open step:** prove a negative value that dominates this error uniformly in the fixed even target. This finite difference-quotient statistic is not the number of real zeros of the Li–Liu spectral function, and the identity by itself gives no prime-pair lower bound.
