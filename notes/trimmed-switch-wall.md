@@ -18,7 +18,7 @@ In the discrepancy $\mathfrak D_K(F)$ first restore $q\le B$ at cost $o_\eta(1)$
        \left(1_{q\mid n}-\frac{1_{(m,q)=1}}{\varphi(q)}\right),
  \qquad q=rf c_1,\quad (q,N)=1,                                  \tag{1}
 \]
-summed over the prime r, $B/Y^{2a}<r\le B$, squarefree $P^-f>Y$, $f\le\min(Y^a,B/r)$ and squarefree $c_1$ with $P^+c_1\le Y$ having at most $K+2j$ primes in each band $I_j=(Y^{2^{-j-1}},Y^{2^{-j}}]$. The true m has three ordered prime factors of exponents in $(.22,.389)$ and the exact cuts of SG. At this point r is automatically coprime to $fc_1$; no new gcd test between those variables is applied after opening.
+summed over the prime r, $B/Y^{2a}<r\le B$, squarefree $P^-f>Y$, $f\le\min(Y^a,B/r)$ and squarefree $c_1$ with $P^+c_1\le Y$ having at most $K+2j$ primes in each band $I_j=(Y^{2^{-j-1}},Y^{2^{-j}}]$. Thus $rf\le B$, $c_1\le Y^{2K+4}$ and $q\le B Y^{2K+4}$ automatically: **there is no remaining joint cutoff on $c_1$ and $rf$**, including after the below-B terms were restored. The true m has three ordered prime factors of exponents in $(.22,.389)$ and the exact cuts of SG. At this point r is automatically coprime to $fc_1$; no new gcd test between those variables is applied after opening.
 
 Insert
 \[
