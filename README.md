@@ -13,6 +13,8 @@ See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is mai
 
 ## Latest reductions
 
+- **Full terminal overshoot:** [The complete signed cover](notes/complete-terminal-overshoot.md) removes all overshooting strip divisors for the specified terminal triple at the original cutoff. The regular strip and the uniform lower bound remain open.
+
 - **Bounded comparison:** [Bin matching](notes/largest-prime-bin-matching.md) and [deterministic right thinning](notes/chebyshev-right-thinning.md) bound both original-scale opposing products in a calibrated comparison. The separate predetermined bracket also has bounded costs at a fixed tolerance. Neither proves that their difference leaves a positive margin.
 - **Marked spectral route:** [Unconditional short-divisor removal](notes/marked-liouville-divisors.md) and the [square-root strip](notes/marked-square-root-fold.md) reduce the original marked sum to a reflected, even-rank composite term. That term is uncontrolled.
 - **Fixed target, not prime-only:** The [terminal sieve budget](notes/terminal-prime-signed-budget.md) has a positive surplus when rough semiprimes are counted with the primes. It does not exclude the entire surplus coming from semiprimes.
