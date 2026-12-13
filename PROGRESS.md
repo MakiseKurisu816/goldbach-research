@@ -239,3 +239,22 @@ $$
 uniformly for sufficiently large even $N$.
 
 The weight vanishes on primes and semiprimes. If a nonzero row has a prime factor above $B$, that factor is unique and below $N/B$; the complementary divisor sum only reads factors below $(\log N)^{2A}$. This leaves a single explicit signed correlation, with three-factor rows nonpositive and some five-factor rows positive. Controlling the signed total at every target, rather than just counting one factor class, remains open.
+
+### Disjoint one-arm cancellation at a wider least-prime threshold
+
+For the earlier rough composite weight, consider disjoint classes determined by each marked least prime, now up to $X=N^{1/16000}$. Instead of using the worst residual sieve level for every divisor, integrate the linear-sieve width at its actual level. The resulting Dickman integral bounds the sum of absolute single-cell errors by $0.001H_N$; the double-cell errors are smaller. Thus the total signed contribution of rows marked on at least one side is below $0.002H_N$ in absolute value, uniformly for each sufficiently large even $N$. The double-rough carrier is about $2.56\%$ of its former size as a row count, but the required signed lower bound on it is not reduced by that factor. The wider threshold $N^{0.0004}$ still applies only when both sides are marked.
+
+### A strictly positive signed block at every sufficiently large even target
+
+For a separate explicit weight, fix $k$ first and let $N$ grow:
+$$
+Z_k(m)=1_{\Omega(m)\ge3}\mu^2(m)
+       \sum_{d\mid m,\ d<\sqrt m}\mu(d)\bigl[1-(2\log_m d)^k\bigr].
+$$
+A genuine factorization template $m=pqe$ selects an endpoint by a small prime $p$, a prime $q$ just below a square-root scale, and a rough cofactor $e$. It does not select by the sign of $Z_k(m)$. Let $C_k$ be $Z_k$ restricted to the selected endpoints. For every sufficiently large fixed $k$, and then every sufficiently large even $N$, the ordered block satisfies
+$$
+0.277H_N<\langle C_k,C_k\rangle<0.46H_N.
+$$
+The proof expands the polynomial weight as a sum over ordered factor choices and bounds the missing-factor contribution before using the exact two-sided sieve. It also removes repeated factorizations within the template. Hence this is a net positive block including all its own positive and negative rows, not a count confined to positive rows.
+
+The cross and complementary terms $2\langle C_k,Z_k-C_k\rangle+\langle Z_k-C_k,Z_k-C_k\rangle$ are not controlled at the required lower margin. This block is for $Z_k$, not the fixed-cutoff $V_B$, and cannot be added to the other construction.
