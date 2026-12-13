@@ -593,3 +593,13 @@ $$H_N\left(-2\lambda+4\sum_i\lambda_i b_i\right),\qquad \lambda=\sum_i\lambda_i,
 up to any fixed power of $\eta$ in the normalized limsup. The correction itself has unknown sign and absolute normalized bound $O(\eta^{0.017})$. A wider right deletion with threshold exponent $\max((\log N)^{-0.01},u_i^{1.01})$ has corresponding bound $O(\eta^{0.00725})$.
 
 This allows the moving-threshold negative deletion on the left alongside some right-side divisor removals. It is not the ungated self-pairing of $W-X_\eta$: the right weight depends on the actual left integer and cannot be substituted as a one-dimensional column in the rough-strip or smooth mixed comparison. The midpoint only contributes a negligible separate error, and no strict positive lower bound is obtained.
+
+### Removing an unordered class from the actual rough-strip formula
+
+Use the rough-strip transfer with its original bins through gap $0.048$. An ordered pair $(m,n)$ with $m+n=N$ qualifies if both entries are squarefree and $N^\eta$-rough, $m$ has a divisor in $(D,B]$, and the small-factor count satisfies the following test. Fix $K\ge4$, put $L=\log(1/\eta)$ and $z=N^{10^{-8}/((K+1)(1+L))}$, and let $k=(\omega_{\le z}(m)-K)_+$ and $v=\log_N P^-(n)$. Require $k\le L$ and
+$$k(1+\log(4L/k))\le 0.997 L-0.956986\log(1/v),$$
+with the left side taken as zero at $k=0$. This includes every fixed-rank strip row for small enough $\eta$, without a rank condition on the other endpoint.
+
+For these ordered pairs the three absolute sums with products $U(m)U(n)$, $C(m;n)U(n)$, and $C(n;m)U(m)$ are each $O(\eta^{0.0015}H_N)$ in normalized limsup. The reverse product requires a separate argument: the witness on $m$ forces its half-divisor gap to be very small, so the reverse strip has a correspondingly restrictive true factor slot. It is not bounded by replacing $C(n;m)$ with $|M_w(n)|$. Long large-prime tails are controlled by a joint sieve before applying the small-factor-count bound.
+
+One can therefore drop an unordered pair once if either orientation qualifies, keeping the correct midpoint weight. Pairs without a strip divisor can still contribute through the actual $U(m)U(n)$ term. Neither the complementary strip nor the remaining rough-square pairing has a known sign.
