@@ -31,7 +31,7 @@ $
 U(d_1,d_2)=\sum_{i=1}^2\sum_{j=1}^{d_i}e_{(i,j)}\otimes e_{(i,j)}\otimes e_i,
 \qquad V_B=U(B,B).
 $
-For fixed $d_1,d_2,B$, asymptotic conversion of $U^{\otimes n}$ to $V_B^{\otimes n}$ using a subexponential number of restrictions is possible exactly when $B^2\le d_1d_2$, even in the two-error model of [Arithmetic tensor geometry, Theorem 1.1](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L219-L251). Necessity uses planar placements in which the length of the $x$–$y$ wire divided by the triangle's half-perimeter tends to zero; sufficiency uses balanced label words and at most $n+1$ restrictions. By contrast, a single restriction with an integer output exactly congruent to the target modulo 2 requires $B\le\min(d_1,d_2)$.
+For fixed $d_1,d_2,B$, asymptotic conversion of $U^{\otimes n}$ to $V_B^{\otimes n}$ using a subexponential number of restrictions is possible exactly when $B^2\le d_1d_2$, even in the two-error model of [Arithmetic tensor geometry, Theorem 1.1](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L219-L251). Necessity uses planar placements in which the length of the $x$–$y$ wire divided by the triangle's half-perimeter tends to zero; sufficiency uses balanced label words and at most two restrictions. By contrast, a single restriction with an integer output exactly congruent to the target modulo 2 requires $B\le\min(d_1,d_2)$.
 
 For the composite-weight criterion above, let $Z$ be its reflected correlation and $K$ the number of central integers in the chosen support. A three-line-per-row encoding gives block sizes $K+Z$ and $2K-Z$; its cut ranks do not depend on $Z$. Showing an independent arithmetic conversion to $V_B$ with $B=\lfloor\sqrt2\,K-H_N/4\rfloor$ would imply $Z>-0.74H_N$ for all sufficiently large even $N$. **That conversion has not been established.** The balanced-word construction already assumes the block-size inequality, so it cannot supply the missing arithmetic step.
 
@@ -52,3 +52,15 @@ $$
 for fixed degree. Shifted Legendre polynomials minimize this integral under the normalization $P(0)=1$. At $\eta=0.1$, degree 2 makes the displayed leading coefficient less than $8.39\times10^{-15}$. The asymptotic $o(1)$ remains, so this is not a numerical error guarantee at a specified $N$.
 
 **Open step:** prove $K_P>0$, or positivity of the corresponding optimized moment certificate, independently and for each fixed even target. The small loss bound alone does not imply positivity. The proof of the loss bound uses a row-wise tensor contraction and a classical upper-bound sieve; it does not invoke the general ATG spectral theorem.
+
+### A finite-power version of the two-label criterion
+
+The asymptotic comparison above can be replaced by a single finite comparison at each target. Use its same $K$, $H_N$, and $B$, and put $n=\lceil 20000(K/H_N)^2\rceil=O((\log N)^4)$. Let $U=U(K+Z,2K-Z)$ and write
+$$
+V_B^{\otimes n}=Z_n+G_n+L_n ,
+$$
+where $Z_n$ is a sum of at most two restrictions of $U^{\otimes n}$. If $Z_n$ is entrywise in $2^{-b}\mathbb Z$, $G_n$ is entrywise in $2^q\mathbb Z$, $b/q\le 1/10$, and the relative Frobenius error of $L_n$ is at most $1/2$, then the number of ordered prime representations of $N$ is at least $0.01H_N$ for sufficiently large $N$.
+
+The proof uses a signed folding of one tensor leg that preserves the norm-error bound for some choice of signs. The folded target is an identity matrix, while each source label contributes at most the lesser of its block size and the target block size. A determinant bound then controls the norm error even with the divisible error present. Two restrictions also suffice for an exact conversion whenever the two-label size condition holds, by pairing each label word with its complement.
+
+**Open step:** construct the required comparison from arithmetic information independent of the desired prime-pair conclusion. A polylogarithmic tensor exponent does not make the resulting tensor small or give a practical enumeration method.
