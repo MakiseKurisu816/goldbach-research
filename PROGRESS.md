@@ -406,3 +406,17 @@ $$
 The implicit constant is independent of sufficiently small $\eta$. The crucial estimate is the normalized absolute rough-row mass $O(\eta^{-1+\kappa})$, which offsets the small signed high-band coefficients. A bounded-rank argument with constants depending arbitrarily on $\eta$ is used only for errors that vanish at each fixed $\eta$. The needed distribution estimates are [Maynard, Propositions 5.2 through 5.4](https://arxiv.org/pdf/2006.08250).
 
 One can simultaneously delete all rows with at most four prime factors from the strict left half, replacing $T_\eta$ by its restriction to ranks at least five and retaining the extra nonnegative term $4L_3(N)$. Here $L_3(N)$ counts products of three distinct primes at most $B$ in the left half of the original interval whose reflection is prime. This is a one-sided deletion only. Neither retained nonnegative term has a proved fixed positive lower bound, and the remaining pairing can still have either sign.
+
+### Closing the gap at the original marker window
+
+Let $L$ now denote the signed critical-divisor column for the **entire** band
+$$(\log N)^{0.1A}<P^-(m)\le \exp((\log N)^{0.99}),$$
+including the original marking window. In each row it selects divisors in $(B/P^-(m),B]$ with a pair of coprime slots in the enlarged factor region, with both slots built from primes exceeding $N^{1/(10^6\log\log N)}$. Keep the original mask $\mathcal T=\mathcal T_2(a_*)$ and set
+$$W=(V_B-L)1_{\mathcal T^c}.$$
+The mixed and quadratic reflection terms of the **actual** leftover $(V_B-L)1_{\mathcal T}$ are negligible in the exact expansion, including when both endpoints are marked. The proof combines a signed Möbius interval estimate with arbitrary large-factor selection, distribution estimates for the leftover and its square via [Maynard's Proposition 5.1](https://arxiv.org/pdf/2006.08250), and separate low- and high-rank upper bounds on the double leftover.
+
+As a result,
+$$g(N)=\langle W,W\rangle+o(H_N),\qquad
+\limsup_{\substack{N\to\infty\\2\mid N}}
+\frac{|g(N)-\langle W-X_\eta,W-X_\eta\rangle|}{H_N}\ll\eta^{0.92}.$$
+Here $X_\eta$ is the high-band deletion with its original exponent $a_U=10^{-5}U^{0.01}$, and $\eta$ is fixed before $N$ grows. Rows with an original mark remain zero, and the compensator rows from the preceding section are also zero in $W$. Beyond the displayed cutoff convention, admitting small constituent primes in the original region $\mathcal D$ in the low band costs only negligible error in the correlation. The former separate $2H_N$ term is not retained. The identity gives no lower bound for the remaining signed pairing and does not assert that the separate negative-row deletion is already combined with this full window.
