@@ -154,3 +154,11 @@ $$
 \qquad \langle f,g\rangle=\sum_{m\in J} f(m)g(N-m).
 $$
 For squarefree $m$ in the support, pairing divisors with and without the least prime factor $p$ gives $V(m)=-\sum_{d\mid m/p,\;Y/p\le d<Y}\mu(d)$. This keeps the two endpoints tied to the exact integer sum and isolates the critical divisor bands. The signed weight can be positive or negative: balanced three-prime examples give $2$, while balanced five-prime examples give $-6$. A uniform lower bound $\langle V,V\rangle\ge0.24H_N$ would suffice for the integer tensor comparison. It is not proved; counting positive rows alone does not control the negative cross terms.
+
+### Why one very large modulus cannot replace the exact sum
+
+For the centered composite progression sum, there is a regression model using actual integer endpoints with their original factorization labels. For each sufficiently large even $N$ and each fixed $\epsilon>0$, the additive large sieve selects one prime $q\asymp N/(\log N)^{2+\epsilon}$ for a specified finite family of test sequences and their Liouville twists. Retain the congruence $m+n\equiv N\pmod q$ but discard every pair with $m+n=N$. Up to the common normalization, give each remaining pair the nonnegative weight $1-\lambda(m)\lambda(n)$, where $\lambda(m)=(-1)^{\Omega(m)}$.
+
+After normalization, the weighted pairings are $2(M_fM_g-L_fL_g)H_N+o(H_N)$ for the chosen tests, where $M_f=(\log N/N)\sum_{J} f$ and $L_f=(\log N/N)\sum_{J}\lambda f$. The calculation uses residue-class variance for the same $q$ across the tests. Deleting the exact line costs only $O(H_N(\log N)^{-\epsilon})$ in these normalized bounded tests. In particular, the model preserves the small-divisor centered main term, has no prime-prime pairings, and gives a normalized centered-composite reading of about $1.550805$ instead of the sought upper bound $0.35$.
+
+This is not a counterexample to the actual estimate or to Goldbach. It shows which input must be strengthened: those finite tests and one very large congruence cannot substitute for the exact reflection. Separately, on the actual integers, making every smooth composite weight nonpositive by bounded changes to the middle divisor range forces an order-$N/\log N$ change in its uncentered mass. A centered reformulation must account for that shift.
