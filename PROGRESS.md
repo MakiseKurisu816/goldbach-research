@@ -285,3 +285,39 @@ $$
 The cutoff $a>0$ for the optional extra factors is fixed before $N$ grows. The prime cross uses [Maynard's uniform residue-class estimate, Theorem 1.2](https://arxiv.org/pdf/2006.08250#page=3) with the same target residue on all moduli. The extra divisor-window terms are controlled by a support bound and a signed second moment. The semiprime cross is negligible. A bounded-variation decomposition of the actual marked coefficient supplies the logarithmic saving for its pairing with $M_B$, without assuming any independence between the two endpoints.
 
 This is a positive net against every sign on the other endpoint for $j=0$, not just a positive-positive block. The even and odd choices of $j$ also give opposite net contributions whose magnitudes can exceed any specified fixed multiple of $H_N$, by choosing $a$ sufficiently small before taking the large-$N$ limit. Thus the total positive and negative masses of $V_B(m)V_B(N-m)$ each grow beyond every fixed multiple of that scale. The total net remains bounded on the $H_N$ scale; controlling the cancellation in the unmarked part is still necessary for a proof.
+
+### Exact parameters for the two-extra-factor mark
+
+All logarithms in what follows are natural. Let $N$ be a sufficiently large even integer, $\ell=\log N$, and take a fixed $A\ge\max(10^6,A_0)$, where $A_0$ is the absolute threshold in the fixed-cutoff transfer. Put
+$$
+J=\bigl[N/\ell^8,\ N-N/\ell^8\bigr]\cap\mathbb Z,\qquad
+B=\sqrt N/\ell^A,\qquad W=\ell^{3A}.
+$$
+Here $P^-(n)$ denotes the least prime factor (with $P^-(1)=+\infty$), $\Omega(n)$ counts prime factors with multiplicity, and
+$$
+V_B(n)=\mu^2(n)1_{\Omega(n)\ge3}\sum_{\substack{d\mid n\\d\le B}}\mu(d).
+$$
+For each fixed $0<a<0.002$, define $\mathcal T_2(a)$ by existence of a factorization
+$$
+m=pqe\in J,\qquad q=q_1q_2q_3r_1r_2,\qquad
+p,q_1,q_2,q_3,r_1,r_2\text{ prime},\quad r_1<r_2,
+$$
+with
+$$
+\ell^{0.6A}\le p\le \ell^{2A},\qquad
+\frac B{\ell^{0.5A}}\le q\le\frac B{\ell^{0.1A}},\qquad P^-(e)>W.
+$$
+Set $t=\log q_2/\log N$, $u=\log q_3/\log N$, and $v_i=\log r_i/\log N$. Require $v_1,v_2\in[a,0.002]$ and $(t,u)\in\mathcal D$, where
+$$
+\mathcal D=\bigl\{(t,u):0.01\le t\le0.045,\quad
+0.102-t\le u\le0.099-0.61t\bigr\}.
+$$
+The product window for $q$ forces the logarithmic exponent of $q_1$ into $(0.37,0.41)$ for sufficiently large $N$. Each marked integer is counted once, even if its factorization is not unique. There is no condition on the reflected endpoint when defining the mark.
+
+With Euler's constant $\gamma$, the coefficient is
+$$
+c_2(a)=\frac{4e^{-\gamma}\log(10/3)}{15\cdot 2!}
+\int_{\mathcal D}\int_{[a,0.002]^2}
+\frac{dv_1\,dv_2\,dt\,du}{tu(1/2-t-u-v_1-v_2)v_1v_2}.
+$$
+For $C_2(a)=1_{\mathcal T_2(a)}V_B$ and $\langle F,G\rangle=\sum_{m\in J}F(m)G(N-m)$, the verified estimate is $\langle C_2(a),V_B\rangle=c_2(a)H_N+o(H_N)$, where $H_N=\mathfrak S(N)N/(2\log^2 N)$ with the usual even singular series. The coefficient is continuous and strictly decreases from infinity to zero on $(0,0.002)$, so a fixed $a_*$ with $c_2(a_*)=2$ can be chosen before increasing $N$. The residual under study is $R=V_B-C_2(a_*)$. Neither $\langle C_2(a_*),C_2(a_*)\rangle=2H_N+o(H_N)$ nor a sufficient lower bound on $\langle R,R\rangle$ follows from the verified one-sided estimate.
