@@ -1390,3 +1390,11 @@ The quarter-rough triple count then equals \(0.14722067696\ldots\) times the nor
 The [mixed Selberg certificate](notes/composite-tail-gain.md) uses a downward-closed extension of the divisor support, with a single largest tag to separate each long modulus. The actual two-direction test, after paying their overlap, proves a contribution exceeding \(0.00187B\) from the specified prime-times-prime tail. It is disjoint from the earlier encoded rows and does not assume a prime-pair lower bound.
 
 This recovers part of an explicitly bounded composite loss; the combined numerical floor is still below \(8B\). The new true tail estimate is independent, but the existing bound for the retained bulk had already used the identity involving the unknown prime-pair count, so the recovered tail does not force positivity.
+
+### The under-half side of the short single-high opening is paid
+
+The [retained-pair estimate](notes/trilinear-pair-retention.md) expands the separated trilinear range without discarding the density of a common congruence. The [under-half deletion](notes/under-half-slot-deletion.md) applies it on the short single-high gate after the low moduli are restored on the original true column. The large modulus prime is not opened in this step.
+
+If every pair of elementary slots on the other arm has total exponent at most \(.5+100\kappa\), a refined factor partition either supplies a separated trilinear test or forces a thin one- or two-prime constraint. Reassembling the complete small-factor sieve and counting on the actual integer line bounds the normalized cost by \(O_{\rm ls}(\eta^{.919})\). The thin factors are factors of the opened integer, not assumed to be the original three primes.
+
+This pays the stated family of opened discrepancies. The complementary boxes, the longer branch and the sign of the full remainder are not settled.
