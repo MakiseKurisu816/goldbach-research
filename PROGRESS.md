@@ -1212,3 +1212,9 @@ The residual is supported on points admitting rational approximations with denom
 On the three-marker subfamily, the [simultaneous-gate estimate](notes/marked-simultaneous-rough.md) transfers the same signed prime sum to either balanced odd-rank composites or even-rank composites. Both endpoints are squarefree and have all prime factors above \(N^\eta\). For sufficiently small fixed \(\eta\), the normalized error in the identities is \(O(\exp(-10^{-5}\eta^{-1}\log(1/\eta)))\) after the large-\(N\) limit. Equality of the two residuals does not bound their sign.
 
 A separate [absolute-mass estimate](notes/marked-absolute-share.md) shows that the true unsigned prime-weighted marker mass at \(\eta=10^{-6}\) has normalized liminf greater than \(6.45\cdot10^{-7}\). This is not a sign estimate, does not evaluate the asymptotic sieve-error constant at that numerical \(\eta\), and does not extend to the original two-marker family.
+
+### The actual least-prime arm admits cofactorwise transfer without an added marker
+
+The [least-prime transfer](notes/least-slot-wide-transfer.md) uses an existing prime factor, not a new marker, and gives a fixed-residue distribution estimate to \(q\le N^{.50025}\) for the specified bounded-variation weights. Applied to the original nonlinear sign parts, it allows an absolute value separately for each true cofactor \(h=m/P^-(m)\), low-gap bin, and cofactor-dependent prime interval.
+
+On this small-least-prime arm the signed prefix has arbitrarily high powers of the roughness saving. The directed strip comparison has normalized size \(O(\eta^{\kappa-.001})\), where \(\kappa=.04303566\ldots\), including the original squarefree and rough tests. The estimate does not delete the transposed strip term or pay the global fixed-target remainder.
