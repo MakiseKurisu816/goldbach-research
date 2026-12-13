@@ -15,7 +15,7 @@ See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is mai
 
 - **Direct prime-pair criterion:** [The finite energy calculation](notes/direct-finite-prime-band.md) isolates the unproved high-conductor imbalance for actual prime pairs, under the stated RH/GRH inputs. It is a conditional reduction, not a proof.
 
-- **Full terminal overshoot:** [The complete signed cover](notes/complete-terminal-overshoot.md) removes all overshooting strip divisors for the specified terminal triple at the original cutoff. The regular strip and the uniform lower bound remain open.
+- **Terminal strip:** Signed estimates remove [the full overshoot branch](notes/complete-terminal-overshoot.md) and [the full regular two-high branch](notes/complete-regular-two-high.md) for the specified terminal triple at the original cutoff. The separate one-high branch and the uniform lower bound remain open.
 
 - **Bounded comparison:** [Bin matching](notes/largest-prime-bin-matching.md) and [deterministic right thinning](notes/chebyshev-right-thinning.md) bound both original-scale opposing products in a calibrated comparison. The separate predetermined bracket also has bounded costs at a fixed tolerance. Neither proves that their difference leaves a positive margin.
 - **Marked spectral route:** [Unconditional short-divisor removal](notes/marked-liouville-divisors.md) and the [square-root strip](notes/marked-square-root-fold.md) reduce the original marked sum to a reflected, even-rank composite term. That term is uncontrolled.
