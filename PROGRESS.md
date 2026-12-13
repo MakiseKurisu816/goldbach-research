@@ -709,3 +709,17 @@ The constant is uniform in small fixed \(\eta\). This contribution comes from ac
 The [full divisor table, ranges, and estimates](notes/prime-left-correction-template.md) use uniquely labeled left rows \(m=Rp s_1s_2t f\), \(N/4\le m<N/2\), with \(f\) rough to \(N^{10^{20}\delta}\) and \(\delta=\eta^{.999}\). On good rows the four actual terms in \((B/p,B]\) cancel, whereas \((B/N^\delta,B]\) contains exactly one divisor, \(R s_1s_2\), of sign \(+1\). [Maynard's Theorem 1.2](https://arxiv.org/pdf/2006.08250#page=3) counts the true prime reflections over eligible moduli. A separate two-linear-form sieve removes extra crossings. The argument does not average over \(N\).
 
 Thus one nonnegative term in the ordered comparison now has a quantified positive lower bound. The signed two-end product can still offset it; there is no lower bound yet for their sum over the full domain and no proof of binary Goldbach.
+
+### An actual least-prime crossing on the collision arm
+
+On the directed term \(+C(m;n)R(n)\) of the opposite-sign cluster formulation, keep the original left collision \(R(n)\ge0\), pair gate, and all other terms. Put \(\delta=\eta^{.999}\), \(D=B/N^\delta\), \(\epsilon=\eta^{.9995}\), and \(Y=N^\epsilon\). When the true least prime \(p=P^-(m)\) lies in \((w,Y]\), the old coefficient on a squarefree row \(m\) can be replaced in the signed pairing by
+\[
+ C^\uparrow(m;n)=
+ \sum_{\substack{q\mid m/p\\ B/p<q\le B\\ \beta(q)<a}}\mu(q),\qquad
+ \beta(q)=\max_{\substack{t\mid q\\t\le N^{.099}}}\log_N t,\quad a=\sup I_j+10\eta^{.99}.
+\]
+Here \(I_j\) is the actual near gap bin of \(n\). The rows with \(P^-(m)>Y\) keep the original coefficient. The remaining small-minimum witnesses are real upper crossings \(q\le B<pq\), with \(p\) in the cofactor; their strip widths are at most \(\eta^{.0005}\) times the original width in the exponent.
+
+Pair \(q\) and \(pq\) on each row. Apart from the upper crossings, the two disjoint errors are the angular edge \(D<q\le B/p,\ a-\log_N p\le\beta(q)<a\), and the lower edge \(D/p<q\le D,\ \beta(q)<a-\log_N p\). The two edges inject into disjoint actual witness classes and respect the original unsigned pair-deletion majorant. Before pair deletion, the angular edge has signed cancellation using the retained divisor and [Maynard's Proposition 5.3](https://arxiv.org/pdf/2006.08250#page=9); the lower edge admits ordinary distribution with the auxiliary sieve modulus included, and its signed harmonic scalar is \(O((\log_N p)^2)\). The resulting normalized error is \(O_K(\eta^{.042})\) before gating and \(O_K(\eta^{.0015})\) on the gated collision expression, with \(\eta\) fixed first.
+
+This is a signed transfer on one arm, not a bound on the separate negative mass. In particular it does not give a sign to the remaining upper crossings or the rough-square term.
