@@ -1200,3 +1200,9 @@ In particular the difference between the two terminal sign tests, with the short
 A [levelwise dispersion estimate](notes/levelwise-congruence-lift.md) retains the dual phase at each fixed level before combining their norms. In the sufficient Type II region it replaces the previous condition by \(u/2+3s<.640625\), subject to the listed separated-weight and slack conditions. Applying it in the [complete cover](notes/complete-terminal-overshoot.md) handles all the overshooting strip divisors on the specified terminal triple, not just the earlier four-middle-prime family.
 
 The summed absolute errors of the binwise **signed** deletion are \(O_{\rm ls}(H\eta^{.599})\) on the actual reflected integers, with the physical \(B\) unchanged. This supersedes the earlier partial overshoot deletions for this specific terminal test; their savings must not be added again. The regular strip divisors and the global fixed-target lower bound are not settled.
+
+### The pooled terminal labels leave a single square-root denominator band
+
+Under RH and primitive Dirichlet GRH as specified in the [self-contained pooled-axis estimate](notes/terminal-pooled-axis.md), the exact terminal-label correlation is its singular-series pulse plus one remaining integral, with arbitrarily strong inverse-log error. The proof pools the true prime-slot products before averaging all reduced numerators; it neither assumes cancellation for every residue separately nor changes the cutoff \(B\).
+
+The residual is supported on points admitting rational approximations with denominators between \(\sqrt X/(\log X)^K\) and \(\lceil\sqrt X(\log X)^K\rceil\). Its sign and possible cancellation of the pulse remain open. The explicit sign of the selected integer hits concerns one terminal term, not a Goldbach lower bound.
