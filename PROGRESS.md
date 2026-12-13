@@ -1348,3 +1348,9 @@ The [one-smooth estimate](notes/one-smooth-trilinear.md) keeps the residue equal
 The [composite short-slot extension](notes/composite-short-slots.md) allows rough composite slots without unique product representations. [Summing the difference quotients before the trace](notes/all-difference-lift.md) uses the resulting distinct frequencies and a weighted one-coefficient estimate. It covers \(.5-s<u<.5\) throughout \(s<1/6\), and the part with \(u+3s<1\) for \(1/6\le s<.2\), with fixed margins and separated weights.
 
 These are estimates on individual discrepancy boxes, not a signed bound for their unpartitioned remainder. In particular they do not establish coverage of all of the actual single-high branch or a positive lower bound for the Goldbach count.
+
+### Actual row encoding can escape the local divisor model
+
+The [row-encoding test](notes/composite-witness-row-encoding.md) keeps the exact equation \(m+n=N\). On a pair of unequal divisor rectangles it constructs witnesses whose true quotient is above \(7.941B\), while the supremum of the corresponding CRT-model quotients is below \(7.877B\). The construction uses products of divisor indices above \(N\); their progressions can identify individual rows.
+
+This demonstrates why a CRT-model ceiling cannot be used as a bound for actual witnesses without proving transfer. The constructed true quotient uses row-dependent coefficients and is not proved to exceed the needed \(8B\).
