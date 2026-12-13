@@ -676,3 +676,16 @@ For the original near bins through gap $0.048$, or for the extension through $0.
 Factor out the actual small-prime product $b$ of a rough row and bound its remaining weights by the maximal Möbius sum over subintervals of each divisor window of exponent length $\delta$. Plancherel controls fixed increments; a dyadic chain bounds their maximum, with an unsigned last-mesh estimate that counts close pairs using a prime in their symmetric difference. This works without assuming any spacing between distinct divisor logarithms. The corresponding integer bound for $H_0$ shows that the nonnegative scalar $4(\log N)V_0(w)\chi b_{H_0}$ is $o(1)$ in normalized limsup as $\eta$ tends to zero. Its sign is real, but it does not by itself provide a positive proportion of $H_N$.
 
 Separately applying the actual joint CRT upper sieve on the unordered gate gives an absolute normalized error $O_K(\eta^{0.0006})$ for the product with corrected left arm. Thus one may retain the two nonnegative prime and semiprime contributions while removing those pairs once and keeping the true product on the others. This also works with the separately calibrated right indicator: if the shift is placed inside the product, the scalar is not added again. These estimates do not cover the later moving one-tenth endpoint bins, and the retained right arm is still allowed to be negative.
+
+### A true zero region on the right arm
+
+Keep the original fixed-target rough-square transfer. Set $r=\eta^{0.005}$, $\theta=\eta^{0.99}$, $a=r+10\theta$, and choose $a+\eta^{0.01}\le b\le2a$. For $d\le B$ let $u_b(d)$ be the largest log-base-$N$ size of a divisor of $d$ not exceeding $N^b$. On actual squarefree $N^\eta$-rough rows form $R_{\rm g}$ by summing $\mu(d)$ over $d\mid m$, $d\le B$ with $\log_N(B/d)+u_b(d)<a$, and set $R_{\rm g}'=R_{\rm g}1_{\gamma\le r}$. On a pair use $K(m;n)=R_{\rm g}'(m)$ if the actual $\gamma(n)\le r$, and the original full strip $C_\infty(m)$ otherwise. Put $A(m;n)=U(m)-K(m;n)$.
+
+The full ordered count has the representation
+$$
+g(N)=2\langle|T_\eta|,P\rangle+
+  \sum_{m+n=N} A(m;n)A(n;m)+O_{\rm ls}(\eta^{0.017}H_N),
+$$
+with the original interval understood. This pays both the mixed and the product corrections. The complement of the new divisor gate has negligible reciprocal signed mean, and its progression input uses a true composite slot when the divisor is in the narrow strip. The boundary at $\gamma=r$ is paid by a separate absolute two-arm estimate with genuine small-factor moments.
+
+For a squarefree rough row let $s_b(m)$ be its full product of primes at most $N^b$. If $1<s_b(m)\le N^a$, then $R_{\rm g}'(m)=M_w(m)$ exactly. Indeed the contribution from all its small divisors cancels at every complementary large product outside the gate. On such rows with $\gamma(n)\le r$, the directed weight is $-T_\eta(m)$: **zero on the right** and nonnegative on the left. This does not apply to $s_b=1$, including primes and the balanced semiprimes; the remaining product has no proved sign. This statement does not assume the earlier unordered deletion automatically carries over.
