@@ -971,3 +971,15 @@ A third, matched construction gives [joint pruning of the two actual capacities 
 Any overflow appears with the same correction on the two decreases, so it cancels in the signed difference. Bad labels are not assigned their proposed signs for free.
 
 With the same retained-pair gate, both actual prime pairings decrease by \(\gg\eta^{-.90}H\). Both weighted positive and negative interval products decrease by \(\gg\eta^{-.90}H/\tau\). The signed comparison remains valid with its \(O_{\rm ls}(\eta^{.0015}H)\) error. The removed amount is not known to be a fixed fraction of the total, and the two reductions cannot be turned into a positive margin. The complement still needs a net bound.
+
+### The complete marked divisor prefix reverses the low-band sign
+
+The earlier positive low-band net for the Boolean composite slots does not survive adding the **same** marked class on the rest of the left arm. The [complete marked-prefix calculation](notes/complete-marked-reversal.md) keeps the original calibrated comparison. On the high side the marked prefix is counted in full, not replaced by a least-prime boundary sum: multiplying by the least prime can itself activate a Boolean slot.
+
+Adding both sides cancels the fixed roughness endpoint before estimation. The completed signed amount is \(-1000F_{\rm c}(500)H\) in the iterated limit, where \(F_{\rm c}\) is the signed Boolean harmonic density. The exact rational enclosure
+\[
+ 4.779\cdot10^{-13}<F_{\rm c}(500)<5.163\cdot10^{-13}
+\]
+shows that the high-side negative contribution more than consumes the earlier positive low-band amount. This uses the density **value**, not the derivative that determined the low-band sign.
+
+One can still express a negative contribution of this scale using actual critical divisors: pair by the first prime outside all fourteen marked constituent intervals. The remaining all-inside rows cost less than \(3.2\cdot10^{-11}H\) by an absolute integer sieve estimate. This pairing prime need not be the true least prime on the high side. The unmarked nonunit terms and the separate signed unit term are still present; the completed marked class does not determine the whole Goldbach remainder.
