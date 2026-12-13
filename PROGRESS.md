@@ -1286,3 +1286,9 @@ For the [single-prime regular strip](notes/terminal-one-prime-balance.md), the a
 The [exceptional-spectrum interpolation](notes/hecke-exceptional-interpolation.md) improves the short-leg bound up to the stated diagonal restriction, using a common unweighted interval before applying the level average. It does not assert the same estimate for arbitrary short coefficients.
 
 The [outer regular application](notes/regular-two-high-outer.md) removes another actual two-high range with normalized signed cost \(O_{\rm ls}(\delta)\). It reduces the remaining **distribution errors** to boxes with four or five large free slots in the opened identity. These are not asserted factorizations of the original primes, and neither their discrepancy nor the full remaining signed sum is controlled.
+
+### The singly labeled remainder keeps only true primes and one hard negative part
+
+The [profile-resolved reduction](notes/single-label-prime-reduction.md) keeps absolute values outside each complete integer label's signed sum. It replaces the two bounded-rank remainders by two negative linear pairings with genuine primes and one positive pairing with the actual hard negative part. The other weight is the signed prefix at \(D\), with the exact collisions \(D/(px)<d\le D/x\); it is not the prefix at \(B\).
+
+This retains the original left prime payment and both orientations. The three remaining pairings have not been signed or bounded by a strict combined margin. Summing away the labels can collapse the expression to a previously known linear identity and is not a further saving.
