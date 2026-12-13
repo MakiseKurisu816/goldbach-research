@@ -106,3 +106,11 @@ For example, source sizes $(7,7,1)$ and target sizes $(10,3,2)$ have the same or
 For the earlier composite signs with lower factor cutoffs $N^{1/46}$ and $N^{1/94}$, rows failing either lower cutoff have zero signed contribution. Remove those rows from the two-label carrier. A sieve bound gives between $2500H_N$ and $2900H_N$ remaining rows for each sufficiently large even $N$. Add neutral rows if needed to obtain $K_*=\lceil2900H_N\rceil$, and use $B_*=\lfloor\sqrt2 K_*-H_N/4\rfloor$.
 
 The finite-power criterion now works at the absolute power $n_*=200{,}000{,}000{,}000$, independent of $N$, with the same conditions (at most two restrictions, $b/q\le1/10$, and relative Frobenius error at most $1/2$). This follows from the finite error estimate and the bounded ratio $K_*/H_N$. It changes the tensor carrier while preserving the signed arithmetic sum, not the proof's open step: the required comparison has not been constructed. The constant power is still far too large to suggest direct enumeration.
+
+### A square-level comparison built from a single composite window
+
+Let $C$ indicate integers whose least prime factor lies between $N^{1/16}$ and $N^{0.4995}$. Use the actual rows with $C(m)C(N-m)=1$, remove a predetermined initial segment whose availability follows from a sieve estimate, and place the remaining rows in the first block. Add a disjoint second block of size $4L$, where $L=\lceil H_N\rceil$. The target is $U(2L,2L)$.
+
+It is enough to compare the **second tensor powers** of this source and target using at most two restrictions, relative Frobenius error at most $1/2$, and the same arithmetic error condition $b/q\le1/10$. The necessary rank estimate and explicit sieve bounds then force at least $0.01H_N$ ordered prime-pair representations. If at least $H_N$ ordered representations already exist, two exact restrictions can be constructed; this reverse implication cannot be used to prove existence.
+
+The current objective is to construct the square-level comparison using the exact integer relation, without assuming the residual first block is already large. The construction remains open.
