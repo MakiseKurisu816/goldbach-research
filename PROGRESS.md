@@ -1372,3 +1372,9 @@ The [common deletion](notes/primitive-split-deletion.md) then removes, in weight
 The [trimmed wall bound](notes/trimmed-switch-wall.md) treats an actual signed opening. It first restores the low-modulus part on the true column, then uses a nonnegative sieve sandwich on the switched side and a two-root count directly on \(m+n=N\) on the wall. The normalized cost is \(O_{\rm ls}(\eta^{.918})\) in the specified geometry.
 
 The bound requires \(.01<\alpha\le .16\), a giant free slot on the modulus arm and the stated lower bound on the sum of the two smaller selected smooth-slot exponents. It leaves the other ranges and the full signed remainder open.
+
+### Why the marked prime-predecessor estimate does not transfer verbatim
+
+The [endpoint test](notes/real-marked-pair.md) checks the literal support of the OpenAI prime-predecessor estimate. Replacing its shift by \(N-\text{product}\) multiplies the determinant displacement by \(N\), outside the original compact cutoff. The original small endpoint marks also miss the specified prime and semiprime pairs.
+
+On the true line the note constructs two Boolean surrogate columns that agree with the genuine prime column on every marked row, preserve the specified progression bounds below one half, and give different unmarked prime and semiprime counts. Preservation of a larger fixed level for this exact-trace variant would require a stronger progression bound for the genuine prime column. These are surrogate columns, not counterexamples for actual primes, and the calculation does not rule out a reformulation that changes the arithmetic variables.
