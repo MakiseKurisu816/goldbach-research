@@ -723,3 +723,18 @@ Here \(I_j\) is the actual near gap bin of \(n\). The rows with \(P^-(m)>Y\) kee
 Pair \(q\) and \(pq\) on each row. Apart from the upper crossings, the two disjoint errors are the angular edge \(D<q\le B/p,\ a-\log_N p\le\beta(q)<a\), and the lower edge \(D/p<q\le D,\ \beta(q)<a-\log_N p\). The two edges inject into disjoint actual witness classes and respect the original unsigned pair-deletion majorant. Before pair deletion, the angular edge has signed cancellation using the retained divisor and [Maynard's Proposition 5.3](https://arxiv.org/pdf/2006.08250#page=9); the lower edge admits ordinary distribution with the auxiliary sieve modulus included, and its signed harmonic scalar is \(O((\log_N p)^2)\). The resulting normalized error is \(O_K(\eta^{.042})\) before gating and \(O_K(\eta^{.0015})\) on the gated collision expression, with \(\eta\) fixed first.
 
 This is a signed transfer on one arm, not a bound on the separate negative mass. In particular it does not give a sign to the remaining upper crossings or the rough-square term.
+
+### A strictly positive signed net on a full reflected family
+
+The prime-left template can now be selected **without testing the right integer at all**. Let \(\mathcal G\) consist of the good left labels from the [original template](notes/prime-left-correction-template.md), dropping only the prime-reflection requirement. For its full right-hand contribution, the symmetric signed kernel in the fixed .098 strip comparison reduces exactly to
+\[
+ \mathcal J_U(m,N-m)=-C(m;N-m)V_w(N-m),\qquad m\in\mathcal G.
+\]
+If the left coefficient \(C\) is nonzero, the actual right gap exceeds .073 and the opposite strip is empty. In that range only right rank three (weight \(-2\)) or rank five (weight \(+6\)) can contribute; zero or wrong-parity rows do not contribute. The conservative right boxes use rank three with exponents in \((.150,.420]\), and rank five with exponents in \((.145,.237]\). Their simplex masses are at least .1521 and at most .0094, respectively. Fixed-rank distribution at the actual moduli and the two-root overcount of bad crossings then give
+\[
+ \liminf_{\substack{N\to\infty\\2\mid N}}\frac1H
+   \sum_{m\in\mathcal G}\mathcal J_U(m,N-m)>2\cdot10^{-36}
+\]
+for each sufficiently small fixed \(\eta\). This is a one-orientation bound; the [complete argument](notes/template-signed-net.md) also gives a conservative \(10^{-36}\) bound for the corresponding corrected and gated two-orientation contribution. The three-prime gain and entire possible five-prime loss are accounted for together. The earlier prime-only correction is not counted as a second gain.
+
+This controls every right partner of that particular left family, not the other left integers. A net lower bound on the remaining signed domain is still missing; the conjecture is not proved.
