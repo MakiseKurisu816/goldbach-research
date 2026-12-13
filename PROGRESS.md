@@ -1206,3 +1206,9 @@ The summed absolute errors of the binwise **signed** deletion are \(O_{\rm ls}(H
 Under RH and primitive Dirichlet GRH as specified in the [self-contained pooled-axis estimate](notes/terminal-pooled-axis.md), the exact terminal-label correlation is its singular-series pulse plus one remaining integral, with arbitrarily strong inverse-log error. The proof pools the true prime-slot products before averaging all reduced numerators; it neither assumes cancellation for every residue separately nor changes the cutoff \(B\).
 
 The residual is supported on points admitting rational approximations with denominators between \(\sqrt X/(\log X)^K\) and \(\lceil\sqrt X(\log X)^K\rceil\). Its sign and possible cancellation of the pulse remain open. The explicit sign of the selected integer hits concerns one terminal term, not a Goldbach lower bound.
+
+### Both parity transfers hold on the same two roughness gates
+
+On the three-marker subfamily, the [simultaneous-gate estimate](notes/marked-simultaneous-rough.md) transfers the same signed prime sum to either balanced odd-rank composites or even-rank composites. Both endpoints are squarefree and have all prime factors above \(N^\eta\). For sufficiently small fixed \(\eta\), the normalized error in the identities is \(O(\exp(-10^{-5}\eta^{-1}\log(1/\eta)))\) after the large-\(N\) limit. Equality of the two residuals does not bound their sign.
+
+A separate [absolute-mass estimate](notes/marked-absolute-share.md) shows that the true unsigned prime-weighted marker mass at \(\eta=10^{-6}\) has normalized liminf greater than \(6.45\cdot10^{-7}\). This is not a sign estimate, does not evaluate the asymptotic sieve-error constant at that numerical \(\eta\), and does not extend to the original two-marker family.
