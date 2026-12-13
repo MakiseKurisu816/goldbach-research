@@ -433,3 +433,13 @@ $$
 \ll\eta^{\kappa-0.008}.
 $$
 The corresponding $T_\eta$-only version retains $2\langle |T_\eta|,P\rangle$ without the separate $4L_3$ term. In either form the right-side signs and the surviving left-side negative terms are not controlled. The combination requires no new positive contribution from the original mark.
+
+### Spectral alternative: two-sided prime-pool deletion
+
+Assume primitive Dirichlet GRH (including the zeta function) and use the fixed-shift determinant-energy estimates in the archived [Corradi--Katai development, v1.0.0](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/v1.0.0); see the [accompanying preprint](https://hexagonmath.org/2612.01196v1). The input declarations were checked against the argument; no local rebuild of the upstream formalization is asserted here.
+
+Fix $0<\varepsilon<1$. Put $t_i=2^i(\log N)^{\varepsilon/8}$ for $0\le i<\lfloor(1/2-\varepsilon/4)\log_2\log N\rfloor$, and group the primes not dividing $N$ in the intervals $(e^{t_i},e^{2t_i}]$. Let $T$ indicate rows hitting at least $3k$ distinct pools, for a suitable fixed $k=k(\varepsilon)$. With the original sharp cutoff, $D_{\rm pool}=TM_B=TV_B$ on the original interval. Its reflected pairings against $M_B,D_{\rm pool},P,S_B$ each have size $O_\varepsilon(N/(\log N)^{10})$. The Type II proof keeps the rough Mobius dyad intact and separates the divisor cutoff using a truncated Perron integral; the Type I proof sums the integer CRT remainder with [Bettin--Chandee's trilinear bound](https://arxiv.org/pdf/1502.00769).
+
+Thus for $V_{\rm surv}=(1-T)V_B$ the same fixed even target satisfies
+$$g(N)=\langle V_{\rm surv},V_{\rm surv}\rangle+o(H_N).$$
+The number of integer pairs left is $O_\varepsilon(N/(\log N)^{1-\varepsilon})$. That count exceeds the required $H_N$ scale and does not determine the sign. In terms of the previous exact $R=V_B-C_2(a_*)$, the identity is $\langle R,R\rangle=\langle V_{\rm surv},V_{\rm surv}\rangle-2H_N+o(H_N)$, not a direct deletion on the two arms of $R$ or a combination with the full-window reduction.
