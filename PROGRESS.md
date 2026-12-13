@@ -34,3 +34,21 @@ $
 For fixed $d_1,d_2,B$, asymptotic conversion of $U^{\otimes n}$ to $V_B^{\otimes n}$ using a subexponential number of restrictions is possible exactly when $B^2\le d_1d_2$, even in the two-error model of [Arithmetic tensor geometry, Theorem 1.1](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L219-L251). Necessity uses planar placements in which the length of the $x$–$y$ wire divided by the triangle's half-perimeter tends to zero; sufficiency uses balanced label words and at most $n+1$ restrictions. By contrast, a single restriction with an integer output exactly congruent to the target modulo 2 requires $B\le\min(d_1,d_2)$.
 
 For the composite-weight criterion above, let $Z$ be its reflected correlation and $K$ the number of central integers in the chosen support. A three-line-per-row encoding gives block sizes $K+Z$ and $2K-Z$; its cut ranks do not depend on $Z$. Showing an independent arithmetic conversion to $V_B$ with $B=\lfloor\sqrt2\,K-H_N/4\rfloor$ would imply $Z>-0.74H_N$ for all sufficiently large even $N$. **That conversion has not been established.** The balanced-word construction already assumes the block-size inequality, so it cannot supply the missing arithmetic step.
+
+### Arithmetic tensor geometry: a two-sided moment certificate
+
+Count each integer row $a\in(N/2,3N/4)$ exactly once, with $x=N-a$. Let $U$ be the rows whose two endpoints have no prime factor at most $z=\exp((\log N)^\theta)$, with fixed $0<\theta<1$. Let $A,B\subset U$ be the rows with $a,x$ prime, respectively, and $G_I=|A\cap B|$. Put $Z=z^{1+\eta}$ for fixed $0<\eta<1$, $T_a=3N/(4Z)$, and $T_x=N/(2Z)$. For either endpoint $n$, use
+$F_n=\sum_{p\le T_n}v_p(n)\log p$, $R_n=1-F_n/\log n$, and $t_n=F_n/\log z$.
+
+For $P(0)=1$, define $W(n)=R_nP(t_n)$ and
+$$
+K_P=\sum_{a\in A}W(x)^2+\sum_{a\in B}W(a)^2-\sum_{a\in U}W(a)^2W(x)^2 .
+$$
+The rows with exactly one prime cancel. The loss $G_I-K_P$ is nonnegative and comes only from rows with two composite endpoints. A two-linear-form Selberg sieve gives
+$$
+0\le G_I-K_P\le
+\left[4\left(\int_1^{1+\eta}P(t)^2\,\frac{dt}{t}\right)^2+o(1)\right]H_N
+$$
+for fixed degree. Shifted Legendre polynomials minimize this integral under the normalization $P(0)=1$. At $\eta=0.1$, degree 2 makes the displayed leading coefficient less than $8.39\times10^{-15}$. The asymptotic $o(1)$ remains, so this is not a numerical error guarantee at a specified $N$.
+
+**Open step:** prove $K_P>0$, or positivity of the corresponding optimized moment certificate, independently and for each fixed even target. The small loss bound alone does not imply positivity. The proof of the loss bound uses a row-wise tensor contraction and a classical upper-bound sieve; it does not invoke the general ATG spectral theorem.
