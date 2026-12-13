@@ -1292,3 +1292,9 @@ The [outer regular application](notes/regular-two-high-outer.md) removes another
 The [profile-resolved reduction](notes/single-label-prime-reduction.md) keeps absolute values outside each complete integer label's signed sum. It replaces the two bounded-rank remainders by two negative linear pairings with genuine primes and one positive pairing with the actual hard negative part. The other weight is the signed prefix at \(D\), with the exact collisions \(D/(px)<d\le D/x\); it is not the prefix at \(B\).
 
 This retains the original left prime payment and both orientations. The three remaining pairings have not been signed or bounded by a strict combined margin. Summing away the labels can collapse the expression to a previously known linear identity and is not a further saving.
+
+### A Boolean replacement tests the limits of the reflected progression inputs
+
+The [seven-atom test](notes/seven-atom-boolean-test.md) keeps the actual left factorizations and direct incidence graph, but replaces the right prime indicator by bits supported on a different arithmetic set. It passes the stated absolute progression estimates and upper-sieve inputs, retains positive quarter-rough triple mass, and has no prime pairs in the replaced count. The construction is therefore not a counterexample about true primes.
+
+The addendum extends the designated reflected-class estimate to \(d\le N^\vartheta\) for any one fixed \(\vartheta<1\), with a triple constant that may shrink with \(\vartheta\). The maximal estimate over arbitrary reduced classes is still only stated below fixed subcritical exponents. The test locates a gap in those inputs rather than ruling out additional information from the actual right primes.
