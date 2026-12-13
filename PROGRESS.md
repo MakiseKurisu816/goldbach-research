@@ -162,3 +162,13 @@ For the centered composite progression sum, there is a regression model using ac
 After normalization, the weighted pairings are $2(M_fM_g-L_fL_g)H_N+o(H_N)$ for the chosen tests, where $M_f=(\log N/N)\sum_{J} f$ and $L_f=(\log N/N)\sum_{J}\lambda f$. The calculation uses residue-class variance for the same $q$ across the tests. Deleting the exact line costs only $O(H_N(\log N)^{-\epsilon})$ in these normalized bounded tests. In particular, the model preserves the small-divisor centered main term, has no prime-prime pairings, and gives a normalized centered-composite reading of about $1.550805$ instead of the sought upper bound $0.35$.
 
 This is not a counterexample to the actual estimate or to Goldbach. It shows which input must be strengthened: those finite tests and one very large congruence cannot substitute for the exact reflection. Separately, on the actual integers, making every smooth composite weight nonpositive by bounded changes to the middle divisor range forces an order-$N/\log N$ change in its uncentered mass. A centered reformulation must account for that shift.
+
+### A true-reflection estimate across the square-root cutoff
+
+On the same central interval and with the same roughness cutoff, let $A_+$ use the divisor threshold $d\le m/Y$ instead of $d<Y$ in $A_0$. Keep the relation $m+(N-m)=N$ throughout. The two-sided integer CRT expansion can include moving cutoffs up to $N^{0.5005}$ on both sides. Its rounding errors are controlled by the [Bettin–Chandee reciprocal-sum estimate, Theorem 1](https://arxiv.org/pdf/1502.00769#page=2), after separating the small-prime conditions and bracketing the moving interval endpoints. This is not a distribution theorem for primes past the square-root cutoff. All pairings among $A_0$, the divisor sum truncated at $\sqrt m$, and $A_+$ are below $10^{-12}H_N$ in absolute value, for each sufficiently large even $N$.
+
+On squarefree rough inputs, complementation gives $A_+=-\lambda A_0$. Put $E=(A_+-A_0)/2$ and $O=P-(A_0+A_+)/2$, where $P$ is the prime indicator. Apart from repeated-factor rows of negligible total weight, $E$ is supported on even-factor composites with critical divisors, and $O$ is supported on odd-factor composites. Thus $\langle E,E\rangle$ is negligible, and the ordered central prime-pair count satisfies
+$$
+\left|g_J-\langle O,O\rangle-2\langle E,P\rangle\right|<10^{-10}H_N.
+$$
+This removes the even–even branch in the exact reflection. The odd–odd correlation and the mixed even-composite/prime term are still signed and uncontrolled at the required scale. No lower bound for their sum has been proved.
