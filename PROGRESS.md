@@ -420,3 +420,16 @@ $$g(N)=\langle W,W\rangle+o(H_N),\qquad
 \limsup_{\substack{N\to\infty\\2\mid N}}
 \frac{|g(N)-\langle W-X_\eta,W-X_\eta\rangle|}{H_N}\ll\eta^{0.92}.$$
 Here $X_\eta$ is the high-band deletion with its original exponent $a_U=10^{-5}U^{0.01}$, and $\eta$ is fixed before $N$ grows. Rows with an original mark remain zero, and the compensator rows from the preceding section are also zero in $W$. Beyond the displayed cutoff convention, admitting small constituent primes in the original region $\mathcal D$ in the low band costs only negligible error in the correlation. The former separate $2H_N$ term is not retained. The identity gives no lower bound for the remaining signed pairing and does not assert that the separate negative-row deletion is already combined with this full window.
+
+### Combining the full marker window with one-sided deletion
+
+The full-window column $W$ can be used in place of $E$ in the one-sided deletion above, with the original $T_\eta$ unchanged. Indeed $T_\eta$ has least prime above $N^\eta$, so it is unchanged as a column. Its reflected mixed pairing with $W-E$ is $o_\eta(H_N)$: the leftover is tested against this fixed-rank column at fixed $\eta$, and the signed low-band divisor sum is treated with the common sieve weight retained until after the inner sum. The version that also deletes ranks three and four from the left half needs an extra coprimality mask for primes dividing $N$; one cannot simply assume that every reflected residue class is reduced.
+
+With $T=T_0+T_1$ as in the preceding one-sided comparison (all ranks at most four on the left, and the negative rows of higher rank there with least prime above $N^\eta$), and with $X_\eta$ using $a_U=10^{-5}U^{0.001}$, this gives
+$$
+\limsup_{\substack{N\to\infty\\2\mid N}}
+\frac{\big|g(N)-\langle W-X_\eta-T,W-X_\eta-T\rangle
+           -4L_3(N)-2\langle |T_1|,P\rangle\big|}{H_N}
+\ll\eta^{\kappa-0.008}.
+$$
+The corresponding $T_\eta$-only version retains $2\langle |T_\eta|,P\rangle$ without the separate $4L_3$ term. In either form the right-side signs and the surviving left-side negative terms are not controlled. The combination requires no new positive contribution from the original mark.
