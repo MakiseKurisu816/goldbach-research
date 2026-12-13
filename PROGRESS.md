@@ -898,3 +898,15 @@ Remove the nonempty left profiles **together with** their portion of the prime g
        +O_{\rm ls}(\eta^{\kappa-.002}H).
 \]
 Thus the remaining genuine product is rough on **both** ends. The discarded prime contribution cannot be used again, and neither the remaining prime gain nor the double-rough product has been shown to dominate the other.
+
+### The selected compensation can be localized by its least residual prime
+
+Keep the same marked divisor shell in the original .098 angular comparison. After removing its three prescribed primes, require every prime factor of the residual product to have exponent in \((u,.00095]\) or above .100. Both residual packets may be empty when allowed by the total window; there is no extra packet cap and no crossing exclusion. Lower the cutoff from \(u\) to \(v\), with \(\sigma\le v<u\le .00006\), \(\sigma=10^{20}\delta\). This adds exactly the actual selected divisors whose least residual prime exponent lies in \((v,u]\), counting each divisor once.
+
+The [signed interval calculation](notes/least-residual-prime-compensation.md) gives, both for right rank three alone and for ranks three and five together, a normalized limsup for the added correction of at most
+\[
+ -2.08(u-v)+O_A(\eta^A)
+\]
+in units \(H\Sigma_+/\sigma\), for each fixed \(A\). In particular it is strictly negative on every such interval of power-controlled positive width for sufficiently small fixed \(\eta\). The difference of the two signed cumulative distributions is represented using a nonnegative probability kernel; its derivative is **not** assumed nonnegative. The angular calculation includes the far-bin atom for the empty large packet and averages the sharp peak over the actual third marked slot.
+
+This locates compensation within the same exact divisor shell by a genuine least-prime interval. These are selected corrections, not every term on the same rows. The other factor windows, interactions outside this shell, and the rough-square balance remain open.
