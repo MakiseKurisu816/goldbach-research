@@ -443,3 +443,20 @@ Fix $0<\varepsilon<1$. Put $t_i=2^i(\log N)^{\varepsilon/8}$ for $0\le i<\lfloor
 Thus for $V_{\rm surv}=(1-T)V_B$ the same fixed even target satisfies
 $$g(N)=\langle V_{\rm surv},V_{\rm surv}\rangle+o(H_N).$$
 The number of integer pairs left is $O_\varepsilon(N/(\log N)^{1-\varepsilon})$. That count exceeds the required $H_N$ scale and does not determine the sign. In terms of the previous exact $R=V_B-C_2(a_*)$, the identity is $\langle R,R\rangle=\langle V_{\rm surv},V_{\rm surv}\rangle-2H_N+o(H_N)$, not a direct deletion on the two arms of $R$ or a combination with the full-window reduction.
+
+### Cancellation on the entire double small-minimum rectangle
+
+Fix $\eta>0$ before $N\to\infty$, let $\rho=1_{P^->N^\eta}$, and write $W_s=W(1-\rho)$, $F_s=(W-X_\eta)(1-\rho)=W_s-X_\eta$. Use $X_\eta$ with $a_u=10^{-5}u^{0.001}$ on its high bands, and let $\lambda$ be the sum of its signed normalized sieve scalars; $|\lambda|\ll\eta^{0.992}$. Write $a\simeq b$ when $\limsup_{2\mid N\to\infty}|a-b|\ll_D\eta^D$ for every fixed $D>0$, with constants independent of sufficiently small $\eta$. Then
+$$
+\langle W_s,W_s\rangle/H_N\simeq 0,\qquad
+\langle F_s,F_s\rangle/H_N\simeq 2\lambda^2.
+$$
+This includes rows carrying only unsplittable divisors. It is signed cancellation, not an upper bound for the number of remaining pairs. The key estimate is the joint rough-integer sieve for $M_B\rho$: it treats the two forbidden roots as one when they coincide, with normalized absolute sieve loss $O(\eta^{-4}e^{-c/\eta})$ and summable CRT errors, using the [Bettin--Chandee bound](https://arxiv.org/pdf/1502.00769).
+
+Using just the rough negative-row deletion $T_\eta$ (not the optional low-rank deletion), put $U=V_B\rho-T_\eta$ and $b_U=(\log N)\sum_{m\in J}U(m)/N$. The exact signs in the reduction are
+$$
+\frac{g(N)}{H_N}\simeq
+\frac{\langle U,U\rangle+2\langle F_s,U\rangle+2\langle |T_\eta|,P\rangle}{H_N}
++4\lambda b_U .
+$$
+The $2\lambda^2$ term cancels when recovering the full $W_s$ square; it is not a positive term to add here. The correction $4\lambda b_U$ is signed. The actual small-minimum/rough mixed pairing and the signed rough pairing remain unresolved, so this gives no positive Goldbach lower bound.
