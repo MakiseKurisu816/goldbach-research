@@ -1280,3 +1280,9 @@ The [single-label reduction](notes/single-label-bounded-rank.md) treats the two 
 ### The small-cofactor single-prime strip leaves a true short-edge balance
 
 For the [single-prime regular strip](notes/terminal-one-prime-balance.md), the actual ordered terminal triple and \(f\le Y^{\log^2(1/\eta)}\) give a normalized bulk \(4b_F\) minus a short-edge sum on genuine reflected integers, up to \(O_{\rm ls}(\eta^{.998})\). The edge is counted with its signed divisor prefix and a unique near-wall prime. Its absolute upper bound is not \(o(1)\), and the signed comparison with \(4b_F\), as well as the remainder with larger \(f\), is still open.
+
+### The outer regular two-high range leaves only four- or five-slot discrepancy boxes
+
+The [exceptional-spectrum interpolation](notes/hecke-exceptional-interpolation.md) improves the short-leg bound up to the stated diagonal restriction, using a common unweighted interval before applying the level average. It does not assert the same estimate for arbitrary short coefficients.
+
+The [outer regular application](notes/regular-two-high-outer.md) removes another actual two-high range with normalized signed cost \(O_{\rm ls}(\delta)\). It reduces the remaining **distribution errors** to boxes with four or five large free slots in the opened identity. These are not asserted factorizations of the original primes, and neither their discrepancy nor the full remaining signed sum is controlled.
