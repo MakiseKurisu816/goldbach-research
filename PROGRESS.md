@@ -554,3 +554,21 @@ $$
 as well as those with $k_t\le K$ and $k_e\le K+0.0005\log(1/u)+0.003\log(1/v)$. Take $\log^+0=0$. In particular, when $s\le v$ this allows $K+0.9\log(v/u)$ prime factors in $t$ provided the displayed bound on $k_e$ holds.
 
 The normalized limsup of the absolute reflected contribution of the dropped summands is $O_K(\eta^{0.00037})$. To obtain the bound, aggregate by dyadic ranges of the true opposite minimum rather than summing an error over the many thin gap bins, expand a nonnegative majorant and retain the local omitted-prime factors before enlarging the harmonic sums. No signed scalar is recalibrated. The far group and the complementary near terms retain their previous status; this is not a claim that almost all the mixed pairing has been removed.
+
+### Transferring the entire mixed term to a rough divisor strip
+
+Use the original $F_s,U,T_\eta$ from the double-small reduction and the original matched-endpoint bins. Put $\delta=\eta^{0.999}$, $D=B/N^\delta$. For $n=N-m$ in a near bin $j$, let $C_j(m)$ be the squarefree $N^\eta$-rough column summing $\mu(d)$ over $d\mid m$, $D<d\le B$, which have **no** divisor in $[N^{a_j},N^{0.099}]$. In the far bin use $C_\infty(m)$ with the same strip and no factor-slot test. Denote the total genuine reflected strip pairing by $\mathcal C=\sum_j\langle C_j,G_j\rangle+\langle C_\infty,G_\infty\rangle$, with $G_j,G_\infty$ the original pieces of $U$.
+
+At fixed $\eta$,
+$$
+\limsup_{2\mid N\to\infty}
+\left|\frac{\langle F_s,U\rangle+\mathcal C}{H_N}+2\lambda b_U\right|
+\ll\eta^{\kappa-0.001},
+$$
+which gives
+$$
+\limsup_{2\mid N\to\infty}
+\frac{|g(N)-\langle U,U\rangle+2\mathcal C-2\langle|T_\eta|,P\rangle|}{H_N}
+\ll\eta^{\kappa-0.001}.
+$$
+First the exact mixed identities replace the original term by minus the $M_w$ cross. Ordinary progression distribution and a rough sieve remove the entire prefix $d\le D$, also in the far bin. On near bins, [Maynard's Proposition 5.3](https://arxiv.org/pdf/2006.08250) and the signed slot-density estimate remove the specified one-slot divisors. Thus the original small-by-rough term is transferred as a **whole signed sum** to genuinely rough pairs with a narrow divisor strip on one endpoint. The correction has sign minus twice the strip pairing in the expression for $g(N)$. This does not match individual small rows to rough rows, and either sign is still possible for the strip coefficients.
