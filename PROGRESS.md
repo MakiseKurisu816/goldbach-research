@@ -582,3 +582,14 @@ $$
 The fixed small-prime threshold permits a finite prime-integral calculation for $R$, with a density Lipschitz in the sum and the moving subset threshold. The signed reciprocal sum on $f$ is compared with the same rough Mobius kernel before estimating the resulting strip difference. This preserves $O(\eta^{\kappa-0.001})$ in the normalized limsup.
 
 In the remaining far **strip pairs**, the actual nonzero opposite $U$ values are now only $-2$ from rank three on the strict right, or $+6$ from rank five on either side. Indeed its least prime is larger than $N^{0.195}$, and its true gap excludes the central complementary-divisor interval; even ranks cancel exactly. The midpoint cannot be a far endpoint of a strip pair. These values do not assign a sign to the strip coefficients on the other endpoint or to the combined total.
+
+### A pair-dependent right gate for moving-threshold deletion
+
+Keep the full fixed-power removed column $D=W-X_\eta$ on the left, and let $G$ be its actual negative part on the strict left half with $P^->Y_1=\exp((\log N)^{0.99})$. Put $A_L=D1_{\{m<N/2\}}-G$. For a left integer $m$ and its actual right partner $n=N-m$, define
+$$B_{\rm rt}(n;m)=W(n)-\sum_{i:\ P^-(m)>N^{u_i}}X_i(n),\qquad
+\mathcal C_{\rm rt}=\sum_{m<N/2}A_L(m)B_{\rm rt}(N-m;m).$$
+Here $u_i$ is the lower exponent of the $i$th high band and $\lambda_i$ its signed scalar. The prime and semiprime column $P+S_B$ is unchanged. With $b_i=(\log N)\sum_{m<N/2,\,P^-(m)>N^{u_i}}\max(D(m),0)/N$, the exact signed correction to $2\mathcal C_{\rm rt}+2\langle |G|,P+S_B\rangle$ is
+$$H_N\left(-2\lambda+4\sum_i\lambda_i b_i\right),\qquad \lambda=\sum_i\lambda_i,$$
+up to any fixed power of $\eta$ in the normalized limsup. The correction itself has unknown sign and absolute normalized bound $O(\eta^{0.017})$. A wider right deletion with threshold exponent $\max((\log N)^{-0.01},u_i^{1.01})$ has corresponding bound $O(\eta^{0.00725})$.
+
+This allows the moving-threshold negative deletion on the left alongside some right-side divisor removals. It is not the ungated self-pairing of $W-X_\eta$: the right weight depends on the actual left integer and cannot be substituted as a one-dimensional column in the rough-strip or smooth mixed comparison. The midpoint only contributes a negligible separate error, and no strict positive lower bound is obtained.
