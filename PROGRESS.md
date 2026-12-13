@@ -1254,3 +1254,9 @@ A sufficient inequality is \(Y/E\le 1/2+(1-\rho)\mathfrak S(N)/(2\log P)\) for s
 The [Hecke fourth-moment estimate](notes/hecke-fourth-lift.md) combines a short fourth moment with a single long coefficient at the same level. The [regular application](notes/regular-two-high-centre.md) uses it on the actual terminal triple and the original two-high divisor family \(d=f r_x r_y\) for \(x\ge k_1\). After recombining the actual signs of \(f\), the normalized cost is \(O_{\rm ls}(\delta)\).
 
 The omitted \(x<k_1\) region has genuine examples of both signs. Their local counts do not determine the full signed contribution. The one-high branch is also outside this deletion, and no global lower bound follows.
+
+### Both nonempty small parts can be removed together at the original cutoff
+
+The [joint profile estimate](notes/joint-double-profile-erasure.md) keeps the two entire small-prime parts on the actual reflected integers, up to \(N^{\eta^{.9988}}\), beyond the original strip ratio \(B/D\). On the intersection where both are nonempty, the three signed products are each bounded by \(O(H\eta^{.041414\ldots})\) after taking absolute values separately for every exact pair of small parts.
+
+The original cutoff and the separate left prime payment are unchanged. This removes only the intersection: either singly nonempty profile and the both-empty profile still require their own estimates.
