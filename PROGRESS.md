@@ -621,3 +621,13 @@ $$
 The absolute value is taken **after** summing the reduced numerators at fixed denominator and offset. Nevertheless, the projected squared norms of the symmetric and antisymmetric parts of $R$ on $\mathcal B$ are each $\gg N/L$.
 
 For signed cancellation, keep the exact principal Ramanujan model of $P+S_B+C_2$ and use a restricted-offset character estimate over the extended conductor range. For the energy lower bound, build a Ramanujan packet from denominators containing the actual marked five-prime product; control the partial hits, and pay explicitly for the difference between the witness count and the actual signed mark. The sharp-cutoff leakage estimates transfer both conclusions to $R$. Consequently this shell contributes negligible net sign despite substantial energy in each part. This still does not prove the needed strict one-sided bound on the remaining frequencies.
+
+### A true complementary-divisor parity rule inside the near strip
+
+Use the original near bins with gap at most $0.048$. On a squarefree row write $m=sL_m$ with $s$ the product of all its primes at most $N^{0.099}$. For $Q\mid L_m$ put $E=L_m/Q$, $x_Q=\log_N(B/Q)$, $\chi_Q=1_{\{0\le x_Q<a\}}$, and $F_s(x)=\sum_{t\mid s,\ \log_N t\le x}\mu(t)$, with the bin's original threshold $a$. The upper-endpoint test is the true paired column
+$$
+\mathcal P_a(m)=\tfrac12\sum_{Q\mid L_m}\mu(Q)F_s(x_Q)\bigl(\chi_Q-\mu(m)\chi_E\bigr)
+$$
+when $s>1$. Rows with $s=1$ retain the unpaired sum $\sum_{Q\mid L_m}\mu(Q)\chi_Q$. To justify folding, the exact step-function complement uses the left limit. The intervening central divisor strip is negligible in **absolute** reflected mass on the two rough arms. On terms for which both gates hold, the paired coefficient vanishes for even rank; odd rank and single-gate terms remain.
+
+In the original two mixed tests the same rough paired column appears with opposite signs. The small-end test equals $2b_G D_b'(0.5)H_N-\langle 1_{P^->N^\eta}\mathcal P_a,G\rangle$ up to an arbitrarily small power of $\eta$ in normalized limsup; the rough-strip test equals $\langle 1_{P^->N^\eta}\mathcal P_a,G\rangle-2b_G D_b'(0.5-\delta)H_N$ up to $O(\eta b_{|G|}H_N)+o_\eta(H_N)$. Here $D_b$ is the signed reciprocal large-prime density from the one-slot calculation and $b_G=(\log N)\sum G/N$. The lower-endpoint scalar is retained, not set to zero. Within the subinterval $N^\eta<P^-\le N^{\eta^{0.9995}}$ the two lower-prefix constants cancel, at the stated first-moment precision. These are actual signed mixed tests, not a pointwise transfer between the small and rough rows. No sign is proved for the single-gate or odd-rank remainder.
