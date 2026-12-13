@@ -749,3 +749,17 @@ The reflected rank-three and rank-five weights switch roles. The proof charges a
     \frac{2(J_++J_-)}{H}<-3\cdot10^{-36}.
 \]
 This is the original fixed .098 comparison; the checked unordered deletion can be accounted for by its absolute bound. No sign is implied for the complement of these two families or for the whole Goldbach remainder.
+
+### Completing one large prime slot changes the sign twice
+
+A separate [same-slot comparison](notes/large-slot-parity-completion.md) keeps every original label range and replaces the former prime \(q_1\) by a squarefree integer in the same exponent window whose prime factors all exceed \(N^{.100}\). Since \(\log_N q_1<.396\), the slot has exactly three possible ranks. None of its prime factors can enter the angular divisor test, so all three ranks use the **same** genuine right profile for each choice of the other seven prime slots.
+
+The original rank-one family has positive net. Adding the entire rank-two branch reverses the sign: its signed strip coefficient is reversed and its harmonic label mass is between 1.06 and 1.09 times that of rank one. Including the entire rank-three branch reverses the sign again. The combined signed density at \(Q=\log_N q_1\), relative to the one-prime density, is
+\[
+  1-\log(Q/.100-1)+
+   \frac12\int_{\substack{x,y>.100\\ x+y<Q-.100}}\frac{dx\,dy}{xy}
+   =\rho(Q/.100-1)> .045 ,
+\]
+where \(\rho\) is the Dickman function. The proof retains the common actual right ranks and angular bins, and separately charges all new extra crossings. After the known absolute gating errors, the ordered assigned net divided by \(H\) has limsup below \(-10^{-38}\) for ranks one and two, and liminf above \(10^{-38}\) for all three, for sufficiently small fixed \(\eta\).
+
+These are nested tests on one restricted slot. They are not additive to the separate extra-\(q_5\) mirror, which shares the original rank-one family. They show why omitting part of a parity class can give the wrong sign. No global Goldbach lower bound follows.
