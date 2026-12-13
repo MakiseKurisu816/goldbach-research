@@ -1004,3 +1004,11 @@ for fixed \(C\). If \(\mathcal A\) pointwise majorizes \(P-L_1|T|\) on the squar
 The proof transfers this average to a positive model that enforces exactly the indicated small-prime restriction on the reflection. Real prime extensions force nonnegative divisor partial sums in that model. If the majorant pays little on a specified small-prime factor, real three-factor extensions force a positive contribution on a different interval near \(B\). This uses the signed coefficients as given and does not assume they are individually nonnegative.
 
 The obstruction is for a pointwise comparison **before** using the actual terminal three-prime condition. It does not exclude a genuinely two-ended inequality or an upper estimate that separately controls exceptional rows. It does not decide the sign of the original terminal difference.
+
+### Two spectral shortcuts fail at the relevant support or scale
+
+On the [actual double-rough support](notes/rough-affine-overlap.md), a four-form sieve on translated lattice lines gives a uniform \(o(H)\) overlap under affine permutations, apart from true coincidences or reflections. On the oriented signed high-gap remainder this makes every nonidentity unit dilation's mean-square Fourier defect \((2+o(1))\) times the original squared norm, uniformly over phases. The surviving true witnesses ensure the squared norm is \(\gg H\). Thus exact reflected sign symmetry on a selected rough set is not enough to obtain the approximate dilation symmetry used on a [full interval](https://arxiv.org/abs/2412.17199).
+
+A separate [power-scale trace obstruction](notes/power-scale-trace-obstruction.md) tests enlarging the prime pools in the [determinant trace method](https://arxiv.org/abs/2611.28392) to fixed powers of the target while keeping a bounded auxiliary list. Genuine arithmetic edges then force a dichotomy: either many entries are discarded in absolute value, or the retained positive even trace has a backtracking contribution larger than the proposed logarithmic bound. The argument does not challenge the original subexponential scales or rule out using the separated coefficients before taking a positive trace.
+
+Neither result gives a bound on the signed constant Fourier term. They identify two steps that require new arithmetic input, rather than directly transferring a known spectral estimate.
