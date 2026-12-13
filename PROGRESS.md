@@ -1298,3 +1298,9 @@ This retains the original left prime payment and both orientations. The three re
 The [seven-atom test](notes/seven-atom-boolean-test.md) keeps the actual left factorizations and direct incidence graph, but replaces the right prime indicator by bits supported on a different arithmetic set. It passes the stated absolute progression estimates and upper-sieve inputs, retains positive quarter-rough triple mass, and has no prime pairs in the replaced count. The construction is therefore not a counterexample about true primes.
 
 The addendum extends the designated reflected-class estimate to \(d\le N^\vartheta\) for any one fixed \(\vartheta<1\), with a triple constant that may shrink with \(\vartheta\). The maximal estimate over arbitrary reduced classes is still only stated below fixed subcritical exponents. The test locates a gap in those inputs rather than ruling out additional information from the actual right primes.
+
+### The full regular two-high terminal branch has a signed deletion
+
+The [common-residue trilinear estimate](notes/trilinear-variable-lift.md) uses the entire modulus, rather than assuming a favorable prime factor in it. On the [remaining two-high boxes](notes/complete-regular-two-high.md), choose the smaller free slot from a split block and pair it with the other entire block. This handles all four- and five-slot discrepancy boxes left in the earlier entry.
+
+After reassembling the genuine prime triples and the signed roughness brackets, the normalized cost on the **whole regular two-high branch** is \(O_{\rm ls}(\eta^{.8})\). This supersedes its earlier partial deletions; it is not a bound on individual signs. The separate regular one-high branch and the complete fixed-target lower bound remain open.
