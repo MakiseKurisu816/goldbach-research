@@ -1236,3 +1236,9 @@ For \(f\le N^{O(\sigma)}\) and a log-exponent window of width \(o(\sigma)\), the
 The [two-label transfer](notes/joint-small-part-transfer.md) keeps both the actual complementary integer \(h=m/P^-(m)\) and the entire small-prime part \(s\) of the reflected integer. It allows separate prime intervals for every \(h,s\) and gap bin. The proof sieves the remaining cofactor through the full window, rather than just requiring \(s\mid n\); if an auxiliary sieve divisor shares a prime with \(s\), the resulting modulus and local rate are retained.
 
 For at least \(k\) small-part primes the directed strip estimate gains the factor \(\rho^k\), where \(\rho=\eta^{.998}\), in the stated range of the least prime. This does not permit an arbitrary mask on the remaining large factors, separate the prime payment from its compensating column, or delete the transposed term.
+
+### One parity sign is witnessed in three distinct marked classes
+
+On the [three-marker family](notes/marked-three-class-witness.md), a mixed weight has definite signed contributions on prime rows, balanced odd-rank composite rows, and even-rank composite rows, for a common product of the endpoint parity signs. Which sign occurs is not fixed in advance. Two square-increment moment bounds transfer these witnesses to positive unsigned mass in the original marked square on each of the three genuine supports.
+
+This is not a sign bound for the original marked square, and it does not show that both parity signs occur on prime rows. The witnesses are simultaneous on the same target, not additional credits to be combined with a different comparison.
