@@ -1266,3 +1266,9 @@ The original cutoff and the separate left prime payment are unchanged. This remo
 The [direct flow](notes/direct-crossing-transport.md) joins opposite signs of the actual nonlinear \(G\) on the crossing. Each matched pair shares a true prime divisor from the stated label windows; there are no intermediate charged vertices. The worst-cut analysis saturates the smaller labeled side up to the stated error, with either empty-label side at most \(.00039M+o_\eta(1)\) in the note's normalization.
 
 This is not a sign estimate for the crossing imbalance. In particular it does not identify the debit as the smaller side, and the remaining debit has not yet been bounded by the available triple credit with a strict margin.
+
+### The direct signed pairing can use three exact conductors on rough squarefree moduli
+
+The [exactly primitive refinement](notes/direct-primitive-rough-band.md), under the same RH and primitive Dirichlet GRH inputs, keeps only rough squarefree moduli coprime to \(N\). In the signed sum both character conductors and their product conductor are exactly \(q\). The positive trace and signed quantity acquire the same explicit local factor \(C_{\mathcal P}\), so the leading threshold for the normalized energy imbalance is unchanged. That imbalance is still unbounded in the required direction.
+
+A [weighted stress test on the actual prime support](notes/direct-common-support-test.md) preserves the stated square-root estimates and leading trace scales while removing all weighted reflected pairs. Its coefficients are \(0,1,2\), not the original prime indicator, and the exact diagonal changes. It tests the strength of those estimates alone; it is not a counterexample about actual prime pairs.
