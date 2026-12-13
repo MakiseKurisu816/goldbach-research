@@ -958,3 +958,16 @@ The [two-arm profile construction](notes/two-arm-profile-zero-coupling.md) stren
 Nevertheless the same data are consistent with prime-pair mass zero or two (ordinary independent mass is one), with both joint densities between zero and twice ordinary. The construction perturbs only profiles of ranks one through four. A signed partition kernel has prime mass \(-1\), absolute density at most the ordinary measure, and zero observable marginal; adding or subtracting its tensor square gives the two couplings. The [standard-library rational verifier](notes/verify-odd-tail-zero-coupling.py) checks the density bound over all cells, not just sampled points.
 
 This is an information limitation of the specified **continuous** tests. It does not impose true residues or the equality \(m+n=N\) on actual integers, and is not a counterexample to Goldbach. Information that distinguishes the joint low-rank cells or exploits exact reflection is still needed.
+
+### Large genuine prime payments can be reduced together
+
+On the original retained prime-interval comparison, the [isolated-subset calculation](notes/isolated-subset-payments.md) gives genuine prime-reflection families for each of the two opposing left payments, with normalized mass \(\gg\eta^{-.90}\) on each side. They have \(M_B=0\) and \(M_D=1\) or \(-1\), rather than large multiplicities. The subset separation is first certified in a harmonic integral, then transferred to actual prime labels at fixed parameters. The proof checks the complementary divisor, the two actual windows, uniqueness, and the true reflected-prime count. A different, smaller pair of families already cancels in the assembled comparison.
+
+A third, matched construction gives [joint pruning of the two actual capacities and products](notes/joint-packet-pruning.md). If \(Z_+,Z_-\) count designated packet signs before rejecting bad crossings, replace the left capacities by
+\[
+ A_1=(A_0-Z_+)_+ +(Z_--B_0)_+,\qquad
+ B_1=(B_0-Z_-)_+ +(Z_+-A_0)_+ .
+\]
+Any overflow appears with the same correction on the two decreases, so it cancels in the signed difference. Bad labels are not assigned their proposed signs for free.
+
+With the same retained-pair gate, both actual prime pairings decrease by \(\gg\eta^{-.90}H\). Both weighted positive and negative interval products decrease by \(\gg\eta^{-.90}H/\tau\). The signed comparison remains valid with its \(O_{\rm ls}(\eta^{.0015}H)\) error. The removed amount is not known to be a fixed fraction of the total, and the two reductions cannot be turned into a positive margin. The complement still needs a net bound.
