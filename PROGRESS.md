@@ -512,3 +512,22 @@ $$
 The progressions for the nonlinear negative selection use the difference of two lifts of a reduced class, with a power gain from [Maynard's Lemma 13.1](https://arxiv.org/pdf/2006.08250) when the two lift factors are coprime. The signed low-band scalar is kept until after estimating the absolute mass of the actual negative rows. A separate absolute estimate controls their pairing with the genuine exceptional marker $E_0$, including without any fixed rank restriction. Strict half support makes $\langle T_{\rm mov},T_{\rm mov}\rangle=0$ exactly.
 
 This gives a moving least-prime threshold and an $o(H_N)$ error on **$W$ itself**. It does not give the same identity on $W-X_\eta$: an additional reflected cross term against $X_\eta$ remains. Neither the retained nonnegative count nor the surviving signed square has a proved strictly positive lower bound.
+
+### A genuine mixed comparison with a bounded-rank rough column
+
+Return to the full-window, fixed-power comparison $F=W-X_\eta-T$ with the joint-deletion column $T=T_0+T_1$. This is separate from the preceding moving-threshold deletion. Choose a fixed smooth $f$ equal to 1 on $[0,0.9]$ and 0 on $[1,\infty)$, and put
+$$
+A_f(m)=\mu^2(m)\sum_{d\mid m}\mu(d)f(\log_B d),\qquad
+S=A_f-P,\qquad
+G=S1_{\{P^->N^\eta,\ \Omega\le K\}},\quad
+K=\lceil\log_2(1/\eta)\rceil .
+$$
+Let $T_r=T1_{\{P^->N^\eta\}}$, $Z=S-T$, and $D_{\rm sm}=G-T_r$. Both entries of a $D_{\rm sm}$ pairing are genuine rough composite rows. The $G$ piece has rank at most $K$; the whole $D_{\rm sm}$ has rank at most $\lfloor1/\eta\rfloor$.
+
+For any two columns chosen from $F,Z,D_{\rm sm}$, including the mixed entry $\langle F,D_{\rm sm}\rangle$, their pairing equals
+$$
+g(N)+2\langle P,T\rangle+O_{\rm ls}(\eta^{\kappa-0.008}H_N).
+$$
+Here $O_{\rm ls}$ denotes a bound on the normalized limsup as even $N$ tends to infinity at fixed $\eta$, with constants independent of sufficiently small $\eta$ for the fixed smooth weight. The mixed entry is proved directly: the smooth divisor weight is tested against the true remaining marked and unmarked columns using nonreduced progression densities; the rough-column cross then uses [Maynard's Propositions 5.2 through 5.4](https://arxiv.org/pdf/2006.08250) and fixed-rank bounds on the genuine exceptional-marker contribution. The truncation tail is estimated absolutely against the needed reflected test columns.
+
+This is a comparison for an indefinite reflection pairing, not a pointwise identification or an unweighted squared-norm approximation. Bounded rank does not make the remaining correlation nonnegative.
