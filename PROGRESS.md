@@ -668,3 +668,11 @@ g(N)=\mathcal B(R_{\rm pair}+H_0)+2\langle |T_\eta|,P\rangle+
        +O_{\rm ls}(\eta^{\kappa-0.001}H_N).
 $$
 The three separate correction terms are nonnegative in the stated limit, but the remaining right arm may still be negative. There is no proved lower bound overcoming that signed product. The formula does not assume the earlier unordered gate is compatible with the new correction.
+
+### The unordered gate survives the nonnegative left correction
+
+For the original near bins through gap $0.048$, or for the extension through $0.098$, the actual left correction can be combined with the unordered-pair gate. The needed additional input is an absolute bound for the maximum of the true signed strip values over all bins; it is not valid to majorize this maximum by $|M_w|$.
+
+Factor out the actual small-prime product $b$ of a rough row and bound its remaining weights by the maximal Möbius sum over subintervals of each divisor window of exponent length $\delta$. Plancherel controls fixed increments; a dyadic chain bounds their maximum, with an unsigned last-mesh estimate that counts close pairs using a prime in their symmetric difference. This works without assuming any spacing between distinct divisor logarithms. The corresponding integer bound for $H_0$ shows that the nonnegative scalar $4(\log N)V_0(w)\chi b_{H_0}$ is $o(1)$ in normalized limsup as $\eta$ tends to zero. Its sign is real, but it does not by itself provide a positive proportion of $H_N$.
+
+Separately applying the actual joint CRT upper sieve on the unordered gate gives an absolute normalized error $O_K(\eta^{0.0006})$ for the product with corrected left arm. Thus one may retain the two nonnegative prime and semiprime contributions while removing those pairs once and keeping the true product on the others. This also works with the separately calibrated right indicator: if the shift is placed inside the product, the scalar is not added again. These estimates do not cover the later moving one-tenth endpoint bins, and the retained right arm is still allowed to be negative.
