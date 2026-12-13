@@ -1188,3 +1188,9 @@ For this subfamily the signed divisor average extends unconditionally to \(q\le 
 The [two-factor estimate](notes/moving-cut-cancellation.md) uses the actual split \(m=xy\) on each good label box. It allows arbitrary independent weights \(a(x)b(y)\) of modulus at most one, chosen separately in each box; the sum over boxes of the resulting suprema is \(O(H(\log N)^{-.0125})\). In particular this allows arbitrary weights on the factor containing the free prime. A sparse-support Selberg Gram bound keeps the small characters, whose sieve factors then recombine against the same signed divisor sum.
 
 This extends the available tests within the selected moving label family. It does not permit joint masks on \((x,y)\), control the unselected rows, or provide a fixed-parameter Goldbach lower bound.
+
+### A true near-wall difference is small at fixed roughness
+
+The [fixed-parameter ledger](notes/true-edge-sign-ledger.md) assigns each row to its actual divisors in \((B/N^{\eta^{1.60}},B]\), preserving the original multiplicities and sign test. A two-root estimate for the untreated edge and a balanced lift for the remaining terms give a signed comparison of size \(O_{\rm ls}(H\eta^{.16})\) against the combined column \(P+V\). Absolute values may be taken after grouping by either factor of a marked row, but not after arbitrary joint reweighting.
+
+In particular the difference between the two terminal sign tests, with the shorter cutoff used only to form that difference, has this bound. The original \(B\) is unchanged elsewhere. This does not bound the prime component alone, pay a wider near-root strip, or establish the net fixed-target lower bound.
