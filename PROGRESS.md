@@ -90,3 +90,13 @@ Under GRH for primitive Dirichlet $L$-functions, a checked antidiagonal calculat
 - [Andrew Ho's Li–Liu formalization](https://github.com/AndrewHoSMU/Goldbach/blob/main/PairForm.lean) separates an explicit prime-pair inequality from the analytic operator representation. This is a useful model for formalizing the implication from a proposed inequality to Goldbach before attempting the inequality itself. The project does not prove the needed bound.
 - [Leiming Fu's spectral audit](https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean#r--the-refutation) records a formal refutation of Hypothesis R. The [statement of the remaining S question](https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean#s--the-existence-question) distinguishes the failure of some specified widths from refuting the existence of any successful width. Use these failure examples as tests for spectral approaches, not as a resolution of binary Goldbach.
 - [Helfgott-based ternary Goldbach formalization](https://github.com/calr3/ternary-goldbach/blob/main/COMPARATOR.md) is a model for separating the public theorem statement, finite checks, and independent replay. Its theorem concerns **three** primes; it is not evidence of a binary proof.
+
+### Multi-label shared-index conversion
+
+The two-label comparison extends to the block family $U(a)$ with positive integer block sizes $a=(a_i)$ and a target $U(t)$ with block sizes $t=(t_j)$. For fixed vectors and a subexponential number of restrictions of tensor powers, exact conversion (or entrywise congruence modulo 2 with no norm error) is possible exactly when
+$$
+\sum_i a_i^\alpha\ge\sum_j t_j^\alpha\qquad(0\le\alpha\le1).
+$$
+With a vanishing relative Frobenius error and the divisible-error conditions used above, the criterion instead uses $\sum_i a_i^\alpha\ge D\exp[-(1-\alpha)\eta]$, where $D=\sum_j t_j$ and $\eta=\sum_j(t_j/D)\log t_j$. If total block sizes agree, this is equivalent to the Shannon entropy of the source size distribution being at least that of the target. The proofs use truncated ranks, type estimates, and explicit packing that sends any source label to at most one target label.
+
+For example, source sizes $(7,7,1)$ and target sizes $(10,3,2)$ have the same ordinary cut ranks and support vanishing-error conversion, but not exact conversion. This classification is specific to the shared-index block family. It does not supply the comparison required for an actual Goldbach target.
