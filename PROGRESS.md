@@ -64,3 +64,16 @@ where $Z_n$ is a sum of at most two restrictions of $U^{\otimes n}$. If $Z_n$ is
 The proof uses a signed folding of one tensor leg that preserves the norm-error bound for some choice of signs. The folded target is an identity matrix, while each source label contributes at most the lesser of its block size and the target block size. A determinant bound then controls the norm error even with the divisible error present. Two restrictions also suffice for an exact conversion whenever the two-label size condition holds, by pairing each label word with its complement.
 
 **Open step:** construct the required comparison from arithmetic information independent of the desired prime-pair conclusion. A polylogarithmic tensor exponent does not make the resulting tensor small or give a practical enumeration method.
+
+### Calibrated composite signs with a vanishing error
+
+Let $I=(N/2,3N/4)$, $L=\log N$, and let $G_I$ count actual prime pairs $a,N-a$ with $a\in I$. Put $Q=\sqrt N\exp(-\sqrt L)$ and $\rho_t(n)=1_{\{P^-(n)>t\}}$. For $c_1=1,c_2=3$, put $Y_i=c_i\sqrt L$ and $Y_i'=2Y_i/(1+e^\gamma Y_i/L)$. Define $D_i=\rho_Q+\rho_{\exp Y_i}-2\rho_{\exp Y_i'}$. These signs lie in $\{-1,0,1\}$ and vanish on primes in the two windows. Determining them does not require testing any prime factor above $Q$.
+
+The checked unconditional estimate is
+$$
+\sum_{a\in I}D_1(a)D_2(N-a)
+=G_I-\tfrac12 H_N+O(H_N/\sqrt L).
+$$
+The proof calibrates the lower thresholds by Mertens' formula and Bombieri–Vinogradov and controls nearly balanced semiprimes at the higher cutoff by a two-linear-form sieve. This improves the earlier constant-width comparison by moving the factor cutoff close to $\sqrt N$.
+
+**Open step:** a uniform lower bound of, for example, $-0.49H_N$ for the left-hand side would force a true prime pair in the window. The calibration itself does not give that lower bound.
