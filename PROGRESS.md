@@ -18,3 +18,8 @@
 
 - [Li–Liu: 1+1.9](https://arxiv.org/abs/2606.05224) gives representations $N=p+rq$ in which $r$ may be 1 or a prime satisfying the stated exponent restriction.
 - [Wang–Zhu–Song: 1+1.745928](https://arxiv.org/html/2612.04863v1) is a preprint claiming a tighter restriction on the two factors. It does not prove 1+1. The [authors' repository](https://github.com/WestriverOfJLU/goldbach-1745928) states that the current Lean result assumes three analytic estimates.
+
+### Other checked reductions
+
+- **True prime pairs in short lists of targets.** Let $h(X)\to\infty$ with $h(X)\le \log X$, and let $Q=X/(h(X)\log X)$. For all but $o(Q)$ integers $q\in[Q,2Q]$, every even residue class modulo $6q$ contains a positive proportion (at least 1%) of targets $N\in[X,2X]$ with a prime representation whose two summands lie in $[N/3,2N/3]$. The proof uses the Barban–Davenport–Halberstam theorem and the first two moments of the singular series in each class. It does not select a representation for any given $N$.
+- **A criterion involving only composite weights.** Two explicit signed weights, supported on composites and defined by ranges of the least prime factor, give a reflected correlation at $N$. If there is no prime pair, the correlation must lie between $-2.45H_N$ and $-0.75H_N$ for sufficiently large even $N$, where $H_N=\mathfrak S(N)N/(2\log^2 N)$. A uniform lower bound of $-0.74H_N$ would rule out this case. That lower bound remains open.
