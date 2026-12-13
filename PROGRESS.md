@@ -460,3 +460,15 @@ $$
 +4\lambda b_U .
 $$
 The $2\lambda^2$ term cancels when recovering the full $W_s$ square; it is not a positive term to add here. The correction $4\lambda b_U$ is signed. The actual small-minimum/rough mixed pairing and the signed rough pairing remain unresolved, so this gives no positive Goldbach lower bound.
+
+### An absolute bound for a class of small-by-rough pairs
+
+Use the same $F_s,U,M_w$ from the preceding section, with $M_w=M_B1_{P^->N^\eta}$. For a squarefree row with least prime $p\le N^\eta$, let $\mathcal D_m$ count its divisors $q\mid m/p$ in $(B/p,B]$; take it as zero otherwise. The actual small-arm weight obeys $|F_s(m)|\le\mathcal D_m$, without replacing the original signed weight by its sign. Put $u=\log_N p$, $z_p=N^{(10^{-8}/(K+1))u^{0.0005}}$, and let $\mathcal A_*$ contain the small rows with at most $K+\lfloor0.0005\log(1/u)\rfloor$ prime factors at most $z_p$, where $K\ge4$ is fixed. Factors above $z_p$ are unrestricted. Then
+$$
+\limsup_{2\mid N\to\infty}
+\frac{\langle\mathcal D_m1_{\mathcal A_*},|M_w|\rangle}{H_N}
+\ll_K\eta^{0.036}.
+$$
+For small rows with at most a fixed $K$ prime factors in total the corresponding bound is $O_K(\eta^{0.041})$. The proof uses the exact Plancherel moment of a signed small-divisor step function before taking its absolute value, and a joint sieve with the reflected target fixed. The cutoff and logarithmic bounds are used in the order: fix $\eta$, take the limsup in $N$, then take $\eta$ small.
+
+Since $|U|\le |M_w|$ row by row, the displayed estimate permits replacing $F_s$ by $F_s1_{\mathcal A_*^c}$ in the **mixed term**, with the signed scalar $4\lambda b_U$ unchanged. The optional removal of left-side ranks three and four is compatible as well: use the fixed-rank absolute estimate for its small part and retain the previously identified nonnegative terms. No lower bound is obtained for the mixed pairs not covered by this small-factor condition or for the surviving rough square.
