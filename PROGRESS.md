@@ -1322,3 +1322,9 @@ A [divisor-observation stress test](notes/terminal-edge-half-divisor-obstruction
 The [cubic comparison](notes/cubic-prime-triple.md) isolates prime rows minus a weighted three-prime count on squarefree integers; semiprimes and higher ranks vanish pointwise. The resulting lower bound for \(g(N)/(2H)\) is \((3/8)\mathcal E T_3+R^- -21000\epsilon+o_\epsilon(1)\), with one specified signed error \(R^-\) above the ordinary progression range.
 
 A triple lower bound uniform in \(\epsilon\) and a sufficiently small signed error would give a positive margin. Neither input is proved here. The note also shows why a flatter single twice-differentiable complementary weight cannot avoid a positive five-factor term everywhere; this does not rule out combining several weights.
+
+### The singly labeled hard negative term leaves one genuine triple sector
+
+The [hard-sector reduction](notes/hard-triple-sector.md) uses the original common-residue trilinear estimate on genuine subdivisions of the hard negative column. The two-large-prime near-equality case is paid separately with a folded signed divisor bound and a positive upper sieve. What remains in this term is twice a specified actual three-prime indicator against the unchanged signed small-label coefficient.
+
+The error is \(O_{\rm ls}(\eta^{.0418})\) after normalization, compatible with the earlier estimate on the original singly labeled expressions. It does not preserve the sharper error of the intermediate bounded-rank formula. The two actual prime terms and the sign of the remaining triple term are still unestimated.
