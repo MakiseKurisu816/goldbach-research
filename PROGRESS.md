@@ -1328,3 +1328,9 @@ A triple lower bound uniform in \(\epsilon\) and a sufficiently small signed err
 The [hard-sector reduction](notes/hard-triple-sector.md) uses the original common-residue trilinear estimate on genuine subdivisions of the hard negative column. The two-large-prime near-equality case is paid separately with a folded signed divisor bound and a positive upper sieve. What remains in this term is twice a specified actual three-prime indicator against the unchanged signed small-label coefficient.
 
 The error is \(O_{\rm ls}(\eta^{.0418})\) after normalization, compatible with the earlier estimate on the original singly labeled expressions. It does not preserve the sharper error of the intermediate bounded-rank formula. The two actual prime terms and the sign of the remaining triple term are still unestimated.
+
+### A bounded-rank composite square and a limitation of short divisor witnesses
+
+The [composite-square note](notes/composite-square-witness.md) gives an unconditional comparison on the actual reflection line. In its normalization \(B\), the clipped, nonnegative composite square is between \(8+g/B-8\log((1-\alpha)/\alpha)-\Xi_\eta-o_\eta(1)\) and \(8+g/B+o(1)\), where \(g\) is the smooth prime-pair count. The explicitly bounded loss is less than \(0.70\) at \(\alpha=.49,\ \eta=.001\).
+
+A lower bound strictly above \(8B\) by a fixed relative margin would imply a positive prime-pair count for all sufficiently large even integers. The note does not establish such a bound: projection of the square root onto the stated two-divisor witness space at joint level at most \(D^2\) gives only \(o(B)\), uniformly in the witness coefficients. This is a restriction on that proof method, not an upper bound for the actual composite square.
