@@ -180,3 +180,28 @@ For a genuine composite endpoint, list its prime factors in decreasing order, wi
 Both $A_{de}$ and $A_{ed}$ are required. The two complementary factors are shorter than the opposite moduli, and $de>N$, so the simultaneous congruences force the exact sum $N$. Thus $\operatorname{tr}(A^2)$ counts actual retained rows, not all nonzero entries of $A$. A rational simplex calculation and a fixed-target sieve bound show that the missing rows cost less than $0.0145H_N$. Even after the original deletion budget $Q_0$, the trace retains more than $K_{0.4995}+0.0045H_N$. The same conclusion holds for the real part of the trace after deleting at most $N^{1/12000}$ arbitrarily selected Fourier frequencies in each matrix entry. This follows from the uniform per-entry bound and the divisor bound for the number of nonzero reciprocal entries.
 
 This is a compact description of already counted rows, not additional capacity. The stronger trace inequality needed to meet the tensor threshold remains open; a bound on one-sided degrees or on the Frobenius norm alone cannot replace the reciprocal trace.
+
+### Same-target cancellation on least-prime slices
+
+Keep the exact sum $m+n=N$. Raise the lower roughness threshold in the composite-only weight $V$ from $W=N^{0.00001}$ to $W'=N^{0.00002}$. The change is supported exactly where the least prime factor lies in $(W,W']$. A joint CRT estimate with unequal roughness thresholds and a one-sided sieve at level below $\sqrt N$ show that all pairs marked on at least one side contribute less than $6\cdot10^{-12}H_N$ in signed magnitude, for every sufficiently large even $N$. Restricting to pairs marked on both sides gives a bound of $4\cdot10^{-12}H_N$.
+
+This is cancellation among actual nonzero rows, not cancellation of formal terms from the same row. For a positive proportion of even targets, the doubly marked rows have more than $0.02H_N$ in negative mass and nearly as much positive mass at the same target. Removing this slice leaves the unmarked signed sum with essentially the same required lower bound; none is proved for that remainder.
+
+### Removing the prime cross term with an even-factor weight
+
+No roughness restriction is needed for the linear divisor weight
+$$
+A_F(n)=\mu^2(n)\sum_{d\mid n}\mu(d)F\!\left(\left(1-\frac{2\log d}{\log n}\right)_+\right),
+$$
+where $F$ is a fixed real polynomial with $F(0)=0$. On the central interval, the mixed and two-sided evaluations are
+$$
+\langle P,A_F\rangle=4F'(1)H_N+O_F\!\left(\frac{N}{(\log N)^{2.01}}\right),\quad
+\langle A_F,A_G\rangle=8F'(1)G'(1)H_N+O_{F,G}\!\left(\frac{N}{(\log N)^{2.01}}\right).
+$$
+The mixed estimate removes the near-square-root band before applying prime Bombieri–Vinogradov, using a sparse-support estimate and a signed second moment for the divisor sum; the latter uses [Granville–Shao, Theorem 1.1](https://arxiv.org/pdf/1706.05710#page=2). The two-sided estimate uses [Bettin–Chandee reciprocal sums](https://arxiv.org/pdf/1502.00769#page=2) for the exact integer CRT count, retaining common divisor cases that divide $N$.
+
+For $F(t)=t$, divisor complementation gives $A_F=P+T_{\mathrm{even}}$, where $T_{\mathrm{even}}$ is supported only on squarefree composites with an even number of distinct prime factors. The main terms cancel, so the full ordered prime-pair count satisfies
+$$
+g(N)=\langle T_{\mathrm{even}},T_{\mathrm{even}}\rangle+O\!\left(\frac{N}{(\log N)^{2.01}}\right).
+$$
+This removes the explicit prime/composite cross term from the previous reduction. The weight is positive on semiprimes, nonpositive on four-factor rows, and can take either sign on six-factor rows. The reflected pairing is not a positive-definite inner product; a fixed-target positive lower bound is still missing.
