@@ -689,3 +689,11 @@ $$
 with the original interval understood. This pays both the mixed and the product corrections. The complement of the new divisor gate has negligible reciprocal signed mean, and its progression input uses a true composite slot when the divisor is in the narrow strip. The boundary at $\gamma=r$ is paid by a separate absolute two-arm estimate with genuine small-factor moments.
 
 For a squarefree rough row let $s_b(m)$ be its full product of primes at most $N^b$. If $1<s_b(m)\le N^a$, then $R_{\rm g}'(m)=M_w(m)$ exactly. Indeed the contribution from all its small divisors cancels at every complementary large product outside the gate. On such rows with $\gamma(n)\le r$, the directed weight is $-T_\eta(m)$: **zero on the right** and nonnegative on the left. This does not apply to $s_b=1$, including primes and the balanced semiprimes; the remaining product has no proved sign. This statement does not assume the earlier unordered deletion automatically carries over.
+
+### A two-divisor deletion on the original high-gap strip
+
+Keep the original gates through gap $0.048$ and the actual subsequent high-gap tests, including the terminal right-side three-prime column. In the high-gap strip one can also discard a signed divisor having coprime subproducts of log-base-$N$ exponents $u,v$ with
+$$v-u\ge\lambda,\qquad u+v\ge0.1+\lambda,\qquad v+0.6u\le0.1-\lambda.$$
+Use the union of this condition for $\lambda=2\eta^{0.19}$ and the condition for $\lambda=\eta^{0.19}$ with each constituent prime exceeding $N^{\eta^{0.20}}$. The factors need not be prime. The total normalized limsup loss is $O(\eta^{0.399})$. In the distribution estimate, [Maynard's Propositions 5.2 through 5.4](https://arxiv.org/pdf/2006.08250) are used with a split point depending on the two actual slots; the scalar estimate keeps the simultaneous absence of the old one-slot test where it was already required.
+
+Consequently even the remaining terminal three-prime column need not be paired against an unrestricted strip. For instance a surviving divisor there cannot have the product of its primes up to $N^{0.001}$ reach $N^{0.108}$. This does not distinguish all signs of the allowed divisors, and gives no sign to the complete strip. The result is for the original high-gap strip formula, not a combination with the separate new coarse right-zero representation.
