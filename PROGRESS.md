@@ -991,3 +991,16 @@ After the two-sided profile erasure there are still [genuine pairs of both signs
 The rank-one and rank-two choices of \(Q\) each give more than \(10^{-49}H\) genuine pairs in normalized liminf, even after the optional original unordered exclusion. Their combined net is negative. Completing \(Q\) over all four feasible ranks above exponent .100 reverses that restricted sign, as given by the full Dickman harmonic density and the same actual progression count.
 
 These witnesses belong to the surviving strip product, not to a spent low-profile term. They show the new double-rough restriction does not make the retained domain sign-definite. The restricted completion is not the full remaining sum.
+
+### Pointwise single-arm majorants cannot make the terminal triple term small
+
+The empty-profile terminal test contains the exact difference \(\langle P-L_1|T|,F_*\rangle\), with \(F_*\) the actual three-prime terminal column. The [majorant obstruction](notes/terminal-triple-majorant-obstruction.md) rules out a particular route to an \(o(H)\) upper bound. Allow arbitrary target-dependent coefficients in
+\[
+ \mathcal A(m)=\mu^2(m)\sum_{d\mid m,\ d\le B}a_d,\qquad
+ |a_d|\le\eta^{-C}\tau(d)^2
+\]
+for fixed \(C\). If \(\mathcal A\) pointwise majorizes \(P-L_1|T|\) on the squarefree left rows whose reflection has no prime factor at most \((\log N)^{D_0}\), for any fixed \(D_0\ge1000\), then the iterated lower limit of \(\langle\mathcal A,F_*\rangle/H\) is at least \(10^{-6}\).
+
+The proof transfers this average to a positive model that enforces exactly the indicated small-prime restriction on the reflection. Real prime extensions force nonnegative divisor partial sums in that model. If the majorant pays little on a specified small-prime factor, real three-factor extensions force a positive contribution on a different interval near \(B\). This uses the signed coefficients as given and does not assume they are individually nonnegative.
+
+The obstruction is for a pointwise comparison **before** using the actual terminal three-prime condition. It does not exclude a genuinely two-ended inequality or an upper estimate that separately controls exceptional rows. It does not decide the sign of the original terminal difference.
