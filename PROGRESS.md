@@ -1354,3 +1354,9 @@ These are estimates on individual discrepancy boxes, not a signed bound for thei
 The [row-encoding test](notes/composite-witness-row-encoding.md) keeps the exact equation \(m+n=N\). On a pair of unequal divisor rectangles it constructs witnesses whose true quotient is above \(7.941B\), while the supremum of the corresponding CRT-model quotients is below \(7.877B\). The construction uses products of divisor indices above \(N\); their progressions can identify individual rows.
 
 This demonstrates why a CRT-model ceiling cannot be used as a bound for actual witnesses without proving transfer. The constructed true quotient uses row-dependent coefficients and is not proved to exceed the needed \(8B\).
+
+### A complementary divisor switch on the genuine single-high test
+
+The [collapsed Hecke switch](notes/collapsed-hecke-switch.md) gives a fixed-residue estimate for three smooth variables with two fixed complementary pieces. In the notation there, it saves a power when \(ac\le N^{1/2-\kappa}\) and the common-factor loss with \(N\) is small. It retains the unit test common to the true and model terms without adding a separate unit condition on the true smooth variable.
+
+The [application to the original prime boxes](notes/switched-prime-boxes.md) controls opened discrepancies when two smooth constituents on the three-prime arm and one on the large-prime modulus arm have exponents totaling more than \(1+\epsilon\), with each above \(.03\). In particular it covers the \((.330,.332,.290,.048)\) example if the large-prime arm has a smooth constituent of exponent \(.42\). That last assumption need not hold, and thin equality walls and other boxes remain. This does not determine the sign of the full single-high statistic.
