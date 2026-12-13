@@ -114,3 +114,9 @@ Let $C$ indicate integers whose least prime factor lies between $N^{1/16}$ and $
 It is enough to compare the **second tensor powers** of this source and target using at most two restrictions, relative Frobenius error at most $1/2$, and the same arithmetic error condition $b/q\le1/10$. The necessary rank estimate and explicit sieve bounds then force at least $0.01H_N$ ordered prime-pair representations. If at least $H_N$ ordered representations already exist, two exact restrictions can be constructed; this reverse implication cannot be used to prove existence.
 
 The current objective is to construct the square-level comparison using the exact integer relation, without assuming the residual first block is already large. The construction remains open.
+
+### An obstruction to moving both real factor witnesses
+
+Consider a genuine composite row $(m,N-m)$ in the single-window construction, and set $a=m/P^-(m)$, $b=(N-m)/P^-(N-m)$. For all but $o(H_N)$ such rows, $\gcd(a,b)=1$: an exception would have a prime at least $N^{1/16}$ dividing both $m$ and $N$. Both cofactors exceed $N^{0.5005}/(\log N)^8$, so $ab>N$ for sufficiently large $N$.
+
+A proposed move to another *actual* integer row $(y,N-y)$ that preserves $a\mid y$ and $b\mid N-y$ must satisfy $ab\mid(y-m)$. Therefore it fixes the row. This rules out a direct construction that tries to create new integer rows while transporting both cofactors intact. It does not rule out more general linear maps or a construction that combines different witnesses without losing the exact integer relation.
