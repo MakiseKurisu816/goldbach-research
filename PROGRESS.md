@@ -1334,3 +1334,9 @@ The error is \(O_{\rm ls}(\eta^{.0418})\) after normalization, compatible with t
 The [composite-square note](notes/composite-square-witness.md) gives an unconditional comparison on the actual reflection line. In its normalization \(B\), the clipped, nonnegative composite square is between \(8+g/B-8\log((1-\alpha)/\alpha)-\Xi_\eta-o_\eta(1)\) and \(8+g/B+o(1)\), where \(g\) is the smooth prime-pair count. The explicitly bounded loss is less than \(0.70\) at \(\alpha=.49,\ \eta=.001\).
 
 A lower bound strictly above \(8B\) by a fixed relative margin would imply a positive prime-pair count for all sufficiently large even integers. The note does not establish such a bound: projection of the square root onto the stated two-divisor witness space at joint level at most \(D^2\) gives only \(o(B)\), uniformly in the witness coefficients. This is a restriction on that proof method, not an upper bound for the actual composite square.
+
+### Beyond-half composite witnesses: an actual gain and a model ceiling
+
+The [extension](notes/composite-witness-beyond-half.md) gives a genuine fixed-\(N\) witness at joint level \(N^{.515}\). Its two separated divisor coefficients allow Poisson summation and the Bettin–Chandee trilinear bound to evaluate both true moments. The quotient exceeds \(0.0135B\), well short of \(8B\).
+
+Separately, retaining only the Chinese-remainder main terms gives a quotient ceiling of \((8-2\log 3+o(1))B\) at joint level \(N\), even with arbitrary coefficients. This second ceiling is for the model, not the actual moments. It quantifies the failure of a certificate that assumes accurate transfer of both moments, but does not prove positivity of the prime-pair count.
