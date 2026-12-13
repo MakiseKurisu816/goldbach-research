@@ -100,3 +100,9 @@ $$
 With a vanishing relative Frobenius error and the divisible-error conditions used above, the criterion instead uses $\sum_i a_i^\alpha\ge D\exp[-(1-\alpha)\eta]$, where $D=\sum_j t_j$ and $\eta=\sum_j(t_j/D)\log t_j$. If total block sizes agree, this is equivalent to the Shannon entropy of the source size distribution being at least that of the target. The proofs use truncated ranks, type estimates, and explicit packing that sends any source label to at most one target label.
 
 For example, source sizes $(7,7,1)$ and target sizes $(10,3,2)$ have the same ordinary cut ranks and support vanishing-error conversion, but not exact conversion. This classification is specific to the shared-index block family. It does not supply the comparison required for an actual Goldbach target.
+
+### A fixed tensor power after support compression
+
+For the earlier composite signs with lower factor cutoffs $N^{1/46}$ and $N^{1/94}$, rows failing either lower cutoff have zero signed contribution. Remove those rows from the two-label carrier. A sieve bound gives between $2500H_N$ and $2900H_N$ remaining rows for each sufficiently large even $N$. Add neutral rows if needed to obtain $K_*=\lceil2900H_N\rceil$, and use $B_*=\lfloor\sqrt2 K_*-H_N/4\rfloor$.
+
+The finite-power criterion now works at the absolute power $n_*=200{,}000{,}000{,}000$, independent of $N$, with the same conditions (at most two restrictions, $b/q\le1/10$, and relative Frobenius error at most $1/2$). This follows from the finite error estimate and the bounded ratio $K_*/H_N$. It changes the tensor carrier while preserving the signed arithmetic sum, not the proof's open step: the required comparison has not been constructed. The constant power is still far too large to suggest direct enumeration.
