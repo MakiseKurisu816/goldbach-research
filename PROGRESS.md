@@ -140,3 +140,17 @@ $$
 This holds even when repeated factorizations of the same $uv$ are counted separately. To see the extra logarithmic saving, divide $u$ into dyadic ranges. For each fixed eligible $u$, upper-sieve $v$ and $N-uv$ together. Then upper-sieve $u$ and $N-u$, marking the at most $k$ distinct small prime divisors that are allowed in $N-u$ and summing over those markers. Neither primality of $u,v$ nor a coprimality constraint between witnesses is needed. A similar marked-sieve argument shows that, apart from $o(H_N)$ witnesses, the number of distinct prime factors of $N-u$ is $(1+o(1))\log\log N$ in the fixed-relative-error sense.
 
 Thus keeping a fixed bound on the number of factors of the intermediate complement cannot supply the needed number of true rows, regardless of where the factor ranges are placed. This does not rule out a smaller-scale count of such witnesses. Dropping the fixed bound permits genuine rows on the desired scale, but a subset of rows already counted in the source does not expand its capacity.
+
+### A two-sided composite-only correlation
+
+Write $Y=N^{0.4995}$, $W=N^{1/100000}$, and
+$$
+A_0(m)=1_{P^-(m)>W}\sum_{\substack{d\mid m\\d<Y}}\mu(d),\qquad
+V(m)=1_{P^-(m)\ge Y}-A_0(m).
+$$
+On the central interval, $V$ vanishes on primes and semiprimes. Its support contains only composites with at least three prime factors counted with multiplicity, all in $(W,N^{0.5005}]$. The two-sided CRT calculation controls $\langle A_0,A_0\rangle$ at the exact sum $N$; a one-sided Bombieri--Vinogradov calculation controls the mixed term with $1_{P^-\ge Y}$. Both main terms contain a tiny Dickman factor. The resulting unconditional error is
+$$
+|\langle V,V\rangle-K_{0.4995}|<10^{-8}H_N,
+\qquad \langle f,g\rangle=\sum_{m\in J} f(m)g(N-m).
+$$
+For squarefree $m$ in the support, pairing divisors with and without the least prime factor $p$ gives $V(m)=-\sum_{d\mid m/p,\;Y/p\le d<Y}\mu(d)$. This keeps the two endpoints tied to the exact integer sum and isolates the critical divisor bands. The signed weight can be positive or negative: balanced three-prime examples give $2$, while balanced five-prime examples give $-6$. A uniform lower bound $\langle V,V\rangle\ge0.24H_N$ would suffice for the integer tensor comparison. It is not proved; counting positive rows alone does not control the negative cross terms.
