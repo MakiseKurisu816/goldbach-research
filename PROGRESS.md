@@ -531,3 +531,15 @@ $$
 Here $O_{\rm ls}$ denotes a bound on the normalized limsup as even $N$ tends to infinity at fixed $\eta$, with constants independent of sufficiently small $\eta$ for the fixed smooth weight. The mixed entry is proved directly: the smooth divisor weight is tested against the true remaining marked and unmarked columns using nonreduced progression densities; the rough-column cross then uses [Maynard's Propositions 5.2 through 5.4](https://arxiv.org/pdf/2006.08250) and fixed-rank bounds on the genuine exceptional-marker contribution. The truncation tail is estimated absolutely against the needed reflected test columns.
 
 This is a comparison for an indefinite reflection pairing, not a pointwise identification or an unweighted squared-norm approximation. Bounded rank does not make the remaining correlation nonnegative.
+
+### A rational shell with large prime energy and negligible signed correlation
+
+Assume primitive Dirichlet GRH, including the zeta function. Let $L=\log N$, $l=\log L$, $Q_0=\sqrt N/L^{2500}$, and $Q_1=\sqrt N/(Ll^{1+\varepsilon})$ for fixed $\varepsilon>0$. In the complement of the earlier parabolic arcs, take the bands of width $1/N$ on either side of each reduced $a/q$ with $Q_0<q\le Q_1$. Denote this clipped shell by $\mathcal A$. For the actual prime indicator $P$ on the fixed interval $J$, with Fourier convention $\widehat P(\alpha)=\sum_m P(m)e(-m\alpha)$, one obtains
+$$
+\int_{\mathcal A} w(\alpha)\widehat P(\alpha)^2 e(N\alpha)\,d\alpha=o(N/L^2),\qquad
+\int_{\mathcal A} w(\alpha)|\widehat P(\alpha)|^2\,d\alpha
+=\bar w\, c_1\Delta N/L^2+o(N/L^2).
+$$
+Here $w=1$ or $w(\alpha)=\|\alpha\|$, with means $1$ or $1/4$; $\Delta=\log(Q_1/Q_0)$ and $c_1=\int_{-1}^1(\sin(\pi t)/(\pi t))^2dt$. At each modulus the proof uses multiplicative and then additive Parseval before applying Cauchy, so no additional divisor loss obscures the shell. Overlaps with the old arcs are explicitly counted.
+
+The even and odd reflections of the true prime column each have substantial energy on this shell, but their signed difference there is negligible. In the half-band cross-kernel formulation this removes a computable $c_1\Delta N/(2L^2)+o(N/L^2)$ of squared Hilbert--Schmidt mass by restriction to the complement in the difference variable. It is a kernel mass decomposition, not a claim about its singular subspaces, and uses no lower bound for the number of Goldbach pairs. The shell estimate is for the true prime column, not the unproved mixed shell cancellations for $P+S_B+C_2$. The remaining spectral gain needed for the original fixed target has not been shown.
