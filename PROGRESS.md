@@ -472,3 +472,20 @@ $$
 For small rows with at most a fixed $K$ prime factors in total the corresponding bound is $O_K(\eta^{0.041})$. The proof uses the exact Plancherel moment of a signed small-divisor step function before taking its absolute value, and a joint sieve with the reflected target fixed. The cutoff and logarithmic bounds are used in the order: fix $\eta$, take the limsup in $N$, then take $\eta$ small.
 
 Since $|U|\le |M_w|$ row by row, the displayed estimate permits replacing $F_s$ by $F_s1_{\mathcal A_*^c}$ in the **mixed term**, with the signed scalar $4\lambda b_U$ unchanged. The optional removal of left-side ranks three and four is compatible as well: use the fixed-rank absolute estimate for its small part and retain the previously identified nonnegative terms. No lower bound is obtained for the mixed pairs not covered by this small-factor condition or for the surviving rough square.
+
+### A matched-endpoint restriction on the remaining mixed pairing
+
+Use the same $F_s,U,\lambda$ as in the double-small reduction. For a nonzero rough row $n$ define its half-divisor gap
+$$\gamma(n)=\tfrac12-\max_{d\mid n,\ d\le\sqrt N}\log_N d.$$
+Partition $\gamma\le0.048$ into disjoint bins of width at most $\theta=\eta^{0.9}$. Let $G_j$ be the actual signed $U$ restricted to the $j$th bin, $\sigma_j$ its upper end, and $a_j=\sigma_j+10\theta$. For each such bin form $Z_j$ from the original unmarked small rows by retaining only the signed critical divisors $q=tQ$ with $t<N^{a_j}$ and $P^-(Q)>N^{0.099}$. Here $t$ is the entire product of prime factors of $q$ at most $N^{0.099}$, so $Q$ has at most five prime factors, and this restriction depends on the actual reflected row.
+
+With $b_G=(\log N)\sum_{n\in J}G(n)/N$ one obtains
+$$
+\limsup_{2\mid N\to\infty}
+\sum_j\left|\frac{\langle F_s,G_j\rangle-\langle Z_j,G_j\rangle}{H_N}
+                    +2\lambda b_{G_j}\right|\ll\eta^\kappa,\qquad
+\kappa\approx0.0430 .
+$$
+The selected moduli need just one factor in $[N^{a_j},N^{0.099}]$ because the opposite row has an actual suitable near-half divisor. The progression estimate is [Maynard's Proposition 5.3](https://arxiv.org/pdf/2006.08250); the original mark is handled separately with a genuine signed squared-mass estimate. The scalar cancels only on the covered bins upon restoring $4\lambda b_U$. For the far bins $\gamma>0.048$ the original mixed term and corresponding scalar remain. This narrows the terms to be estimated; it does not supply their sign or control the rough-square contribution.
+
+This restriction combines with the preceding absolute bound. In the covered bins replace $Z_j$ by $Z_j1_{\mathcal A_*^c}$, and in the far bin replace $F_s$ by $F_s1_{\mathcal A_*^c}$. Each rough row belongs to only one bin, and all the small weights are bounded by the same critical-divisor count. The total additional normalized error is $O_K(\eta^{0.036})$, paid once, not once per bin.
