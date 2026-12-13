@@ -983,3 +983,11 @@ Adding both sides cancels the fixed roughness endpoint before estimation. The co
 shows that the high-side negative contribution more than consumes the earlier positive low-band amount. This uses the density **value**, not the derivative that determined the low-band sign.
 
 One can still express a negative contribution of this scale using actual critical divisors: pair by the first prime outside all fourteen marked constituent intervals. The remaining all-inside rows cost less than \(3.2\cdot10^{-11}H\) by an absolute integer sieve estimate. This pairing prime need not be the true least prime on the high side. The unmarked nonunit terms and the separate signed unit term are still present; the completed marked class does not determine the whole Goldbach remainder.
+
+### Both signs occur inside the surviving double-rough comparison
+
+After the two-sided profile erasure there are still [genuine pairs of both signs](notes/surviving-high-gap-witnesses.md) in the remaining product. The left row is a five-prime product with gap near .085 and value \(U=6\). The right row has one narrow divisor \(d_*=p q Q\), with \(q\) in the exponent interval \((.0992,.0996]\), just beyond the single-slot cap. The actual two-slot exclusion is also false. Both endpoints exceed the new least-prime threshold \(Y\); on the right \(U=0\), and the surviving transformed summand is exactly \(-6\mu(Q)\).
+
+The rank-one and rank-two choices of \(Q\) each give more than \(10^{-49}H\) genuine pairs in normalized liminf, even after the optional original unordered exclusion. Their combined net is negative. Completing \(Q\) over all four feasible ranks above exponent .100 reverses that restricted sign, as given by the full Dickman harmonic density and the same actual progression count.
+
+These witnesses belong to the surviving strip product, not to a spent low-profile term. They show the new double-rough restriction does not make the retained domain sign-definite. The restricted completion is not the full remaining sum.
