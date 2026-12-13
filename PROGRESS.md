@@ -1272,3 +1272,11 @@ This is not a sign estimate for the crossing imbalance. In particular it does no
 The [exactly primitive refinement](notes/direct-primitive-rough-band.md), under the same RH and primitive Dirichlet GRH inputs, keeps only rough squarefree moduli coprime to \(N\). In the signed sum both character conductors and their product conductor are exactly \(q\). The positive trace and signed quantity acquire the same explicit local factor \(C_{\mathcal P}\), so the leading threshold for the normalized energy imbalance is unchanged. That imbalance is still unbounded in the required direction.
 
 A [weighted stress test on the actual prime support](notes/direct-common-support-test.md) preserves the stated square-root estimates and leading trace scales while removing all weighted reflected pairs. Its coefficients are \(0,1,2\), not the original prime indicator, and the exact diagonal changes. It tests the strength of those estimates alone; it is not a counterexample about actual prime pairs.
+
+### The singly nonempty profiles leave bounded-rank opposite endpoints
+
+The [single-label reduction](notes/single-label-bounded-rank.md) treats the two orientations with exactly one nonempty small part. It includes the corresponding true left prime payment exactly once. In either remaining term the opposite endpoint itself has all prime factors above \(N^{.012}\), hence at most 83 factors, while the full original weight is retained on the labeled side. The estimated error is \(O(H\eta^{.041414\ldots})\) in the stated order of limits. The surviving terms do not have known signs.
+
+### The small-cofactor single-prime strip leaves a true short-edge balance
+
+For the [single-prime regular strip](notes/terminal-one-prime-balance.md), the actual ordered terminal triple and \(f\le Y^{\log^2(1/\eta)}\) give a normalized bulk \(4b_F\) minus a short-edge sum on genuine reflected integers, up to \(O_{\rm ls}(\eta^{.998})\). The edge is counted with its signed divisor prefix and a unique near-wall prime. Its absolute upper bound is not \(o(1)\), and the signed comparison with \(4b_F\), as well as the remainder with larger \(f\), is still open.
