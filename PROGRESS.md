@@ -857,3 +857,16 @@ On the terminal three-factor test, the product on every nonempty left profile eq
 up to the stated error. In particular the only possible positive main term on that terminal test requires a prime at the left, but the negative term on that same profile remains. On nonempty profiles a true least-prime pairing isolates two signed edge windows with total separately profiled cost \(O(\eta^{.3985}H)\); only the error in the edge reduction is absolute before pairing.
 
 The terminal five-factor rough-square term and the separate global prime gain are not reassigned here. The result identifies a remaining comparison on one portion of the domain, and does not give a total sign.
+
+### Higher odd ranks balance the three-factor loss in a true roughness band
+
+The [dynamic roughness comparison](notes/dynamic-odd-rank-balance.md) keeps the actual right prefix at \(B\). On each genuine low left slice \(V<\log_N P^-(m)\le\min(2V,\sqrt\eta)\), with \(V=2^j\eta\), use a nonnegative left arm \(G_V\) of the full-strip decomposition. This includes the strip-supported correction, even where the old rough entry is zero. Let \(V_\beta=M_{\beta,B}-P-S_B\) be the actual right column made \(N^\beta\)-rough. For each fixed choice
+\[
+ V^{.019}\ \le\beta\le\frac{\log\log(1/V)}{10^4\log(1/V)},
+\quad
+ \langle G_V,V_\beta\rangle
+   =-\langle G_V,P\rangle+O_{\rm ls}\!\left(V^{.042014}\beta^{-2}H\right).
+\]
+A lower prefix uses composite lifts at the same fixed target. The upper edge is bounded in absolute value while sifting both **true** cofactors. Summing the errors over the disjoint left slices is permitted, as is the original unordered gate with its separately charged loss.
+
+Subtract this identity at two thresholds \(b\le c\) in the allowed interval. The original right contributions of odd rank at least five in \(b<\log_N P^-\le c\) then equal **twice the genuine three-prime count against the same left weight**, up to the summed error. The three-prime rows themselves have weight \(-2\), so this higher-odd gain and the triple loss compensate, rather than producing a net bonus. On the right tail above the top threshold, the separate prime term \(-\langle G_V,P\rangle\) remains. The identity does not bound that tail without its prime cost or determine the full sign.
