@@ -274,3 +274,14 @@ For a window of width $b=N^{-\delta}$ with fixed $0<\delta<1$, bounded interpola
 Take the strong-representation estimate in [Droll's preprint, Theorem 1.3](https://hexagonmath.org/pdf/2611.01394v1#page=3) as an input. Protect one actual prime pair for each represented low-count target in a dyadic interval. Outside the sumset of the protected endpoints, delete one unprotected endpoint of each actual pair summing to a chosen $N$. This creates just the one new missing target in the prime subset: every other low-count representation is protected, and every strong target loses only $o(N/(\log N)^2)$ ordered pairs by a three-linear-form upper sieve. The subset also preserves fixed nondegenerate shift-pattern counts to lower-order error. If the original exceptional set satisfies the preprint's fixed-order hereditary energy bounds, these bounds also survive adjoining one point, with an arbitrarily small increase in the exponent.
 
 This is a limitation of those inputs as a method to propagate one exception. It does not give an exception for the full set of primes, and it does not independently certify the preprint.
+
+### A nonzero one-sided net against the entire fixed-cutoff carrier
+
+Keep the same fixed-cutoff weight $V_B$. Mark only one endpoint by the existence of a genuine factorization $m=pq_1q_2q_3r_1\cdots r_j e$ in prescribed size windows, with $j=0,1,2$. Let $C_j=1_{\mathcal T_j}V_B$, where $\mathcal T_j$ is the set of marked endpoints; each integer is counted once, and the opposite endpoint is not restricted. The signed contribution satisfies
+$$
+\frac{\langle C_j,V_B\rangle}{H_N}=(-1)^j c_j(a)+o(1),
+\qquad c_0>0.04 .
+$$
+The cutoff $a>0$ for the optional extra factors is fixed before $N$ grows. The prime cross uses [Maynard's uniform residue-class estimate, Theorem 1.2](https://arxiv.org/pdf/2006.08250#page=3) with the same target residue on all moduli. The extra divisor-window terms are controlled by a support bound and a signed second moment. The semiprime cross is negligible. A bounded-variation decomposition of the actual marked coefficient supplies the logarithmic saving for its pairing with $M_B$, without assuming any independence between the two endpoints.
+
+This is a positive net against every sign on the other endpoint for $j=0$, not just a positive-positive block. The even and odd choices of $j$ also give opposite net contributions whose magnitudes can exceed any specified fixed multiple of $H_N$, by choosing $a$ sufficiently small before taking the large-$N$ limit. Thus the total positive and negative masses of $V_B(m)V_B(N-m)$ each grow beyond every fixed multiple of that scale. The total net remains bounded on the $H_N$ scale; controlling the cancellation in the unmarked part is still necessary for a proof.
