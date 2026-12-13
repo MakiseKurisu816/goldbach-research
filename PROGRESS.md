@@ -392,3 +392,17 @@ $$
 The constant is independent of sufficiently small $\eta$. The argument bounds the signed sieve scalar on dyadic bands of $\log_N P^-(m)$. For the mixed pairing of two bands, it sieves only the side with smaller least-prime scale and applies the distribution estimate to the other true column. This keeps the accumulated truncation error small without requiring the unsigned masses of the bands to have a bounded sum. The progression inputs are [Maynard, Theorem 1.2 and Propositions 5.1 and 5.3](https://arxiv.org/pdf/2006.08250).
 
 For example, a surviving critical divisor in the affected bands cannot have its product of primes at most $N^{0.001}$ reach $N^{0.105}$. If it did, two disjoint subproducts could be selected with log proportions in $[0.030,0.031]$ and $[0.072,0.073]$, which lie in $\mathcal D$. This constrains the remaining obstruction but gives no lower bound for its signed pairing.
+
+### A one-sided deletion of negative rough rows
+
+Use the same fixed cutoff and the same original column $C=C_2(a_*)$. Let $D_{\rm comp}$ be $V_B$ on the following unmarked rows and zero elsewhere: the row is squarefree, has a witness $m=pqe$ with $p,q$ in the original marker size windows, $P^-(e)>(\log N)^{3A}$, and $q$ squarefree with $P^-(q)>\exp((\log N)^{0.999})$ and containing a pair of primes in the original region $\mathcal D$. The interval $(B/p,B]$ contains exactly one divisor of $m/p$. The true compensator calculation gives $g(N)=\langle E,E\rangle+o(H_N)$ for $E=V_B-C-D_{\rm comp}$: removing the compensator cancels the earlier $2H_N$ budget, so that budget may not be counted again.
+
+Fix a sufficiently small $\eta>0$ before taking $N\to\infty$. Put $T_\eta=E\,1_{\{m<N/2,\ P^-(m)>N^\eta,\ E(m)<0\}}$ and let $X_\eta$ be the signed high-band divisor column from the preceding section, now with the constituent-prime cutoff $a_U=10^{-5}U^{0.001}$ on each dyadic band $U<\log_N P^-(m)\le 2U$. With $P$ the true prime indicator and $\kappa=(1-\beta+\beta\log\beta)/2$, $\beta=1/\log 2$, the joint identity is
+$$
+\limsup_{\substack{N\to\infty\\2\mid N}}
+\frac{\big|g(N)-\langle E-X_\eta-T_\eta,E-X_\eta-T_\eta\rangle-2\langle |T_\eta|,P\rangle\big|}{H_N}
+\ll\eta^{\kappa-0.008},\qquad \kappa-0.008>0.035 .
+$$
+The implicit constant is independent of sufficiently small $\eta$. The crucial estimate is the normalized absolute rough-row mass $O(\eta^{-1+\kappa})$, which offsets the small signed high-band coefficients. A bounded-rank argument with constants depending arbitrarily on $\eta$ is used only for errors that vanish at each fixed $\eta$. The needed distribution estimates are [Maynard, Propositions 5.2 through 5.4](https://arxiv.org/pdf/2006.08250).
+
+One can simultaneously delete all rows with at most four prime factors from the strict left half, replacing $T_\eta$ by its restriction to ranks at least five and retaining the extra nonnegative term $4L_3(N)$. Here $L_3(N)$ counts products of three distinct primes at most $B$ in the left half of the original interval whose reflection is prime. This is a one-sided deletion only. Neither retained nonnegative term has a proved fixed positive lower bound, and the remaining pairing can still have either sign.
