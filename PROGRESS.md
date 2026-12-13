@@ -1142,3 +1142,9 @@ All right nonzero high-gap rows already pass this rougher cutoff. Subtracting th
 The [retained-pair lower bound](notes/retained-prefix-obstruction.md) strengthens the unreflected estimate for a single linear divisor prefix preserving the quarter-rough endpoint values. A real composite family with neither strip witness survives both exclusions and has unit weight even after the deterministic right thinning. Its absolute prefix contribution already exceeds a constant times \(H\log(1/\eta)\), with no bound on the other coefficients. The bad-window cost is charged to genuinely copied rows before any unbounded coefficient is used.
 
 A [separate sign estimate](notes/separated-prefix-signs.md) assumes coefficients of magnitude at most one, a slightly shorter prefix and a small signed prime-reflected price. It finds a single actual retained family with two to six right prime factors on which **each** sign separately has that logarithmic order as a lower bound. These are limitations of linear prefix assignments, not of the nonlinear matching. Neither lower bound fixes the sign of the difference.
+
+### Opening the right prime factors clears a further terminal subregion
+
+A [further signed deletion](notes/terminal-hb-overshoot.md) acts on the actual remaining two-intermediate, one-large terminal divisor shape, with all the prior gates retained. If the two smaller divisor exponents are \(x<y\), it removes the union \(8x+y\le1-100\theta\) or \(y\ge3x/2+100\theta\), at normalized signed cost \(O(\eta^{.599})\). Opening each of the three opposite prime factors yields either a separated short product or three large smooth slots; each case has its own modulus estimates.
+
+Both signs occur on true fixed-target rows in the newly cleared subregion before it is deleted. Their individual masses cannot be credited separately from the signed estimate. The other terminal branches and the regular comparison still have no net lower bound.
