@@ -572,3 +572,13 @@ $$
 \ll\eta^{\kappa-0.001}.
 $$
 First the exact mixed identities replace the original term by minus the $M_w$ cross. Ordinary progression distribution and a rough sieve remove the entire prefix $d\le D$, also in the far bin. On near bins, [Maynard's Proposition 5.3](https://arxiv.org/pdf/2006.08250) and the signed slot-density estimate remove the specified one-slot divisors. Thus the original small-by-rough term is transferred as a **whole signed sum** to genuinely rough pairs with a narrow divisor strip on one endpoint. The correction has sign minus twice the strip pairing in the expression for $g(N)$. This does not match individual small rows to rough rows, and either sign is still possible for the strip coefficients.
+
+### Extending the near strip and identifying the true far signs
+
+In the rough-strip transfer above, extend the near bins for the actual half-divisor gap from $\gamma\le0.048$ to $\gamma\le0.098$, without changing the signed transfer or its error exponent. The divisor-slot test remains the existence of a divisor in $[N^a,N^{0.099}]$. For the additional bins the old greedy argument for $2a<0.099$ is not applied. Instead write $d=fR$, with $f$ the full product of primes at most $N^{0.0005}$. Absence of a slot is equivalent to
+$$
+\log_N f+\max_{v\mid R,\ v\le N^{0.099}}\log_N v<a .
+$$
+The fixed small-prime threshold permits a finite prime-integral calculation for $R$, with a density Lipschitz in the sum and the moving subset threshold. The signed reciprocal sum on $f$ is compared with the same rough Mobius kernel before estimating the resulting strip difference. This preserves $O(\eta^{\kappa-0.001})$ in the normalized limsup.
+
+In the remaining far **strip pairs**, the actual nonzero opposite $U$ values are now only $-2$ from rank three on the strict right, or $+6$ from rank five on either side. Indeed its least prime is larger than $N^{0.195}$, and its true gap excludes the central complementary-divisor interval; even ranks cancel exactly. The midpoint cannot be a far endpoint of a strip pair. These values do not assign a sign to the strip coefficients on the other endpoint or to the combined total.
