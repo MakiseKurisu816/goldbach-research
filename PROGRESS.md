@@ -1164,3 +1164,9 @@ A [cofactor refinement](notes/moving-fibre-cancellation.md) proves
               \sum_v |L_v-P_v-G_v|\ll H(\log N)^{-.0125},
 \]
 where \(P_v\) is the true prime amount, \(G_v\) the signed high-gap amount, and \(L_v\) the opposite of the signed low-gap amount, all over good labels with that actual cofactor \(v\). This permits arbitrary selection or parity weights on \(v\), not arbitrary weights on the left label's free prime. It is stronger in resolution than the aggregate estimate, with a different error, and is not an additional debit to add to it. Both statements concern the designated moving-parameter labels only. They do not import the fixed-parameter global identity or establish a Goldbach lower bound.
+
+### The original marked residual reduces to a true finite-slot comparison
+
+The [small least-prime estimate](notes/marked-tiny-least.md) and its [fixed-power extension](notes/marked-rough-least.md) allow the original even-composite residual to drop small least primes on its first endpoint. A [two-ended truncation](notes/marked-two-rough-gates.md) also drops them on the reflected endpoint, using a weighted second moment and a positive two-root majorant rather than multiplying two independent densities.
+
+For fixed \(\epsilon>0\) the normalized error after taking the large-\(N\) limsup is \(O(\epsilon^{.0155})\). The remaining rows are squarefree on both ends and every prime factor exceeds \(N^\epsilon\). The first endpoint has even rank, the marked endpoint has at least four factors, and both ranks are bounded in terms of \(\epsilon\). The weights of the resulting prime-slot configurations are explicit, but their counts still require the **exact** sum of two prime products to equal the specified \(N\). The result supplies no individual box asymptotics or signed cancellation between boxes.
