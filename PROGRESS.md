@@ -1194,3 +1194,9 @@ This extends the available tests within the selected moving label family. It doe
 The [fixed-parameter ledger](notes/true-edge-sign-ledger.md) assigns each row to its actual divisors in \((B/N^{\eta^{1.60}},B]\), preserving the original multiplicities and sign test. A two-root estimate for the untreated edge and a balanced lift for the remaining terms give a signed comparison of size \(O_{\rm ls}(H\eta^{.16})\) against the combined column \(P+V\). Absolute values may be taken after grouping by either factor of a marked row, but not after arbitrary joint reweighting.
 
 In particular the difference between the two terminal sign tests, with the shorter cutoff used only to form that difference, has this bound. The original \(B\) is unchanged elsewhere. This does not bound the prime component alone, pay a wider near-root strip, or establish the net fixed-target lower bound.
+
+### The full terminal overshoot branch can be removed
+
+A [levelwise dispersion estimate](notes/levelwise-congruence-lift.md) retains the dual phase at each fixed level before combining their norms. In the sufficient Type II region it replaces the previous condition by \(u/2+3s<.640625\), subject to the listed separated-weight and slack conditions. Applying it in the [complete cover](notes/complete-terminal-overshoot.md) handles all the overshooting strip divisors on the specified terminal triple, not just the earlier four-middle-prime family.
+
+The summed absolute errors of the binwise **signed** deletion are \(O_{\rm ls}(H\eta^{.599})\) on the actual reflected integers, with the physical \(B\) unchanged. This supersedes the earlier partial overshoot deletions for this specific terminal test; their savings must not be added again. The regular strip divisors and the global fixed-target lower bound are not settled.
