@@ -1398,3 +1398,9 @@ The [retained-pair estimate](notes/trilinear-pair-retention.md) expands the sepa
 If every pair of elementary slots on the other arm has total exponent at most \(.5+100\kappa\), a refined factor partition either supplies a separated trilinear test or forces a thin one- or two-prime constraint. Reassembling the complete small-factor sieve and counting on the actual integer line bounds the normalized cost by \(O_{\rm ls}(\eta^{.919})\). The thin factors are factors of the opened integer, not assumed to be the original three primes.
 
 This pays the stated family of opened discrepancies. The complementary boxes, the longer branch and the sign of the full remainder are not settled.
+
+### A true signed cancellation and an absolute obstruction in the same prime shell
+
+In a separate moving-cutoff regime, the [two-sided occupation bound](notes/two-upper-bands-unconditional.md) applies after lower-band failure is imposed. It removes the individually small terms that fail the stated upper-band tests, at cost \(O(H(\log N)^{-.009})\). It asserts nothing about lower-band success.
+
+The [signed high-slot estimate](notes/signed-high-slot-payment.md) uses actual primes on the reflected arm and controls the indicated split-divisor family at cost \(O(H(\log N)^{-.288})\), allowing labels on its large factors. The [opposite-sign construction](notes/true-no-collision-signs.md) gives large families of actual rows of both signs with only one divisor in the original window. This explains why deleting these rows absolutely or pairing a second divisor on the same row cannot recover the signed estimate. These rows are inside the already estimated signed family, not another contribution from its complement. The unsplit family and the original fixed-cutoff remainder remain open.
