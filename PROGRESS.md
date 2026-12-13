@@ -839,3 +839,21 @@ In the calibrated asymmetric comparison, retain **all** left integers in the qua
 The [calculation and reproducible rational certificate](notes/exhaustive-small-subset-completion.md) sum all eight \(y\) contributions, not just the previously favorable choice. Those signs give a third finite difference; the signed rough-factor density supplies a fourth derivative. The resulting one-orientation contribution is negative at order \(H\delta^4\) for each of the two- and three-window tests in the stated iterated limit. The two-window part with the third window absent is positive at that same scale. The certificate bounds the relevant derivatives by exact rational arithmetic; it is not a numerical test of Goldbach.
 
 For the two-window version, the remaining critical witnesses on those same rows are exactly the ones missing at least one main window. Their signs, and the original comparison on all other left integers, are open. This is a partition of calibrated divisor terms, not a claim about the sign of each individual row or the full remainder.
+
+### A complete-profile sign law in the transformed high-gap product
+
+In the actual transformed high-gap comparison, keep the fixed and moving bins above gap .048 and the terminal three-factor test \(F_*\). Set \(Y=N^{\eta^{.9995}}\) and let \(s\) be the full product of left primes up to \(Y\), allowing \(s=1\). For each true right bin and sign \(j\), use \(G_j\) for its nonnegative magnitude and \(C_j^\#\) for the surviving strip coefficient. The [profile estimate](notes/high-gap-profile-sign.md) gives
+\[
+ \frac1H\sum_{s,j}
+     \left|\langle 1_{\{\mathrm{profile}=s\}}(M_w-C_j^\#),G_j\rangle\right|
+          =O(\eta^{.398})
+\]
+in absolute limsup, with the parameters fixed before the size limit. The absolute values are outside the signed pairing in each exact profile and right cell. The estimate is proved on this transformed expression itself, not by restricting a signed full-sum deletion from an earlier formula.
+
+On the terminal three-factor test, the product on every nonempty left profile equals \(-2\langle 1_{\{\mathrm{profile}=s\}}|T|,F_*\rangle\) up to errors summing to the same bound. The empty profile instead has
+\[
+ 2\langle P,F_*\rangle-2\langle 1_{\{\mathrm{profile}=1\}}|T|,F_*\rangle
+\]
+up to the stated error. In particular the only possible positive main term on that terminal test requires a prime at the left, but the negative term on that same profile remains. On nonempty profiles a true least-prime pairing isolates two signed edge windows with total separately profiled cost \(O(\eta^{.3985}H)\); only the error in the edge reduction is absolute before pairing.
+
+The terminal five-factor rough-square term and the separate global prime gain are not reassigned here. The result identifies a remaining comparison on one portion of the domain, and does not give a total sign.
