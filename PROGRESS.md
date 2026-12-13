@@ -1310,3 +1310,9 @@ After reassembling the genuine prime triples and the signed roughness brackets, 
 The [near-root stability bound](notes/direct-near-root-rigidity.md) applies to an arbitrary column \(0\le b\le1\). With sufficiently accurate linear grid data near \(\sqrt N\), it bounds the **sum of absolute changes** to the actual weighted reflected pairs by \(o(\mathfrak S(N)N/(\log N)^2)\). The proof uses one positive Selberg square for both the missing primes and the extra composites; the extra rough composites are only semiprimes in a short factor range.
 
 The stability comparison follows from classical Bombieri--Vinogradov once the column passes the stated test. Proving the full near-root test for the true prime column via the earlier spectral argument uses its RH and primitive Dirichlet GRH inputs. Stability alone does not construct a column with a positive count or give the sought lower bound.
+
+### The single-high edge reduces to one prescribed signed modulus statistic
+
+For small \(f\) in the regular one-high branch, the [signed gate](notes/single-high-signed-gate.md) leaves one statistic on \(B<q=rfc\le BY^{2K+4}\), with the fixed residue \(N\bmod q\) and coefficients \(\mu(q)\). Classical distribution below the cutoff and actual upper-sieve bounds pay the other terms. The sign of this statistic, and the remaining larger-\(f\) sector, are not established.
+
+A [divisor-observation stress test](notes/terminal-edge-half-divisor-obstruction.md) gives opposite edge signs in nonnegative synthetic columns on the true integer line even though the stated divisor observations agree past one half. The columns do not have the genuine three-prime support. This identifies why those one-sided observations alone do not settle the edge, not a counterexample for the true terminal triple.
