@@ -649,3 +649,22 @@ $$Y=U1_{P^->z}-1_{\{n<N/2\}}\min(L_+,L_-).$$
 On the right the entire moving small-factor band has cancelled in the signed sum. On the left the added test is nonpositive and requires actual opposite-sign clusters on the same row. The replacement is a signed transfer, not a rowwise statement; the new left test can be nonzero even where $U=0$. The rough square is still $\langle U,U\rangle$, not $\langle Y,Y\rangle$.
 
 The substitution is compatible with the previous unordered gate and its $O_K(\eta^{0.0015})$ normalized error. This requires an independent estimate for the collisions, not the false pointwise comparison with $|M_w|$. In the signed formula only a negative strip coefficient can harm the lower bound through the left collision term. Its total negative contribution, the high-minimum strip term, and the signed rough square are still not bounded from below as needed.
+
+### A nonnegative left arm with a signed calibration
+
+Use the **full ordered sum** before the unordered deletion. With $R_{\rm pair}(m;n)=U(m)-C(m;n)$ put
+$$H_0(m)=1_{\{m<N/2\}}\bigl(\max_j C_j(m)-U(m)\bigr)_+,$$
+where the maximum includes the far bin. Since $U$ is nonnegative on the left, $H_0>0$ requires an actual strip divisor. Thus on these pairs the opposite correction always uses the true first bin $C_0$, and $R_{\rm pair}(m;n)+H_0(m)$ is nonnegative on the strict left. This is a correction, not a deletion of the original row.
+
+Let $s_0$ be the signed reciprocal sum of the first-bin strip divisors and $\chi=s_0-J_w(B)$, with $J_w(x)=\sum_{d\le x,\ P^-d>w}\mu(d)/d$. For sufficiently small fixed $\eta$, $\chi$ is positive for all sufficiently large $N$ depending on $\eta$. In the iterated limit its ratio to $\delta\eta$ tends to
+$$D_b''(1/2)\int_0^\infty\varrho(t)\,dt>0,$$
+where $\varrho$ is the Dickman function and $D_b(y)=\varrho(y/b)$ for $b=0.099$. The sign comes from partial summation of the difference of two nearby reciprocal densities; it does not come from the value of the difference at zero.
+
+Writing $\mathcal B$ for the ordered pairing of the two directed weights, the actual left test gives
+$$
+g(N)=\mathcal B(R_{\rm pair}+H_0)+2\langle |T_\eta|,P\rangle+
+       2\langle H_0,P+S_B\rangle+
+       4H_N(\log N)V_0(w)\chi\,b_{H_0}
+       +O_{\rm ls}(\eta^{\kappa-0.001}H_N).
+$$
+The three separate correction terms are nonnegative in the stated limit, but the remaining right arm may still be negative. There is no proved lower bound overcoming that signed product. The formula does not assume the earlier unordered gate is compatible with the new correction.
