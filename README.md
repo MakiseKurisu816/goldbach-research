@@ -1,2 +1,5 @@
-# goldbach-research
-哥德巴赫猜想公开研究日志：经复核的阶段成果、开放问题与文献来源。
+# Goldbach Research
+
+A public research log on the strong Goldbach conjecture, with checked intermediate results, open questions, and references. No proof is claimed.
+
+See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is maintained in English.
