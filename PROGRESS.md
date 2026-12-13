@@ -1260,3 +1260,9 @@ The omitted \(x<k_1\) region has genuine examples of both signs. Their local cou
 The [joint profile estimate](notes/joint-double-profile-erasure.md) keeps the two entire small-prime parts on the actual reflected integers, up to \(N^{\eta^{.9988}}\), beyond the original strip ratio \(B/D\). On the intersection where both are nonempty, the three signed products are each bounded by \(O(H\eta^{.041414\ldots})\) after taking absolute values separately for every exact pair of small parts.
 
 The original cutoff and the separate left prime payment are unchanged. This removes only the intersection: either singly nonempty profile and the both-empty profile still require their own estimates.
+
+### The nonlinear crossing admits direct common-prime matching
+
+The [direct flow](notes/direct-crossing-transport.md) joins opposite signs of the actual nonlinear \(G\) on the crossing. Each matched pair shares a true prime divisor from the stated label windows; there are no intermediate charged vertices. The worst-cut analysis saturates the smaller labeled side up to the stated error, with either empty-label side at most \(.00039M+o_\eta(1)\) in the note's normalization.
+
+This is not a sign estimate for the crossing imbalance. In particular it does not identify the debit as the smaller side, and the remaining debit has not yet been bounded by the available triple credit with a strict margin.
