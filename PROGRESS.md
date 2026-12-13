@@ -697,3 +697,15 @@ $$v-u\ge\lambda,\qquad u+v\ge0.1+\lambda,\qquad v+0.6u\le0.1-\lambda.$$
 Use the union of this condition for $\lambda=2\eta^{0.19}$ and the condition for $\lambda=\eta^{0.19}$ with each constituent prime exceeding $N^{\eta^{0.20}}$. The factors need not be prime. The total normalized limsup loss is $O(\eta^{0.399})$. In the distribution estimate, [Maynard's Propositions 5.2 through 5.4](https://arxiv.org/pdf/2006.08250) are used with a split point depending on the two actual slots; the scalar estimate keeps the simultaneous absence of the old one-slot test where it was already required.
 
 Consequently even the remaining terminal three-prime column need not be paired against an unrestricted strip. For instance a surviving divisor there cannot have the product of its primes up to $N^{0.001}$ reach $N^{0.108}$. This does not distinguish all signs of the allowed divisors, and gives no sign to the complete strip. The result is for the original high-gap strip formula, not a combination with the separate new coarse right-zero representation.
+
+### A fixed positive lower bound for the actual left correction
+
+The left correction \(H_0(m)=1_{m<N/2}(\max_j C_j(m)-U(m))_+\) now has an independently checked fixed-positive contribution against reflected primes. For every sufficiently small fixed \(\eta>0\), with \(P\) the prime indicator and \(H\) the original normalization,
+\[
+\liminf_{\substack{N\to\infty\\2\mid N}}\frac{\langle H_0,P\rangle}{H}\ \ge 10^{-37}.
+\]
+The constant is uniform in small fixed \(\eta\). This contribution comes from actual composite rows with \(U=0\), not from the Dickman calibration term, whose normalized size vanishes as \(\eta\) tends to zero.
+
+The [full divisor table, ranges, and estimates](notes/prime-left-correction-template.md) use uniquely labeled left rows \(m=Rp s_1s_2t f\), \(N/4\le m<N/2\), with \(f\) rough to \(N^{10^{20}\delta}\) and \(\delta=\eta^{.999}\). On good rows the four actual terms in \((B/p,B]\) cancel, whereas \((B/N^\delta,B]\) contains exactly one divisor, \(R s_1s_2\), of sign \(+1\). [Maynard's Theorem 1.2](https://arxiv.org/pdf/2006.08250#page=3) counts the true prime reflections over eligible moduli. A separate two-linear-form sieve removes extra crossings. The argument does not average over \(N\).
+
+Thus one nonnegative term in the ordered comparison now has a quantified positive lower bound. The signed two-end product can still offset it; there is no lower bound yet for their sum over the full domain and no proof of binary Goldbach.
