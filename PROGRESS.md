@@ -878,3 +878,23 @@ On the retained pairs of the original endpoint-cut comparison, the [fractional c
 This separates the sign and minimum of the two left cluster weights from the cancellation on the opposite Möbius strip. For the matched weight \(R_{\mathrm{sw}}\), one has \(0\le R_{\mathrm{sw}}\le R\). The true signed \(C R_{\mathrm{sw}}\) contribution is \(O_K(\eta^{.0015}H)\) on the **same retained set**. Each sign separately has actual matched mass at least a constant times \(H/a\). An explicit reflected witness with precisely two sector primes receives the full matching weight; the lower count uses both true congruences before reinstating the original gate.
 
 Thus a sizeable collision subcollection can be removed as a signed pair of contributions, not as a small absolute error. Its positive and negative parts cannot be credited separately. This does not bound the unmatched collision or the rough-square term.
+
+### Both nonempty small profiles can be removed with the exact prime payment
+
+In the same transformed high-gap comparison, now include **all** gap bins, both directed strip terms, and the surviving rough square. For \(Y=N^{\eta^{.9995}}\), let \(L_s(m)\) indicate that \(s\) is the entire product of prime factors of \(m\) at most \(Y\), and let \(\mathcal J\) be the transformed one-orientation product-minus-two-strips kernel. The [two-sided profile proof](notes/two-sided-profile-erasure.md) shows that for nonempty left profiles, the absolute values **after** signed pairing obey
+\[
+ \frac1H\sum_{s>1}
+  \left|\sum_{m+n=N} L_s(m)\mathcal J(m,n)+\langle L_s|T|,P\rangle\right|
+      =O(\eta^{\kappa-.002}),\qquad \kappa=.0430356660\ldots .
+\]
+For nonempty right profiles the corresponding bound has no prime payment, including when the left endpoint is already required to have \(P^->Y\). To keep arbitrary profile phases legitimate, the Siegel–Walfisz convolution factor uses only large prime slots; the other factor carries the actual small-prime phase. The remaining linear reverse strip uses a genuine two-coordinate CRT estimate.
+
+Remove the nonempty left profiles **together with** their portion of the prime gain, then remove the nonempty right profiles only where the left profile is already empty. These two operations are disjoint. With the original strip and gates unchanged on the remaining pairs, the result is
+\[
+ \frac{g(N)}2
+     =\langle L_1|T|,P\rangle
+       +\sum_{\substack{m+n=N,\ m,n\in J,\ m<N/2<n\\P^-(mn)>Y}}
+            \mathcal J(m,n)
+       +O_{\rm ls}(\eta^{\kappa-.002}H).
+\]
+Thus the remaining genuine product is rough on **both** ends. The discarded prime contribution cannot be used again, and neither the remaining prime gain nor the double-rough product has been shown to dominate the other.
