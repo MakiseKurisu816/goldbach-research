@@ -378,3 +378,17 @@ $$
        \ \ge\ (1/4-o(1))\,N/\log N .
 $$
 The proof uses the exact cancellation between paired Ramanujan terms on multiples of the mark's small prime, and bounds the leakage of the fixed Möbius cutoff off the rational arcs. Since $H_N\ll N\log\log N/(\log N)^2$, neither sign component by itself can be bounded by $O(H_N)$ after this projection. What matters is their **difference**, whose needed lower bound remains unproved.
+
+### Extending signed divisor removal to a fixed power of N
+
+The previous removal can be extended on the same fixed-$B$ residual to rows whose least prime lies in $(\exp((\log N)^{0.99}),N^\eta]$, with a sufficiently small $\eta>0$ fixed before $N$ tends to infinity. The removed column $X_\eta$ consists of actual signed critical divisor summands. The test includes every divisor with disjoint subproducts in the original factor region $\mathcal D$; its upper envelope uses a slightly enlarged region and a band-dependent lower cutoff on the constituent primes.
+
+Write $L$ for the previously removed two-band contribution. For fixed $\eta$ the new error is small in $\eta$, not necessarily little-oh in $N$:
+$$
+\limsup_{\substack{N\to\infty\\2\mid N}}
+\left|\frac{g(N)-\langle R-L-X_\eta,R-L-X_\eta\rangle}{H_N}-2\right|
+\ll \eta^{0.92}.
+$$
+The constant is independent of sufficiently small $\eta$. The argument bounds the signed sieve scalar on dyadic bands of $\log_N P^-(m)$. For the mixed pairing of two bands, it sieves only the side with smaller least-prime scale and applies the distribution estimate to the other true column. This keeps the accumulated truncation error small without requiring the unsigned masses of the bands to have a bounded sum. The progression inputs are [Maynard, Theorem 1.2 and Propositions 5.1 and 5.3](https://arxiv.org/pdf/2006.08250).
+
+For example, a surviving critical divisor in the affected bands cannot have its product of primes at most $N^{0.001}$ reach $N^{0.105}$. If it did, two disjoint subproducts could be selected with log proportions in $[0.030,0.031]$ and $[0.072,0.073]$, which lie in $\mathcal D$. This constrains the remaining obstruction but gives no lower bound for its signed pairing.
