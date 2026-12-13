@@ -63,7 +63,7 @@ Consequently the **whole** positive lower bound in (5) persists on \(1-T\), the 
 
 ## 2. Many-pool cancellation in (1)
 
-Here Dirichlet GRH is for every primitive character, including the zeta case. We use the major and minor energy estimates specified in Section 2 of the [prime-pool note](../PROGRESS.md#the-conditional-true-prime-pool-deletion), in the form of the pinned declarations [major](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/v1.0.0/Conjectures/Goldbach/BinaryChowlaMoebius.lean#L7611-L7629) and [minor](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/v1.0.0/Conjectures/Goldbach/BinaryChowlaMoebius.lean#L12869-L12893). We check their scope here; this is use of the stated results, not a claim to have rebuilt the formalization.
+Here Dirichlet GRH is for every primitive character, including the zeta case. We use the major and minor energy estimates specified in Section 2 of the [prime-pool note](../PROGRESS.md#spectral-alternative-two-sided-prime-pool-deletion), in the form of the pinned declarations [major](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/v1.0.0/Conjectures/Goldbach/BinaryChowlaMoebius.lean#L7611-L7629) and [minor](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/v1.0.0/Conjectures/Goldbach/BinaryChowlaMoebius.lean#L12869-L12893). We check their scope here; this is use of the stated results, not a claim to have rebuilt the formalization.
 
 Set \(\varepsilon=1/4,\ t_i=2^iL^{1/32},\ 0\le i<m_0=\lfloor(7/16)\log_2 L\rfloor\), and
 \[
@@ -124,7 +124,7 @@ For completeness, divide out \((c,q)\) and use complete multiplicativity to redu
  N^{.041+o(1)}\sum_{r\le N^{.41}}\sqrt{N/r}\ll N^{.746+o(1)}.
 \]
 
-To pass to P, the following specifies the exact decomposition used in Section 5 of the [prime-pool note](../PROGRESS.md#the-conditional-true-prime-pool-deletion). Replace P on J by \(1_{(n,N)=1}\Lambda(n)/\log n\) with cost \(N^{1/2+o(1)}\) for prime powers and prime divisors of N. For a Möbius variable write \(d=bv\) with \(P^+(b)\le z<P^-(v)\) and let \(\mu_s,\mu_b\) split \(\mu\) according to \(v\le Y_0\) or \(v>Y_0\), \(Y_0=2^{\lceil\log_2(N)/50\rceil}\). The exact identity is
+To pass to P, the following specifies the exact decomposition used in Section 5 of the [prime-pool note](../PROGRESS.md#spectral-alternative-two-sided-prime-pool-deletion). Replace P on J by \(1_{(n,N)=1}\Lambda(n)/\log n\) with cost \(N^{1/2+o(1)}\) for prime powers and prime divisors of N. For a Möbius variable write \(d=bv\) with \(P^+(b)\le z<P^-(v)\) and let \(\mu_s,\mu_b\) split \(\mu\) according to \(v\le Y_0\) or \(v>Y_0\), \(Y_0=2^{\lceil\log_2(N)/50\rceil}\). The exact identity is
 \[
  \Lambda=\Lambda_{\le Y_0}+\mu_s*\log-\mu_s*1*\Lambda_{\le Y_0}
                               +\mu_b*1*\Lambda_{>Y_0}.
