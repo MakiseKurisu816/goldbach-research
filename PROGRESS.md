@@ -543,3 +543,14 @@ $$
 Here $w=1$ or $w(\alpha)=\|\alpha\|$, with means $1$ or $1/4$; $\Delta=\log(Q_1/Q_0)$ and $c_1=\int_{-1}^1(\sin(\pi t)/(\pi t))^2dt$. At each modulus the proof uses multiplicative and then additive Parseval before applying Cauchy, so no additional divisor loss obscures the shell. Overlaps with the old arcs are explicitly counted.
 
 The even and odd reflections of the true prime column each have substantial energy on this shell, but their signed difference there is negligible. In the half-band cross-kernel formulation this removes a computable $c_1\Delta N/(2L^2)+o(N/L^2)$ of squared Hilbert--Schmidt mass by restriction to the complement in the difference variable. It is a kernel mass decomposition, not a claim about its singular subspaces, and uses no lower bound for the number of Goldbach pairs. The shell estimate is for the true prime column, not the unproved mixed shell cancellations for $P+S_B+C_2$. The remaining spectral gain needed for the original fixed target has not been shown.
+
+### A joint factor-count restriction inside the matched near bins
+
+Keep the original matched-endpoint bins and the absolute gate already combined with them. In a retained near-bin summand write $m=ptQe$, where $q=tQ$ is its critical divisor, and $n=N-m$ is the true rough endpoint. Set $u=\log_N p$, $v=\log_N P^-(n)$, $s=\log_N t$, and $z_p=N^{(10^{-8}/(K+1))u^{0.0005}}$. Write $k_t=\omega(t)$, $k_e=\omega_{\le z_p}(e)$, $d_t=\log(10/9)$ and $d_e=\log 2000$. One can drop summands satisfying the joint budget
+$$
+d_t\big(k_t-K-0.9\log(v/u)+9\log^+(s/v)\big)
++d_e\big(k_e-K-0.0005\log(1/u)-0.003\log(1/v)\big)\le0,
+$$
+as well as those with $k_t\le K$ and $k_e\le K+0.0005\log(1/u)+0.003\log(1/v)$. Take $\log^+0=0$. In particular, when $s\le v$ this allows $K+0.9\log(v/u)$ prime factors in $t$ provided the displayed bound on $k_e$ holds.
+
+The normalized limsup of the absolute reflected contribution of the dropped summands is $O_K(\eta^{0.00037})$. To obtain the bound, aggregate by dyadic ranges of the true opposite minimum rather than summing an error over the many thin gap bins, expand a nonnegative majorant and retain the local omitted-prime factors before enlarging the harmonic sums. No signed scalar is recalibrated. The far group and the complementary near terms retain their previous status; this is not a claim that almost all the mixed pairing has been removed.
