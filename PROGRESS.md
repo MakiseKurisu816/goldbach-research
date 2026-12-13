@@ -1,20 +1,20 @@
-# 哥德巴赫猜想研究进展
+# Goldbach Research Progress
 
-**状态：尚无强哥德巴赫猜想的证明。** 本日志区分已复核的中间结果、外部文献与仍待证明的步骤，不主张文献首创性。
+**Status: No proof of the strong Goldbach conjecture is claimed.** This log distinguishes checked intermediate results, claims in the literature, and open steps. We make no claim of priority.
 
 ## 2026-12-13
 
-### 算术张量几何（优先方向）
+### Arithmetic tensor geometry (primary direction)
 
-- **已复核的下界。** 取真实素数 $a\in(N/2,3N/4)$，并要求 $N-a$ 没有不超过 $\exp(\sqrt{\log N})$ 的素因子。对于充分大的偶数 $N$，这些候选中超过 39% 的余数含大于 $N^{10/19}$ 的素因子 $q$。采用经典分布定理与筛法证明计数，张量用来记录真实素数行及其因子切片。
-- **未解决。** 候选 $N=a+kq$ 中 $k$ 未必等于 1。正在研究完整素数表中的唯一行约束，以及[算术张量几何原文](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf)的全局比较，能否提供独立于目标结论的不等式。
+- **Checked lower bound.** Fix a sufficiently large even integer $N$. Consider primes $a\in(N/2,3N/4)$ for which $N-a$ has no prime factor at most $\exp(\sqrt{\log N})$. More than 39% of these candidates have a prime factor $q>N^{10/19}$. Classical distribution estimates and sieve methods give the count; the tensor records the actual prime rows and their factor slices.
+- **Open step.** In $N=a+kq$, the remaining factor $k$ need not be 1. Work is focused on whether requiring each actual prime to occur exactly once, or applying a global comparison from [Arithmetic tensor geometry](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf), yields an inequality that forces a prime pair.
 
-### 独立对照：Li–Liu 谱方法
+### Independent comparison: the Li–Liu spectral method
 
-- **已复核的归约。** 对[Li–Liu 的谱方法](https://hexagonmath.org/2612.01076v1)，控制算子的大正特征值数量就足以给素数对计数做下界，不必证明完整的 Hypothesis S。
-- **尚缺的估计。** 在本原 Dirichlet GRH 输入下，已复核的全算子谱计数上界为 $O(N^{1/4}(\log N)^{3/4}\mathfrak S(N)^{-1/4})$，其中 $\mathfrak S(N)$ 是哥德巴赫奇异级数。它仍比所需量级多一个对数因子。尚无对每个充分大偶数都有效的足够强上界。
+- **Checked reduction.** A sufficiently small count of large positive eigenvalues in the [Li–Liu operator](https://hexagonmath.org/2612.01076v1) suffices for a lower bound on the weighted prime-pair count. The full Hypothesis S is not needed for this implication.
+- **Open estimate.** Using GRH for primitive Dirichlet $L$-functions, we checked the upper bound $O(N^{1/4}(\log N)^{3/4}\mathfrak S(N)^{-1/4})$ for the number of real spectral zeros in $(1/2,1)$, counted with multiplicity. Here $\mathfrak S(N)$ is the Goldbach singular series. This bound does not reach the required scale.
 
-### 文献范围
+### References and verification scope
 
-- [Li–Liu：1+1.9](https://arxiv.org/abs/2606.05224) 给出 $N=p+rq$ 的近素数表示，其中允许 $r$ 为素数或 1。
-- [Wang–Zhu–Song：1+1.745928](https://arxiv.org/html/2612.04863v1) 是收紧因子比的预印本，不是 1+1。[作者仓库](https://github.com/WestriverOfJLU/goldbach-1745928) 说明，目前 Lean 主结论以三条解析估计为输入。
+- [Li–Liu: 1+1.9](https://arxiv.org/abs/2606.05224) gives representations $N=p+rq$ in which $r$ may be 1 or a prime satisfying the stated exponent restriction.
+- [Wang–Zhu–Song: 1+1.745928](https://arxiv.org/html/2612.04863v1) is a preprint claiming a tighter restriction on the two factors. It does not prove 1+1. The [authors' repository](https://github.com/WestriverOfJLU/goldbach-1745928) states that the current Lean result assumes three analytic estimates.
