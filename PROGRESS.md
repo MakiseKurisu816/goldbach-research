@@ -1242,3 +1242,9 @@ For at least \(k\) small-part primes the directed strip estimate gains the facto
 On the [three-marker family](notes/marked-three-class-witness.md), a mixed weight has definite signed contributions on prime rows, balanced odd-rank composite rows, and even-rank composite rows, for a common product of the endpoint parity signs. Which sign occurs is not fixed in advance. Two square-increment moment bounds transfer these witnesses to positive unsigned mass in the original marked square on each of the three genuine supports.
 
 This is not a sign bound for the original marked square, and it does not show that both parity signs occur on prime rows. The witnesses are simultaneous on the same target, not additional credits to be combined with a different comparison.
+
+### A finite energy criterion for the actual prime-pair count
+
+The [direct prime-band calculation](notes/direct-finite-prime-band.md) applies to the smooth weighted count \(g(N)\) of actual prime pairs \(p+p'=N\), not a labeled terminal proxy. Under RH and primitive Dirichlet GRH, it gives \(g(N)=B_N+E-2Y+O(N(\log N)^{-D})\), with \(B_N\) the explicit singular-series main term. The finite nonnegative energies \(E,Y\) are formed from the same high-conductor prime sums, and the total energy is \(E=NI\log P/(\log N)^2+O(N/(\log N)^2)\), where \(I=\int f^2\).
+
+A sufficient inequality is \(Y/E\le 1/2+(1-\rho)\mathfrak S(N)/(2\log P)\) for some fixed \(\rho>0\). That inequality has **not** been proved. In the signed pairing alone one can additionally discard low conductor of the product character and large shared gcd with \(N\); these cuts do not bound the imbalance of the two energies.
