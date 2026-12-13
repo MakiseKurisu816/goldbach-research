@@ -10,15 +10,11 @@ See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is mai
 - **What remains:** [Surviving high-gap witnesses](notes/surviving-high-gap-witnesses.md) prove that both signs occur in that product. The [terminal-triple majorant obstruction](notes/terminal-triple-majorant-obstruction.md) explains why a specified single-arm pointwise shortcut cannot settle even one of its terms.
 - **Why local gains are not enough:** [Selected-strip compensation](notes/selected-strip-compensation.md) matches a positive family with negative contributions from the same divisor class. The separate [continuous profile construction](notes/two-arm-profile-zero-coupling.md) tests the limits of certain marginal data; it is not an integer counterexample.
 
-
 ## Latest reductions
 
-- **Direct prime-pair criterion:** [The finite energy calculation](notes/direct-finite-prime-band.md) isolates the unproved high-conductor imbalance for actual prime pairs, under the stated RH/GRH inputs. It is a conditional reduction, not a proof.
+- **Terminal strip:** At the original cutoff, the specified terminal triple's [overshoot](notes/complete-terminal-overshoot.md) and [regular two-high](notes/complete-regular-two-high.md) branches have been controlled. In the short one-high branch, the [under-half family](notes/under-half-slot-deletion.md) and [a trimmed switch wall](notes/trimmed-switch-wall.md) have now been controlled as well. This does not settle the longer branch or give a lower bound for the full remainder.
+- **Actual prime and triple columns:** The retained singly labeled terms share [one signed primitive-conductor statistic](notes/single-primitive-band.md). A [common absolute deletion](notes/primitive-split-deletion.md) removes a specified conductor family in all three columns; the remaining sign is open.
+- **Actual versus model:** [Row encoding](notes/composite-witness-row-encoding.md) separates true divisor-witness norms from their CRT main terms. The [independent composite-tail estimate](notes/composite-tail-gain.md) recovers some true mass, but the combined floor is below the positivity threshold.
+- **Conditional routes:** The [finite prime-pair energy calculation](notes/direct-finite-prime-band.md) isolates a still-unproved signed imbalance under the stated RH/GRH assumptions. The [fixed-rank moment formula](notes/all-rank-reflected.md) instead assumes a stronger reflected progression estimate; a strict semiprime saving is still needed.
 
-- **Terminal strip:** Signed estimates remove [the full overshoot branch](notes/complete-terminal-overshoot.md) and [the full regular two-high branch](notes/complete-regular-two-high.md) for the specified terminal triple at the original cutoff. The separate one-high branch and the uniform lower bound remain open.
-
-- **Bounded comparison:** [Bin matching](notes/largest-prime-bin-matching.md) and [deterministic right thinning](notes/chebyshev-right-thinning.md) bound both original-scale opposing products in a calibrated comparison. The separate predetermined bracket also has bounded costs at a fixed tolerance. Neither proves that their difference leaves a positive margin.
-- **Marked spectral route:** [Unconditional short-divisor removal](notes/marked-liouville-divisors.md) and the [square-root strip](notes/marked-square-root-fold.md) reduce the original marked sum to a reflected, even-rank composite term. That term is uncontrolled.
-- **Fixed target, not prime-only:** The [terminal sieve budget](notes/terminal-prime-signed-budget.md) has a positive surplus when rough semiprimes are counted with the primes. It does not exclude the entire surplus coming from semiprimes.
-
-The [progress log](PROGRESS.md) keeps the detailed chronology. Results from different comparison formulas or nested families are not automatically additive. Parts that rely on Dirichlet GRH are labeled as conditional.
+The [progress log](PROGRESS.md) keeps the detailed chronology, including a separate [moving-cutoff estimate on a true prime family](notes/signed-high-slot-payment.md). Results on different comparisons or nested families are not automatically additive.
