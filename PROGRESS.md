@@ -351,3 +351,30 @@ $$
 The proof centers a genuine largest-prime slot, recombines imprimitive character contributions, and uses the sum over reduced numerators for the main term. It treats the disjoint inner cores and the overlapping outer parts separately. This is a signed cancellation on that union, not a small absolute square norm on the entire union.
 
 Since the fixed-cutoff orthogonality identities give $\langle R,R\rangle=\langle A_*,A_*\rangle+o(H_N)$, only the signed integral over the complement is needed in this spectral formulation. Most of the circle by measure is still in that complement. No lower bound above $(-2+\epsilon)H_N$ for a fixed positive $\epsilon$ is proved there.
+
+### Removing a signed divisor family from the exact unmarked pairing
+
+Keep the original $R=V_B-C_2(a_*)$. On rows with least prime $p$ in either
+$$
+((\log N)^{0.1A},(\log N)^{0.5A}]
+\quad\text{or}\quad
+((\log N)^{2A+1},\exp((\log N)^{0.99})],
+$$
+pairing divisors with and without $p$ gives the signed critical interval $B/p<d\le B$, with $d\mid m/p$. In this interval one can remove the full family of signed summands whose $d$ contains disjoint factor slots in the prescribed Maynard size region. Up to negligible error it suffices to test for a pair of coprime divisors of $d$ with log proportions in $\mathcal D$ from the marking parameters; the proof uses a slightly enlarged region and first strips small factors from its slots.
+
+Let $D$ denote the removed signed contribution. Evaluating its mixed terms against the actual $C_2$, $P$, $S_B$, and $M_B$, and evaluating $D$ against itself, gives
+$$
+\langle D,R\rangle=o(H_N),\qquad
+\langle D,D\rangle=o(H_N),\qquad
+\langle R,R\rangle=\langle R-D,R-D\rangle+o(H_N).
+$$
+The proof combines the appropriate absolute distribution estimates of [Maynard, Theorem 1.2 and Propositions 5.1 and 5.3](https://arxiv.org/pdf/2006.08250), exact integer CRT, and a signed scalar estimate controlling how the sieve cutoff moves. This removes divisor summands, not all integers containing them. It is compatible with the earlier disjoint small-prime-profile removal, and does not give the sign of the surviving correlation.
+
+### The two surviving reflection components must be compared
+
+Under the same Dirichlet GRH input as in the parabolic-arc estimate, let $U$ be the Fourier projection onto the complement of those arcs, and write $R_\pm=(R\pm J_NR)/2$ with $J_N f(m)=f(N-m)$. Then both surviving components satisfy
+$$
+\|UR_+\|_2^2,\ \|UR_-\|_2^2
+       \ \ge\ (1/4-o(1))\,N/\log N .
+$$
+The proof uses the exact cancellation between paired Ramanujan terms on multiples of the mark's small prime, and bounds the leakage of the fixed Möbius cutoff off the rational arcs. Since $H_N\ll N\log\log N/(\log N)^2$, neither sign component by itself can be bounded by $O(H_N)$ after this projection. What matters is their **difference**, whose needed lower bound remains unproved.
