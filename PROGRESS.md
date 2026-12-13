@@ -738,3 +738,14 @@ If the left coefficient \(C\) is nonzero, the actual right gap exceeds .073 and 
 for each sufficiently small fixed \(\eta\). This is a one-orientation bound; the [complete argument](notes/template-signed-net.md) also gives a conservative \(10^{-36}\) bound for the corresponding corrected and gated two-orientation contribution. The three-prime gain and entire possible five-prime loss are accounted for together. The earlier prime-only correction is not counted as a second gain.
 
 This controls every right partner of that particular left family, not the other left integers. A net lower bound on the remaining signed domain is still missing; the conjecture is not proved.
+
+### A disjoint negative mirror outweighs the first positive family
+
+The positive template is not representative of its full complement. A [disjoint negative mirror](notes/mirrored-negative-template.md) adds one extra prime \(q_5\) in the range \(.00006<\log_N q_5\le .00095\) and adjusts \(q_1\) to keep the same total \(R\) window. Good rows still have \(U=0\) and exactly one divisor in the narrow strip. Its Möbius sign is now \(-1\) instead of \(+1\). The unique divisor and the four small prime tags recover \(R\), so the original and mirrored families cannot overlap.
+
+The reflected rank-three and rank-five weights switch roles. The proof charges all possible opposite signs, bounds the actual first positive family from above, and counts the mirror using the same fixed-target distribution with the same \(q_2,q_3\) slots. Its harmonic label mass is more than 2.7 times that of the original template. For every sufficiently small fixed \(\eta\), the ordered signed contribution of the two families together has
+\[
+ \limsup_{\substack{N\to\infty\\2\mid N}}
+    \frac{2(J_++J_-)}{H}<-3\cdot10^{-36}.
+\]
+This is the original fixed .098 comparison; the checked unordered deletion can be accounted for by its absolute bound. No sign is implied for the complement of these two families or for the whole Goldbach remainder.
