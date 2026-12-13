@@ -341,3 +341,13 @@ The same calculation gives a stronger centered test than a small one-arm mean: t
 This uses exactly the same $R$, not a different cutoff. Set $Y=(\log\log N)^{A/2000}$ and label each integer by the product of its distinct prime divisors up to $Y$. Divide the actual reflection into disjoint pairs of such labels. The sum of the absolute net contributions over all label pairs other than the empty-empty class is $O(N/(\log N)^{20})$. The proof fixes a genuine largest-prime cofactor on one side, keeps the real local congruence probabilities even when the modulus is not coprime to $N$, and uses divisor inversion to pass from overlapping divisibility tests to the disjoint labels.
 
 Thus the remaining $\langle R,R\rangle$ can be restricted to rows where neither endpoint has a prime factor up to $Y$, with a negligible error. This shrinks the support of the unknown contribution; it does not control its sign or yield the required lower bound.
+
+### Spectral alternative: parabolic rational arcs for the same residual
+
+Assume Dirichlet GRH and keep the original signed mark $C_2(a_*)$, not an unsigned replacement. Let $L=\log N$, $A_*=P+S_B+C_2(a_*)$, and $F(\alpha)=\sum_{m\in J}A_*(m)e(\alpha m)$. Define $\mathcal P$ to be the union over reduced $a/q$, $q\le\sqrt N/L^{2500}$, of the arcs $|\alpha-a/q|\le 1/(q^2L^{5000})$ on the circle. Then the signed coefficient satisfies
+$$
+\int_{\mathcal P}F(\alpha)^2 e(-N\alpha)\,d\alpha=o(H_N).
+$$
+The proof centers a genuine largest-prime slot, recombines imprimitive character contributions, and uses the sum over reduced numerators for the main term. It treats the disjoint inner cores and the overlapping outer parts separately. This is a signed cancellation on that union, not a small absolute square norm on the entire union.
+
+Since the fixed-cutoff orthogonality identities give $\langle R,R\rangle=\langle A_*,A_*\rangle+o(H_N)$, only the signed integral over the complement is needed in this spectral formulation. Most of the circle by measure is still in that complement. No lower bound above $(-2+\epsilon)H_N$ for a fixed positive $\epsilon$ is proved there.
