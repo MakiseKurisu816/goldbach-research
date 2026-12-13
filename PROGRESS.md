@@ -489,3 +489,13 @@ $$
 The selected moduli need just one factor in $[N^{a_j},N^{0.099}]$ because the opposite row has an actual suitable near-half divisor. The progression estimate is [Maynard's Proposition 5.3](https://arxiv.org/pdf/2006.08250); the original mark is handled separately with a genuine signed squared-mass estimate. The scalar cancels only on the covered bins upon restoring $4\lambda b_U$. For the far bins $\gamma>0.048$ the original mixed term and corresponding scalar remain. This narrows the terms to be estimated; it does not supply their sign or control the rough-square contribution.
 
 This restriction combines with the preceding absolute bound. In the covered bins replace $Z_j$ by $Z_j1_{\mathcal A_*^c}$, and in the far bin replace $F_s$ by $F_s1_{\mathcal A_*^c}$. Each rough row belongs to only one bin, and all the small weights are bounded by the same critical-divisor count. The total additional normalized error is $O_K(\eta^{0.036})$, paid once, not once per bin.
+
+### A near-threshold class can be removed from the rough side as well
+
+Use the same $w=N^\eta$, $F=F_s1_{\mathcal A_*^c}$, and $Q=U$ (or the optional low-rank version $U'$). Put $\tau=(10^{-8}/(K+1))\eta^{0.0005}$ and use a **constant** cutoff $z=N^\tau$ for this rough-side gate. It selects genuine rows with $w<P^-(m)\le N^h$ and at most $K+\lfloor0.0005\log(1/u)\rfloor$ prime factors up to $z$, where $u=\log_N P^-(m)$. Take $h=\eta^{0.97}$. If $G$ is the restriction of $Q$ to those rows, the fixed-target absolute mixed bound is
+$$
+\limsup_{2\mid N\to\infty}\frac{\langle |G|,|M_w|\rangle}{H_N}\ll_K\eta^{0.0069}.
+$$
+The proof extends the joint upper sieve and the reciprocal small-divisor moment from the earlier small-side bound. A prime dividing $N$ in this rough gate must be handled by removing the actual common-large-prime exception before the sieve, not by declaring the corresponding rows empty.
+
+Put $Q_\circ=Q-G$. One may replace $Q$ by $Q_\circ$ **simultaneously** in the rough square, the mixed term with $F$, and the signed scalar $4\lambda b_Q$, with normalized error $O_K(\eta^{0.0069})$ in the same order of limits. The change from the scalar cancels the corresponding sharp-cutoff cross contribution; it is not separately discarded or assumed positive. With the thinner upper cutoff $h=\eta^{0.9995}$ the same argument retains the $O_K(\eta^{0.036})$ normalized error. These estimates do not control the other rough rows or the sign of the full remaining sum.
