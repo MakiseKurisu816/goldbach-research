@@ -1094,3 +1094,9 @@ At \(\sigma=(\log N)^{-4/5}\), the normalized count of these rows grows at least
 ### A sharper quarter-rough prime-or-semiprime lower bound
 
 The [last-bin allocation](notes/quarter-two-bin-addendum.md) improves the earlier quarter-rough sieve count without changing the target or the normalization. By choosing a second factorization of the modulus for prescribed primes in the last bins, the normalized lower bound on \(R_{1/4}\) rises to \(.80700296\). The unchanged upper bound on triples then gives a normalized liminf above \(.27620\) for primes or products of two distinct primes above \(N^{1/4}\). The semiprimes may still pay the whole bound; no prime-only conclusion follows.
+
+### Deterministic thinning bounds both products without scaling by tau
+
+A [Chebyshev-polynomial construction](notes/chebyshev-right-thinning.md) decreases both right products pointwise on the same retained pairs. It uses only the number of prime factors in each specified band and fixed polynomial coefficients, not observed payments. The positive multiplier is exactly one on primes and on the original balanced-semiprime subtraction: the prime correction remains unscaled. The negative shoulder receives a deterministic scalar selected by the same evaluated main coefficient. The original cap, exclusion tests, and normalized error \(O(\eta^{.0015})\) are preserved.
+
+With the earlier exact composite-payment matching on the left, both resulting products divided by \(H\) alone are \(O(1)\). This exact version still uses measured composite payments **on the left**. With the predetermined left bracket at a fixed \(v\), neither side uses measured payments and both products divided by \(H\) are \(O(1+\log(1/v))\), with bracket width \(O(v\log(e/v))+O(\eta^{.0015})\). Bounding both products does not give a positive gap between them.
