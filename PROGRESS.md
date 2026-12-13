@@ -120,3 +120,13 @@ The current objective is to construct the square-level comparison using the exac
 Consider a genuine composite row $(m,N-m)$ in the single-window construction, and set $a=m/P^-(m)$, $b=(N-m)/P^-(N-m)$. For all but $o(H_N)$ such rows, $\gcd(a,b)=1$: an exception would have a prime at least $N^{1/16}$ dividing both $m$ and $N$. Both cofactors exceed $N^{0.5005}/(\log N)^8$, so $ab>N$ for sufficiently large $N$.
 
 A proposed move to another *actual* integer row $(y,N-y)$ that preserves $a\mid y$ and $b\mid N-y$ must satisfy $ab\mid(y-m)$. Therefore it fixes the row. This rules out a direct construction that tries to create new integer rows while transporting both cofactors intact. It does not rule out more general linear maps or a construction that combines different witnesses without losing the exact integer relation.
+
+### An unconditional partial square-level routing
+
+Keep the same number of actual composite rows, but balance the deletion across equal intervals instead of taking a prefix. Each interval has enough rows by a uniform short-interval integer sieve. A Hall matching on the two-coordinate grid then supplies two synchronized restrictions with coordinate displacement at most twice the bin width. Both ends of each input row still come from the same genuine pair $(m,N-m)$. The target coordinates are abstract labels, not new integer pairs, and the matching does not transfer divisibility witnesses to new integers.
+
+Writing $x=d_1/L$ for the normalized number of retained rows in the first block, the best relative Frobenius error in the integer-output model with at most two restrictions is
+$$
+\delta^2=\max\{0,\tfrac12-x-\tfrac{x^2}{8}\}.
+$$
+The construction attains this bound with no divisible correction; the rank bound also gives optimality when divisible corrections are allowed under the integer-output condition. The known lower bound $x>0.005$ guarantees $\delta<0.704$. Reaching the sufficient threshold $\delta\le1/2$ in this model is equivalent to $x\ge\sqrt{18}-4\approx0.24264$. No such uniform lower bound has been proved. The remaining difficulty is arithmetic, not matching the available rows.
