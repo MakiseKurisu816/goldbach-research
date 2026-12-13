@@ -321,3 +321,23 @@ c_2(a)=\frac{4e^{-\gamma}\log(10/3)}{15\cdot 2!}
 \frac{dv_1\,dv_2\,dt\,du}{tu(1/2-t-u-v_1-v_2)v_1v_2}.
 $$
 For $C_2(a)=1_{\mathcal T_2(a)}V_B$ and $\langle F,G\rangle=\sum_{m\in J}F(m)G(N-m)$, the verified estimate is $\langle C_2(a),V_B\rangle=c_2(a)H_N+o(H_N)$, where $H_N=\mathfrak S(N)N/(2\log^2 N)$ with the usual even singular series. The coefficient is continuous and strictly decreases from infinity to zero on $(0,0.002)$, so a fixed $a_*$ with $c_2(a_*)=2$ can be chosen before increasing $N$. The residual under study is $R=V_B-C_2(a_*)$. Neither $\langle C_2(a_*),C_2(a_*)\rangle=2H_N+o(H_N)$ nor a sufficient lower bound on $\langle R,R\rangle$ follows from the verified one-sided estimate.
+
+### The marked union is evaluated and the residual is centered
+
+Use the original mark $C=C_2(a_*)$ and residual $R=V_B-C$ defined immediately above, with no sign purification and no condition on the opposite endpoint in the definition of $C$. It is now possible to evaluate the actual marked-marked pairing independently:
+$$
+\langle C,C\rangle=2H_N+o(H_N),\qquad \langle C,V_B\rangle=2H_N+o(H_N).
+$$
+The nontrivial step is controlling rows with additional critical divisors on **both** ends. The argument separates low- and high-factor-count contributions, uses a signed divisor second moment, and applies [Maynard's Type II estimate, Proposition 5.1](https://arxiv.org/pdf/2006.08250#page=8) to an independently factored modulus. It does not infer the two-sided estimate from the previously evaluated one-arm pairing.
+
+Consequently all rows marked on at least one side contribute $2H_N+o(H_N)$ in net, after subtracting the double-mark overlap. Equivalently,
+$$
+g(N)=2H_N+\langle R,R\rangle+o(H_N).
+$$
+The same calculation gives a stronger centered test than a small one-arm mean: the sum of absolute reflected pairings of $R$ with each individual genuine marker $F_h(m)=1_{h\mid m,\ P^-(m/h)>W}$ is $o(H_N)$ for each of the fixed marker families considered above. These test functions do not span all the unmarked rows. A lower bound $\liminf_{2\mid N\to\infty}\langle R,R\rangle/H_N>-2$ remains unproved.
+
+### Disjoint small-prime profiles cancel in the same residual
+
+This uses exactly the same $R$, not a different cutoff. Set $Y=(\log\log N)^{A/2000}$ and label each integer by the product of its distinct prime divisors up to $Y$. Divide the actual reflection into disjoint pairs of such labels. The sum of the absolute net contributions over all label pairs other than the empty-empty class is $O(N/(\log N)^{20})$. The proof fixes a genuine largest-prime cofactor on one side, keeps the real local congruence probabilities even when the modulus is not coprime to $N$, and uses divisor inversion to pass from overlapping divisibility tests to the disjoint labels.
+
+Thus the remaining $\langle R,R\rangle$ can be restricted to rows where neither endpoint has a prime factor up to $Y$, with a negligible error. This shrinks the support of the unknown contribution; it does not control its sign or yield the required lower bound.
