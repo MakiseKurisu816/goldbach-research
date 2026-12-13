@@ -130,3 +130,13 @@ $$
 \delta^2=\max\{0,\tfrac12-x-\tfrac{x^2}{8}\}.
 $$
 The construction attains this bound with no divisible correction; the rank bound also gives optimality when divisible corrections are allowed under the integer-output condition. The known lower bound $x>0.005$ guarantees $\delta<0.704$. Reaching the sufficient threshold $\delta\le1/2$ in this model is equivalent to $x\ge\sqrt{18}-4\approx0.24264$. No such uniform lower bound has been proved. The remaining difficulty is arithmetic, not matching the available rows.
+
+### A capacity obstruction for two-stage witnesses
+
+Consider two linked decompositions $N=u+a=uv+b$ with integers $u,v>1$, $uv<N$, and both $uv$ and $b=N-uv$ having no prime factor below $N^\delta$, for a fixed $\delta>0$. If $a=N-u$ has at most a fixed number $k$ of distinct prime factors, the number of ordered witnesses $(u,v)$ is
+$$
+\ll_{\delta,k}\frac{C(N)^2 N(1+\log\log N)^k}{(\log N)^3}=o(H_N).
+$$
+This holds even when repeated factorizations of the same $uv$ are counted separately. To see the extra logarithmic saving, divide $u$ into dyadic ranges. For each fixed eligible $u$, upper-sieve $v$ and $N-uv$ together. Then upper-sieve $u$ and $N-u$, marking the at most $k$ distinct small prime divisors that are allowed in $N-u$ and summing over those markers. Neither primality of $u,v$ nor a coprimality constraint between witnesses is needed. A similar marked-sieve argument shows that, apart from $o(H_N)$ witnesses, the number of distinct prime factors of $N-u$ is $(1+o(1))\log\log N$ in the fixed-relative-error sense.
+
+Thus keeping a fixed bound on the number of factors of the intermediate complement cannot supply the needed number of true rows, regardless of where the factor ranges are placed. This does not rule out a smaller-scale count of such witnesses. Dropping the fixed bound permits genuine rows on the desired scale, but a subset of rows already counted in the source does not expand its capacity.
