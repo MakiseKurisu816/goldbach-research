@@ -258,3 +258,19 @@ $$
 The proof expands the polynomial weight as a sum over ordered factor choices and bounds the missing-factor contribution before using the exact two-sided sieve. It also removes repeated factorizations within the template. Hence this is a net positive block including all its own positive and negative rows, not a count confined to positive rows.
 
 The cross and complementary terms $2\langle C_k,Z_k-C_k\rangle+\langle Z_k-C_k,Z_k-C_k\rangle$ are not controlled at the required lower margin. This block is for $Z_k$, not the fixed-cutoff $V_B$, and cannot be added to the other construction.
+
+### Spectral alternative: the exact diagonal and distant zero pairs
+
+For the odd characters modulo a fixed even $N$, index the second family of primitive zeros using the functional equation before forming the reflected Mellin product. For a smooth real window $f$ supported in $(1/3,1/2)$ and $g(v)=f(1-v)$, every induced odd primitive character then has the same diagonal,
+$$
+-\iint f(u)g(v)\frac{u}{v^2-u^2}\,du\,dv.
+$$
+The explicit formula gives this term from the negative odd trivial zeros: no prime power lies in the ratio range $(1,2)$. Its magnitude is bounded by $(\pi/2)\|f\|_2^2$, sharply. No zero simplicity assumption is needed.
+
+For a window of width $b=N^{-\delta}$ with fixed $0<\delta<1$, bounded interpolation among shifts outside the reflected window cancels nearby zero gaps. The remaining finite signed statistic uses only ordinate gaps larger than a constant times $N^\delta/\log N$, with both heights at most $N^{\delta+\epsilon}$. It recovers the negative of the weighted short prime-pair count to error $O((\log N)^2/\sqrt N+(\log N)^3/(Nb))$. This is an unconditional identity with complex zeros; GRH makes the powers of $N$ unit phases. The strict negative bias of the distant-pair statistic has not been established.
+
+### Additive alternative: an isolated-gap test on a subset of the primes
+
+Take the strong-representation estimate in [Droll's preprint, Theorem 1.3](https://hexagonmath.org/pdf/2611.01394v1#page=3) as an input. Protect one actual prime pair for each represented low-count target in a dyadic interval. Outside the sumset of the protected endpoints, delete one unprotected endpoint of each actual pair summing to a chosen $N$. This creates just the one new missing target in the prime subset: every other low-count representation is protected, and every strong target loses only $o(N/(\log N)^2)$ ordered pairs by a three-linear-form upper sieve. The subset also preserves fixed nondegenerate shift-pattern counts to lower-order error. If the original exceptional set satisfies the preprint's fixed-order hereditary energy bounds, these bounds also survive adjoining one point, with an arbitrarily small increase in the exponent.
+
+This is a limitation of those inputs as a method to propagate one exception. It does not give an exception for the full set of primes, and it does not independently certify the preprint.
