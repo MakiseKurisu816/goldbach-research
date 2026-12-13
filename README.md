@@ -10,4 +10,11 @@ See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is mai
 - **What remains:** [Surviving high-gap witnesses](notes/surviving-high-gap-witnesses.md) prove that both signs occur in that product. The [terminal-triple majorant obstruction](notes/terminal-triple-majorant-obstruction.md) explains why a specified single-arm pointwise shortcut cannot settle even one of its terms.
 - **Why local gains are not enough:** [Selected-strip compensation](notes/selected-strip-compensation.md) matches a positive family with negative contributions from the same divisor class. The separate [continuous profile construction](notes/two-arm-profile-zero-coupling.md) tests the limits of certain marginal data; it is not an integer counterexample.
 
+
+## Latest reductions
+
+- **Bounded comparison:** [Bin matching](notes/largest-prime-bin-matching.md) and [deterministic right thinning](notes/chebyshev-right-thinning.md) bound both original-scale opposing products in a calibrated comparison. The separate predetermined bracket also has bounded costs at a fixed tolerance. Neither proves that their difference leaves a positive margin.
+- **Marked spectral route:** [Unconditional short-divisor removal](notes/marked-liouville-divisors.md) and the [square-root strip](notes/marked-square-root-fold.md) reduce the original marked sum to a reflected, even-rank composite term. That term is uncontrolled.
+- **Fixed target, not prime-only:** The [terminal sieve budget](notes/terminal-prime-signed-budget.md) has a positive surplus when rough semiprimes are counted with the primes. It does not exclude the entire surplus coming from semiprimes.
+
 The [progress log](PROGRESS.md) keeps the detailed chronology. Results from different comparison formulas or nested families are not automatically additive. Parts that rely on Dirichlet GRH are labeled as conditional.
