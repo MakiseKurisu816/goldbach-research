@@ -1218,3 +1218,9 @@ A separate [absolute-mass estimate](notes/marked-absolute-share.md) shows that t
 The [least-prime transfer](notes/least-slot-wide-transfer.md) uses an existing prime factor, not a new marker, and gives a fixed-residue distribution estimate to \(q\le N^{.50025}\) for the specified bounded-variation weights. Applied to the original nonlinear sign parts, it allows an absolute value separately for each true cofactor \(h=m/P^-(m)\), low-gap bin, and cofactor-dependent prime interval.
 
 On this small-least-prime arm the signed prefix has arbitrarily high powers of the roughness saving. The directed strip comparison has normalized size \(O(\eta^{\kappa-.001})\), where \(\kappa=.04303566\ldots\), including the original squarefree and rough tests. The estimate does not delete the transposed strip term or pay the global fixed-target remainder.
+
+### The conditional terminal band reduces to a finite high-conductor pairing
+
+For the same actual labels, the [finite dissection](notes/terminal-delta-band.md) uses an exact divisor identity for \(m+n-N\). Under RH and primitive Dirichlet GRH, the same singular-series pulse remains, and the remaining term is a finite sum on the square-root denominator band, with no continuous frequency integral. Both character conductors in that term exceed \(q/(\log X)^J\).
+
+The terms with at least one principal column are controlled before taking absolute values of the true signed divisor sum, including the possible common primes. The total error is \(O_{\eta,K,J}(X(\log X)^{-2.04})\). No estimate of the sign of the two high-conductor columns is obtained.
