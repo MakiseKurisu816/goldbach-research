@@ -1360,3 +1360,15 @@ This demonstrates why a CRT-model ceiling cannot be used as a bound for actual w
 The [collapsed Hecke switch](notes/collapsed-hecke-switch.md) gives a fixed-residue estimate for three smooth variables with two fixed complementary pieces. In the notation there, it saves a power when \(ac\le N^{1/2-\kappa}\) and the common-factor loss with \(N\) is small. It retains the unit test common to the true and model terms without adding a separate unit condition on the true smooth variable.
 
 The [application to the original prime boxes](notes/switched-prime-boxes.md) controls opened discrepancies when two smooth constituents on the three-prime arm and one on the large-prime modulus arm have exponents totaling more than \(1+\epsilon\), with each above \(.03\). In particular it covers the \((.330,.332,.290,.048)\) example if the large-prime arm has a smooth constituent of exponent \(.42\). That last assumption need not hold, and thin equality walls and other boxes remain. This does not determine the sign of the full single-high statistic.
+
+### One common signed band, with a verified conductor family removed
+
+The [primitive-band reduction](notes/single-primitive-band.md) puts both prime terms and the retained three-prime term into a single signed fixed-\(N\) statistic. It preserves the actual roughness indicator, resolves the original divisor labels and identifies a cancellation for sufficiently small divisor probes. It does not estimate the final sign.
+
+The [common deletion](notes/primitive-split-deletion.md) then removes, in weighted absolute value, the conductors with two coprime divisors in the specified exponent ranges. For every conductor that remains, the product of its prime factors at most \(N^{.016}\) is below \(N^{.1+\lambda}\), and it has at least one prime factor above \(N^{.016}\). This applies to all three genuine columns, not only to the prime terms. The residual sum is unestimated.
+
+### A trimmed part of the single-high switch wall is paid
+
+The [trimmed wall bound](notes/trimmed-switch-wall.md) treats an actual signed opening. It first restores the low-modulus part on the true column, then uses a nonnegative sieve sandwich on the switched side and a two-root count directly on \(m+n=N\) on the wall. The normalized cost is \(O_{\rm ls}(\eta^{.918})\) in the specified geometry.
+
+The bound requires \(.01<\alpha\le .16\), a giant free slot on the modulus arm and the stated lower bound on the sum of the two smaller selected smooth-slot exponents. It leaves the other ranges and the full signed remainder open.
