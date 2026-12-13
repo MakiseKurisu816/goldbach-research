@@ -1340,3 +1340,11 @@ A lower bound strictly above \(8B\) by a fixed relative margin would imply a pos
 The [extension](notes/composite-witness-beyond-half.md) gives a genuine fixed-\(N\) witness at joint level \(N^{.515}\). Its two separated divisor coefficients allow Poisson summation and the Bettin–Chandee trilinear bound to evaluate both true moments. The quotient exceeds \(0.0135B\), well short of \(8B\).
 
 Separately, retaining only the Chinese-remainder main terms gives a quotient ceiling of \((8-2\log 3+o(1))B\) at joint level \(N\), even with arbitrary coefficients. This second ceiling is for the model, not the actual moments. It quantifies the failure of a certificate that assumes accurate transfer of both moments, but does not prove positivity of the prime-pair count.
+
+### Wider separated estimates for physical single-high boxes
+
+The [one-smooth estimate](notes/one-smooth-trilinear.md) keeps the residue equal to the actual target \(X\). Its [merged spectral version](notes/one-smooth-merged.md) covers \(.25<t\le .4\), \(.5-t<k<(.5+t)/3\), with fixed margins and the stated coefficient hypotheses. For example it covers the four-slot box \((.330,.332,.270,.068)\), but not \((.330,.332,.290,.048)\) by this transform alone.
+
+The [composite short-slot extension](notes/composite-short-slots.md) allows rough composite slots without unique product representations. [Summing the difference quotients before the trace](notes/all-difference-lift.md) uses the resulting distinct frequencies and a weighted one-coefficient estimate. It covers \(.5-s<u<.5\) throughout \(s<1/6\), and the part with \(u+3s<1\) for \(1/6\le s<.2\), with fixed margins and separated weights.
+
+These are estimates on individual discrepancy boxes, not a signed bound for their unpartitioned remainder. In particular they do not establish coverage of all of the actual single-high branch or a positive lower bound for the Goldbach count.
