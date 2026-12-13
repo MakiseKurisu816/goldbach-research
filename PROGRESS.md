@@ -1316,3 +1316,9 @@ The stability comparison follows from classical Bombieri--Vinogradov once the co
 For small \(f\) in the regular one-high branch, the [signed gate](notes/single-high-signed-gate.md) leaves one statistic on \(B<q=rfc\le BY^{2K+4}\), with the fixed residue \(N\bmod q\) and coefficients \(\mu(q)\). Classical distribution below the cutoff and actual upper-sieve bounds pay the other terms. The sign of this statistic, and the remaining larger-\(f\) sector, are not established.
 
 A [divisor-observation stress test](notes/terminal-edge-half-divisor-obstruction.md) gives opposite edge signs in nonnegative synthetic columns on the true integer line even though the stated divisor observations agree past one half. The columns do not have the genuine three-prime support. This identifies why those one-sided observations alone do not settle the edge, not a counterexample for the true terminal triple.
+
+### A cubic weight gives a conditional prime-versus-triple comparison
+
+The [cubic comparison](notes/cubic-prime-triple.md) isolates prime rows minus a weighted three-prime count on squarefree integers; semiprimes and higher ranks vanish pointwise. The resulting lower bound for \(g(N)/(2H)\) is \((3/8)\mathcal E T_3+R^- -21000\epsilon+o_\epsilon(1)\), with one specified signed error \(R^-\) above the ordinary progression range.
+
+A triple lower bound uniform in \(\epsilon\) and a sufficiently small signed error would give a positive margin. Neither input is proved here. The note also shows why a flatter single twice-differentiable complementary weight cannot avoid a positive five-factor term everywhere; this does not rule out combining several weights.
