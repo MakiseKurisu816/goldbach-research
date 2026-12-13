@@ -771,3 +771,21 @@ The [fixed-target square calculation](notes/uniform-spectral-square.md) gives an
 The [additional orthogonal divisor packet](notes/extra-orthogonal-divisor-packet.md) gives a strict gain on genuine, specified blocks. The new frequencies are squarefree divisors \(d\in(N^{.25},N^{.254}]\) having a prime factor in \([N^{.05},N^{.07}]\). Squaring can produce a least common multiple above \(B\), but every such overshoot retains one of those primes. This is why [Maynard's Proposition 5.3](https://arxiv.org/pdf/2006.08250#page=9) transfers the relevant moments to the same reflected integer. The enlarged square is a sharper prime majorant **after summing over the block**, not a pointwise lower bound on the old square.
 
 On either the indicated balanced-semiprime block or the six-factor block, the actual original double-composite mass is greater than \(.017c_{\mathcal L}S\), with \(c_{\mathcal L}\) the block's prime-simplex mass. For the balanced-semiprime block this exceeds \(.00135S\). For the six-factor block, the local model gives only \(o(S)\) on exactly the same recorded divisibility event. The comparison is unconditional and at fixed \(N\), but does not bound compensation outside those blocks. In particular the block gain cannot simply be added to the existing \(8S\) estimate.
+
+### Both signs survive the old gate but cancel in a new endpoint cut
+
+Keep the original .048 collision formulation and its unordered deletion. For a pair with \(m>N/2>n\), put \(u=\log_N P^-(m)\) and \(v=\log_N P^-(n)\). Its original signed summand is
+\[
+ U(m)U(n)+C(m;n)R(n)-C(m;n)Z(n)-C(n;m)Z(m).
+\]
+The whole section \(u\le\epsilon=\eta^{.9995}\) can now be dropped jointly at normalized cost \(O_K(\eta^{.0015})\): on these right rows \(U=M_\eta-M_\epsilon\) and \(Z=0\). Apply the signed prefix/strip comparison at roughness exponents \(\eta\) and \(\epsilon\), subtract, then use the true linear-cluster comparison on \(U-Z+R\). The original absolute gate is applied to the original terms, not to the intermediate expansion.
+
+The surviving \(C(m;n)R(n)\) needs only \(u\le y(v)\), where \(V<v\le2V,\ V=2^j\eta\), and
+\[
+ y(v)=\eta^{.997}V^{-1+\kappa}
+  +\eta^{.4985}(V+12\eta^{.99})^{1/2}V^{-(1-\kappa)/2},
+ \qquad \kappa=.0430356660\ldots.
+\]
+The other two mixed terms need only \(u\le\eta^{.4985}\) and \(v\le\eta^{.4985}\), respectively. These high-end deletions are absolute, unlike the low-end cut. The three surviving corrections have mutually disjoint nonzero supports; the rough-square term can still be present on any retained pair.
+
+This is not an empty new cut. Take \(n\in[N/4,N/2)\) to be a true product of five primes with exponents in \((.1995,.2005]\), so \(U(n)=Z(n)=6\) and its gap is at least .099. On the right write \(m=phf\), with \(\log_N p\in(.5\epsilon,.6\epsilon]\), \(D/N^{.3\epsilon}<h\le D/N^{.2\epsilon}\), and \(f\) rough to \(N^{10^{32}\epsilon}\). Require that the only divisor of \(m/p\) in \((D/p,D]\) be \(h\) and that there be none in \((B/p,B]\). A prime \(h\) and a two-prime \(h\) then give actual summands \(-6\) and \(+6\), respectively. Sub-half distribution at the original smaller moduli and a two-root upper sieve for bad crossings give each sign a count of at least \(10^{-51}H\) in normalized liminf on the **old retained set**, uniformly for sufficiently small fixed \(\eta\). The new cut removes both signs together, not as an absolute deletion or as a new positive term.
