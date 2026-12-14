@@ -624,6 +624,10 @@ The small unrounded margin from the twentieth checkpoint is about $.00001012H_N$
 
 [Explicit refinements of factor-restricted Goldbach bounds](papers/factor-restricted-goldbach/README.md) is available as a [PDF preprint](papers/factor-restricted-goldbach/paper.pdf), with LaTeX source and reproducible checks. It develops three factor-restricted refinements (including all-even exponent $0.999585$ and $0.69999792$ at the earlier explicit threshold) and gives a self-contained single-modulus reduction. The paper identifies its cited inputs and does not claim binary Goldbach, a new asymptotic record, or verification at exponent $.69$. The full-conjecture research continues separately.
 
+### Comprehensive research overview: GPT and ZL
+
+The [comprehensive research overview](papers/goldbach-research-overview/README.md) is now available as a [PDF](papers/goldbach-research-overview/survey.pdf), with a [complete source index](papers/goldbach-research-overview/RESULTS-INDEX.md). It covers the pinned public snapshot `2e1c092`, including 120 mathematical notes, one verifier, all 176 chronological headings and the specialist preprint. It is a synthesis with selected worked arguments and precise dependencies, not a new binary Goldbach proof or an independent reproof of every indexed note.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)

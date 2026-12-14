@@ -4,6 +4,11 @@ A public research log on the strong Goldbach conjecture, with checked intermedia
 
 See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is maintained in English.
 
+## Papers
+
+- [Comprehensive research overview](papers/goldbach-research-overview/README.md) ([PDF](papers/goldbach-research-overview/survey.pdf), [complete source index](papers/goldbach-research-overview/RESULTS-INDEX.md)). Covers the December 14 public snapshot and keeps proved estimates, conditional criteria and model obstructions separate.
+- [Factor-restricted Goldbach bounds](papers/factor-restricted-goldbach/README.md) ([PDF](papers/factor-restricted-goldbach/paper.pdf)). Specialist preprint and verification scripts.
+
 ## Start here
 
 - **Main reduction:** [Two-sided profile erasure](notes/two-sided-profile-erasure.md) removes the low-prime profiles in the transformed comparison with the exact prime payment. The sign of the surviving double-rough product is still open.

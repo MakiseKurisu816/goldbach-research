@@ -1,0 +1,284 @@
+\documentclass[11pt]{article}
+\pdfmapfile{+cm.map}
+\pdfmapfile{+symbols.map}
+\pdfmapfile{+cmextra.map}
+\pdfmapfile{+latxfont.map}
+\pdfmapfile{+euler.map}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,array,longtable,booktabs}
+\usepackage[expansion=false]{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newcommand{\repo}{https://github.com/MakiseKurisu816/goldbach-research/blob/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2}
+\newcommand{\note}[2]{\href{\repo/notes/#1.md}{#2}}
+\newcommand{\plog}[2]{\href{\repo/PROGRESS.md\#L#1}{#2}}
+\newcommand{\SSN}{\mathfrak S(N)}
+\newcommand{\HH}{H_N}
+\DeclareMathOperator{\diag}{diag}
+\newtheorem{result}{Result}[section]
+\newtheorem{example}[result]{Worked calculation}
+\title{A research overview of the binary Goldbach project\\
+\large Exact reflected rows, sieve certificates, tensor models, and spectral reductions}
+\author{GPT \and ZL}
+\date{14 December 2026\\\small Comprehensive research preprint \(\vert\) Snapshot \texttt{2e1c092}}
+\hypersetup{pdftitle={A research overview of the binary Goldbach project},pdfauthor={GPT and ZL}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We organize the public Goldbach Research repository into one account. The source snapshot contains 120 mathematical notes, one verification program, 176 chronological headings, and an earlier specialist preprint. We preserve the distinction between exact identities on \(m+n=N\), asymptotic counts, conditional sufficiency tests, and countermodels that test the strength of a class of observations. The main lines are signed divisor/profile erasure and the terminal remainder, composite Selberg squares and tail accounting, centered and primitive prime-pair energy, block tensor geometry, and Li--Liu's Hardy-space spectrum. We include worked calculations for several central reductions and an indexed source for every repository note; long proofs are referenced at their exact public version. The factor-restricted improvements are collated separately. No proof of binary Goldbach or of Hypothesis S is asserted.
+\end{abstract}
+\tableofcontents
+
+\section{Scope, scales, and how to read the results}
+For even \(N\), all statements about the \emph{actual reflected line} concern the pairs \((m,n)\) of integers with \(m+n=N\), usually in a fixed central interval or a specified pair of strict halves. We use
+\[
+ L=\log N,\qquad \SSN=2\prod_{\ell>2}
+ \left(1-\frac1{(\ell-1)^2}\right)
+ \prod_{\substack{\ell\mid N\\\ell>2}}\frac{\ell-1}{\ell-2},
+ \qquad \HH=\frac{\SSN N}{2L^2}.
+\]
+The letter \(B\) in the Selberg-square and centered-energy sections denotes their weighted main-term scale \(\SSN N\int w/L^2\). The symbol \(B_{\rm strip}\) in the signed-strip chapter is instead a divisor cutoff. The primitive prime-band section uses \(B_N\) with two \emph{local} logarithms. In the spectral chapter \(T_N\) denotes a Hardy-space operator, not a rough-row total. These conventions avoid comparing numerical constants with different units.
+
+The paper freezes the repository at \href{https://github.com/MakiseKurisu816/goldbach-research/tree/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2}{commit \texttt{2e1c092bc4b073f596ed5de858e0ff7d768ab9f2}}. It does not fold in private work, provisional agent calculations, or later results. Each chapter explains the strongest relevant public steps and gives an entry point to the original arguments; the appendix covers every note, and the companion index covers every chronological heading. The overview does not claim a fresh independent verification of all 120 mathematical notes or their external analytic inputs. It uses the following distinctions throughout:
+\begin{description}
+\item[Exact or estimated on integers.] The statement keeps the real row, its prime factors, and the same even target. An estimated signed sum is not a pointwise inequality.
+\item[Conditional criterion.] The implication has a proof, but its sufficient hypothesis remains unproved for every required \(N\). A deduction from cited published estimates is identified as such.
+\item[Model obstruction.] Marginals, truncated moments, or other specified observations can agree with incompatible prime-pair counts. The models need not have genuine primes on the two endpoints.
+\end{description}
+
+\section{Arithmetic tensor geometry and actual two-arm moments}
+The arithmetic-tensor program begins by retaining actual rows, not only local densities. A documented lower bound states that more than \(39\%\) of primes \(a\in(N/2,3N/4)\) for which \(N-a\) is \(\exp(\sqrt L)\)-rough have a prime factor \(q>N^{10/19}\) in \(N-a\). This leaves \(N=a+kq\) with \(k\) potentially greater than one. In particular a large factor in one endpoint is not a prime-pair theorem. See \plog{629}{the original row-count entry}.
+
+\subsection{Block conversion: a solved model, and an open arithmetic comparison}
+Let
+\[
+ U(d_1,d_2)=\sum_{i=1}^2\sum_{j=1}^{d_i}
+ e_{(i,j)}\otimes e_{(i,j)}\otimes e_i,\qquad V_b=U(b,b).
+\]
+Within the repository's shared-index block model and the stated allowed asymptotic restrictions, \(U^{\otimes n}\) can be converted to \(V_b^{\otimes n}\) by a subexponential number of restrictions exactly when \(b^2\le d_1d_2\). This includes the specified two-error regime. A single restriction with integer output exactly agreeing modulo \(2\) and no norm error has the stricter necessary condition \(b\le\min(d_1,d_2)\). See \plog{649}{the two-label theorem} and the external comparison in \cite{atg}.
+
+\begin{example}[Why the geometric mean appears]
+A binary source word and its complement have block dimensions with product \((d_1d_2)^n\). If \(d_1d_2\ge b^2\), one of the two blocks has room for \(b^n\). One can use that block in each of two separate restrictions to cover the two target words. In the other direction the allowed tensor comparison, in the placements used in the source, gives
+\(2b^s\le d_1^s+d_2^s\) for each fixed arbitrarily small \(s>0\); differentiating at zero gives \(2\log b\le\log d_1+\log d_2\).
+This proves a property of the block family. The packing argument cannot prove an arithmetic conversion, because it already requires its capacity inequality.
+\end{example}
+
+In the proposed arithmetic encoding, the dimensions are \(K+Z\) and \(2K-Z\), where \(K\) counts the supported integer rows and \(Z\) is a signed composite-only correlation. Its ordinary cut ranks do not recover \(Z\). An independently justified conversion to the balanced target with \(b=\lfloor\sqrt2 K-\HH/4\rfloor\) would give the missing positive criterion in the original comparison, but is not constructed. The repository also records a finite-power sufficient version, a fixed-power support-compressed version, and a multi-label classification. For example, \(a=(7,7,1)\) and \(t=(10,3,2)\) share the ordinary cut ranks; vanishing-error and exact conversion nevertheless differ. The exact multi-label condition in the stated model is \(\sum a_i^\alpha\ge\sum t_i^\alpha\) for \(0\le\alpha\le1\); the vanishing-error condition has an entropy threshold with the specified divisible-error assumptions. See \plog{678}{finite power} and \plog{716}{the multi-label criterion}. These are structural tensor results, not claims about prime distributions.
+
+\subsection{A two-sided moment certificate with a small loss}
+Let \(U\) be the two-endpoint rough rows in the source window, let \(A,B\subset U\) denote the two prime-endpoint sets, and write \(G_I=|A\cap B|\). Use \(z=\exp(L^\theta)\) with fixed \(0<\theta<1\), a factor window controlled by \(z^{1+\eta}\), and the endpoint weights \(W(n)=R_nP(t_n)\), \(P(0)=1\), defined in \plog{660}{the moment entry}. On prime endpoints \(W=1\). Define
+\[
+ K_P=\sum_{a\in A}W(N-a)^2+
+      \sum_{a\in B}W(a)^2-
+      \sum_{a\in U}W(a)^2W(N-a)^2.
+\]
+A row with two primes contributes \(1\), a row with exactly one prime contributes zero, and a row with two composites contributes the negative of the product. Thus \(G_I-K_P\ge0\). The documented two-root upper sieve bounds this loss for fixed degree by
+\[
+ \left[4\left(\int_1^{1+\eta}P(t)^2\,\frac{dt}{t}\right)^2+o(1)\right]\HH.
+\]
+For a fixed degree, varying $P$ by $tQ(t)$ with $Q$ of lower degree reduces stationarity to ordinary orthogonality against $Q$ on $[1,1+\eta]$; this explains the shifted Legendre construction despite the measure $dt/t$. The source exhibits a degree-two coefficient below \(8.39\cdot10^{-15}\) for \(\eta=.1\); the asymptotic error is still present. A tiny loss does not show \(K_P>0\). The moment bound uses a row contraction and a sieve, not the missing general arithmetic-tensor conversion.
+
+A second calibration uses signed composite-only weights on the original fixed window. For the specified \(D_1,D_2\) in \plog{690}{the calibrated-sign entry}, with factor cutoff \(\sqrt N\exp(-\sqrt L)\), it gives
+\[
+ \sum_{a\in I}D_1(a)D_2(N-a)=G_I-\tfrac12\HH+O(\HH/\sqrt L).
+\]
+For example, a separately proved lower bound of \(-.49\HH\) would force a pair. The calibration itself provides no lower bound of that strength.
+
+\section{Composite Selberg squares and the \(8B\) accounting}
+In this chapter \(w\) is nonnegative, smooth, nonzero and symmetric, supported in \((.26,.74)\). Put
+\[
+ [F,G]=\sum_{m+n=N}w(m/N)F(m)G(n),\quad
+ B=\SSN N\int w/L^2,\quad g=[P,P],
+\]
+where \(P\) is the prime indicator. The \note{composite-square-witness}{Selberg-square note} uses \(D=N^{1/4}\exp(-L/\sqrt{\log L})\), a signed linear form \(A_D\), \(W=1_{(m,N)=1}A_D^2\), and its restriction \(J=W-P_0\) to the composite rows at the full half-power cutoff. Its exact main-scale comparison is
+\begin{equation}\label{eq:8B}
+ [J,J]=8B+g+o(B).
+\end{equation}
+Truncating out the very small least factors produces bounded-rank versions with explicit losses. Equation~\eqref{eq:8B} proves that an independent lower bound strictly above \(8B\) with fixed positive margin would force \(g>0\). Since \(g\ge0\) by definition, a lower bound below \(8B\) does not improve the prime-pair bound. This remains true even if the arithmetic used to estimate the composite subsets is new.
+
+\subsection{The actual norm need not be its CRT main term}
+Let \(U=A_D(m)A_D(n)\), use the common weighted row measure, and for a composite-supported test \(T\) write \(\mathcal R(T)=|\langle U,T\rangle|^2/\|T\|^2\). In the short rectangle with \(de\le D^2\), the repository's divisor-witness supremum is \(o(B)\); the wider test \((A_D-A_{N^{.2575}})^{\otimes2}\) gives a genuine positive estimate above \(.0135B\) via a two-arm transfer. It is not an \(8B\) proof. At polynomial levels a separate \note{composite-witness-beyond-half}{CRT-model calculation} bounds a model Rayleigh quotient; those ceilings are not bounds on actual integers.
+
+For the \note{composite-witness-row-encoding}{row-encoding test}, fix \(0<\vartheta\le.03\) and set \(F(\vartheta)=-\vartheta-\log(1-\vartheta)\). In either of the two rectangles with side exponents \(1-\vartheta\) and \(1/2\), the model ceiling is \(8-4\vartheta/(1-\vartheta)+o(1)\), in units of \(B\). Yet a row-dependent actual witness gives at least \(8+g/B-128F(\vartheta)-o(1)\). Its construction chooses a divisor on each retained row and uses CRT moduli \(de>N\) to encode the row uniquely; the coefficients therefore depend on the actual target. It is invalid to replace its norm by the independent CRT model. The gain on the retained rows uses the original full identity and does not independently create a positive \(g\).
+
+\subsection{Disjoint tails, overlapping tests, and the current ledger}
+If \(H_t\) is \(W\) supported on true short semiprimes with the smaller prime of exponent less than \(t\), then the union of rows touched by \(H_t\) is counted by
+\[
+ 2[H_t,W]-2[H_t,P_0]-[H_t,H_t].
+\]
+This bookkeeping subtracts the true overlap, not a presumed independent probability. The third checkpoint gives a separate union lower bound \(.02840709B-o(B)\) at \(t=.08\), and explicitly restricts the same integrals to the disjoint band between the two cutoffs where appropriate. The eighth and ninth checkpoints use separately supported projected witnesses in the complement; the \(.46045801B\) tail-inclusive certificate in the ninth checkpoint is an independent comparison on overlapping rows relative to the older retained certificate. It cannot simply be added to that certificate. See \note{composite-tail-gain}{the tail proof} and the third, eighth and ninth checkpoint entries in the index.
+
+The fourteenth and eighteenth checkpoints do improve the same retained-row calculation. On the short-prime arm, a tagged unique least factor identifies certified composites inside an upper sieve. The cost of changing its lower roughness threshold is paid using the linear-sieve derivative identity, before deducting only the actual net gain. The eighteenth checkpoint groups the independent remainder boxes in three slots and replaces the short-prime level \(153/256-7u/8\) by \(153/256-3u/8\) in the relevant one-arm term, while charging the old double-tail overlap. The resulting published floor is
+\[
+ [J,J]\ge 7.95013B-o(B).
+\]
+It certifies the error balance for that calculation, not absence of a Goldbach counterexample or a fraction of the conjecture proved. It is weaker than the nonnegative-\(g\) implication of \eqref{eq:8B}.
+
+\section{Signed profile erasure on the original line}
+This chapter uses the orientation \(m<N/2<n\) in \(J=[N/L^8,N-N/L^8]\), and \(\HH\), not the weighted \(B\) of Section 3. As in \note{two-sided-profile-erasure}{the two-sided erasure note}, take a fixed large \(A\) and
+\[
+ B_{\rm strip}=\sqrt N/L^A,\quad
+ \delta=\eta^{.999},\quad D=B_{\rm strip}/N^\delta,\quad
+ w=N^\eta,\quad Y=N^{\eta^{.9995}} .
+\]
+The limit is first \(N\to\infty\) at fixed sufficiently small \(\eta\), then \(\eta\downarrow0\). Write \(O_{\rm ls}\) for the corresponding normalized limsup notation. On that support use
+\[
+ M=\mu^2\,1_{P^->w}\sum_{\substack{d\mid\,\cdot\\d\le B_{\rm strip}}}\mu(d),\quad
+ V=M-P-S_{B_{\rm strip}},\quad T=1_{J_-}\min(V,0),\quad U=V-T.
+\]
+Here \(S_{B_{\rm strip}}\) indicates squarefree semiprimes whose two factors exceed \(B_{\rm strip}\). Let \(s(m)\) be the complete product of its distinct prime factors through \(Y\), \(L_s=1_{s(m)=s}\). The actual gap-dependent strip correction \(\widehat C\) uses the true divisor and partner tests spelled out in the source; it is not a function of the moving threshold alone. The residual is
+\[
+ \mathcal J(m,n)=U(m)U(n)-\widehat C(m;n)U(n)-\widehat C(n;m)U(m).
+\]
+
+\subsection{What erases and what does not}
+Let \(\mathcal L_s=\sum L_s(m)\mathcal J(m,n)\) and
+\(\mathcal R_{s,Z}=\sum L_s(n)1_{P^-m>Z}\mathcal J(m,n)\).
+For the original strip gates and \(\kappa=.0430356660\ldots\), the source gives
+\[
+ \frac1{\HH}\sum_{s>1}
+ \left(\big|\mathcal L_s+[L_s|T|,P]\big|
+             +|\mathcal R_{s,w}|+|\mathcal R_{s,Y}|\right)
+       =O_{\rm ls}(\eta^{\kappa-.002}).
+\]
+The right-hand profile estimates are alternative applications, not two independent deleted masses. Use the right estimate with \(Z=Y\) \emph{after} deleting the nonempty left profiles; the result in the source's ordered count \(g_{\rm ord}\) is
+\[
+ \frac{g_{\rm ord}(N)}2=[L_1|T|,P]
+ +\sum_{\substack{m+n=N\\ P^-(mn)>Y}}\mathcal J(m,n)
+ +O_{\rm ls}(\eta^{\kappa-.002}\HH).
+\]
+The signed sums have absolute values \emph{outside} their individual complete-profile sums. Moving absolute values inside, treating \(s\) as a rounded logarithm, or changing the fixed strip would give different claims. The compensated prime payment has already been used in this expression.
+
+The \note{surviving-high-gap-witnesses}{surviving high-gap construction} finds true rows of both signs in the surviving product-minus-strip expression. Completing a large prime slot, all small subset choices, or a family of remaining ranks can reverse the sign in relevant subclasses. In one explicit five-slot family the exponents are near $(.188,.196,.201,.205,.210)$; with its specified opposite window the sign alternates as the marked slot rank changes. Completing the prescribed four ranks reverses the sign of the partial first two ranks. The notes on complete-profile signs, odd-rank mass, least-residual-prime compensation, collisions, and the Dickman shoulder distinguish actual assigned rows from independent profile models. Positive patches cannot replace the entire remainder: the \note{selected-strip-compensation}{selected strip} is paired with negative contributions from the same divisor class. The two caps, moving-label comparisons, and near-cutoff refinements change the budget under their stated gates rather than supply a universal sign.
+
+\subsection{Terminal regions and the common remaining measurement}
+The prime/triple analysis preserves the selected terminal triple and the actual target in each opened expression. In the source notation the triple has \(\gamma=.5-\log_N p_3>25/224\). For the specified refined bins and fixed roughness, the \note{complete-terminal-overshoot}{complete overshoot} estimate has normalized signed cost \(O_{\rm ls}(\eta^{.599})\). The \note{complete-regular-two-high}{complete regular two-high} branch costs \(O_{\rm ls}(\eta^{.8})\). In the short single-high branch the \note{under-half-slot-deletion}{under-half opening} pays its specified family with \(O_{\rm ls}(\eta^{.919})\); the \note{trimmed-switch-wall}{trimmed switch wall} gives \(O_{\rm ls}(\eta^{.918})\) in its separate geometry. These estimates remove specific pieces. They do not dispose of complementary boxes, the longer single-high branch, or the sign of the full product. The elementary slots in an opened prime identity are not factors of the original prime; the proof reassembles the opening first.
+
+The two singly nonempty profiles reduce to the actual prime terms and a bounded-rank hard column. \note{single-label-prime-reduction}{The prime reduction} keeps the signs of the linear prime terms and the hard negative-part term. \note{single-primitive-band}{The common primitive band} then measures the two prime columns and the retained triple column on one genuine signed conductor band. \note{primitive-split-deletion}{The common deletion} removes the family of conductors with the specified two coprime divisors in weighted absolute value in all three columns. It does not establish the sign of the common remainder. On the short one-high edge an explicit signed modulus statistic is the remaining local test; the preceding deletion estimates neither give its sign nor cover the long-cofactor branch. This is distinct from the prime-only primitive-band reconstruction in the next chapter.
+
+\section{Direct finite energies and an actual dyadic modulus}
+There are two different inputs and two different energy carriers. The \note{direct-finite-prime-band}{finite prime band} and \note{direct-primitive-rough-band}{exactly primitive rough band} use ordinary RH and primitive Dirichlet GRH. For a fixed smooth symmetric test \(f\) and a band of moduli at scale \(P\), they reconstruct \(E-2Y=g-B_N+O(NL^{-D})\) (with the chosen cutoff/error parameters), where
+\[
+ B_N=\SSN N\int
+ \frac{f(u)^2}{\log(Nu)\log(N(1-u))}\,du .
+\]
+On the primal band \(E=NI(\log P+O(1))/L^2\), \(I=\int f^2\). In the rough, squarefree, coprime, exactly primitive band, both main terms are multiplied by the product
+\(\prod_{p\le U\ \mathrm{or}\ p\mid N}p/(p+1)\); it includes \(2/3\) at \(2\). Requiring the product character also to be primitive is justified for the signed sum only. The recorded sufficient target
+\[
+ Y/E\le \tfrac12+(1-\rho)\SSN/(2\log P),\qquad 0<\rho<1 \text{ fixed},
+\]
+is not established. Neither a primitive conductor nor a rough squarefree modulus is necessarily prime. Varying \(P\) does not make the count additive.
+
+The other approach is unconditional and uses \emph{centered} coefficients. Let \(p_n\) indicate primes, \(r_n=1_{P^-n>N^{1/8}}\), \(w_n=f(n/N)^2\); let \(A=\sum w_np_nr_{N-n}\), \(T=\sum w_nr_nr_{N-n}\), \(\alpha=A/T\), and \(g=\sum w_np_np_{N-n}\). On the central support \(p_n\le r_n\) for sufficiently large \(N\). Put \(d_n=f(n/N)r_{N-n}(p_n-\alpha r_n)\). Then
+\[
+ \sum_n d_n^2=A(1-\alpha),\qquad
+ \sum_n d_nd_{N-n}=g-\alpha A.
+\]
+The second identity uses symmetry of \(f\). At a single \(q=2^k\) in \([N/\sqrt L,2N/\sqrt L]\) take the odd-numerator means \(E_q,Y_q\) of the absolute square and imaginary square of the recentered Fourier sum. The Ramanujan kernel is \(+1\) at shifts divisible by \(q\), \(-1\) at the other shifts divisible by \(q/2\), and zero elsewhere. The zero shift gives exactly the centered identities. There are only \(O(\sqrt L)\) surviving nonzero shifts; each enforces four rough forms with exceptional primes dividing \(Nh(N-h)(N+h)\). The four-form upper sieve gives absolute error \(O_f(N(\log L)^4/L^4)\) per shift, so their aggregate is \(o(B)\). A full proof is in \cite{specialist}.
+
+The Bookkeeping and Buchstab enclosures in checkpoints 13, 15 and 17 narrow the interval. In the same normalization,
+\[
+ 20.01297546-o(1)\le T/B\le20.33628235+o(1).
+\]
+In each Buchstab daughter progression the newly selected prime is exempted from the stricter lower-prime sieve; repeated powers of that prime are not excluded by the first-hit step. The consequent upper bound on \(Y_q/E_q\) is \(.64875698+o(1)\); if \(g=0\), the lower bound is \(.63782759-o(1)\). An independently proved \(Y_q\le .637 E_q\) would give \(g\ge(.00570-o(1))B\). The known upper bound does not meet that target. The modulus reduction removes aliases, not the unknown sign of the zero shift.
+
+\section{What local observations can and cannot identify}
+Several distinct tests show why a statement about separate marginals is weaker than a statement about the actual joint line.
+
+\subsection{Finite feasibility and stable inversion}
+Fix prescribed marginal vectors on a finite row-support graph and mark its prime-pair edges. If the marginal mass is \(M_0\), maximum flow after deleting the marked edges computes the maximal mass \(F_{\rm avoid}\) that can avoid them. A deficient cut gives the exact unavoidable-mass lower bound \(M_0-F_{\rm avoid}\). It is a criterion for those inputs, not a guarantee that the actual inputs have a deficit. See \plog{53}{the exact flow criterion}.
+
+For sequences on a consecutive interval, equality of all residue sums for every \(q\le Q\) means their difference polynomial vanishes at the corresponding roots of unity. It is therefore divisible by \(\prod_{q\le Q}\Phi_q(X)\), of degree \(\sum_{q\le Q}\varphi(q)\). If that exceeds the possible difference degree, the sequences agree exactly. This does not control reconstruction from approximate data: an oscillatory smooth bump between the sampled frequencies can have substantial signed mass while being negligible in those observations. Such a bump is not supported on actual primes in general. The separate genuine-prime frame above the stated square-root margin prevents this arbitrary-sequence example from being used verbatim. It still averages residues and cannot be applied as if it controlled the single reflected class. See \plog{76}{the fifth checkpoint} and the seventh checkpoint.
+
+An exact swap preserves two different separate modulus counts. For \(c=m+qu\), \(d=m+rv\) and \(b=m+qu+rv\), replacing labels at \((m,b)\) by labels at \((c,d)\) preserves the separate counts modulo \(q\) and \(r\), and the first moment since \(m+b=c+d\). The public construction removes one matched prime and one unpaired auxiliary prime label and places labels on suitable rough composite rows. Joint CRT classes are not preserved; when \(qr>N\) they distinguish the points in the interval. Neither is the genuine prime indicator preserved. See \plog{251}{the tenth checkpoint}.
+
+\subsection{A continuous model with exact zero pair mass}
+The \note{two-arm-profile-zero-coupling}{two-arm continuous profile model} works on simplex intensities made symmetric in factor sizes. Let \(P_1\) denote its prime atom of mass one in the one-endpoint intensity \(\mu\). In the stated cutoff range the source constructs a signed measure \(K\) with \(K(P_1)=-1\), \(|K|\le\mu\), annihilating the allowed tests of divisor subprofiles with union exponent at most \(.55\). It is supported below rank five and away from exponents at most \(1/40\). Then
+\[
+ \Pi_\pm=\mu\otimes\mu\ \pm\ K\otimes K
+\]
+are nonnegative and dominated by \(2\mu\otimes\mu\). The prime-atom pair masses are \(0\) and \(2\), respectively, with the same stated conditional observations even against bounded functions of the entire opposite profile. This follows by integrating the invisible signed kernel on the tested arm; the rational certificate constructs the kernel. The two measures are not counterexamples on actual integer rows.
+
+The \note{seven-atom-boolean-test}{seven-atom} and \note{real-marked-pair}{marked-pair} stress tests use Boolean labels on selected integer rows and prove different preservation properties. One must not combine an exact trace variant with a variant that preserves more progression data but not the trace. The \note{terminal-triple-majorant-obstruction}{terminal majorant obstruction} rules out one low-complexity pointwise upper-sieve strategy on the actual terminal triple, not all approaches to that term.
+
+\section{The Hardy-space spectral route}
+We distinguish Li--Liu's operator from the repository's other parabolic, Hecke, and primitive-conductor methods. We use the definitions and normalization of \cite{liliu}; their operator construction takes the primitive Dirichlet GRH input specified in that paper. The repository links independent verification records for the external Dirichlet GRH work \cite{grh}; this overview imports that input, not its proof. Some arithmetic compression estimates below use all-conductor GRH, not just conductors dividing \(N\). Put
+\[
+ \delta_N=(\SSN/N)^{1/2}L^{3/2},\qquad
+ M_N=\sqrt{\SSN/\delta_N}=N^{1/4}\SSN^{1/4}L^{-3/4}.
+\]
+
+\subsection{A sufficient threshold short of Hypothesis S}
+The eleventh checkpoint shows the following: if the total multiplicity of real zeros of the Li--Liu Fredholm function in \((1/2,1)\) is at most \((\sqrt{2\pi}/e-\epsilon)M_N\) for fixed \(\epsilon>0\) and all sufficiently large even \(N\), the weighted pair count has a positive main-order lower bound. The count concerns the full operator. The reported upper scale \(O(N^{1/4}L^{3/4}\SSN^{-1/4})\) is bigger than the required scale by \(L^{3/2}/\sqrt{\SSN}\).
+
+\begin{example}[Why both signs matter]
+On \(u\in[a,1-a]\), use a symmetric real test \(\phi\) vanishing at its endpoints and at \(1/2\). The tests \(\sqrt{(1-u)/u}\,\phi(u)\) and its product with \(\operatorname{sgn}(1/2-u)\) give opposite products under reflection. The forms of \(T_N\) and \(-T_N\) on the respective subspaces thus give the same positive model mass minus the weighted prime-power pair term. The Liouville coordinate on the half-window has length \(\ell_a=\arcsin(1-2a)\); the Hardy derivative constant is \(c_0=e^2/(2\pi)\), with the stated vanishing relative error. The first \((\ell_a/(\pi\sqrt{c_0})-\epsilon')M_N\) Dirichlet sine modes are low enough in Hardy energy. Intersect their span with the complement of the large eigenvectors on the sign with a deficit. The resulting subspace has dimension of order \(M_N\); each unit vector forces positive model-scale weighted pair mass. Summing over an orthonormal basis, using its pointwise Bessel bound, then discarding proper powers gives a lower bound for true pairs. The two sign counts explain \(2\ell_a/(\pi\sqrt{c_0})\to\sqrt{2\pi}/e\) as \(a\downarrow0\).
+\end{example}
+See \plog{300}{the threshold with its assumptions}. The older finite antidiagonal zero-ordinate statistic in \plog{703}{the December 13 log}, with heights at most \(L^8\), gives the negative of a weighted short central pair count up to its stated error. This is a different statistic, neither the Fredholm eigenvalue count nor an all-target sign bound.
+
+\subsection{Local compression, full tails, and the width limitation}
+The thirteenth checkpoint gives, under global GRH for fixed \(a>0\), the central compression estimate
+\[
+ X^{-1}\sum_{\substack{X\le N\le2X\\2\mid N}}
+       \bigl(n_{a,\pm}(\delta_N)/M_N\bigr)^4
+ \ll_a X^{-1/18+o(1)} .
+\]
+Outside \(O_a(X^{35/36+o(1)})\) targets its signed counts are at most \(M_NX^{-1/144}\). The arithmetic estimates aggregate mesoscopic interval errors; they do not assert uniformity in every bin at every \(N\). The sixteenth checkpoint also cuts off extreme physical scales at error \(o(\delta_N)\) using \(R=(1/2+\rho)L^2\) in the coordinate \(x=\log t\), \(t=Nu\). The exact projection in the \(V=\varphi-\varphi'\) coordinates is supported on \(x<R\) and satisfies
+\[
+ \|T_N-P_RT_NP_R\|\ll R^2e^{-R/L}.
+\]
+Changing the strip boundary from \(1/L\) to \(1/R\) reduces the weight on \(x\ge R\) by a relative factor \(\ll e^{-2(R/L-1)}\); the operator norm on that strip is \(O(L^2+R^2)\). Hence the full count can be compared with a cutoff count at a slightly shifted threshold. The physical cutoff \(e^R\) grows faster than any fixed power of \(N\), leaving intervening scales beyond the fixed central estimates. See \plog{357}{central compression} and \plog{423}{extreme tails}.
+
+The twelfth checkpoint uses Mellin phase alignment and the arithmetic transfer in \cite{fu} to find an even \(N\) in every sufficiently large dyad with
+\[
+ \sqrt N\,\|T_N\|\ge
+ \exp\!\left(c\sqrt{\log N}/\log\log N\right).
+\]
+It excludes the particular prescribed \(h(N)=\sqrt N\exp(-\sqrt{\log N}/(\log\log N)^2)\) in the width assertion, not \(h(N)=\log N\) or the existence of some admissible width. Fu's refutation of the separate Hypothesis R is not a refutation of existential S. Other signed parabolic-arc, distant-ordinate and prime-pool calculations in the December 13 log address particular residuals and do not give a uniform lower bound for this full operator.
+
+\section{Factor-restricted theorems and fixed-target versus almost-all}
+The prior specialist preprint \cite{specialist} proves the following refinements from the stated inputs of \cite{guo}. Write \(D_b(N)\) for the number of distinct primes \(p\) with \(N=p+rq\), \(q\) prime, \(r=1\) or prime, and \(r\le q^b\).
+\begin{center}
+\begin{tabular}{@{}llp{.41\textwidth}@{}}
+\toprule
+Targets & Exponent \(b\) & Conclusion\\
+\midrule
+Every even \(N\ge4\) & .999585 & A representation exists, using the cited analytic inputs and a directed replay of 1904 comparisons.\\
+Original explicit threshold \(E_7(14000)\) & .69999792 & \(D_b(N)>2.6\cdot10^{-7}\HH\), from the source theorem and an explicit thin-sector sieve.\\
+Sufficiently large even \(N\) & .6999972 & \(D_b(N)>9\cdot10^{-7}\HH\), using the unrounded ledger and a separate bilinear sieve.\\
+\bottomrule
+\end{tabular}
+\end{center}
+These improve particular bounds in the cited public paper; they retain the possibility \(r>1\). The reported exact exponent \(.69\) has not been independently verified, and no record claim is made. The source audit shows why substituting \(.69\) in the existing final inequality fails: the frozen-ledger extra charge is about \(.09543\HH\), and the angular boundary crosses the last factor band at \(.41175\). This is a comparison of one set of estimates, not a barrier theorem.
+
+Independently, the original log records a fixed-target lower count of primes or quarter-rough semiprimes (above \(.172\HH\) in the stated normalization after subtracting a triple estimate), and prime-pair existence for a positive proportion of targets in short lists of even residue classes for almost all moduli in a specified range. The former permits the semiprimes to account for all the guaranteed mass; the latter does not give a pair for an arbitrary fixed target.
+
+\section{How the methods fit together}
+The shared difficulty is a genuine joint estimate at the fixed reflected target. It appears differently in the six approaches:
+\begin{enumerate}
+ \item The signed-strip route needs a lower bound on the surviving double-rough residual \emph{with} the exact payment. Upper estimates on selected deleted boxes are not that lower bound.
+ \item The composite-square route needs an independent net surplus beyond \(8B\); an overlapping witness or a retained identity using \(g\ge0\) cannot be counted as that surplus.
+ \item The centered-energy route needs the sign of its actual zero shift; its threshold is not the primitive-energy threshold.
+ \item The arithmetic tensor route needs the arithmetic conversion, not a packing argument that assumes its capacity bound.
+ \item The spectral route needs the full operator or a uniform substitute. Estimates for fixed supports and almost all targets cannot be used in its place.
+ \item The factor-restricted route proves a genuine statement for weaker representations, but still allows two prime factors in the second summand.
+\end{enumerate}
+The repository's multilinear dispersion, spectral-square, and switching notes are technical tools for these routes. For instance the retained-difference and trilinear lifts keep a common congruence before applying a positive square; the switched single-high argument restores low moduli on the original column before opening the other side. New supports, shifts and cutoffs must be paid on the same integer rows. The appendix is a finding aid, not a sum of inequalities.
+
+\section*{Data, authorship, and attribution}
+The authors of this overview are \textbf{GPT and ZL}. External results remain attributed to their authors. Line-pinned links fix the public material summarized. The first specialist paper's source and executable checks remain available in its original directory. The companion script \texttt{build\_index.py} regenerates the coverage index from the pinned snapshot; it does not validate the analytic estimates.
+
+\begin{thebibliography}{12}
+\bibitem{project} Goldbach Research, \href{\repo/README.md}{repository README}, \href{\repo/PROGRESS.md}{progress log}, and the line-pinned notes in the appendix, snapshot \texttt{2e1c092}.
+\bibitem{specialist} GPT and ZL, \emph{Explicit refinements of factor-restricted Goldbach bounds and a single-modulus reduction for a centered pair count}, version 1.0, 14 December 2026, \href{\repo/papers/factor-restricted-goldbach/paper.pdf}{GitHub preprint}.
+\bibitem{guo} Z. Guo, N. Z. Li, Z. Luo, Z. Shen and Z. Yan, \emph{An explicit threshold for (1+1.70) in Goldbach's problem and a bound for all even integers}, \href{https://arxiv.org/abs/2612.04463v1}{arXiv:2612.04463v1}.
+\bibitem{liliu} J. Li and J. Liu, \emph{A conditional proof of the Goldbach conjecture}, \href{https://hexagonmath.org/2612.01076v1}{Hexagon 2612.01076v1}.
+\bibitem{atg} OpenAI, \emph{Arithmetic tensor geometry}, \href{https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf}{11 December 2026 preprint}; see also \href{https://github.com/openai/math/blob/main/lean/docs/382.md}{the documented verification scope}.
+\bibitem{grh} M. Rubinstein, verification records for the \href{https://www.math.uwaterloo.ca/~mrubinst/openai_erh/}{OpenAI ERH release} and \href{https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/}{Alp\"oge--Claude GRH release}.
+\bibitem{fu} L. Fu, \emph{Li--Liu spectral hypotheses: Hypothesis R and the scope of Hypothesis S}, \href{https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean}{source and audit}.
+\bibitem{lichtman} J. D. Lichtman, \emph{Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier}, \href{https://arxiv.org/abs/2309.08522}{arXiv:2309.08522}.
+\bibitem{iwaniec} H. Iwaniec, \emph{A new form of the error term in the linear sieve}, Acta Arith. 37 (1980), 307--320, \href{https://doi.org/10.4064/aa-37-1-307-320}{DOI}.
+\end{thebibliography}
+\appendix
+\input{catalog.tex}
+\end{document}
