@@ -114,3 +114,22 @@ For example, the directed budget is at least
 \(1.75211865+.440454072966+.018520953625+.0627233270438066
 -8(.03747+.005074)-4(12000)(44\cdot10^{-12})-.000000466>1.9334\).
 Thus a null must have $`Z_{23}\ge1.9334-o(1)`$. This condition is not a bound on $`Z_{23}`$; the needed upper bound to exclude a null remains unproved. The four positive receipts are used once, in the first paired term, and are not added independently to this localization.
+
+
+## The unconditional pointwise upper is false
+
+The preceding necessary condition is still valid, but $`Z_{23}<1.9334`$ cannot hold uniformly over all even targets. The reason is already visible in the contribution with a smaller semiprime.
+
+Let $`U_{23}=W_+1_{n<N/2,\ \Omega(n)\in\{2,3\}}`$ and $`U_2`$ its rank-two part. Zero-slope transfer gives $`Z_{23}=2[U_{23},P]+2[U_{23},C_{25}]+o(1)`$. The absolute error of the last paired term is less than $`2e_{25}+o(1)`$, using the same finite-square prices. Since $`U_{23}\ge U_2\ge0`$, it is enough to lower-bound the average of $`2[U_2,P]`$.
+
+For $`X<N\le2X`$ even, multiply by $`H_N`$ before averaging. Summing over $`N`$ then simply counts actual odd squarefree semiprimes $`m`$, primes $`n>m`$, and $`X<m+n\le2X`$, with the weight $`2Q_2(m)`$. There is no reflected-distribution assumption after this summation. On compact interior radial ranges the prime number theorem on the independent variables gives densities $`d_2/\log X`$ and $`1/\log X`$, respectively. The one-arm angular mass is
+$$
+d_2=\int_\delta^{1/2}
+ \frac{1-3(1-2x)^4+2(1-2x)^6}{x(1-x)}\,dx
+ =\frac{28}{15}-O(\delta^2),\qquad \delta=10^{-30}.
+$$
+Remove the radial cut after taking the large-$`X`$ limit; all terms in this lower bound are nonnegative. The area of the oriented region is $`3X^2/4`$. After the factor two, its contribution is at least $`(3d_2/2-o(1))X^2/\log^2X`$.
+
+The denominator is $`\sum_{X<N\le2X,\;2\mid N}H_N\sim3X^2/(4\log^2X)`$. Indeed, writing $`C_N=C_2\sum_{r\mid N,\ r\ {\rm odd}}a_r`$ with $`a_r`$ supported on odd squarefree integers and $`a_p=1/(p-2)`$, the mean of $`C_N`$ on even integers is $`C_2\sum a_r/r=1`$. The series converges absolutely, and the floor errors use $`\sum_{r\le2X}a_r\ll(\log X)^3`$. Partial summation gives the displayed denominator.
+
+Thus the $`H_N`$-weighted mean of $`Z_{23}`$ has lower limit at least $`56/15-2e_{25}-O(\delta^2)`$, in particular above 3.7333. The uniform inequality $`Z_{23}<1.9334`$ is impossible. A viable strategy needs a bound conditioned on a putative Goldbach null, or a joint comparison that tracks the variation of the positive part on the same even target. This does not invalidate any of the four disjoint core lower bounds.
