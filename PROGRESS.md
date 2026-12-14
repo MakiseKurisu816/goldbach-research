@@ -146,6 +146,47 @@ This is a concrete way arithmetic support can defeat a signed-sequence instabili
 
 **Sharper range via variable shifts.** The same bound in fact holds for $N^{1/2+\eta}\le Q\le N$ for fixed $0<\eta<1/2$ on the prime support stated above. Keep the good-set sampling proof. For the bad arc about $a/r$, at $x=a/r+u$ put $L=\min(R/r,16/(rQ|u|))$, interpreting the second argument as infinity at $u=0$. Use primes $LN^{\eta/4}<p<LN^{\eta/2}$, $p\nmid r$. They still supply reciprocal mass bounded below in terms of $\eta$, and $p\le RN^{\eta/2}<\sqrt N$ eventually. A shifted point has reduced center of denominator $s=rp\le RN^{\eta/2}$ and offset at most $16N^{\eta/2}/(sQ)$. All distinct enlarged center arcs of this form (allowing all denominators up to $RN^{\eta/2}$) are disjoint since multiplying the sum of two radii by the product of their denominators gives at most $32RN^\eta/Q=o(1)$. A shifted point avoids the original bad arc at its own reduced center: either $L=R/r$ so $s>R$, or $L=16/(rQ|u|)$ so $|u|>16/(sQ)$. The other bad arcs are disjoint from the enlarged arc. On integrating the pointwise exclusion inequality, each shifted point has only $O_\eta(1)$ preimages: its enlarged-arc center is unique, possible primes divide $s$ and exceed $N^{\eta/4}$, and a chosen prime determines the original center and the translation. This gives the same bad-set estimate and proves the improved range. For this version the broader sufficient support condition is avoidance of primes up to $RN^{\eta/2}$, rather than avoidance only up to $\sqrt Q/20$.
 
+### Eighth checkpoint: a sieve witness supported strictly outside the old tail
+
+Let $R_0=J-H_{.08}$ on the same actual smoothed line. The following construction combines exact support with the actual two-leg [Bettin–Chandee transfer in the beyond-half note](notes/composite-witness-beyond-half.md#2-an-actual-calculation-through-joint-level-n515). It supplies an independently counted part of the residual mass, not a new term to add to a retained-row bound already containing it.
+
+Use the independent one-arm model of the original Selberg calculation, with $X_p=1_{p\mid n}$, $g_p=1/(p-1)$, $\Phi_p=(g_p-X_p)/(1-g_p)$ and $\Phi_d=\prod_{p\mid d}\Phi_p$ (all indices are squarefree and coprime to $N$). As usual $h_d=\mathbb E_i\Phi_d^2$. For $r\le N^{.08}$ prime, $r\nmid N$, put
+$$
+ B_r=\frac{\sum_{d\le D/r,\,(d,r)=1}\Phi_d}{\sum_{d\le D/r,\,(d,r)=1}h_d}.
+$$
+For successive cutoff exponents $x_{i-1}<x_i$, starting at $D$ on the left, write $\Delta_i=A_{N^{x_{i-1}}}-A_{N^{x_i}}$ (interpret the initial first term as $A_D$) and $F_i=\Delta_i-\sum_r\Delta_i(r)X_r B_r$. The adjustment has coefficients only on nonunit divisors through $D$. Thus it is orthogonal to each $A_z$ with $z\ge D$ **in the independent model**. On actual integers, $F_i$ vanishes at primes and at every $rp$ in $H_{.08}$: the small prime $r$ is unique, and $B_r(rp)=1$ exactly.
+
+Put $a=1/4,\ t=.08$ and $\delta_i=1/x_{i-1}-1/x_i$. The independent model gives
+$$
+ \mathbb E_i A_D F_i=(\mathfrak S/L)(\delta_i+o(1)),\qquad
+ \mathbb E_i F_iF_j=(\mathfrak S/L)
+  \bigl(\delta_i\,1_{i=j}+K_t\delta_i\delta_j+o(1)\bigr),
+$$
+where
+$$
+ K_t=\int_0^t\frac{u}{a-u}\,du+
+ \int_0^t\!\int_0^t\frac{\min(u,v)}{(a-u)(a-v)}\,du\,dv
+ =a\log^2\frac{a}{a-t}-a\log\frac{a}{a-t}+t.
+$$
+For the adjustment covariance, a diagonal $r$ contributes $g_r/G_r$, with $G_r=\sum_{d\le D/r,(d,r)=1}h_d$. For $r\ne s$, fixing both hits makes all terms with the other marked prime cancel in each truncated sum; the common orthogonal indices satisfy $D/(rs)<d\le D/\max(r,s)$ and $(d,rs)=1$. Their covariance is $g_rg_s$ times the $h_d$-sum on that interval divided by $G_rG_s$. Inserting the usual one-arm asymptotic and $\Delta_i(r)=\delta_i\log_N r+o(1)$ gives the integrals above. The estimates use fixed cutoffs before the limit.
+
+Now take a finite grid of rectangles whose upper corners lie strictly in
+$$
+\Omega=\{x,y\ge .25:\ 1.4(x+y)+.5\max(x,y)<.85\},
+\qquad
+T(m,n)=\sum_{(i,j)\ {\rm in\ the\ grid}}F_i(m)F_j(n).
+$$
+This uses an asymmetric admissible region rather than a common square cutoff. For a pair of grid entries the two indices in the denominator expansion have exponents at most $e=x_i+x_k$ and $f=x_j+x_l$. The first error exponent in the beyond-half transfer is $.15+.70(e+f)+.25\max(e,f)<1$ by the two grid inequalities; the second, $.875(e+f)+.125\max(e,f)$, is also below one. Coefficients satisfy the divisor bounds of that transfer. The numerator can pass from the independent to the actual two-arm model: the omitted common-hit contribution is $o(B)$ by Cauchy–Schwarz and the known common-hit bound for $U^2$. The denominator needs only an upper bound, so dropping the common-hit restriction is valid there.
+
+Let $y_{\max}(x)=\min\{(.85-1.4x)/1.9,\;(.85-1.9x)/1.4\}$ and $h(x)=4-1/y_{\max}(x)$. First take $N\to\infty$ on each finite grid, then refine the interior grid. The two norm limits are bounded by
+$$
+ \frac{\mathcal L(T)}{B}\to I,\qquad
+ \limsup\frac{\mathcal V(T)}B\le I+2K_tJ_2+K_t^2I^2,\qquad
+ I=\int_{.25}^{5/19}h(x)\frac{dx}{x^2},\quad
+ J_2=\int_{.25}^{5/19}h(x)^2\frac{dx}{x^2}.
+$$
+This limiting statement means that fixed finite grids can approximate the displayed quantities to any prescribed accuracy. The support of $T$ gives $[R_0,R_0]\ge|\mathcal L(T)|^2/\mathcal V(T)$. Numerically the resulting lower bound in units of $B$ is $I^2/(I+2K_tJ_2+K_t^2I^2)>.02355236$. Since the support excludes both old tail arms exactly, adding only the independent tail lower bound from the third checkpoint gives a combined explicit contribution above $.05195945B$ in the limiting sense. This contribution is far below the needed total $8B$, and cannot be added to the old retained-row floor.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
