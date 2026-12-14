@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### An ordinary rank obstruction on genuine reflection entries
+
+The [matrix estimate](notes/joint-mask-rank.md) rules out bounded rank-\(N^{.008-\epsilon}\) masks as accurate approximants on the measured reflected-prime entries and finds fully observed rectangular submatrices with rank exponent \(.008\). It uses real prime-versus-composite rows and the actual signed divisor prefix. This is an ordinary matrix-rank obstruction, not tensor subrank or a lower bound for the original prime-pair count.
+
 ### Actual quotient signs and a finite angular-rank reduction
 
 Three separate estimates identify real signed capacities. An [even-rank tilt](notes/even-quotient-tilt.md) gives a genuine negative capacity with the prime-or-two-prime partner. The [prime-opposite quotient estimate](notes/prime-negative-quotient.md) matches positive and negative composite-quotient capacities on a complete label with a genuine prime on the other endpoint, allowing two distinct peels. The [even-wall matching](notes/signed-even-wall.md) treats a different composite partner and matches signs in two actual integer labels. None is a prime-prime matching, and the three capacities are not additive.
