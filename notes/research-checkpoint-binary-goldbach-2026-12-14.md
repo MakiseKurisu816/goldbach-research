@@ -53,6 +53,9 @@ The [Liouville criterion and directed replay](quarter-rough-liouville-binary-cri
 - **Finite-rank Liouville test.** The [smooth taper and quantitative tail](quarter-rough-finite-rank-taper.md) reduce the signed input to finitely many actual factor ranks. The signed estimate for those ranks is open.
 - **Tagged rank-four arm.** The [physical Richert bound](tagged-rank-four-richert-alternative.md) gives a genuine lower bound for the prime plus a specified semiprime contribution. It cannot be used as a lower bound on the prime term alone.
 
+- **Centered finite criterion.** The [composite-only signed sum](centered-composite-liouville-criterion.md) has two finite rank cutoffs and an independently replayed error budget. The needed signed lower bound is still open.
+- The [partial Richert cancellation](tagged-rank-four-richert-alternative.md#a-partial-same-row-cancellation-of-the-semiprime-payment) covers at least 26.5% of one marked semiprime packet, not all semiprimes.
+
 ## Checked secondary result: factor-restricted exponent 0.699691
 
 The [1+1.699695 preprint](../papers/factor-restricted-goldbach-1.699695/README.md) extends to 1+1.699691 with the same analytic inputs, signed chart at 0.7, and fixed thin-strip level 0.5881. This concerns sufficiently large even targets, without a new effective starting point.
