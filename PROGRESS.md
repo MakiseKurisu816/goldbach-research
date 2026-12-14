@@ -2056,6 +2056,27 @@ The marked band accounts for an asymptotic fraction log(.25040/.25030), about .0
 
 Thus the offdiagonal square is bounded by N^(39/40+o(1)) V^(39/20) Y^(3/4) U with the arbitrarily small fixed frequency loss. Relative to NU the exponent margin is .025−1.95·.01245−.000075=.0006475 before taking that loss. The diagonal with equal k and distinct p is now at most KP^2 sqrt(KT) N^o(1) and is still negligible, and the remaining diagonal terms and uncentered analysis are unchanged. This proves the same cancellation on the expanded marked interval, not on the smooth divisors or on all larger-prime bands.
 
+### Fifty-seventh checkpoint: a joint constraint on the quadratic and quartic prices
+
+Here F2 is the complete nonnegative rank-2-plus-3 weight of checkpoint 45 (not checkpoint 47’s C2), and F4 is the rank-2-through-5 quartic carrier of checkpoints 50–51. Write V for the signed quartic remainder. For any theta in [0,1] the single upper comparison
+
+    [F2+theta P, H]/B ≤ 7.898 d(H)+o(1)
+
+holds when H is either nonnegative sign part of V, or a nonnegative restriction of those parts. This prices the sum on the same rows without spending the same square twice.
+
+**One common square.** Start with a nonnegative one-variable Selberg square of divisor cutoff N^(1/6) with strict logarithmic slack; its ordinary product-BV principal price is 6. On a row with no tag (no prime below that cutoff), it is one, enough to majorize F2+theta P there. On a row with exactly one tag of exponent x, its value is (6x)^2+o(1), while F2 is at most 4x(1−x): on rank three with fixed least exponent x its maximum is at most 4x−6x^2. Retain the base square and charge only (4x−40x^2)_+ by the single tag and a quotient square of the original cutoff, for price 6 integral from 0 to .1 of (4−40x) dx = 1.2. Uniform harmonic Möbius summation gives the one-tag coefficient −(1−6x)+O((log log N)^C/log N); summing this last error against the reciprocal prime tag costs o(1). On a row with two tags x<y<1/6 the remaining factor is a prime, and F2=8xy. Ignore the base-square credit there and use the tagged quotient square with cutoff exponent (.5−x−y)/2 minus a fixed small slack; the total progression exponent stays below .5. The new price is 8 times the integral of dx dy/(.5−x−y) over the full square [0,1/6]^2, the ordering having been included. The total is
+
+    6+1.2+8[.5 log(.5)+(1/6)log(1/6)−(2/3)log(1/3)] = 7.897664192… .
+
+Use fixed cutoff cells first and then refine. Quotient squares exclude the tagged primes and the factors of N. This changes their local normalization by o(1) in the weighted tag integral because the weights at tiny primes contain the exponent x. Remove the axes of H after the estimate using the increasing-prime prefix proof of checkpoint 38: for this removal the bounded-rank operand P+F2 is a distributed product sequence (through exponent .22 suffices), and the quartic Fourier envelope has decay of fifth power, so the prefix estimate is integrable. These steps use nonnegative weights and ordinary product BV, not positive semidefiniteness of the reflected bracket.
+
+**Joint consequence on the actual line.** Let M=([F2,F4]+[P,F2])/B and Q=([F4,F4]−g)/B. With d=−d(V) in (.00921,.00973), a=.002195, kappa=896/249, K=7.898, and m=8d(F2)=25.021237243…, quartic distribution gives M=m−[F2,V]/B+o(1). Write p=[P,V]/B. The original sign prices imply p in [−kappa(d+a),kappa a] up to o(1). The shared price above with theta=1 also gives p in [M−m−K(d+a),M−m+K a] up to o(1). Combine these with Q=48+16d+2p+[V,V]/B+o(1) and the bounds [V,V]/B in [−.01052964,.02329892] from checkpoint 51. The resulting directed bounds are
+
+    48.05475 + 2(M−25.070275)_+ − o(1) ≤ Q
+    Q ≤ 48.19478 − 2(25.011799−M)_+ + o(1).
+
+The marginal shared relation itself places M in [25.003901−o(1),25.115421+o(1)]. These constraints prevent simultaneous worst cases in different charge ledgers. They improve the quartic interval when the observed mixed moment is sufficiently far from the middle, but no estimate excluding its midrange is supplied, and the unconditional quartic floor from checkpoint 51 is unchanged.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
