@@ -2704,6 +2704,47 @@ For instance take \(\eta=1/3\) and \(U(m)=\sum_{d\mid m,\ d\le N^{1/3}}\mu(d)\).
 
 There is also an exact large-factor exclusion: a composite \(m\) with \(P^+(m)\ge N^{1-\eta}\) has \(m=P a\), \(1<a<N^\eta<P\), so \(H_\eta(m)=\sum_{d\mid m,d\le N^\eta}\mu(d)=0\). For any fixed \(\eta+\kappa_0<1/2-b_1\), put \(z=N^{\kappa_0/(\log\log N)^2}\) and append to \(H_\eta\) the truncated small-prime inclusion-exclusion through \(J=\lfloor(\log\log N)^2\rfloor\) distinct factors below \(z\). The resulting divisor polynomial has level at most \(N^{\eta+\kappa_0}\) and fixed divisor-power coefficients. It equals \(H_\eta\,1_{P^-(m)\ge z}\) except when there are more than \(J\) small prime factors. The exceptional integer count is \(O_A(N(\log N)^{-A})\) for every \(A\) by the factorial bound \(N(\sum_{p<z}1/p)^J/J!\); Cauchy and shifted divisor moments absorb the weights in the present sum. Thus one may restrict this exact signed composite leakage to \(z\le P^-(m)\le P^+(m)<N^{1-\eta}\), retaining the multiplier \(H_\eta(m)\).
 
+### Seventy-second checkpoint: the genuine signed discriminator has a fixed-rank composite remainder
+
+Keep \(Z\), the true high slopes \(\mathcal H\), the taper \(R(k)\) and the prime weight of §71. Fix \(0<a_0<a_1\) with \(2a_1<1/2-b_1\). Take a fixed \(C^2\) plateau \(g(t)=1\) on \([0,a_0]\), zero beyond \(a_1\), and set \(F(m)=\sum_{d\mid m}\mu(d)g(t_d)\). Then for every fixed \(0<\beta<1/6\), writing \(m=N-qk\), we have the genuine fixed-target identity
+$$
+\begin{split}
+ Z={}&-\!\!\sum_{\substack{k\in\mathcal H,\ q\ {\rm prime},\ (kq,N)=1\\
+ m=N-qk\ {\rm composite}\\
+ N^\beta\le P^-(m)\le P^+(m)<N^{1-a_0}}}
+ w(m/N)\log m\,\log q\, R(k)^2\lambda(k) F(m)^2\\
+ &\qquad+O_{R,g,w}(\beta^2 M_1)+o(M_1).
+\end{split}
+$$
+In particular the residual on the reflected composite arm has bounded rank \(\Omega(m)<1/\beta\), with an arbitrarily small fixed normalized error as \(\beta\downarrow0\) after fixing the two tapers. This concerns the particular signed discriminator \(Z\) of §67. It is not an estimate for the complete balanced signed score of §70.
+
+**Signed identity and the large-factor cutoff.** Insert \(U(m)=F(m)^2\) into the short-divisor signed identity of §71, using its divisor-lcm level \(2a_1\). If needed the exact unit restriction on \(k\) is inserted by a divisor sum over \(h\mid\operatorname{rad}(N)\); \(h>N^\sigma\) has power-small total and the remaining lcm enlargement is allowed by the strict margin \(2a_1+b_1+\sigma/2<1/2\). For the actual primes on the central \(m\)-support, \(F(m)=1\), with no replacement of the prime count. A composite \(m=P s\) with \(P\ge N^{1-a_0}\) has \(1<s<N^{a_0}<P\); all divisors of \(s\) lie on the plateau and divisors involving \(P\) lie beyond support, so \(F(m)=\sum_{d\mid s}\mu(d)=0\).
+
+**Positive bound for a small factor of the opposite arm.** For a prime \(q\nmid N\), bound the absolute discarded weight on \(P^-(m)<N^\beta\) by the positive expression
+$$
+ \|w\|_\infty L\log q\ R(k)^2 F(m)^2\,1_{(k,N)=1}
+           \sum_{\ell<N^\beta,\;\ell\ \mathrm{prime}}1_{\ell\mid m},
+ \qquad L=\log N.
+$$
+The two squares open at lcm levels \(2b_1,2a_1\). Including the marked prime, unit inclusion-exclusion and \(q\), the sum of CRT endpoint errors is bounded by \(N^{1/6+2b_1+2a_1+\beta+o(1)}=o(N)\). Indeed each term in the actual \(k\) interval is a congruence \(A\mid k,\ B\mid N-qk\), with its exact CRT density and an \(O(1)\) floor error, even when labels overlap. The weight can be bounded using \(0<k<N/q\) intersected with the actual high band; no moving endpoint needs to be frozen for this upper estimate.
+
+For the principal term use independent Bernoulli flags \(X_\ell,Y_\ell\) of mean \(1/\ell\) for the two endpoints. Let \(D(X)=\prod_\ell(1+X_\ell/(\ell-1))\), similarly for \(Y\), over the finite relevant prime set. At \(\ell\nmid Nq\), the true CRT flags are mutually exclusive, with probabilities \(1-2/\ell,1/\ell,1/\ell\). Their ratios to the independent probabilities are at most \(1,\ell/(\ell-1),\ell/(\ell-1)\) on \(00,10,01\), respectively. At \(\ell\mid N\) the unit mask gives only \(00\) with mass \(1-1/\ell\), at ratio \(\ell/(\ell-1)\). At \(\ell=q\) the opposite flag is zero and the ratio is at most \(q/(q-1)\). Thus the exact CRT law on those finite coordinates is dominated by \(2(N/\varphi(N))D(X)D(Y)\) times the independent law. Only one singular-series factor is paid here, since \(N/\varphi(N)\ll\mathfrak S(N)\).
+
+For a Lipschitz test \(v\) supported up to a fixed exponent \(A\), let \(B_v(X)=\sum_d\mu(d)v(t_d)X_d\), where \(X_d=\prod_{\ell\mid d}X_\ell\). Its squared norm under the product law conditioned on \(X_r=1\), \(r\) squarefree, obeys
+$$
+\mathbb E[B_v^2\mid X_r=1]\ \ll_A\
+\frac{\tau(r)^2(r/\varphi(r))^2\|v'\|_\infty^2}{L}.
+$$
+To see this, expand in the orthogonal products \(\prod_{p\mid j}(X_p-1/p)\) on primes outside \(r\). The coefficient for \(j\) is
+\(\mu(j)\sum_{s\mid r}\mu(s)\sum_{(a,rj)=1}\mu(a)v(t_{sja})/a\).
+Partial summation of the harmonic Möbius PNT bounds the shifted inner sum without the coprimality restriction by \(O(\|v'\|_\infty/L)\); deleting the Euler factors costs at most \(rj/\varphi(rj)\) by convolution with smooth integers supported on primes dividing \(rj\). Squared basis norm is \(\varphi(j)/j^2\), and \(\sum_{j\le N^A}1/\varphi(j)\ll_A L\). Since \(D(X)=\sum_{r\ {\rm squarefree}}X_r/\varphi(r)\), the resulting sum over conditioning sets converges, by local factors \(1+O(1/p^2)\). This yields \(\mathbb E[D(X)R^2]\ll_R L^{-1}\).
+
+For the marked \(p\)-hit of the opposite arm, first fix \(Y_p=1\). The remaining divisor taper is \(g(t)-g(t+t_p)\), with derivative norm at most \(\|g''\|_\infty t_p\). The same conditional argument on the other primes now yields
+$$
+\mathbb E\!\left[D(Y)F^2\,Y_p\right]\ll_g \frac{t_p^2}{pL};
+$$
+including the possible \(p\)-factor of \(D(Y)\) costs \(p/(p-1)\). Summing this bound for \(p<N^\beta\) gives \(O_g(\beta^2/L)\), by \(\sum_{p<x}(\log p)^2/p=O((\log x)^2)\). Hence the exact CRT main bound, after the weights \(L\log q\) and \(N/q\) and the sum over \(q\), is \(O_{R,g,w}(\beta^2 N\mathfrak S(N))\). This proves the stated discarded-mass estimate on the true reflected rows. The remaining fixed-rank signed sum has not been bounded at the strength required for the prime discriminator.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
