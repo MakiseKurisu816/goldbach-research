@@ -19,14 +19,14 @@ First let $N\to\infty$ at fixed sufficiently small $\eta$, then $\eta\downarrow0
     \gamma=.5-\max_{v\mid m,\ v\le\sqrt N}\nu v,\qquad
                          .098<\gamma\le.1-\epsilon ,
 \]
-use the original [MT](../PROGRESS.md#reaching-the-one-tenth-boundary-of-the-rough-strip) cells $t\le.1-\gamma<2t$, $t=2^j\epsilon$, clipped at the endpoints. Subdivide into finitely many disjoint bins $I_i$ of widths at most $\theta$ at fixed $\eta$, assigning shared endpoints once. Let $G_i$ be the original column U on this bin, as in AA. On this range its nonzero values are exactly:
+use the original [moving cells](../PROGRESS.md#reaching-the-one-tenth-boundary-of-the-rough-strip) $t\le.1-\gamma<2t$, $t=2^j\epsilon$, clipped at the endpoints. Subdivide into finitely many disjoint bins $I_i$ of widths at most $\theta$ at fixed $\eta$, assigning shared endpoints once. Let $G_i$ be the original column U on this bin, as in AA. Its nonzero values are exactly:
 
 * $-2$ on the right-hand squarefree triples with all pairs above $\sqrt N$ and all primes below it;
 * $+6$ on the squarefree five-prime rows on either half with all pairs below $\sqrt N$ and all triples above it.
 
 In this list take the bin and the actual U support throughout. In particular all prime factors exceed $N^{.195}$. Both cases are genuine prime products, not formal measures.
 
-For the rank check, cancellation between divisors differing by a prime $p\mid m$ gives a divisor $d\mid m/p$ with $B/p<d\le B$ whenever the Möbius sum is nonzero. Then $m/(pd)\le\sqrt N$: otherwise $pd$ is a divisor strictly between $B$ and $\sqrt N$, contradicting the stated gap. Thus both $d$ and $m/(pd)$ are at most $N^{.5-\gamma}$, so $p\ge N^{2\gamma}/L^8$. No divisor lies in $(B,m/B)$, so complementary divisors cancel in even ranks. Primes and the two-prime support removed in $U$ give zero separately. With at least three prime factors, one factor above $B$ would cancel the full cofactor sum; the bound $p>N^{.195}$ then gives precisely the indicated rank-three and rank-five divisor counts, with the orientation inherited from AA.
+Here is the support check. Primes and the semiprimes counted by $S_B$ have $U=0$; elsewhere a nonzero row requires a nonzero squarefree rough cutoff sum $M$ as defined in AA §1. For any prime $p\mid m$, pairing the divisors differing by p gives a divisor $d\mid m/p$ with $B/p<d\le B$. Both $d$ and $m/(pd)$ are at most $\sqrt N$: otherwise $pd<\sqrt N$ would exceed B, contradicting the gap. Thus $p\ge N^{2\gamma}/L^8>N^{.195}$. Since $m>B^2$, and no divisor can lie in $(B,m/B)$ by taking its smaller complementary member, exactly one divisor in each complementary pair is at most B. At even rank the two signs agree, so $M=0$. At odd rank at least three every prime must be at most B: a larger one would leave the full divisor sum of its nontrivial cofactor, hence zero. The only possibilities are ranks three and five. The rank-three pairs therefore exceed $\sqrt N$ and $M=1-3=-2$, removed in the strict left half. At rank five every pair has exponent at most $1-3(.195)<.5$, hence every triple lies above the half and $M=1-5+10=6$.
 
 For $\mathcal R(n)=\mu^2(n)1_{P^-n>Y}$ let
 \[
