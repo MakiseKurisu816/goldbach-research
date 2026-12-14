@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### A true-integer endpoint error bound
+
+The [arithmetic seam estimate](notes/selberg-arithmetic-seam.md) replaces the weighted two-prime and three-prime comparisons against the designated opposite columns by tests with \(de\le m^{1-h}\), at actual absolute cost \(O(h^2\log(2/h)B)\). The bound includes the last half-scale bin and does not use the continuous coupling hypothesis. The remaining mixed terms on the true fixed-\(N\) line are not evaluated.
+
 ### A continuous-model obstruction, not an integer counterexample
 
 The [fixed-slice parity construction](notes/selberg-slice-parity.md) gives continuous rank couplings that pass the stated support-limited conditional tests despite excluding prime–prime pairs in the model. The [rigidity calculation](notes/selberg-parity-rigidity.md) describes the remaining parity parameter and gives finite-radius identities. Neither note asserts the needed conditional moments for actual reflected integers or a counterexample to Goldbach.
