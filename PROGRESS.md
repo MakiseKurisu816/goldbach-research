@@ -3195,6 +3195,60 @@ The low-frequency piece is the same with \(H=1\).
 
 On a shell \(s\asymp h\gtrsim1/L\), apply Cauchy over \(R_0\) with local first weights \(\tau a(x)/(l-1)\) and second weights \(\tau(2-2\cos(\xi x))/(a(x)(l-1))\), \(a(x)=\sqrt2\min(1,H x)\). Each shell Euler sum is bounded by \(O(h)\) times its unrestricted Euler bound: for small \(h\) insert \(\sum_{l\mid R_0} t_l\gg1\), remove that label, and use \(\nu(I)\ll h\) on its forced interval. For \(h\asymp1\) use the unrestricted bound directly. The geometric mean of the Euler factors is \(O(H^{\tau\sqrt2})\) for \(H\le\sqrt L\), by Mertens and the prime cosine integral as in §63. For \(\sqrt L<H\le L^{10}\) it is \(O((\log L)^C\min(H,L)^{\tau\sqrt2})\), splitting the primes at \(\exp((\log L)^4)\) and applying partial summation and the ordinary PNT above that point; for \(H>L^{10}\) the trivial bound \(O(L^{3\tau/\sqrt2})\) suffices. After the factor \((1+H/L)H^{-3/2}\) and the summable shell weight \(h^{1/2}\), these dyads sum to a bounded quantity, since \(\tau\sqrt2<3/2\). This proves the asserted true uniform exponential rank bound. It does not estimate the signs of the finitely many low even ranks.
 
+### Eighty-first checkpoint: a marked signed test jointly separates genuine triangle and rank-four weights
+
+Use the actual prime arm, \(m=N-p\), with normalized row weight \(w(p/N)\log p\log m/M_1\), retaining the unit restriction. The same identities also hold with the selected slopes and normalization of §80. Write \(\langle G\rangle\) for the resulting weighted integral in units \(M_1\), and \(C\) for its prime mass. For a squarefree \(m\) use exponents \(x_i=\log p_i/\log m\) summing to one. Define
+$$
+ \Phi_j(m)=\sum_{D}(-1)^{|D|}(1-2t_D)_+^j\quad(j=1,2,3),\qquad
+ A(m)=\sum_D(-1)^{|D|}(1-2t_D)_+\sum_{i\in D}x_i^2,
+ \qquad t_D=\sum_{i\in D}x_i.
+$$
+Define two jointly calibrated scores
+$$
+ W=\Phi_2-2\Phi_1,\qquad Z=\tfrac32\Phi_1-3\Phi_2+\Phi_3-12A .
+$$
+Their signed totals on the genuine rows are both \(o(1)\), with exponential angular rank tails as below. Here \(Z\) is this marked score, not the oblique signed prime discriminator of §67.
+
+**Calibration and cutoff.** First fix the roughness parameter \(\beta=\eta^2\), cut each profile below \(1/2-\eta\) with smooth compensation as in §80, and sieve the leftover to \(N^\beta\) with exponent \(\eta/2\). Ordinary BV (or §62 for the selected-slope version) handles the actual signed sums after orienting the upper/lower comparison separately by divisor-coefficient sign. The principal terms of \(\Phi_j\), in units of the prime-arm model \(M_1\), are \(2j+o_\eta(1)\), by the scaled Dickman integration by parts of §80. For \(A\), mark one selected prime of exponent \(x\); it contributes the minus sign \(\mu(p)\), and the remaining signed divisor sum is shifted by \(x\). Its principal term is
+$$
+ -\frac{e^{-\gamma_E}}\beta\int_\beta^{1/2}
+       x\,dx \int_{[0,\,1/2-x]} (1-2x-2t)\,d\rho_D(t/\beta)
+       \ \longrightarrow\ -\frac14.
+$$
+Here the inner measure includes its origin atom. Integration by parts gives the limit \(-2\int_0^{1/2}x\,dx\), using \(\int\rho_D=e^{\gamma_E}\); the smooth cutoff near the upper endpoint costs \(o_\eta(1)\). In the actual divisor expansion the tagged prime is part of the divisor modulus, so the same level bound applies; it does not supply a distribution of extra prime patterns. These constants give respectively \(4-2\cdot2=0\) and \(3-12+6+3=0\).
+
+The anchor argument of §80 removes the strip and gives exponential rank control also for \(A\). Indeed rewrite its summand by multiplying \(\sum_{i\in D}x_i^2\) by \(\sum_{j\notin D}x_j=1-t_D\) and dividing the profile by \(1-t_D\). The anchored factors \(x_i^2 x_j\) cancel the two angular reciprocal denominators and leave \(x_i\le1\); the one-variable kernel \((1-2t)_+/(1-t)\), restricted to its support, has the same Fourier corner as the half-ramp. For the removed strip the corresponding rescaled kernel has \(L^1\) norm \(O(\eta^2)\) and second derivative of bounded total variation, so the same dyadic estimate is \(O_\tau(\eta^{3/2-\tau\sqrt2})\). For the scalar \(\Phi_j\) first subtract their affine endpoint interpolant in ranks at least two (which vanishes under the Boolean finite difference) and use the same anchor division by \(t(1-t)\). Consequently the angular absolute tails of \(W,Z\) are \(O_\tau(\tau^{-K})\) for each \(1<\tau<3/(2\sqrt2)\). The true reverse angular bound on the original or selected arm in §80 transfers this tail bound in the fixed-cutoff limits. For every fixed retained rank, pairing the least coordinate gives the same small-coordinate removal as in §80 (for \(A\), the extra marked-square term is \(O(x_{\min}^2)\)); repeated larger prime factors cost a power-saving. Thus finite-rank versions have the indicated tail as \(N\to\infty\), with no moving-rank interchange.
+
+**Exact low-rank algebra.** On a prime \(W=-1\), \(Z=-1/2\). On a semiprime with \(v\) the smaller exponent,
+$$
+ W=-4v^2,\qquad Z=-v\,p(v),\qquad p(v)=16v^2-12v+3.
+$$
+On rank three,
+$$
+ Z=48\prod_{i=1}^3(1/2-x_i)_+,\qquad W=\Phi_2\ge0 .
+$$
+In particular **every** giant triple has zero \(Z\); for a balanced triple with \(u_i=1/2-x_i>0\), \(W=8\sum_{i<j}u_i u_j\) and \(Z/W=6/\sum_i u_i^{-1}\le1/3\). These identities follow by keeping the singletons and, if there is a giant coordinate, its complementary pair; the giant terms cancel in \(Z\).
+
+On rank four let \(a\le b\le c\le d\) be the four exponents and \(h=\min(a,(1/2-d)_+)\). Then
+$$
+ W=8h,\qquad Z=2h\,p(h)+48(a-h)(b-h)(c-h)\ \ge\ W/4 .
+$$
+For verification, complementing the divisor subsets gives \(\Phi_2=0\) and \(2A=(\sum_i x_i^2)\Phi_1\) on rank four. If \(a+d\le1/2\), the three smaller pair sums are \(a+b,a+c,a+d\); substitution gives \(Z=2a p(a)\). Otherwise the third is \(b+c\), \(\Phi_3=48abc-16h^3\), and substitution gives the second expression, also when \(d\ge1/2\) and \(h=0\). All factors in the remainder are nonnegative, and \(p(h)\ge1\) on \(0\le h\le1/4\). The relations are sharp respectively at the equal balanced triple and equal balanced quadruple. The scalar squared ramp also satisfies \(\Phi_2\le0\) on rank five: with independent centered uniform variables of widths \(x_i\) and convolution density \(f\), its spline formula is \(\Phi_2=8(\prod_i x_i)f''(0)\); that symmetric unimodal density has \(f''(0)\le0\). The same spline formula in rank three gives the nonnegative central density.
+
+**A simultaneous real constraint, not a new independent budget.** For example \(Z-W/4\) has prime value \(-1/4\), strictly negative semiprime value \(-v(16v^2-13v+3)\), nonnegative rank-four value, and can be positive on rank three only in the explicit balanced core \(\sum_i(1/2-x_i)^{-1}<24\). Its actual total is \(o(1)\), so that core, the genuine rank-four remainder and the signed higher ranks must jointly compensate the prime and semiprime debit. This couples the triangle and even-rank directions on one actual measure and removes giant triples from the **positive** rank-three alternative. It does not say that the genuine core has a positive lower bound or that the signed higher-rank part cannot carry the debit.
+
+**Rank five has a definite replacement sign.** In rank five, \(\Phi_1=\Phi_3=0\) by complementary polynomial annihilation. Put \(D_5=-\Phi_2\ge0\). Extend it homogeneously as
+\[
+ D_5(x)=-\sum_I(-1)^{|I|}\left(X-2\sum_{i\in I}x_i\right)_+^2,\qquad X=\sum_i x_i.
+\]
+It is Schur-concave. For two labels with fixed sum, let \(y=x_j-x_i\ge0\). Differentiation in \(y\) gives \(2(H(y)-H(-y))\), where \(H(y)=\sum_{I\subseteq R}(-1)^{|I|}(X_R+y-2t_I)_+\) and \(R\) comprises the other three labels. If \(f_3\) is their centered uniform convolution density, then \(H(y)=2(\prod_{i\in R}x_i)f_3'(y/2)\). Symmetric unimodality gives \(H(y)\le0\), \(H(-y)=-H(y)\); consequently the partial derivatives of \(D_5\) are ordered oppositely to the labels. On the sum-one slice,
+\[
+ 4A=\sum_i x_i^2\partial_iD_5
+      \le \left(\sum_i x_i^2\right)\sum_i x_i\partial_iD_5
+      =2\left(\sum_i x_i^2\right)D_5 ,
+\]
+where the equality on the left uses \(\Phi_1=0\), the inequality is weighted reverse Chebyshev with weights \(x_i\), and the last equality uses homogeneity. On a balanced rank-five row \(\sum_i x_i^2\le1/2\). Thus \(Z=3D_5-12A\ge3(1-2\sum_i x_i^2)D_5\ge0\). If a giant factor is present, the other four labels are below the cutoff in every subset and the degree-at-most-three divisor polynomial has zero Boolean difference there, so \(D_5=A=0\). It follows that \(Z-W/4\) is nonnegative on **both** ranks four and five on the actual rows. This improves the joint sign classification, but it does not upper-bound their combined positive replacement mass.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
