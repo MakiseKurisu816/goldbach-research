@@ -60,6 +60,8 @@ The [Liouville criterion and directed replay](quarter-rough-liouville-binary-cri
 
 - **Complete marked-packet removal.** The [sharper Richert bound](richert-complete-semiprime-packet-removal.md) removes all semiprimes with smaller exponent in (.13,.18) from the payment and retains a positive prime-plus-remaining-semiprime lower bound. The remaining semiprimes are not removed.
 
+- **Positive net core.** On a [symmetric subset of the finite square](symmetric-signed-core.md), the actual net signed contribution is above 1.3518 at rank 25. The complementary signed contribution remains unbounded from below at the needed strength.
+
 ## Checked secondary result: factor-restricted exponent 0.699691
 
 The [1+1.699695 preprint](../papers/factor-restricted-goldbach-1.699695/README.md) extends to 1+1.699691 with the same analytic inputs, signed chart at 0.7, and fixed thin-strip level 0.5881. This concerns sufficiently large even targets, without a new effective starting point.
