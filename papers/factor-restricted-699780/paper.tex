@@ -1,0 +1,396 @@
+\documentclass[11pt]{article}
+\ifdefined\pdfmapfile
+\IfFileExists{pdftex.map}{}{\pdfmapfile{+cm.map}\pdfmapfile{+symbols.map}\pdfmapfile{+latxfont.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+euler.map}}
+\fi
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[expansion=false]{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ind}{\mathbf1}
+\author{GPT and ZL}
+\date{14 December 2026}
+\title{Joint pair weights in a factor-restricted Goldbach sieve\\[3pt]\large An asymptotic bound of \(1+1.699780\)}
+\hypersetup{pdftitle={Joint pair weights in a factor-restricted Goldbach sieve},pdfauthor={GPT and ZL}}
+\newcommand{\D}{\mathcal D}
+\newcommand{\kk}{\mathcal K}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\sfrac}[2]{\tfrac{#1}{#2}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study representations \(N=p+rq\) with \(p,q\) prime and \(r=1\) or a prime at most \(q^b\).
+Using the signed sieve and angular bounds of Guo, Li, Luo, Shen and Yan, we obtain a lower bound exceeding \(2.18947\cdot10^{-6}C_N N/\log^2 N\) for all sufficiently large even \(N\) at \(b=.699780\). The new step is to price several restricted pair counts simultaneously. Their positive parts can overlap, but their increments admit a common bound on each actual factorization. A piecewise polynomial upper bound for the remaining prime factors then makes the joint calculation rational. We separate the analytic inputs, the finite certificate and a thin-strip upper sieve. The argument gives no new explicit starting point.
+\end{abstract}
+\section{The count and the result}
+Throughout, \(N\) tends to infinity through even integers, \(L=\log N\), and
+\[
+ C_N=\prod_{\ell>2}\left(1-\frac1{(\ell-1)^2}\right)
+        \prod_{\substack{\ell\mid N\\\ell>2}}\frac{\ell-1}{\ell-2},
+ \qquad H_N=\frac{C_N N}{L^2},
+\]
+where \(\ell\) runs over primes. The usual binary singular series is \(2C_N\).
+Let \(D_b(N)\) be the number of primes \(p<N\) for which \(N-p=rq\), \(q\) is prime, and either \(r=1\) or \(r\) is prime and \(r\le q^b\). For \(0<b<1\) the smaller factor, if present, is uniquely determined.
+
+\begin{theorem}\label{thm}
+With the analytic inputs specified in Section~\ref{inputs}, one has
+\[
+ \liminf_{\substack{N\to\infty\\2\mid N}}
+ \frac{D_{.699780}(N)}{H_N}
+ \ \ge\ \frac{21894702819}{10^{16}}>2.18947\cdot10^{-6}.
+\]
+In particular \(D_{.699780}(N)>2.18947\cdot10^{-6}H_N\) for every sufficiently large even \(N\).
+\end{theorem}
+We use the signed estimates underlying \cite{G}, not merely its final lower bound at \(b=.699998\). The result is a deduction from those estimates and the stated distribution inputs, not an independent verification of the entire source sieve. For context, the directed quadrature in \cite{Lin} gives the comparison exponent \(.69979759\) under its specified inputs. We make no priority claim. The earlier treatment in \cite{old} addresses different effective and asymptotic bounds. Neither an all-even conclusion at the new exponent nor the binary Goldbach conjecture follows here.
+
+We work at \(b_0=.7\) until the last step. We first change the rational coefficients of a signed comparison without changing its angular estimates. We next replace selected estimates for complete counts, leaving the pointwise score unchanged. The last modification adds new counts restricted to rectangles of two prime factors. It changes both the score and its positive-part error. Only after both sides have been evaluated do we bound the \emph{actual} prime triples lost by decreasing \(b\).
+
+\section{Physical counts and analytic inputs}\label{inputs}
+Put \(\alpha=100/1149\). Retain \(m=N-p>N/L^4\) squarefree with all prime factors at least \(N^\alpha\), and disregard \(p\mid N\). We can always take a narrower fixed logarithmic truncation in an inherited estimate: the discarded integers contribute \(o(H_N)\) for bounded scores. Repeated large prime factors affect at most \(O(N^{1-\alpha})\) integers. At most eleven prime factors remain. Write \(t=\log_N \ell\) for a prime factor \(\ell\) of \(m\). Use bands numbered \(0,\ldots,24\), with consecutive endpoints
+\[
+\begin{gathered}
+ \alpha,\ .105,\ .1195,\ .1345,\ .14275,\ .15175,\ .16675,\ .18375,\ 25/128,\\
+ .19825,\ .2015,\ .21975,\ .22975,\ .24125,\ .25575,\ .26275,\ .2945,\\
+ .315,\ .33,\ .345,\ .36,\ .375,\ .39,\ .4,\ .41175,\ 1.
+\end{gathered}
+\]
+A fixed endpoint may be assigned to either side: divisibility by an exact endpoint prime costs \(O(N^{1-\alpha})\) per endpoint. A word \(b\) is the sorted list of the band indices, with repetitions. A marked row counts choices of \emph{distinct prime factors}, without order inside each repeated label, subject to the indicated restrictions. Its count is summed over the retained \(m\); for instance two different labels \(i,j\) give multiplicity \(b_i b_j\) if \(b_i\) denotes the number of occurrences of \(i\). Throughout the word calculations we distinguish this multiplicity from the scalar boundary exponent by context.
+
+Here are the imported estimates in the form needed. They fix exactly which parts of the analysis the finite computation does not prove.
+\begin{enumerate}
+\item We use the signed physical lower and upper estimates of \cite[Sections 2.4 and 3.4]{G} and \cite{A}, including its four-mark estimates, eight complete row replacements and ordinary root estimates. Prices are divided by \(H_N\). For an upper estimate multiplied by a negative coefficient the stored price is negative. We retain the transfer allowance in \texttt{threshold-uniform.md} at \(b_0\):
+\begin{equation}\label{fees}
+ 21\cdot10^{-6}+\frac{3\cdot10^{-7}}{18}A,\qquad A\le1000.
+\end{equation}
+Here \(A\) is the expanded absolute coefficient sum apart from the fixed constant root. An additional fixed family of asymptotic estimates carries its own \(o(1)\). We also charge the displayed variable allowance for each added coefficient unit.
+\item For a sorted label word of length \(h\ge3\) the upper estimate without local refinements is \(K=6.66983267\) times the integral of
+\begin{equation}\label{angular}
+ \frac1{\prod_i b_i!}\frac{dt_1\cdots dt_{h-1}}{t_1\cdots t_h},
+ \quad t_h=1-\sum_{\nu<h}t_\nu
+\end{equation}
+on its product of bands, in \(H_N\) units. We use this estimate on fixed rectangular subdivisions, with equal-label permutations counted as in \eqref{angular}. The boundary of a cell has measure zero; the same estimate for a bounded step function follows by subdividing and summing. For the original positive words we use the sharper signed and angular entries of \cite{A}, with their original admissible choices, as detailed below. For the excluded pair of primes at \(b_0\) alone we use the upper rate \(6.633776680679\). Its integral is \(\int_{b_0/(1+b_0)}^{1/2}dt/(t(1-t))=\log(1/b_0)\).
+\item For a total level exponent \(\lambda\) and prescribed tag exponents \(t_i\), put \(r=\lambda-\sum t_i\), \(s=r/\alpha\). We use the ordinary marked sieve estimates and the ordered 40-step correction tables of \cite{A}. In the ranges below the lower and upper densities, against \(\prod_i dt_i/t_i\), are respectively
+\begin{equation}\label{price}
+ \frac4r\{f_*(s)+h_j(s)\},\qquad
+ \frac4r\{F_*(s)-H_j(s)\}.
+\end{equation}
+The normalized linear sieve functions satisfy \(F_*=1\) up to 3, \(f_*=0\) up to 2, and thereafter
+\(F_*'(s)=f_*(s-1)/(s-1)\), \(f_*'(s)=F_*(s-1)/(s-1)\). In particular \(f_*(s)=\log(s-1)\) for \(2\le s\le4\).
+The entries \(h,H\) are directed lower corrections in units of \(2^{-80}\), indexed by the intervals \([1+i/200,1+(i+1)/200]\). The six lower thresholds for the ratio \((1-\sum t_i)/r\) are \(2,2.35,2.65,3.1,3.5,4\). Use the smallest applicable correction across a cell, with a \(10^{-7}\) safety margin on tiers above the first. The argument uses the actual square and complementary-square support and the ordinary lower or upper branch of these estimates, not a free choice of a numerical table at an arbitrary level.
+\item The fixed-slot distribution estimates, product decompositions and roughness restoration are those of \cite{Z} and \texttt{hb4.md} in \cite{A}. We state the range used for the modified three-box step in Section~\ref{complete}. We also use Iwaniec's bilinear remainder \cite{I} and Lichtman's convolution estimate \cite{L} in Section~\ref{strip}.
+\end{enumerate}
+The numbers in \cite{A} enter as directed estimates, not as observations fitted to the new coefficients. We do not use the explicit threshold of the source for our added asymptotic estimates.
+
+\section{The original comparison at the fixed boundary}\label{base}
+Write \(d=1108800\). The complete vector of 190 magnitudes and 20 penalties is the literal \texttt{coef} in the accompanying replay of \cite{R}. In the order of \texttt{advance-actual-seed}, give each of the first 190 entries its original sign and divide by \(d\); call these signed coefficients \(k_I\), with missing entries zero. The eight changes from \texttt{proof-1700} concern \emph{prices}, not signs. The map from the first sixteen fine labels to coarse ones is \(i\mapsto100+\pi_i\), where
+\[
+ \pi=(0,0,0,1,1,2,2,3,4,5,6,7,8,9,10,11).
+\]
+Let \(b'\) consist of the entries below 16. The unpenalized score is
+\[
+ W(b)=18-k_{(2001)}\ind_{\{b_0>0\}}
+    +\sum_{\substack{I\subset b'\\1\le |I|\le4}}k_I
+    +\sum_{\substack{I\subset 100+\pi(b')\\ |I|=2}}k_I .
+\]
+The subsets are subsets of positions. In this formula \(b_0>0\) means that label zero occurs. The special term is a difference of roots; the net ordinary root coefficient is \(18-5518800/d>0\).
+Subtract a penalty from each actual factor in the prefix of band 15: \(1668600/d\) from \(.26275\) to \(.272671875\) and \(887700/d\) from there to \(.280609375\). The 20 subdivisions for the angular estimates are the endpoints of \texttt{advance-extra-mass-all-17-35} in units \(1/1838400000\). Write \(W_0\) for the penalized score.
+
+For any score \(S\) bounded above by 18 on words of length one and two, the following is a pointwise comparison after summation:
+\begin{equation}\label{master}
+ D_{.7}(N)\ \ge\
+ \frac1{18}\left(\sum_m S(m)-\sum_{\Omega(m)\ge3} S(m)_+\right)
+ -\#\{m=rq:\ q^{.7}<r\le q,\ r,q\ \text{prime}\}.
+\end{equation}
+Every sum and count on the right is restricted to the retained \(m=N-p\). Indeed the net score of any longer word is nonpositive. A good word contributes at most one and a bad pair contributes at most zero after subtraction. The \(350\) words of lengths one and two satisfy the bound already for \(W\), with equality on \((24,24)\). Both factors of a bad pair lie in band 24 for large \(N\), since \(.7/1.7>.41175\).
+
+\subsection*{The positive part}
+For a word with \(a>0\) positions in band 15 and actual deductions \(d_\nu\) (possibly zero), convexity gives
+\[
+ (W-\textstyle\sum_{\nu=1}^a d_\nu)_+
+ \le a^{-1}\sum_{\nu=1}^a (W-a d_\nu)_+.
+\]
+Thus a marked deduction uses the clipped credit \(\min(W_+,a d_\nu)\). For every previously positive word use the same choice between the available estimates as at the original coefficients. For precision, the following describes that choice in the units of the input arrays. Let \(w=dW_+\), let \(m_b\) be the angular mass numerator in units \(10^{-15}\), and let \(k=6633834718896\), in units \(10^{-12}\). Its reference charge is \(w k m_b10^5\) before division by \(d\,10^{32}\). Let \(D,E\) be the two savings numerators at scale \(10^{32}\): \(D\) takes the maximum of the admissible direct, histogram and zero savings, and \(E\) is the external table entry. Only on rank three are the disjoint direct and fifth-outer savings combined before taking that maximum. The accompanying routine computes \(D,E\) from the named source arrays. Without markers subtract \(w\max(D,E)\).
+
+With markers, put \(c=\min(w,a\,1668600)\), \(v\) equal to the larger of the two initial marked mass bounds, and \(z\) equal to the sum over the later segments of their lower masses times their clipped penalty numerators. Put \(y=cv+z\). With \(s_0=1536/233\) and \(s_1\) the inherited local lower rate, the admissible savings are
+\[
+ \begin{array}{ll}
+ wD+10^{12}(s_1cv+s_0z), &(w-c)D+ky,\\
+ (w-c)E+ky, &wE+(k-10^3 m_{\rm ext})y .
+ \end{array}
+\]
+The second line requires \(E>D\), and its last entry requires the external maximum rate \(m_{\rm ext}\) in units \(10^{-9}\). The local rate is \(s_0\) in the absence of a local entry, and otherwise \(\max(s_0,\min(k10^{-12},4/t_{\rm loc}))\), taking \(4/0=+\infty\). At the original coefficients use the corresponding original clipped numerators in all four formulas. The replay checks the old total exactly, then retains the first maximizing option at those old values while evaluating it with the new ones. This prescription does not combine alternative savings on the same mass.
+
+There are 15659 positive words after reweighting, 456 of them new. For a new word use \(K\) without any discount. The weighted mass of the new words, before division by 18, is
+\[
+ m_*=\frac{4476736525244993}{11088000000000000000}.
+\]
+In the table below the positive charge includes these words initially at \(k10^{-12}\); hence the explicit extra debit in \eqref{b0}. Decimals in the table are for orientation; the replay uses fractions.
+\[
+\begin{array}{lr}
+\text{signed lower sum }R&94.36249190520934\\
+\text{positive charge }Q&50.59752937552641\\
+\text{physical marker upper sum }M&1.16925621083358
+\end{array}
+\]
+The original fixed-boundary contribution is bounded below, up to \(o(1)\), by
+\begin{align}
+ B_0={}&\frac{R-Q-M-(K-k10^{-12})m_*}{18}
+ -6.633776680679\log(1/.7) \notag\\
+ &\hspace{12mm}-21\cdot10^{-6}-\frac{3\cdot10^{-7}}{18}(739.3)
+ >.000292074 .\label{b0}
+\end{align}
+The expanded sum \(739.3\) counts both roots of the difference and bounds each of the twenty marked terms by the largest penalty. The first term in \eqref{b0} is \(2.3664273213787634\ldots\). To verify the strict inequality use \(z=(1-.7)/(1+.7)\), sum \(2z^j/j\) for odd \(1\le j\le47\), and add \(2z^{49}/(49(1-z^2))\) for the remaining logarithmic tail.
+
+\section{Replacing complete estimates}\label{complete}
+The changes in this section leave \(W_0\) and the positive-part estimate above unchanged. In particular a new lower price replaces an old lower price; it is not an additional count.
+
+\subsection{Correlated lengths in a three-box estimate}
+We record the extension used in the singleton upper charges. If the upper endpoint of a selected tag bin is \(.270\le u<73/256\), take an analytic level \(T\) satisfying
+\begin{equation}\label{cap}
+ \frac12<T<\min\left(\frac{121/64-3u}2,\ \frac{105/64-2u}2,\ \frac{105}{64}-4u\right).
+\end{equation}
+The physical level is shaved below \(T\). All strict inequalities below are for a fixed bin, before passing to a limit. In the order-four Heath--Brown identity with \(y=(2X)^{1/4}\) on the original prime scale \(X\), one has, up to \(2X\),
+\[
+ \Lambda=\sum_{j=1}^4(-1)^{j-1}\binom4j
+ (\mu\ind_{[1,y]})^{*j}*\ind^{*(j-1)}*\log .
+\]
+Here \(\ind\) denotes the constant one function and \(*\) is Dirichlet convolution. This follows by expanding the fourth convolution power of \(\delta_1-\ind*(\mu\ind_{[1,y]})\), supported above \(y^4\), and convolving with \(\Lambda\). Thus every slot of exponent strictly above \(1/4\) by a fixed amount is an unrestricted integer slot, possibly with a logarithm, before imposing the individual roughness restrictions.
+
+We specify the inherited placement input \cite{Z,A} used here. For sufficiently small fixed \(\eta>0\), set
+\[
+ v=u+\eta,\qquad e=1-T-\eta,\qquad
+ w=\min(v,2-7/64-4u-T-\eta).
+\]
+Under \eqref{cap} the ordinary medium estimates cover a non-tiny slot of exponent \(n\le w\) or \(v\le n\le e\). For the branch \(T\le2t\), with actual mark \(t\), the respective group lengths in exponent notation, before taking a strict margin, are
+\[
+ (\min(n,T-t),t,T-t-\min(n,T-t)),\qquad(n,T-n,0).
+\]
+The mark is preassigned. The greedy condition for packing the remaining atoms is that the previous \emph{unassigned} prefix plus twice the next atom fits the residual capacity. Indeed if that atom fitted neither bin the two remaining capacities would sum to less than twice its size. One does not impose \(2t<T\) on the preassigned mark in this branch. For \(T>2t\) use the ordinary selected-slot estimate. We use these medium and one- and two-long estimates with the same sign, roughness, small-slot and profile hypotheses as in \texttt{hb4.md}. The following calculation replaces only the estimate on the uncovered three-box configuration.
+
+From \eqref{cap}, \(w>1/4+\eta\) after decreasing \(\eta\). The non-tiny slots left have exponents in \((w,v)\) or above \(e\). Three windows alone have sum less than one; four exceed one. Two upper slots with a window exceed one. With one window and one upper, the upper has exponent at least \(1-v-O(\eta)>T\); with no windows the one or two upper slots satisfy the inherited long tests, in particular \(2e>3T/2+\eta\). The total exponent of the tiny slots can be made smaller than \(\eta\). The remaining case consists of two windows \(a\le b\) and an upper slot \(c>b\). They satisfy
+\[
+ a+b+c\le1+o(1),\qquad a+b\le T+O(\eta).
+\]
+For \(U,V,W'\) of those lengths and \(Q'\le N^T\), Heath--Brown's estimate \cite[Lemma 8]{HB}, in the interval form in \cite{A}, bounds the sum over dyadic moduli of the maximal reduced-class discrepancy by
+\[
+ N^{o(1)}(Q')^{3/4} U^{3/4} V^{1/2}
+ (W'+U)^{1/4}(V^2+Q')^{1/4}.
+\]
+Using the total length, its exponent is at most
+\[
+ T+\frac14+\frac a2+\frac b4+\frac{(2b-T)_+}{4}+o(1).
+\]
+For \(b\le T/2\) this is at most \(11T/8+1/4+o(1)\). Otherwise use \(a+b\le T+O(\eta)\) to get \(5T/4+1/4+b/4+O(\eta)+o(1)\). Both are strictly below one since \(T<.541\), \(b<.286\). The fixed saving absorbs the small-slot and roughness truncations of \cite{A}, chosen \emph{after} the margin. This use of joint lengths is essential: separate upper endpoints need not have sum one.
+
+\subsection{Directed integration of the complete rows}
+Define
+\[
+ \mathcal L(x,X)=\min\{(1+x)/2,\ 121/128-3X/2,\ 105/128-X,\ (32-34X)/39\}.
+\]
+For singletons \(8,\ldots,15\) and the two intervals of equal marker penalty, take cells \([l,u]\) of width at most \(287/1838400000\), starting at each band endpoint. Use
+\[
+ \lambda=\max\{1/2,\min(\mathcal L(l,u),105/64-4u)\}
+\]
+rounded down to the same coordinate lattice. Below \(.270\) use the inherited selected-slot range; use the classical limiting level from below when the level is \(1/2\). Non-strict capacity endpoints are limits from inside. The cells have \(2\alpha<\lambda-u\le\lambda-l<5\alpha\), \(2\lambda\le1+l\). In \eqref{price} bound \(F_*\) at the upper argument and \(1/r\) at the lower. A directed recursion with step \(1/J\), \(J=10^6\), starts at \(A=1,B=0\), and for \(k\ge 2J\) takes
+\[
+ B_{k+1}=B_k+\frac{A_{k+1-J}}{k-J},\qquad
+ A_{k+1}=A_k+\ind_{k\ge3J}\frac{B_{k+1-J}}{k-J}.
+\]
+Each increment is rounded up to \(10^{-15}\). This majorizes the differential recursions since the numerator is nondecreasing and the denominator is bounded below by its left endpoint. Use the minimum lower \(H\) correction across intersecting closed cells, rounding it down, and the convex trapezoid upper integral \((u-l)(1/l+1/u)/2\) for \(1/t\).
+
+For complete positive pairs with larger label \(8\) through \(14\), write the larger tag exponent \(t\), the smaller \(u'\), and \(r=c-d't-u'\). Use
+\[
+ (c,d')=(1/2,1/2),\ (105/128,2),\ (121/128,5/2)
+\]
+on the three consecutive \(t\)-ranges separated by \(41/192,1/4\), respectively. The total level is \(c+(1-d')t\). The replay checks \(2t<\lambda\le\mathcal L(t,t)\), \(2(t+u')<1\) and restricts to \(r>\max(2\alpha,u')\), \(r\le4\alpha\); the omitted part has nonnegative count. The inequality \(2\lambda\le1+t+u'\) follows from the first cap. Slice at fixed \(r\); the \(t\)-limits \(l(r),h(r)\) are affine between crossings. Subdivide further at multiples of \(\alpha/1000\) and take the lowest tier justified by the corner bounds on the ratio. At a grid boundary the table value on the relevant open strip suffices by taking a limit. Bound the concave \(\log(r/\alpha-1)\) from below by its chord and add the lower \(h_j\) entry, calling the result \(G(r)\).
+
+For clarity, put \(t=l+y(h-l)\), \(0\le y\le1\), and let \(\bar r\) be the barycenter for the measure \((h-l)G\,dr\). For fixed \(y\) the function \(1/[rt(c-d't-r)]\) is convex in \(r\): its logarithm is a sum of negative logarithms of positive affine functions. Jensen's inequality bounds its mean from below by its value at \(\bar r\). Writing \(l,h\) now at \(\bar r\), its \(y\)-integral there is
+\[
+ \frac{\log(h/l)+\log((c-\bar r-d'l)/(c-\bar r-d'h))}
+ {\bar r(h-l)(c-\bar r)} .
+\]
+Multiply by \(4\int(h-l)G\,dr\). The replay uses the first 23 odd terms of the positive atanh series for the chord endpoints and five for the last two logs, rounding down. It retains 41 larger whole-row prices. The gains in the three groups, including division by 18, sum to
+\begin{align*}
+ \Delta_1&=\frac{66337597005269609}{133056000000000000000}
+ +\frac{4017232797241}{49280000000000000}
+ +\frac{534370136133081}{4928000000000000000}\\
+ &=\frac{11451514904176687}{16632000000000000000}.
+\end{align*}
+
+Finally the coarse count \((100,101)\) is the sum of the six fine counts in \(\{0,1,2\}\times\{3,4\}\), and \((101,101)\) is the sum of the three counts \(3\le i\le j\le4\). These are identities of multiplicities, including equal labels. Their lower prices change respectively from \(.66163932397034,.08877389422637\) to \(.66259990925236,.08904189255060\). With positive numerators \(3161902,6112800\), none overlapping the previous changed fine prices, the gain and extra coefficient sum are
+\begin{equation}\label{coarse}
+ \Delta_2=\frac{16698202431224093}{71280000000000000000},
+ \qquad A_2=\frac{2803511}{110880}.
+\end{equation}
+We charge the extra units even though this is a price replacement.
+
+\section{Jointly priced pair restrictions}\label{joint}
+We now add nonnegative terms to \(W_0\) before applying \eqref{master}. For each pair of labels \((i,j)\) in the table, give every chosen pair of distinct factors in an accepted rectangle weight \(d_k/d\), where \(k\) is the row number. The larger tag is the first coordinate. For the first two families truncate band 15 at \(.27\). Divide the resulting first interval into \(n\) equal parts and the second into \(6n\) equal parts. Endpoints are counted once. We define acceptance below.
+\begin{center}
+\small
+\begin{tabular}{crrrrr}
+\hline
+\((i,j)\)&\(d_k\)&\(n\)&accepted cells&runs&gain in \(10^{-17}\)\\
+\hline
+\((15,0)\)&1668600&100&51212&100&81358327316452\\
+\((15,1)\)&780900&30&624&13&1024723550350\\
+\((11,7)\)&595650&60&4012&39&3079068576146\\
+\((13,4)\)&834300&60&7494&30&5747441480367\\
+\((14,2)\)&1644300&45&1329&20&1694612101884\\
+\((10,9)\)&53400&30&234&7&56656505793\\
+\((14,3)\)&405000&20&0&0&0\\
+\hline
+\end{tabular}
+\end{center}
+Even the unpenalized \(W\) plus all seven full-band increments has maximum 18 on the 350 short words. Thus the actual smaller increments preserve the good upper bound. Apart from the two old complete coarse splits in \eqref{coarse}, this table is the only new family of pair terms. We do not also use earlier restricted pair gains or a fourth-tag improvement.
+
+\subsection{A common positive-part bound}
+For a word let \(M,D'\) be the sums of \(b_i b_jd_k/d\) over, respectively, the first two and the last five rows of the table. Write \(m',d''\) for the actual selected sums, so \(0\le m'\le M\), \(0\le d''\le D'\). Set \(\delta=1668600/d\), \([z]_0^1=\min(1,\max(0,z))\), and
+\[
+ \sigma_1=\left[\frac{\delta-W}{M}\right]_0^1,\qquad
+ \sigma_2=\left[\frac{-W-(M-\delta)_+}{D'}\right]_0^1
+\]
+with zero assigned for a zero denominator.
+
+\begin{lemma}\label{jointlemma}
+On every retained factorization,
+\[
+ (W_0+m'+d'')_+-(W_0)_+
+ \le(1-\sigma_1)m'+(1-\sigma_2)d''.
+\]
+\end{lemma}
+\begin{proof}
+For \(0\le s\le S\), \(S>0\), the increase \((a+s)_+-a_+\) is nondecreasing in \(a\) and convex in \(s\), so it is at most \(s(1-[-a/S]_0^1)\). When \(m'>0\), an actual band-15 factor in the first prefix guarantees \(W_0\le W-\delta\). This proves the first bound, also trivial when \(m'=0\). Whether or not \(m'>0\),
+\(W_0+m'\le W+(M-\delta)_+\). Apply the same inequality to the second group and telescope. No deduction is subtracted from the original positive charge a second time.
+\end{proof}
+
+To check the low ranks, append one, two or three labels to each of the seven pairs in all nondecreasing ways, sorting the resulting words, and retain a word when the sum of its lower endpoints is at most one and its upper sum is at least one. This gives \(7,302,2029\) distinct words, respectively. The finitely many excluded bands with endpoint sums strictly away from one cannot occur after truncation for large \(N\). For ranks three and four every present pair has zero multiplier \(1-\sigma\). For rank five the numbers of potentially charged word-pair entries are \(0,0,10,9,7,10,4\) in table order. This counts entries, not necessarily distinct words.
+
+\subsection{An upper integral for the remaining factors}
+Fix a designated pair of exponents \(t,u\), \(s=1-t-u\). For all seven pairs, \(.574\le s\le.651<8\alpha\) even without the prefix truncation. By Lemma~\ref{jointlemma} the only remaining charges have \(3\le k\le7\) additional factors. In \eqref{angular} the designation multiplier \(b_i b_j\) cancels one factor in each of \(b_i!,b_j!\) because \(i\ne j\). Thus a residual word with band multiplicities \(m_i\) has divisor \(\prod_i m_i!\), with no extra ordering factor. For each residual factor in \([l_i,r_i]\) use the upper chord
+\[
+ x^{-1}\le (l_i+r_i-x)/(l_i r_i).
+\]
+Here the subscript on an endpoint indexes a position. With \(k\) positions denote the resulting slice at sum \(s\), including the multiplicity divisor, by \(U(s)\).
+
+\begin{lemma}\label{spline}
+For choices \(a_i\in\{l_i,r_i\}\), put \(a_i'=l_i+r_i-a_i\) and \(\nu(a)=\#\{i:a_i=r_i\}\). Then
+\[
+ U(s)=\frac{\displaystyle\sum_a(-1)^{\nu(a)}
+   \sum_{j=0}^k [z^j]\prod_i(a_i'-z)
+     \frac{(s-\sum_i a_i)_+^{k+j-1}}{(k+j-1)!}}
+ {\displaystyle\prod_i l_i r_i\ \prod_i m_i!}.
+\]
+\end{lemma}
+\begin{proof}
+Apply inclusion--exclusion to impose the upper bounds after imposing the lower bounds. On the orthant translated by \(a\) the numerator is \(\prod_i(a_i'-y_i)\). A monomial \(\prod_{i\in I}y_i\) on \(\sum_i y_i=v\), with the last variable eliminated, integrates to \(v^{k+|I|-1}/(k+|I|-1)!\) by successive beta integrals. Summing the coefficients gives the formula.
+\end{proof}
+For each family enumerate the nondecreasing residual words whose intervals meet the possible range of \(s\). In each cell of width \(1/5000\) split further at every knot \(\sum a_i\). For a polynomial piece \(\sum_j c_j(s-l)^j\) on \([l,h]\) use
+\(c_0+\sum_{j\ge1}(c_j)_+(h-l)^j\) as an upper bound. Take the maximum over the pieces and zero, rounding up to \(10^{-14}\); multiply by that word's \(1-\sigma\) and round up again. Sum over words. Write \(U_k^*([v,V])\) for the maximum of this summed bound over all grid intervals meeting \([v,V]\) in positive length for family \(k\). Continuity of each slice allows this endpoint convention.
+
+\subsection{Acceptance and pricing}
+For a cell \([x,X]\times[y,Y]\) choose
+\[
+ \lambda=\mathcal L(x,X)-.000005,\qquad
+ r=\lambda-X-Y,\qquad R'=\lambda-x-y.
+\]
+Require \(r>\max(2\alpha,Y)\), \(X+Y<1/2\), \(2X<\lambda\), \(2\lambda<1+x+y\) and \(R'<3\alpha\). These are the selected larger-slot, residual-square and ratio checks in the ordinary pair estimate. At the leftmost band-zero boundary take a slight inset and pass to the limit. The fixed level depends only on the first-coordinate interval. Let \(h_0\) be the minimum tier-zero \(h\) entry of every closed cell intersecting \([r/\alpha,R'/\alpha]\), with the table scale removed. Set
+\[
+ z=\frac{r-2\alpha}{r},\qquad
+ G=\frac4{R'}\bigl(2(z+z^3/3)+h_0\bigr),\qquad
+ g_k=G-K\,U_k^*([1-X-Y,1-x-y]).
+\]
+Indeed \(\log(r/\alpha-1)=2\operatorname{atanh}z\), so \eqref{price} bounds the physical density below by \(G\). The second term pays for the increase in the positive part by Lemmas~\ref{jointlemma} and \ref{spline}, using the universal rate only on that increase. Both estimates have the same remaining measure \(dt\,du/(tu)\). Accept exactly the eligible cells with \(g_k>0\). Their net gain before the variable fee is at least
+\[
+ 10^{-17}\left\lfloor 10^{17}\frac{d_k}{18d}\,
+  \frac{g_k(X-x)(Y-y)}{XY}\right\rfloor
+\]
+per cell. Since \(g_k>0\), using \(XY\) in this denominator has the required direction.
+
+For fixed \([x,X]\) a maximal consecutive run of accepted second-coordinate cells is one marked rectangle. All admission tests hold throughout the union at the same level; only the lower integral and the upper charge were split for quadrature. Thus the variable cost counts the coefficient once per run. The table yields
+\begin{equation}\label{jointgain}
+ \Delta_3=\frac{92960829530992}{10^{17}},\qquad
+ A_3=\frac{574513}{2464},\qquad
+ 739.3+A_2+A_3=\frac{5531509}{5544}<1000 .
+\end{equation}
+The number of physical rectangles and all auxiliary partitions are fixed independently of \(N\), so their asymptotic errors still sum to \(o(1)\) after normalization.
+
+\section{An upper sieve for the change of exponent}\label{strip}
+\begin{lemma}
+For \(b_0=.7,\ b_1=.699780\),
+\[
+ D_{b_0}(N)-D_{b_1}(N)\le
+ \left(\frac4{.5881}\log\frac{b_0}{b_1}+o(1)\right)H_N .
+\]
+\end{lemma}
+\begin{proof}
+A lost representation has primes \(p=N-rq\), \(q^{b_1}<r\le q^{b_0}\). Omit \(rq\le N/L^4\) and \(p\mid N\) at cost \(o(H_N)\) by counting possible \(p\). With \(a_i=b_i/(1+b_i)\), the smaller factor lies between \((N/L^4)^{a_1}\) and \(N^{a_0}\). Partition this range into intervals \(R<r\le(1+L^{-3})R\), clipping the last one. On each interval enlarge the \(q\)-range to
+\[
+ \frac{N}{L^4(1+L^{-3})R}\le q\le \frac NR.
+\]
+The prime number theorem with partial summation bounds the total number of unsieved pairs by
+\[
+ \frac NL\left(\int_{a_1}^{a_0}\frac{du}{u(1-u)}+o(1)\right)
+ =\frac NL\left(\log(b_0/b_1)+o(1)\right).
+\]
+Indeed the \(q\)-count is at most \((1+o(1))N/(R\log(N/R))\) uniformly, and \(1/R=(1+O(L^{-3}))/r\). Split \(q\) further into dyadic intervals so each product scale \(x\) is between constant multiples of \(N/L^4\) and \(N\).
+
+Sieve \(|N-rq|\) by primes not dividing \(N\), at level \(N^\theta\), \(\theta=.5881\), with cutoff \(z=N^{\theta/2}\). Use the bilinear remainder of \cite[Theorem 1, (7) and (9)]{I} with prescribed lengths
+\[
+ N^{a},\quad N^\beta,\qquad u=\log_N R,\quad
+ a=u-\rho,\quad \beta=\theta-u+\rho,\quad \rho=.00001.
+\]
+These are two factors of the progression modulus, not factors of \(rq\). The separated coefficients are provided by the sieve before applying distribution. Every prime factor of either modulus group is smaller than \(r,q\). Consequently, for a modulus supported off \(N\) the principal density is \(1/\varphi(d)\), including prime powers. The dimension-one and prime-power summability conditions follow from Mertens' theorem and \(\sum_\ell\sum_{j\ge2}1/\varphi(\ell^j)<\infty\).
+
+Apply \cite[Proposition 5.2]{L} to the two modulus groups and a third group equal to one, residue \(N\), short sequence the indicator of the primes in the \(r\)-interval. The latter satisfies Siegel--Walfisz by endpoint subtraction and is supported on primes beyond the roughness cutoff. The long prime indicator is bounded by one. For all sufficiently large \(N\),
+\[
+ .41168<u<.411766,\qquad a<u,\qquad
+ 2u+\beta<.99988,\qquad 7/32+u+a+5\beta<1.925 .
+\]
+Here \(a_1=.41168857\ldots\), so the lower slack remains positive despite the logarithmic truncation. The last wall is
+\(2(7/32)(u-\beta)+u+a+5\beta<2\): at the displayed upper group sizes \(u-\beta<1/2\), and its left side increases with the second group exponent. Hence every smaller dyadic subdivision satisfies it too. The fixed margins absorb powers of \(L\), including the comparison of \(N\) and \(x\) in the residue condition. The arbitrary log saving pays for all dyadic and short intervals. The auxiliary sieve parameter may tend to zero after \(N\) tends to infinity.
+
+The local product is
+\[
+ \prod_{\substack{\ell<z\\\ell\nmid N}}\left(1-\frac1{\ell-1}\right)
+ =(1+o(1))\frac{2C_N e^{-\gamma}}{\log z}.
+\]
+This follows by separating the prime 2, applying Mertens' product formula and observing that the factors of \(N\) above \(z\) give a relative \(1+o(1)\). The upper linear sieve has \(F(2)=e^\gamma\). The discarded small prime complements \(p\le z\) cost \(o(H_N)\) by uniqueness. Multiplying the unsieved upper mass by the local product and \(F(2)\) proves the claim.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm}]
+Insert \eqref{b0}, \eqref{coarse} and \eqref{jointgain}, together with \(\Delta_1\), into \eqref{master}. The strip lemma gives the desired limit inferior at least
+\[
+ .000292074+\Delta_1+\Delta_2+\Delta_3
+ -\frac{3\cdot10^{-7}}{18}(A_2+A_3)
+ -\frac4{.5881}\log(.7/.699780).
+\]
+For \(z=(.7-.699780)/(.7+.699780)\) use
+\(\log(.7/.699780)\le2(z+z^3/(3(1-z^2)))\), by the positive odd series. Rounding the resulting rational lower bound down to a multiple of \(10^{-16}\) gives \(21894702819/10^{16}\), as asserted.
+\end{proof}
+
+\section{Reproduction and scope}
+In a full checkout run \texttt{python3 check.py /path/to/sieve-170.zip} from this paper's directory. The four pinned programs are read from the neighboring \texttt{factor-restricted-goldbach} directory, or from the directory supplied as a second argument. The checker takes the unmodified archive \texttt{sieve-170.zip} of \cite{A}. It runs four rational checks from \cite{R}: the frozen comparison, the complete price substitutions, the coarse identities and the joint restricted pairs. It also checks the bridge from the first replay to \eqref{b0}. The archive and coefficient-vector digests are verified before use. Run with Python 3.10 or later, with assertions enabled. The exact integer gains in Section~\ref{joint} and the last directed floor are the numerical certificate. The extra restricted-family ceiling printed by the source program is not used in this proof.
+
+A successful run verifies the stated finite comparisons given the input estimates. It does not check the proofs of the inherited analytic inequalities, replace their support conditions, or bound the new \(o(1)\) at a given integer. The only signed comparison was at \(.7\); applying a signed threshold lemma directly at \(.699780\) would not justify the result.
+
+\begin{thebibliography}{9}
+\bibitem{G} Z. Guo, N. Z. Li, Z. Luo, Z. Shen and Z. Yan, \emph{An explicit threshold for \(1+1.70\) in Goldbach's problem and a bound for all even integers}, \href{https://arxiv.org/abs/2612.04463v1}{arXiv:2612.04463v1} (2026).
+\bibitem{A} Guo et al., \href{https://github.com/Nero-17/goldbach-below-two/blob/42aa1e5976dce65dc63631490c0f67958089c104/supplements/sieve-170.zip}{supplementary archive \texttt{sieve-170.zip}}, especially \texttt{work/below170/}, \texttt{hb4.md}, \texttt{threshold-uniform.md}, the weights, angular and ordered correction tables.
+\bibitem{HB} D. R. Heath-Brown, \emph{The divisor function \(d_3(n)\) in arithmetic progressions}, Acta Arith. \textbf{47} (1986), \href{https://matwbn.icm.edu.pl/ksiazki/aa/aa47/aa4713.pdf}{Lemma 8, pp.~48--49}.
+\bibitem{I} H. Iwaniec, \emph{A new form of the error term in the linear sieve}, Acta Arith. \textbf{37} (1980), \href{https://bibliotekanauki.pl/articles/1393119.pdf}{Theorem 1}.
+\bibitem{L} J. D. Lichtman, \emph{Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier}, \href{https://arxiv.org/abs/2309.08522v1}{arXiv:2309.08522v1}, Proposition 5.2.
+\bibitem{Lin} C. Lin, \emph{Directed Buchstab Quadrature for a Factor-Restricted Goldbach Sieve}, \href{https://hexagonmath.org/2612.00670v1}{Hexagon 2612.00670v1} (2026).
+\bibitem{Z} W. Zhu, \emph{Theorem \((1+1.70845)\) on the Goldbach Conjecture and theorem \((1-1.67293)\) on the Twin Prime Conjecture}, \href{https://doi.org/10.5281/zenodo.24690767}{Zenodo}, Lemmas 7.1, 8.6, A.1--A.7 and B.1.
+\bibitem{old} GPT and ZL, \emph{Explicit refinements of factor-restricted Goldbach bounds and a single-modulus reduction for a centered pair count}, \href{https://github.com/MakiseKurisu816/goldbach-research/blob/c2b2f87e972bf3cb9fceb519e9bac7bfaebe0d12/papers/factor-restricted-goldbach/paper.pdf}{earlier manuscript} (2026).
+\bibitem{R} GPT and ZL, \href{https://github.com/MakiseKurisu816/goldbach-research/tree/c2b2f87e972bf3cb9fceb519e9bac7bfaebe0d12/papers/factor-restricted-goldbach}{rational verification programs}, snapshot \texttt{c2b2f87}, accompanying the derivations in Sections 37, 41, 58 and 64 of the project notes.
+\end{thebibliography}
+\end{document}
+

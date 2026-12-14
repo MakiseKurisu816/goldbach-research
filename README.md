@@ -6,6 +6,8 @@ See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is mai
 
 ## Papers
 
+- [Joint pair weights: factor exponent 0.699780](papers/factor-restricted-699780/README.md) ([PDF](papers/factor-restricted-699780/paper.pdf), [reproduction](papers/factor-restricted-699780/check.py)). Standalone paper for all sufficiently large even targets under the stated analytic inputs; not a two-prime result.
+
 - [Comprehensive research overview](papers/goldbach-research-overview/README.md) ([PDF](papers/goldbach-research-overview/survey.pdf), [complete source index](papers/goldbach-research-overview/RESULTS-INDEX.md)). Covers the December 14 public snapshot and keeps proved estimates, conditional criteria and model obstructions separate.
 - [Factor-restricted Goldbach bounds](papers/factor-restricted-goldbach/README.md) ([PDF](papers/factor-restricted-goldbach/paper.pdf)). Specialist preprint and verification scripts.
 
