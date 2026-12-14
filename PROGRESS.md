@@ -2124,6 +2124,20 @@ From checkpoint 41 the directed b=.700000 starting coefficient is at least .0002
 
 This is a sharper factor restriction with the same qualification on the imported inputs, not an improved retained 8B lower bound. No literature-priority claim is made.
 
+**Fourth-tag refinement: .699875 now clears the conservative fees.** The preceding two-count comparison alone cannot certify .699875; adding the following genuine ordered lower leaf can. The achieved result, with the same imported asymptotic inputs, is now **1+1.699875**. No explicit starting point or prime-pair result follows.
+
+Consider the existing row 2001, which is minus the indicator of at least one band-zero prime (band exponents [100/1149,.105)). If k counts those distinct labels, its exact polynomial identity is
+
+    −1_(k≥1) = −k + binom(k,2) − binom(k,3) + 1_(k≥1) binom(k−1,3).
+
+The last term counts exactly four-tag sets that contain the actual least band-zero prime of the row. The earlier rough root already excludes smaller primes below the band, so in that last count the rest is sifted at the smallest marked exponent w, not at an invented lower cutoff. Repeated primes in the fixed exponent band cost a negligible amount. Resolve the first three terms by the imported band-zero singleton upper, pair lower and triple upper prices. The required fourth-tag compensation against the old full row is exactly 21530307482559/70000000000000000.
+
+For the ordered exponents w≤z≤y≤x in the band, take the mask x+y and level B=(1+x+y)/2 with small downward slack; the remaining level is R=B−x−y−z−w. The ordinary full and complementary Rosser-square conditions hold on this narrow box. The mask checks are 2B−(x+y)≤1, 2B+3(x+y)≤1.84, 2B+2(x+y)≤1.63, and 39B+34(x+y)≤30.735, all with the required fixed slack after shrinking the level. This uses the ordinary lower sieve, not an extra H40 discount or a price for a different marked leaf. It gives the nonnegative density 4 log(R/w−1)/R where R>2w, and zero elsewhere, against the reciprocal four-tag measure.
+
+**Directed quadrature.** Set ell=R−2w. The first two nonnegative atanh terms bound the integrand below by 8 ell_+/(R² wzyx) + 8 ell_+³/(3R⁴ wzyx). Partition the four ordered coordinates into the 70 ordered cells from five equal bands. For the linear term, use the single affine tangent to the jointly log-convex function 1/(R² wzyx) at the cell means. The tangent is nonnegative on the whole cell by its endpoint bound. Thus multiplying it by ell, not ell_+, remains a lower bound even where ell<0. Its integral is determined exactly by the means and covariances of uniform order statistics within each repeated cell. For the cubic term take the worst denominator and apply Jensen to ell_+³. The [exact replay](papers/factor-restricted-goldbach/verify_fourth_refinement_699875.py) verifies a lower greater than .0003107242, leaving a strict net gain over the required fourth-tag compensation.
+
+The row coefficient is 5518800/1108800, with overall divisor 18. Add this credit to the preceding two-count comparison, retaining its full fee and paying two further coefficient units at the same imported finite price for the fourth-tag refinement. With the unchanged thin-strip charge, the directed b=.699875 margin is greater than **4.68·10^−7 H_N** before the final o(H_N). The new calculation replaces only this entire lower-count pricing inequality at fixed pointwise weights; no angular credit or marker is reused. The retained 8B floor does not change.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
