@@ -628,6 +628,29 @@ The small unrounded margin from the twentieth checkpoint is about $.00001012H_N$
 
 The [comprehensive research overview](papers/goldbach-research-overview/README.md) is now available as a [PDF](papers/goldbach-research-overview/survey.pdf), with a [complete source index](papers/goldbach-research-overview/RESULTS-INDEX.md). It covers the pinned public snapshot `2e1c092`, including 120 mathematical notes, one verifier, all 176 chronological headings and the specialist preprint. It is a synthesis with selected worked arguments and precise dependencies, not a new binary Goldbach proof or an independent reproof of every indexed note.
 
+### Twenty-second checkpoint: abundant nonzero shifts can coexist with a zero central count
+
+This is an unconditional **Boolean-label model on the actual integer reflection line**, not a statement about the genuine prime indicator. It strengthens the sixth checkpoint's perturbation test in a different way: every locally admissible nonzero shift in a fixed central window can simultaneously have the full rough-profile model main term, while the central shift is identically zero. Hence proving abundance at all neighboring nonzero shifts, even jointly with first marginals of the correct scale, does not by itself control the missing zero shift.
+
+Put $L=\log N$, $z=\exp(\sqrt L)$, $I=[.3N,.7N]\cap\mathbb Z$ and $\rho=e^\gamma/\sqrt L$. On the carrier $C=\{n\in I:P^-(n(N-n))>z\}$, there exist Boolean labels $X_n$ such that
+$
+ X_nX_{N-n}=0\text{ for every }n,\qquad
+ \sum_{n\in I}X_n=(.4e^{-\gamma}+o(1))\,\mathfrak S(N)N/L^{3/2}.
+$
+In addition, uniformly for every integer $0<|h|\le .1N$,
+$
+ \sum_{n+j=N+h}X_nX_j
+ =\rho^2\,|I_h|\prod_{p\le z}(1-\nu_p(N,h)/p)+O_A(N/L^A)
+ \qquad\text{for every fixed }A,
+$
+where $I_h=I\cap(N+h-I)$ and $\nu_p(N,h)$ is the number of distinct residues in $\{0,N,h,N+h\}\pmod p$. The product vanishes for an inadmissible shift. For even $N$, admissibility is exactly that $h$ be even and that $3\mid N$ or $3\mid h$. At admissible shifts $|I_h|\gg N$ and the product is $\gg(\log z)^{-4}$, so every nonzero admissible shifted count is $\gg N/L^4$. The same labels work for all these shifts and, below, all residue classes. Constants in $O_A$ need not be uniform in $A$.
+
+**Construction.** Remove the midpoint, and for each two-element orbit $\{n,N-n\}\subset C$ independently label its first point, its second point, or neither, with probabilities $\rho,\rho,1-2\rho$. Outside $C$ use zero. The central correlation vanishes exactly. At $h\ne0$ the two points on a contributing edge belong to different orbits, apart from the possible repeated point at $(N+h)/2$. Thus the expected shifted count differs by $O(1)$ from $\rho^2$ times the number of integer rows in $I_h$ avoiding the four residue roots for every $p\le z$. The single sum has expectation $\rho|C|+O(1)$.
+
+**Uniform sieve and concentration.** Apply even and odd Bonferroni truncations at adjacent orders around $K=2\lceil(\log\log N)^2\rceil$ to the four forbidden residues. Each retained CRT modulus is at most $z^{K+1}=N^{o(1)}$ and has at most $4^{\omega(d)}$ classes. The sum of CRT rounding errors is $N^{o(1)}$, uniformly in $h$ and in the interval endpoints. The difference in continuous densities between the two truncations is at most $(\sum_{p\le z}4/p)^{K+1}/(K+1)!$, so the two-sided error on an interval of length $O(N)$ is $O_A(N/L^A)$ for every fixed $A$. The identical two-root argument and Mertens give $|C|=(.4+o(1))N e^{-2\gamma}\mathfrak S(N)/L$. Changing one orbit changes a fixed ordered shifted count by at most four. The bounded-difference inequality and a union bound over $O(N)$ shifts yield simultaneous fluctuations $O(\sqrt{N\log N})$. The same argument in any prescribed residue class $a\bmod q$, $1\le q\le N$, has at most $O(N/q+1)$ relevant orbits and changes that class count by at most two. A union bound over all these classes gives simultaneous discrepancy from its model expectation $\rho|C\cap\{n\equiv a\bmod q\}|$ of $O(\sqrt{(N/q+1)\log N})$. These conclusions hold together for some realization and imply the asserted errors.
+
+**Scope.** The labels are artificial, and the residue assertion compares them to their own carrier model, not to genuine prime counts at every modulus. The exact central zero is obtained by an orbit coupling. The result excludes a deduction based only on the presence, asymptotic size, and admissibility of nearby nonzero labels and coarse first marginals; it does not exclude deductions using stronger prime-specific information or genuine joint arithmetic. No bound on the actual prime-pair count is claimed.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
