@@ -46,7 +46,7 @@ The [Liouville criterion and directed replay](quarter-rough-liouville-binary-cri
 
 ### Additional fixed-target parity and covariance checks
 
-- The [two- to four-factor criterion](two-to-four-factor-covariance.md#two-true-labels-bound-the-high-rank-self-pairing) now gives an actual lower bound of 90.238% of the angular product. A uniform independent lower bound of 95.122% would exclude a null.
+- The [coupled four-factor criterion](coupled-rough-covariance.md) gives an actual lower bound of 90.743%. A uniform independent lower bound of 94.620% would exclude a null. The [earlier proof](two-to-four-factor-covariance.md) avoids the extra Heath–Brown transfer.
 
 - The [rough-composite covariance criterion](rough-composite-covariance-binary-goldbach.md) uses only an indicator of rough composites with two to six factors; the directed deficit under a null is greater than 0.04581757. An independent lower bound is missing.
 - The [near-half-wall parity criterion](half-wall-signed-parity-reduction.md) localizes the required signed discrepancy to small-factor rows and balanced odd-rank composites.
