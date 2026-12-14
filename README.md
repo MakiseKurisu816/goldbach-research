@@ -1,5 +1,7 @@
 # Goldbach Research
 
+[Latest research checkpoint: binary Goldbach and the verified 0.699691 secondary bound](notes/research-checkpoint-binary-goldbach-2026-12-14.md).
+
 [Read the progress log in short math-friendly pages](progress-pages/README.md).
 
 A public research log on the strong Goldbach conjecture, with checked intermediate results, open questions, and references. No proof is claimed.
