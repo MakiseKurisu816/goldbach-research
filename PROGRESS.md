@@ -588,7 +588,21 @@ In the two exceptional two-column cells, the angular factor in the displayed upp
 
 As a separate elementary check that some strict global improvement follows from the published theorems alone, set $M=E_7(14000)$ and $\eta=1/(2500M^{2500})$. For $N<M$ their representation at $.9996=2499/2500$ has either $r=1$ or $r^{2500}<q^{2499}$ by unique factorization. Taking logs of the integer gap shows $.9996-\log r/\log q\ge M^{-2499}/(2500\log q)\ge\eta$. For $N\ge M$ their stronger large-$N$ exponent applies. This elementary improvement is much smaller than $.99959955$ above.
 
-Both statements improve particular bounds in the cited paper and are weaker than binary Goldbach. No claim of an asymptotic record is made: a [December report](https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm) describes a further Our Proof result at “$1+1.69$”; this checkpoint does not rely on or independently verify that reported result.
+**Refinement at the same explicit threshold.** A smaller gain in the large-$N$ exponent also preserves the original threshold: for every even $N\ge E_7(14000)$,
+$
+ D_{.699997995}(N)>4\cdot10^{-7}H_N.
+$
+This uses only the statement of Theorem 3.12 and an explicit two-linear-form sieve, not its unrounded error ledger. To check the new strip let $b_0=.699998$, $b_1=.699997995$, $a_i=b_i/(1+b_i)$, and $L=\log N$. Here $L\ge10^{20}$. As above, $rq\le N/L^4$, the prime complement dividing $N$, and the prime complement at most $N^{.1}$ cost together less than $10^{-12}H_N$ (use $C_N>1/2$). Else $r$ lies between $R_-=(N/L^4)^{a_1}$ and $R_+=N^{a_0}$, and $X=N/r>N^{.588}$, $q>N^{.58}$, $r>N^{.41}$.
+
+For $t\ge2$ the elementary estimate $|\sum_{p\le t}\log p/p-\log t|\le4$ follows by comparing $\log(\lfloor t\rfloor!)$ with $\lfloor t\rfloor\sum_{p\le t}\log p/p$ above and below: use $\vartheta(n)<4n$ from dyadic central binomial coefficients, and $\sum_{m\ge2}\log m/[m(m-1)]<2.1$ to bound the contribution of powers. It gives
+$
+ \sum_{R_-<r\le R_+,\ r\ {\rm prime}}\frac1r
+ \le \frac{(a_0-a_1)L+4a_1\log L+8}{a_1(L-4\log L)}
+ <4.22\cdot10^{-9}.
+$
+For each such $r$, apply the Selberg upper square to $q(N-rq)$ on $q\le X$, with cutoff $y=X^{.16}$ and divisor level $D=X^{.49}$. Both true primes exceed $y$ and $r>y$. Modulo $\ell\le y$ the number of forbidden roots is $\nu_\ell=1$ if $\ell\mid N$, and 2 otherwise. The unrestricted Selberg denominator is $\prod_{\ell\le y}(1-\nu_\ell/\ell)^{-1}$; its independent reciprocal weights have $\log$-divisor mean at most $2\sum_{\ell\le y}(\log\ell)/\ell\le .32\log X+8$. Markov therefore leaves at least a third of the mass below $D$. The inverse product is at most $2.01C_N/(\log y)^2$: use the Euler factor for the twin-prime product, bound its omitted tail by the inverse of $\prod_{n>\lfloor y\rfloor}(1-(n-1)^{-2})$, and use $\prod_{\ell\le y}(1-1/\ell)^{-1}\ge\sum_{n\le y}1/n\ge\log y$. Selberg weights of magnitude at most one give CRT error at most $D^2(1+\log D)^2$, which is less than $C_N X/(\log X)^2$ in this range. Including it, the per-$r$ count is at most $240 C_N X/(\log X)^2$. Summing the reciprocal bound, the cost is less than $3.02\cdot10^{-6}H_N$, including the early exclusions. This is strictly below the theorem's $3.439258\cdot10^{-6}H_N$.
+
+These statements improve particular bounds in the cited paper and are weaker than binary Goldbach. No claim of an asymptotic record is made: a [December report](https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm) describes a further Our Proof result at “$1+1.69$”; this checkpoint does not rely on or independently verify that reported result.
 
 ## 2026-12-13
 
