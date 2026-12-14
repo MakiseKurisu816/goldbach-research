@@ -36,6 +36,10 @@ This excludes the specified transfer as a way to erase positive $`g`$ while pres
 
 The [new composite probe](signed-shell-bounded-composite-probe.md) gives a real fixed-target lower bound of $`0.97599987-g-o(1)`$ at cutoff 0.498, with no rough-density subtraction error. It is a different probe from the previous $`0.9267-g-o(1)`$ test. An independent uniform upper below the new threshold remains open.
 
+### Quarter-rough parity reduction
+
+The [Liouville criterion and directed replay](quarter-rough-liouville-binary-criterion.md) give an alternative direct sufficient condition. Under the cited distribution inputs, a uniform upper bound of 0.013 in the uncorrected version, or 0.131 with the forty-generation correction, on the specified normalized Liouville correlation would suffice. The correlation bound itself is open. The remaining input for the [composite-probe approach](signed-shell-bounded-composite-probe.md#two-nonnegative-composite-probes) can also be written using two nonnegative composite-supported probes.
+
 ## Checked secondary result: factor-restricted exponent 0.699691
 
 The [1+1.699695 preprint](../papers/factor-restricted-goldbach-1.699695/README.md) extends to 1+1.699691 with the same analytic inputs, signed chart at 0.7, and fixed thin-strip level 0.5881. This concerns sufficiently large even targets, without a new effective starting point.
