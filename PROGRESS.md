@@ -1918,6 +1918,32 @@ Dropping only $g\ge0$ gives the stronger unconditional composite-square floor. I
 
 **Upper price from the same mixed envelope.** In the preceding comparison set L7=|V7|, H=|V| on ranks at least nine, and H_minus=V_minus on ranks at least nine. By nonnegativity and symmetry of the bracket, [V,V] is at most [L7,L7]+2[L7,H_minus]+[H,H]. Apply the deterministic rank-seven envelope with L7 or H_minus on the opposing arm, and the four-marker square bound on H. Since d(L7)+2d(H_minus)=−d(V)+d(H)<.00973+.00394, the resulting upper price for [V,V]/B is at most 1.376(.01367)+.067^2=.02329892, up to o(1), instead of .248^2. Thus the current uniform sandwich on exactly this carrier is **48.05475+g/B−o(1) ≤ [F4,F4]/B ≤ 48.19478+g/B+o(1)**. The new sufficient comparison is a uniform lower bound strictly above 48.19478B with fixed margin; it has not been proved.
 
+**Sharper harmonic tail and low-rank crossed price.** The same fixed carrier satisfies the improved unconditional sandwich
+
+    48.0744793 + g/B − o(1) ≤ [F4,F4]/B ≤ 48.1681959 + g/B + o(1).
+
+The single-prime comparison is 7.99762865−o(1) ≤ ([P,F4]+g)/B ≤ 8.03581698+o(1). In particular the actual quartic floor improves again, but the new sufficient strict threshold 48.1681959B has not been reached.
+
+**Absolute angular tail.** For odd h≥9, in the sine Fourier representation of the quartic use Cauchy with the product of u_i^a on the simplex, taking a=8/h. The first norm is Gamma(a)^h/(h! Gamma(8)). For the second use y=tx≤x in the two-frequency integral and then v_i=xu_i, so its scale cancels exactly. The one-slot integral is
+
+    integral from 0 to infinity of 4 sin(v) sin(tv) dv/v^(1+a)
+    = pi[(1+t)^a−(1−t)^a]/[Gamma(1+a) sin(pi a/2)].
+
+Absolute interchange is justified for a<1 by O_a(t^a) on the absolute integral, because the final t power is t^(−5+ah)=t^3. Thus the bound for d(|V_h|) is 24/(pi h!) times the square root of 2/(7!) · [h²/(32 sinc(4pi/h))]^h · I_h, where I_h is the integral of t^(h−5) times ([(1+t)^a−(1−t)^a]/t)^h on [0,1]. The bracket grows by its positive odd-binomial expansion. Use right grid endpoints at 1/2000 with exact t^(h−5) mass; evaluate the fractional powers by directed integer h-th roots. For the tail h≥21 use I_h≤256/(h−4) and a successive-rank ratio below .26.
+
+For h=9 a better bound uses a=1 and exponential frequency damping followed by Fatou. After the change to v_i the residual scale is sum v_i; distinguish one slot. The unmarked kernel becomes 2pi t and the marked kernel is bounded by 2log((1+t)/(1−t)). Their t integral uses integral from 0 to 1 of t³log((1+t)/(1−t)) dt=2/3. This gives d(|V_9|)≤(24/(pi·9!)) sqrt(24(2pi)^8/8!) <.00080051. Combining the grid and tail gives d(H)<.000905 and d(H restricted to ranks ≥13)<.000013, where H=|V| restricted to ranks ≥9. In units 10^−15 the checked upper sums are 904560824297 and 12667449758.
+
+For the signed masses, refine the earlier cosine/sinc directed grid to width 1/10000 with Taylor upper degree 20 and lower degree 22. The signed rank-≥9 alternating sum lies between .0004114742 and .0004120485, and d=−d(V) lies between .0092853 and .0092946. Thus d(V_+)<(.000905+.000413)/2=.000659.
+
+**Deterministic low-rank price.** For ranks 9 and 11 use four least tags as before. The remaining j=5 or 7 differences act on a step averaged over the four centered box shifts. After differencing first in the least residual coordinate, the remaining subsets whose shifted sum hits an interval of that length are an antichain; by Sperner the signed sum has absolute value at most binom(j−1,(j−1)/2). The quartic step amplitude is 384 times the product of the four tags. Hence the deterministic angular price against any opposite nonnegative compact test is at most
+
+    64 binom(j−1,(j−1)/2) integral from j to infinity of
+    ds / [(s+1)(s+2)(s+3)(s+4) min(1,(s−4)/4)].
+
+This uses the same tag-dependent quotient square and product BV as the four-tag comparison above. Left mesh 1/1000 through 100 plus tail 64 binom(j−1,(j−1)/2)/(3·100^3) gives upper bounds .541313 and .527646. The common envelope .542 therefore prices both ranks against any opposite tail. For H' on ranks at least 13, the four-tag Cauchy integral starts at s=9; since the product of the four factors is at least (s+2.4)^4 there, its square-root price is <.0144. Consequently [H,H]/B ≤ .542(.000905+.000013)+.0144²+o(1)=.000704916+o(1).
+
+Finally retain the directly priced rank-seven envelope 1.376 and the one-arm sign price kappa=896/249. The lower correction to 48+g/B is at least (16−2kappa)·.0092853−2(kappa+1.376)·.000659−.000704916. The upper correction is at most 16·.0092946+2kappa·.000659+1.376(.0092946+.000905)+.000704916. These produce the stated directed endpoints on the original actual composite rows. Neither the retained 8B floor nor the prime-pair count is certified by this comparison.
+
 ### Fifty-second checkpoint: a genuine two-tag composite lower bound on the reflected prime line
 
 Use the interval and full binary normalization $B_I=\mathfrak S(N)|I|/(\log N)^2$ of checkpoint 43. Write scaled prime exponents as $x=7\log_N p$. With $d=1/2000$ and $e=1/4000000$, for every sufficiently large even $N$ there are at least
