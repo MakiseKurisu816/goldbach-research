@@ -1176,6 +1176,26 @@ For $j\ge1$ it is $O(L^{j-4}r/\varphi(r))$ by partial summation of the Möbius p
 
 What is new here is the finite-degree isolation and its compatible fixed-target signed transfer. It does not replace the unresolved prime–triple and triple–triple arithmetic.
 
+### Thirty-seventh checkpoint: factor exponent .699970 from a frozen-policy replay
+
+Using the signed row estimates and angular receipts of [Guo et al.](https://arxiv.org/abs/2612.04463), the repository's sufficiently-large-even conclusion improves to **$1+1.699970$**: for all sufficiently large even $N$ there are primes $p,q$ and $r=1$ or prime with $N=p+rq$, $r\le q^{.699970}$. This is an asymptotic deduction, with no new explicit threshold and no change to the all-even result. It uses the analytic inputs in the cited work; the replay checks the new rational weights and accounting, not every underlying analytic estimate. The result is consistent with checkpoint 35: $.699970>.6999$, and neither of them reaches $.69$.
+
+**New coefficients, old analytic policies.** The [exact verifier](papers/factor-restricted-goldbach/verify_reweighted_699970.py) contains the 190 signed row magnitudes and 20 nonincreasing marked penalties, with denominator 1,108,800. Use the same pinned authors' archive as in checkpoint 35; the verifier checks both input and coefficient digests. It checks the good-label upper 18 for all 350 patterns of ranks one and two, equality 18 on $(24,24)$, the sign of the net ordinary root, and absolute expanded coefficient budget at most 739.3. The signs of the 190 row prices are unchanged, including the eight complete row replacements from the source.
+
+For every previously positive angular pattern keep exactly the previously chosen receipt policy. Recompute its clipped charges at the new coefficients and penalties. Specifically, for $a$ marked positions with deductions $d_i$, convexity gives $(W-\sum_i d_i)_+\le a^{-1}\sum_i(W-a d_i)_+$; the capped credits in the frozen policies therefore still apply. The verifier reconstructs the old total charge exactly before changing any weights. There are 15,659 positive patterns after reweighting. For all 456 newly positive patterns use the archive's coarser universal price **6.66983267** with no marked discount or special local saving. Their normalized weighted angular mass is exactly $4476736525244993/11088000000000000000$. The previously positive patterns do not borrow any of the newer excluded-pair-only discount.
+
+**Evaluate only at $b_0=.700000$ first.** This leaves the signed-weight transfer within the range of the authors' supplement threshold lemma. The analytic inputs are the same signed marked rows, their four-mark extension in Section 3.4, and the angular integral rates of the preprint. The worst-direction finite budget used in the computation is
+$
+ 21\cdot10^{-6}+\frac{3\cdot10^{-7}}{18}\,739.3 .
+$
+Here the three fixed errors are retained and the expanded coefficient count pays each absolute signed term as in the supplement. The excluded region at $b_0$ has both primes in band 24 up to the low-product truncation, and we charge it at $6.633776680679\log(1/b_0)$. After including the coarser price on the newly positive patterns, the replayed pre-exclusion coefficient is $2.3664273213787634\ldots$.
+
+**Transfer only the extra actual thin strip.** Now apply the argument of checkpoint 30 to the actual prime triples lost when going from $b_0=.700000$ to $b_1=.699970$. For sufficiently large $N$, the smaller-factor exponents lie between $.411754$ and $.411765$ after dropping the negligible low-product region. Thus the same prescribed two lengths $N^{.41175},N^{.17645}$ have fixed slack in the first modulus group and in all the inequalities of Lichtman's Proposition 5.2. The extra charge is at most
+$
+ \frac{4}{.5882}\log(.700000/.699970)+o(1)
+$
+in $H_N$ units. The resulting margin exceeds **$6.217\cdot10^{-7}$** in the limit, as checked with rational positive-series upper bounds for both logarithms. This step uses no extrapolation of the signed-weight transfer to the new wall: only the two-prime-product thin-strip estimate is used below $b=.7$.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
