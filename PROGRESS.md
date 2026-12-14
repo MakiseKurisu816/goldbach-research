@@ -4086,6 +4086,35 @@ For a prime \(v\) the signed long part is zero; this is a genuine prime terminal
 
 Lower-sieve these remaining cofactors at level exponent \(l=.00749\). Total divisor levels are below .4995 on both regions: on the positive one subtract the two tag exponents through \(t+1.98(.490-t)\) with \(t=\nu(p'u)\), then add \(l\). Ordinary product BV with the real weight \(R^2 B_k/M_k\) therefore applies. The small cofactor lower-sieve multipliers are \(2\log(l/z-1)/l\) at rough cutoffs \(z=.00301\) and \(z=.00201\). The common angular factor per \(h\) is .002, and the additional reciprocal factors are \(\log(.003/.0021)\) and \(\tfrac12\log^2(.99/.51)\), respectively. Multiplying by \(b\) for the first arm and by the signed score lower magnitudes 1 and .992 gives a contribution at most **\(-.10380+o(1)\)** and another at least **\(.16016-o(1)\)** in variance units. These are disjoint true components, not summable estimates of the net score. Both exceed the .0820 target in magnitude. Absolute treatment of either loses a genuine cancellation; the remaining task is to bound the coupled signed remainder.
 
+### Ninety-seventh checkpoint: a short scalar test forces actual opposite-sign composite products
+
+Use the symmetric central, unit bracket of §82, in its normalized logarithmic units, and \(g=[P,P]\). Fix \(b=.132\), \(r=2/15\), and a smooth nonincreasing \(\psi\) on \([0,\infty)\) with \(0\le\psi\le1\), equal to one on \([0,b]\), vanishing on \([r,\infty)\). Set
+\[
+ h(t)=(1-t)\psi(t),\qquad
+ S(m)=\mu^2(m)\sum_{d\mid m}\mu(d)h(\log_N d),\qquad Y=S-P.
+\]
+Every central prime has \(S=1\), so \(Y\) is supported on composites. Then
+\[
+ [S,S]=[P,S]=1+o(1),\qquad [Y,Y]=g-1+o(1).
+\]
+In particular, at a genuine null the ordered actual opposite-sign contribution satisfies
+\[
+ [Y_+,Y_-]\ \ge\ \tfrac12+\tfrac12\big([Y_+,Y_+]+[Y_-,Y_-]\big)-o(1).
+\]
+No positive-semidefinite assumption on the reflected bracket is made. The **negative arm** of every such product has at least two prime factors of exponent below \(2/15\), whose entire below-\(2/15\) label product has exponent greater than .132. This is a required actual signed contribution, not a bound from above that excludes it.
+
+**Arithmetic normalization.** Open the squarefree masks as in §82, truncating each square tag at \(N^\zeta\), \(0<\zeta<(.5-r)/3\), and expand the unit mask in divisors of \(N\). The errors of truncation cost a power by divisor moments; the principal tails are bounded by log powers times \(N^{-\zeta+o(1)}\) from \(\sum_{k>K,d\le N^r}1/[d,k^2]\ll(\log N)K^{-1+o(1)}\) (with the corresponding totient factor for the prime-arm sum). For the square the CRT floor error is \(O(N^{2r+2\zeta+o(1)}(\log N)^2)=o(N)\): the number of actual square tags is at most \(N^\zeta\) per arm and ordinary divisor multiplicities are harmless. For one prime arm use weighted BV at modulus \([k^2,d]\le N^{r+2\zeta}\) in residue \(N\), with central smoothing and the same squarefree truncation.
+
+In Mellin harmonic variables the paired and unary local factors off \(N\) are respectively \(1-2/p^2-(p-1)(p^{-s}+p^{-t})/p^2\) and \(1-1/[p(p-1)]-p^{-1-s}\), with the unit factors at primes dividing \(N\) as in §82. After extracting one inverse zeta factor per active divisor arm, the harmonic correction has value \(\mathfrak S(N)\) at zero, log-powered absolute norm, and a small fixed positive shift moment of size \(N^{o(1)}\); use the Euler factor estimates of §82 (a \(1/4\) tilt suffices). Split Euler shifts at \(N^{b/2}\). The larger shifts contribute a power-small tail. For any one remaining shift \(u\), write \(h(t)=\int_b^r h''(a)(a-t)_+\,da\). Its harmonic convolution is
+\[
+ \frac1{\log N}\int_b^r h''(a)\,
+        M_1(a\log N-\log u)\,da
+ =\frac1{\log N}+O_A((\log N)^{-A}),
+\]
+where here \(M_1(y)=\sum_{d\le e^y}\mu(d)(y-\log d)/d\) is the scalar harmonic ramp. The prime number theorem gives \(M_1(y)=1+O_A(y^{-A})\), uniformly for these shifts, and \(\int_b^r h''(a)\,da=1\). The central logarithmic weights and singular series therefore give normalized main term one in each identity. In particular this short support calculation uses no joint angular-tail approximation.
+
+**Negative support.** Only primes of exponent below \(r\) can enter a contributing divisor. With no such label the score on a squarefree composite is 1; with just one label \(u\) it is \(1-h(u)\ge0\). With at least two labels whose total is at most \(b\), all their subsums see the affine function \(1-t\), whose Boolean difference is exactly zero in degree at least two. A negative value therefore needs at least two such labels with total greater than \(b\). Finally expand \([Y_+-Y_-,Y_+-Y_-]\) in the symmetric bracket to obtain the true opposite-sign condition.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
