@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### The two-small region in the original unpurified residual
+
+The [original-residual reduction](notes/raw-double-small.md) controls its internal paired error in the full integer-label norm and separates the cross term against the original column. The remaining real-prime payment is an explicit signed sum on \(B<q\le BN^{2\chi}\), with a unique split into the prime ranges through \(Y\), between \(Y\) and \(Z\), and above \(Z\). It is not bounded by this reduction. The [separated-scale calculation](notes/one-scale-dickman-gap.md) cancels only the difference of the already bounded pieces at two selected scales; the conductors with an intermediate prime and the final residual inequality remain.
+
 ### The complete regular strip on the terminal three-prime column
 
 The [complete regular-strip estimate](notes/complete-regular-terminal.md) bounds the sum of the binwise absolute discrepancies by \(O_{\rm ls}(\eta^{.064})\) for **every original regular divisor** on the specified terminal triple column, with \(\gamma>25/224\). This includes the earlier two-high case and the full one-high cofactor range. The one-high proof uses the [short-marker](notes/tilted-short-marker.md) and [giant-slot wall](notes/tilted-giant-wall.md) estimates for genuine signed divisor assignments, along with separate [small](notes/wider-no-giant.md) and [larger](notes/cofactor-perturbation.md) cofactor treatments on the complementary no-giant branch. The low moduli are restored only once, and the original small-sieve caps do not change. The estimate is for this mixed terminal strip, not for the lower-gap mixed terms or the entire reflected residual.
