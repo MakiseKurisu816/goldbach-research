@@ -1024,6 +1024,56 @@ $
 $
 The scalar function $s\mapsto\log(1+y^2s^2)$ on $s\ge0$ has Lipschitz constant $y$. The trace-norm singular-value perturbation inequality gives $|\log D_a(-y^2)-\log D_{a,0}(-y^2)|=o(1)$ under the null for each fixed $a,y$. Thus even a fixed **absolute** separation from this explicit null-model number, in either direction, would force a genuine pair. No such separation uniformly in $N$ is established.
 
+### Thirty-third checkpoint: a true rough prime–Liouville sign for almost all targets
+
+This is a signed arithmetic input rather than a smaller sieve upper charge. It holds for the actual reflected integers and is unconditional, but it is **not** a pointwise estimate for every target.
+
+Use the smooth symmetric weight and notation $[F,G]$, $B=\mathfrak S(N)NI/(\log N)^2$, and unit-prime flag $P_0$ of the retained-row calculation. Let $\lambda(m)=(-1)^{\Omega(m)}$, fix $z=.115$, $y=.36$, and put
+$
+ R_N(m)=1_{P^-(m)\ge N^z}
+ \left(1-\frac12\#\{q\mid m:q\ {\rm prime},\ N^z\le q<N^y\}\right),
+ \qquad \Sigma(N)=[\lambda R_N,P_0].
+$
+For every $A>0$, all but $O_A(X/(\log X)^A)$ even targets in $[X,2X]$ satisfy
+$
+ \frac{\Sigma(N)}{B}
+ =-\rho(1/z-1)
+   -\frac12\int_z^y\frac{\rho((1-a)/z-1)}{a(1-a)}\,da
+   +o(1),
+$
+where $\rho$ is the Dickman function. The constant is strictly negative. In particular the sign is not inferred from a model of independent endpoints. This result alone cannot rule out the possibility that any putative Goldbach exceptions lie in the exceptional set of this estimate.
+
+**Freezing the weights.** Split $[X,2X]$ into $O(\log^6 X)$ intervals based at $x$ of relative width at most $\log^{-6}X$. On one such interval freeze the cuts and smooth weight at $x$. A changed cut at exponent $a=z$ or $y$ can only affect integers with a prime divisor in an interval of relative width $O(\log^{-6}X)$ at $x^a$. Summing $O(X/j)$ over **all integers** $j$ in that short interval gives $O(X\log^{-6}X+X^{1-a})$ affected rows, even before restricting the opposite endpoint to be prime. Terms with a repeated rough factor cost $O(X^{1-z})$. The weight and unit-prime changes also cost $o(B)$ uniformly. Thus the signed statistic on the block is, up to $o(B)$, the additive convolution of two fixed sequences: the signed rough weight $w(m/x)\lambda(m)R_x(m)$ and the prime flag in $[x/5,4x/5]$.
+
+**Major arcs and signed density.** At a reduced $a/q$ with $q\le Q=\log^D X$, use arcs of width $Q/x$. Each sequence's exponential sum there is its continuous transform times $\mu(q)/\varphi(q)$ with an arbitrarily strong log-saving error by Siegel–Walfisz and partial summation. For the signed sequence, expand into ordered products of $j\le8$ primes $\ge x^z$, with coefficient $(-1)^j/j!$ off repeats and with the displayed marked-prime weight. For fixed other factors one prime slot gives the Ramanujan mean in the rational phase: every other factor is a unit as its prime is larger than $Q$. Convert the remaining slots by the prime number theorem; the harmonic sums over the remaining prime slots in $[x^z,2X]$ are uniformly bounded for fixed $z$. Endpoints and the smooth additive phase are handled by partial summation, with at most a fixed power of $Q$ in the error.
+
+Let $u=\log_x t$ for the continuous variable $t$. The resulting unmarked signed density, before multiplication by $w(t/x)/\log x$, is
+$
+ F_z(u)=\sum_{j\ge1}\frac{(-1)^j}{j!}
+       \int_{\substack{a_1+\cdots+a_j=u\\a_i\ge z}}
+       \frac{da_1\cdots da_{j-1}}{a_1\cdots a_j}.
+$
+Multiplying by $u$ and canceling one coordinate gives $uF_z(u)=-1-\int_z^{u-z}F_z(v)\,dv$ for $u\ge z$, with the integral zero below $2z$. Thus $F_z(u)=-\rho(u/z-1)/u$ by the Dickman delay equation. Marking one prime removes one minus sign, so multiplying by $1-\tfrac12$ times the number of marks replaces $F_z(u)$ by
+$
+ F_z(u)+\tfrac12\int_z^y F_z(u-a)\,\frac{da}{a}.
+$
+Both densities have total variation $O(1/\log X)$ in the physical variable on this block. Fourier inversion of the continuous terms, with the prime density $1/\log t$, gives $NI/(\log N)^2$ times the displayed constant, with relative $o(1)$ on the natural scale. Extending the integrals off their truncated arcs costs $O(X/(Q\log^2 X))$ times a polylogarithmic factor.
+
+Summing the rational phases gives $\sum_{q\ge1}\mu^2(q)c_q(N)/\varphi(q)^2=\mathfrak S(N)$ by its local factors. The tail after $Q$ has total absolute value across $N\le2X$ at most
+$
+ O\!\left(X\sum_{q>Q}\frac{\tau(q)}{\varphi(q)^2}\right)
+ =O(XQ^{-1+o(1)}),
+$
+by $|c_q(N)|\le\sum_{d\mid(q,N)}d$. This is an average estimate, sufficient to discard a log-power exceptional set; no uniform tail bound is needed.
+
+**Minor arcs.** Dirichlet approximation on their complement has denominator between $Q$ and $x/Q$. The [Vaughan bound for the prime exponential sum](https://arxiv.org/pdf/1201.6656#page=3) and partial summation give supremum $O_K(X\log^{-K}X)$ for arbitrary fixed $K$ by making $D$ large. By Parseval the mean square of the resulting minor-arc coefficients is $O_K(X^3\log^{-2K}X)$ per block, since the signed sequence has squared $\ell^2$ mass $O(X)$. At error threshold $X/\log^3 X$ this costs $O_K(X\log^{6-2K}X)$ exceptional targets per block. Choose the powers to absorb the number of blocks, the major-arc errors, and the singular-series tail. Dickman positivity gives the strict sign in the statement. The remaining task is not another unsigned sieve constant: it is fixed-target control of this or a related signed correlation on the exceptional targets.
+
+**Localization and a pointwise discrepancy identity.** The same asymptotic in fact holds in every target interval $[X,X+H]$, for $X^{1/3+\epsilon}\le H\le X$, with $O_{\epsilon,A}(H/\log^A X)$ exceptions. It suffices to prove this on blocks of length comparable to $X^{1/3+\epsilon'}$ with $0<\epsilon'<\min(\epsilon,1/4)$ and subdivide longer intervals. Freeze the signed side as above. On each fixed dyadic range $[K,2K]$ of the opposite operand, use the Cramér approximant $M_K(n)$ from [Matomäki–Radziwiłł–Shao–Tao–Teräväinen, (1.1) and Theorem 1.1(ii)](https://arxiv.org/pdf/2411.05770#page=4), with $Y_K=\exp((\log K)^{1/10})$. Replacing the prime flag by $\Lambda(n)/\log n$ costs $o(B)$ from prime powers. Put $D(n)=(\Lambda(n)-M_K(n))/\log n$ on this range.
+
+The cited theorem with the linear phases gives $\|\widehat{D_I}\|_\infty\ll H/\log^C X$ on intervals $I$ of length $H$, except for starts of measure $O_C(X/\log^C X)$ (by partial summation, using its maximal subinterval form). Average the grid shift to select $O_C(X/(H\log^C X))$ bad blocks. For each grid block $I$, only a segment of length $\le2H$ of the bounded signed operand contributes to the target interval. Parseval on this segment and the triangle inequality over all grid blocks give $\|A*D\|_{\ell^2([X,X+H])}\ll_C X\sqrt H/\log^C X$; bad and partial edge blocks use the trivial bound. At threshold $X/\log^3 X$, this leaves $O_A(H/\log^A X)$ bad targets.
+
+The model term itself has the stated main term on **every** target. In the ordered rough-prime products fix all but one prime, of product $b$, and sieve the residue of $N-br$ at the remaining prime $r\gg X^z$ by the primes below $Y_K$. The moduli in a fundamental-lemma filter of level $X^{.02}$ are within ordinary prime Bombieri–Vinogradov at this $r$ scale, uniformly in the unit residue determined by $N,b$. All factors of $b$ are larger than the filter primes. The remainder sums by the bounded prime reciprocal sums in the product boxes, and the local factors after multiplication by the model normalizer give $\mathfrak S(N)(1+O_C(\log^{-C}X))$. Excluding model primes dividing $N$ accounts for the singular factor at those primes; the tail beyond $Y_K$ is negligible uniformly. PNT with the same continuous signed density above evaluates the model correlation. Thus, at every target, the signed statistic equals the explicit negative model term plus the actual prime-minus-model correlation and a negligible error. The correlation is small for almost all targets in these short intervals; this decomposition alone puts no bound on it at a specified exceptional target.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
