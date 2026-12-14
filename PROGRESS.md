@@ -4632,6 +4632,34 @@ On \(\mathcal U\), use the actual GRH prime pole of §93. Its error costs \(o(N)
 
 **Hilbert overlap transfer on \(\mathcal U\).** The GRH \(V\)-pole approximation from §103 leaves only its actual scalar numerator coefficient \(T_k^{(V)}(s)\ll N L^C/k\) on the logarithmic core. For the packet put \(T_k(s)=\sum_m B_m c_k(m)e(sm/N)\). We have \(\sum_{k\le P_*}|T_k(s)|/k\ll_A NL^{-A}\) uniformly at polylogarithmic shifts. Indeed open both Ramanujan sums into \(d\mid D,e\mid k\); the integer sum at modulus \([d,e]\) has expected term \(N\int G(x)e(sx)\,dx/[d,e]\), whose recombination is exactly zero since \(D>k\). If \([d,e]\le N/L^J\), rapid Poisson decay gives arbitrary log saving on the residual. Otherwise put \(l=D/d\), \(t=(d,e)\), so \(lt\le N^{.006}L^J\). Both are coprime factors of \(h\); write \(h=lt h'\), \(d=rpvt h'\) and \([d,e]=rpve h'\). Then \(h'\ge N^{.12-o(1)}\) and the dependence on \(h'\) is a Möbius weight \(\mu(h')h'/\varphi(h')\), with fixed polynomial coprimality restrictions, times a smooth Poisson rounding function. Ordinary Möbius PNT with the absolutely convergent local correction and a small positive tilt is uniform at these lengths. Partial summation saves arbitrary logs against the absolute benchmark \(NL^C\): the benchmark follows from \(de/[d,e]=(d,e)\) and the convergent-in-log-powers gcd expansion of \(\sum_{D,k}\tau(D)^C\tau(k)^C(D,k)/(Dk)\). Reversed radial signs or conjugation do not change the bound. Thus \(\langle V,B\rangle_\mathcal U=o(N)\), and the full directed interaction above also applies on \(\mathcal U^c\). No estimate of the unknown signed \(P,V\) remainder is inferred from this norm decrement.
 
+### One-hundred-ninth checkpoint: combine the two actual packet reductions without a shared leakage assumption
+
+Let \(T\) be the entire prime-side subtraction of §§103 and 105, with support in full packet denominators \(q\le N^{.558}\), and \(B\) the centered tagged-side packet of §108. Take \(\beta=.00017\), the actual \(P,V\), and the same full-GRH major union \(\mathcal U\). The two packet reductions can be used **simultaneously**. The full shifted cross satisfies
+\[
+ \int_0^1 T(\alpha)B(\alpha)e(-N\alpha)\,d\alpha=o(N).
+\]
+There is no assertion that the same cross restricted to \(\mathcal U\) is small; it can be kept as a separate summand and charged only once.
+
+**Arithmetic cross.** Expand both packets into divisor coefficients, at \(d\mid n\) and \(e\mid m\), with \(n+m=N\), followed by the smooth central product \(w(n/N)G(m/N)\). The coefficients are divisor bounded up to log powers (the sums over packet co-divisors use reciprocal totient weights); their respective divisor cutoffs are \(N^{.558}\) and \(N^{.506}\). First restrict to \(e\le N^{.44}\), where direct CRT floors cost \(O(N^{.998+o(1)})\). For larger \(e\), every tag \(r,p,v\) of its §108 packet denominator \(D_B\) is retained by \(e\), because \(D_B/e\le N^{.066}\). In each summand keep the genuine prime tag \(r\) of exponent .101–.109 as a Siegel–Walfisz slot in the variable \(m=e j\) (the new variable \(j\) is unrestricted). The other factors form a separated divisor-bounded coefficient by fixing the reciprocal co-divisor of \(e\), and the tags of \(T\) in \(d\) are those of §§103, 105.
+
+For completeness allow \((d,N)>1\). Those with \(g=(d,N)>N^{.00001}\) cost a power by summing the trivial progression lengths \(N/d+1\) over multiples of these large divisors of \(N\), dropping the bounded divisor expansion on the other arm. Their CRT mains are bounded likewise by the harmonic gcd sum. Otherwise write \(m=g m'\), \(d=g d'\), replace \(e\) by \(e/(e,g)\) in the divisibility condition, and work at \(N/g\) in the unit residue modulo \(d'\). Neither any \(T\) tag nor the prime slot \(r\) is removed by these small gcds. Use ordinary product BV for the short \(d'\)'s and the same [Lichtman grouped estimates](https://arxiv.org/pdf/2309.08522#page=20) as §§103, 105 for the large ones, now for the product \(m'\) with its fixed \(r\) SW slot. The exponent changes at \(g\le N^{.00001}\) preserve the strict grouping margins: the total modulus exponent scales as \((t-\log_Ng)/(1-\log_Ng)\), the slot length changes by the same denominator, and the subtracted gcd sits in the unmarked group. Coprimality masks against the fixed factors are retained; repeated occurrences of the polynomial prime slot in its complementary coefficient cost a power and can be removed. The product principal is the original compatible CRT lattice density, since the unrestricted remaining multiplier is counted in each unit class. This gives a total \(o(N)\) error after the fixed box decompositions and gcd/co-divisor sums.
+
+Recombine the exact CRT principal before bounding it: for full reduced Ramanujan denominators \(q,D_B\), the complete-period average at shift \(N\) vanishes unless \(q=D_B\). On the diagonal it is \(c_q(N)\) times the normalized reciprocal totient weights and bounded mark multiplicities. The \(q\)-range is a power-sized tail of the absolutely convergent singular factor (use a fixed small Rankin tilt), so this principal is \(o(N)\). No new division into independent angular models was used.
+
+**Same signed remainder with a direct-sum bound.** Put \(P'=P-T\), \(V'=V+\beta B\). The one-sided compensations of §§105 and 108 and the full shifted cross show
+\[
+ \int_{\mathcal U^c} PV e(-N\alpha)
+ =\int_{\mathcal U^c} P'V'e(-N\alpha)
+     -\beta\int_{\mathcal U} T B e(-N\alpha)+o(N).
+\]
+Consequently the absolute upper budget is the product of the two square roots
+\[
+ \big(\|P'\|_{\mathcal U^c}^2+\|T\|_{\mathcal U}^2\big)^{1/2}
+ \quad\text{and}\quad
+ \big(\|V'\|_{\mathcal U^c}^2+\|\beta B\|_{\mathcal U}^2\big)^{1/2},
+\]
+up to \(o(N)\). This is Cauchy–Schwarz on the orthogonal sum of the two arc regions, with the phase of modulus one; it is not a pointwise positive interpretation of reflection. In the first budget the decrement from \(\|P\|_{\mathcal U^c}^2\) is \(2\Re\langle P,T\rangle_{\mathcal U^c}-\|T\|_{\rm full}^2>.008961\,NW_2\log N\); in the second it is \(-2\beta\Re\langle V,B\rangle_{\mathcal U^c}-\beta^2\|B\|_{\rm full}^2>5\cdot10^{-13}N\log N\). These are exactly the full-norm debits already paid in the two proofs, so there is no double charge or unproved independence of their major-arc leakages. The resulting budget is still too large to replace the signed Type II estimate.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
