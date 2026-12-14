@@ -2356,6 +2356,18 @@ At low slopes use the weight |F_f(d)G_g(d)| in the divisor-multiple inequality r
 
 This sharper conclusion is about opposite-signed discrepancies on different genuine slopes, not a fixed positive percentage surplus or a forbidden sign configuration.
 
+**Fixed relative deviations of both signs.** The reciprocal-log threshold can be replaced by a positive constant c_epsilon independent of N. More precisely the two sets then each carry a total unweighted model mass bounded below by a positive epsilon-dependent multiple of M1. In particular their cardinalities are each at least N^(.5−epsilon).
+
+Keep the smooth tapers F_f,G_g and the gap chosen above. After fixing delta choose r>0 with 2r<h, much smaller if needed, and let R be an auxiliary smooth divisor taper with support exponent r, normalized by R(1)=1. Write low for slopes between N^b0 and N^(.5−h), and high for slopes at least N^(.5+h). Use the single nonnegative test
+
+    J(k) = 1_high(k) R(k)^2 + sum_(d|k, d low) |F_f(d) G_g(d)| R(k/d)^2 .
+
+Then sum J(k) Delta_k=o(M1). For the low part, expanding the quotient square gives divisibility conditions d[e,e']|k with exponent at most .5−h+2r, so checkpoint 42 applies with divisor-bounded coefficients. For the high part difference the two endpoint calibrations with weight R², of modulus exponent at most 2r<h. The positive model moments satisfy sum J M≪M1 and sum J²M≪M1: use the smooth Fourier moments above, H(dm)≤H(d)H(m), and for the square of the divisor sum first use Cauchy over at most tau(k) choices of d. The same smooth Euler calculation absorbs any fixed extra divisor power, since the local higher-prime-power tail remains O_A(1/p).
+
+On a low slope the d=k term supplies J≥|F_f(k)G_g(k)|. On a high slope with no prime divisor ≤N^r, R(k)=1 and |F_f G_g|≤4^(1/r), because it has at most 1/r prime factors. Remove the other high slopes for the purpose of the original mixed sum. Their contribution is o_r(1)M1 uniformly in the large-N limit: insert a tag p≤N^r into the smooth frequency Euler product. The factor min(2,|t| log(p)/L)^2 then costs O(t²r²) in reciprocal mass. Cauchy or 2|F_f G_g|≤F_f²+G_g² and the fixed-slope pointwise cap bound the corresponding mixed contribution by O_delta(r²)M1. Choose r after delta so this and the earlier gap leave a fixed positive part of the mixed identity undischarged. It follows that sum J|Delta|≫_epsilon M1; since sum J Delta=o(M1), each sign has the same lower order of mass separately.
+
+Now delete discrepancies below c_epsilon times their own model, choosing c_epsilon small after the sum-J model bound. Each sign still supplies a positive multiple of M1 in J-weighted discrepancy. On each of the two surviving sets the pointwise upper and Cauchy give sum J|Delta|≪_delta (sum J² M)^(1/2)(sum_set M)^(1/2). Thus each set has the stated unweighted model mass. All its slopes exceed N^b0; each individual M_k is at most N^(1−b0+o(1)), so the count is at least N^(b0−o(1)), hence at least N^(.5−epsilon). This proves a genuine fixed relative deviation in both directions; it does not show that either set is impossible.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
