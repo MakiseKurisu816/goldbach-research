@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### The complete regular strip on the terminal three-prime column
+
+The [complete regular-strip estimate](notes/complete-regular-terminal.md) bounds the sum of the binwise absolute discrepancies by \(O_{\rm ls}(\eta^{.064})\) for **every original regular divisor** on the specified terminal triple column, with \(\gamma>25/224\). This includes the earlier two-high case and the full one-high cofactor range. The one-high proof uses the [short-marker](notes/tilted-short-marker.md) and [giant-slot wall](notes/tilted-giant-wall.md) estimates for genuine signed divisor assignments, along with separate [small](notes/wider-no-giant.md) and [larger](notes/cofactor-perturbation.md) cofactor treatments on the complementary no-giant branch. The low moduli are restored only once, and the original small-sieve caps do not change. The estimate is for this mixed terminal strip, not for the lower-gap mixed terms or the entire reflected residual.
+
 ### An independent lower estimate on the small–small block
 
 The [small–small Selberg estimate](notes/selberg-small-small-rank-mass.md) gives \(\liminf [J_s,J_s]/B>.47045\). It applies distribution only to fixed finite prime-factor boxes, then sums the lower limits by an all-rank Laplace identity and a finite numerical certificate. This block is disjoint from the rough–small cross, so together they give \(>1.39559B\). This is not an estimate of the rough–rough block or a total exceeding \(8B\).
