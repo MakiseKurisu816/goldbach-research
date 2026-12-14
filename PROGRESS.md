@@ -1642,6 +1642,54 @@ using the right endpoint for $s$ in $1/s$ and the left endpoint for $(s+1)/(s+2)
 A sharper signed tail bound follows from $d_5=\pi^4/120-(2/3)\pi^2\log 2+3\zeta(3)$, by the same integration by parts and the Fourier series for $\log(2\sin t)$ (or its Abel limit for exchanging sums). Use $333/106<\pi<355/113$, eight terms of the atanh series for $\log 2$ with geometric tail, and the first 100 terms as a lower bound for $\zeta(3)$. These give $d_3>1.12765$, $d_3<1.12775$, and $d_5>-.14305$, so the signed rank-$\ge7$ total $1-d_3-d_5$ is less than $.0154$. Therefore $d(V_+)<.09891$. The fixed-target upper bound is improved to **$[P,F]/B\le4.90664+o(1)$**, and the sufficient strict threshold becomes **$[P,F]/B<3.60436$** with a fixed margin. Equivalently a lower bound for $[F,J]/B$ with fixed margin above $8.90664$ would suffice. The gap remains open.
 
 
+
+### Forty-sixth checkpoint: same-scale cancellation of a reflected parity moment under GRH
+
+This concerns the primitive-character window of checkpoint 40, not the full $8B$ line. It suppresses actual fixed-target signed matrix entries, but leaves a different mixed term at the scale of the desired main term. Assume Dirichlet GRH throughout this checkpoint.
+
+Put $L=\log N$, $D_*=\exp(C(\log L)^2/\log\log L)$ with sufficiently large fixed $C$, $H=\lfloor N/(10D_*)\rfloor$, and $b_*=20(\log L)^3$. Use the weight and unit mask of checkpoint 40: $m=N/2-x$, $n=N/2+x$, $[f,g]=H^{-1}\sum_{x\in\mathbb Z,\,(m,N)=1}w(x/H)f(m)g(n)$. Use $\theta(t)=\log t$ on primes and $0$ otherwise. Choose a fixed nonnegative smooth $\kappa$ supported in $(1/2,1)$ with integral $1$. For $b$ any fixed positive multiple of $b_*$ set
+$$
+T_b^\pm(t)=\mu^2(t)\sum_{d\mid t}\mu(d)\log(\sqrt t/d)
+        \int\kappa(u){\bf1}_{d\le\sqrt t\exp(\pm bu)}\,du,\qquad
+T_b=T_b^-,\quad E_b=T_b^+-T_b^- .
+$$
+Complementary divisors give the exact pointwise relation $T_b^+=\theta+\lambda T_b$, with $\lambda(t)=(-1)^{\Omega(t)}$. Both sides vanish on nonsquarefrees, and on squarefrees the full logarithmic divisor sum is $\theta$. In particular $E_b=\theta-(1-\lambda)T_b$ is confined to the smooth critical strip at the square root; it vanishes on primes and on even-parity squarefree composites.
+
+For any two such widths, **including equal widths**, one has
+$$
+[T_b^\sigma,T_c^\tau]=\mathfrak S(N)+o(1)
+  \quad(\sigma,\tau\in\{-,+\}),\qquad
+[T_b,\theta]=[\theta,T_b]=\mathfrak S(N)+o(1).
+\tag{46.1}
+$$
+Thus $[T_b,\lambda T_c]=[\lambda T_b,T_c]=o(1)$ and $[E_b,E_c]=[T_b,E_c]=[E_b,T_c]=o(1)$ at every such pair of scales.
+
+**Analytic audit of (46.1).** Freeze the smooth cutoff at $\sqrt{N/2}$ at cost $O(L^{O(1)}H/N)$ by the derivative and divisor moments on the window. Represent the frozen smooth cutoffs as integrals of hard endpoints $\sqrt{N/2}\exp(\pm bu)$. Expand both squarefree masks and the common unit mask by $h^2\mid m$, $j^2\mid n$ and $a\mid N,\ a\mid m$. Truncate these three auxiliary divisors at $\exp(c_0 b_*)$ with small fixed $c_0>0$; the discarded physical density, allowing divisor moments by Cauchy, gives $o(1)$ after division by $H$ via Rankin at $1/\log L$ on $a\mid N$, and the square-divisor tails. For the mixed prime estimate the truncation exponent may be chosen smaller than one tenth of the fixed width ratio. The remaining prime progression errors total $o(1)$ by Dirichlet GRH: the short cutoff is below $\sqrt{N/2}\exp(-b/2)$, the number of auxiliary divisors is exponentially smaller than $\exp(b/2)$, and $H=N^{1-o(1)}$ with the stated logarithmic loss. The one-arm principal series is
+$\prod_{p\nmid N}(1-1/(p(p-1))-p^{-1-s})$ after weighting the prime in unit residue classes. Divide by $\zeta(1+s)^{-1}$; the residual at zero is $\mathfrak S(N)$, and harmonic convolution against $\mu(d)\log(\sqrt{N/2}/d)/d$ gives the assertion.
+
+For the pure products, first restrict the sieve divisors and squarefree auxiliary divisors on both arms to be coprime to $N$, which is exact on unit rows. Then group congruences as $m\equiv0\bmod A$, $m\equiv N\bmod B$. After opening the unit inclusion a common prime of $A,B$ would divide $N$, but does not occur in $B$, so contributing pairs are coprime. The two coefficient sequences are separate, divisor bounded times powers of $L$, at lengths at most $N^{1/2+o(1)}$. The zero frequency is the CRT density. In dyadic ranges of product below $N^{1-\delta}$, $\delta=10^{-4}$, the trivial weighted progression error $O(1/H)$ per pair suffices. For larger products, Poisson in the progression gives nonzero frequency phase $\exp(2\pi i kN\overline A/B)$ and the smooth multiplier
+$$
+(AB)^{-1}\widehat w(\pm kH/(AB))\exp(\mp 2\pi i kN/(2AB)).
+$$
+Schwartz decay discards $|k|>N^\delta$. Double partial summation costs $N^{-1+5\delta+o(1)}$ for the multiplier. Apply [Bettin–Chandee, Theorem 1](https://arxiv.org/pdf/1502.00769#page=2) with the third sequence supported on the singleton $1$ and numerator $kN$. The product of coefficient norms is at most $N^{1/2+o(1)}$, the bilinear bracket at most $N^{19/40+\epsilon+o(1)}$, and the numerator factor at most $N^{\delta+o(1)}$. With frequency summation the error is $O(N^{-1/40+7\delta+\epsilon+o(1)})$. This is what permits both divisor cutoffs to approach the square root at once.
+
+Restore the three auxiliary divisors in the principal term by absolute Euler tails. Its exact local series is
+$$
+\prod_{p\mid N}(1-1/p)
+\prod_{p\nmid N}\left(1-2/p^2-\frac{p-1}{p^2}(p^{-s}+p^{-t})\right)
+   =\frac{G_N(s,t)}{\zeta(1+s)\zeta(1+t)}.
+$$
+At $p\nmid N$ the two deleted square classes are disjoint, and a single $d$-hit or $e$-hit has density $(p-1)/p^2$ after deletion of squares. At $p\mid N$ only the unit mask remains. Thus $G_N(0,0)=\mathfrak S(N)$, and its absolute coefficient sum tilted by $(de)^{1/4}$ is $N^{o(1)}$: the residual local excess is $O(p^{-3/2})$ away from $N$ and $O(p^{-3/4})$ on its prime divisors. Each harmonic Möbius convolution up to an endpoint $R$ replaced by $R/r$ equals $1+O(L(r/R)^{1/4})$ by RH, with the same bound when $r>R$. This evaluates the two-cutoff principal term to $o(1)$ and completes (46.1).
+
+**Where the sign survives.** Set $U_b=\lambda T_b$, $D_b^{\rm L}=[E_b,\theta]$, $D_c^{\rm R}=[\theta,E_c]$ and $g_{\rm band}=[\theta,\theta]$. Exact polarization gives
+$$
+[U_b,U_c]=g_{\rm band}-\mathfrak S(N)-D_b^{\rm L}-D_c^{\rm R}+o(1).
+$$
+In particular every rectangular second difference in the two widths is $o(1)$. The critical-strip mixed terms individually satisfy $D_b^{\rm L},D_c^{\rm R}=O(\mathfrak S(N))$. For this bound put $z=e^b$ and split off the full squarefree product $s$ of prime factors at most $z$ in the strip endpoint. For the remaining $z$-rough split $de$, smooth Fourier inversion of the strip profile bounds the signed sum over $a\mid s$ by an integral with factors $\min(2,|\xi|\log p/b)$ for $p\mid s$. Only rough divisors with $|\log(d/\sqrt n)|\le b+\log s$ contribute. The part $s>N^{.05}$ costs $o(1)$ by Rankin at $1/b$ and divisor moments. For $s\le N^{.05}$, fix $d$ and upper-sieve the rough $e$ and the prime $N-sde$, giving $O(\mathfrak S(N)(s/\varphi(s))H/(sd b))$ in the logarithmic prime weight. On each dyadic interval of $d$, the rough harmonic mass is $O(1/b)$, so summing in the allowable strip supplies $O((b+\log s)/b)$. After absorbing $1+\log s/b$ into $s^{1/b}$, the small-prime Euler product in the integral is bounded by $(2+|\xi|)^{O(1)}$ by the reciprocal-prime sum, and the smooth Fourier transform is rapidly decreasing. This proves the mixed strip bound but gives no strict sign.
+
+By the ordinary two-prime upper sieve $g_{\rm band}=O(\mathfrak S(N))$, hence the pure parity covariance is on the $\mathfrak S(N)$ scale, not the $\log N$ scale. It can also be read in the primitive odd-character frame of checkpoint 40, with reflection sign: the squared norms are $O(L)$, so the $O(L^{-5})$ frame error already makes the transfer $o(1)$. To obtain the norm bound for $T_b$, use Jensen in the cutoff superposition, drop the squarefree and unit masks for the resulting squares, and use the CRT diagonal $\sum_{r\le R}\varphi(r)(\sum_{r\mid d}a_d/d)^2$ with $a_d=\mu(d)\log(\sqrt{N/2}/d)$. The one-variable RH Möbius convolution in this diagonal gives $L/2+O(b_*^2)$ as an upper bound, with $o(1)$ CRT error. The two mixed strip terms do not require this diagonal estimate. Prime rows alone give squared norms $\gg L$, so the normalized pure parity covariance is $O(\mathfrak S(N)/L)$. None of this gives the strict sign for $g_{\rm band}>0$: the two mixed strip–prime terms have only size control and can still account for the missing main term.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
