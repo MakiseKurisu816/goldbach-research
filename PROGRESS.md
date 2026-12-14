@@ -2368,6 +2368,57 @@ On a low slope the d=k term supplies J≥|F_f(k)G_g(k)|. On a high slope with no
 
 Now delete discrepancies below c_epsilon times their own model, choosing c_epsilon small after the sum-J model bound. Each sign still supplies a positive multiple of M1 in J-weighted discrepancy. On each of the two surviving sets the pointwise upper and Cauchy give sum J|Delta|≪_delta (sum J² M)^(1/2)(sum_set M)^(1/2). Thus each set has the stated unweighted model mass. All its slopes exceed N^b0; each individual M_k is at most N^(1−b0+o(1)), so the count is at least N^(b0−o(1)), hence at least N^(.5−epsilon). This proves a genuine fixed relative deviation in both directions; it does not show that either set is impossible.
 
+### Sixty-sixth checkpoint: prime-factor exchange forces two-sided discrepancies on at least \(N^{5/6-\epsilon}\) slopes
+
+Use the moving-cutoff counts and model of §42, and let \(M_1=\mathfrak S(N)NI_w\), \(\Delta_k=C_k-M_k\). For every fixed \(\epsilon>0\) there are fixed \(c_\epsilon>0\) and \(T<1\) such that a sufficiently large even \(N\) with \(C_1=0\) has at least \(N^{5/6-\epsilon}\) distinct unit slopes of each sign with \(|\Delta_k|>c_\epsilon M_k\) below \(N^T\). This is unconditional and concerns the same fixed \(N\); it does not exclude the null.
+
+**Signed calibration.** Write \(t_m=\log_N m\), \(\alpha=1/6\), and \(s=5/6\). Let \(F(k)=\sum_{d\mid k}\mu(d) f(t_d)\), with \(f\) a smooth fixed plateau equal to one from zero to \(b_0>0\), and zero past \(b_1\). With small fixed \(\eta>0\), choose \(2b_1<\eta\), then choose a small fixed \(\rho>0\) and use the moving cutoff \(T=1-\delta\) with \(\delta=\rho/2\) and \(2b_1+\delta<\eta\). Use
+$$
+J(k)=F(k)^2\sum_{\substack{d\mid k,\ P^-(d)>N^\alpha\\t_d\le1/2-\eta}}\frac{\mu(d)}{1-t_d},
+$$
+including \(d=1\). The lcm moduli in the expansion have exponent at most \(2b_1+1/2-\eta\) and divisor-bounded coefficients, so (42.1) gives \(\sum_{k>1}J(k)\Delta_k=M_1+o(M_1)\) at a null. The divisor sum multiplying \(F^2\) is bounded by an absolute constant, since there are at most five prime factors \(>N^\alpha\). Restrict to squarefree \(k\) with \(P^-(k)>N^\rho\). The removed weighted model mass is \(O_f(\rho^2)M_1+o(M_1)\): in the §65 Fourier–Euler calculation a prime \(p\le N^\rho\) forces the local factor \(|1-p^{it/\log N}|^2\), and its extra reciprocal sum is \(O(|t|^2\rho^2)\); squares of primes above \(N^\rho\) cost \(o(1)\). For the actual mass use the selectable §62 bound \(4+\nu\), with any fixed \(\nu>0\), and sum over dyadic slabs. All relevant \(k>1\) have \(t_k>b_0\), and \(T<1\) is fixed.
+
+**Closed slopes and subset cancellation.** On low slopes \(k<N^s\) with \(P^-(k)>N^\alpha\), \(F=1\). Apart from an \(O(1/\log N)\) exponent band at \(s\), the actual companion prime \(q\) also exceeds \(N^\alpha\). The band has \(o(M_1)\) model mass by harmonic prime summation with the other prime factors fixed, hence \(o(M_1)\) actual mass by §62. Repeated factors in \(n=N-p\) with \(P^-(n)>N^\alpha\) cost \(O((\log N)^2\sum_{r>N^\alpha}N/r^2)=o(N)\), using primes \(r\) in the sum and at most five possible companion primes. Thus group all ordered omissions \(k=n/q_i\) of a squarefree \(n=\prod_{i=1}^m q_i\), \(2\le m\le5\), and put \(x_i=t_{q_i}\), \(X=\sum_i x_i=1+O(1/\log N)\). After pulling out \(w(p/N)\log p\log N\), its coefficient is exactly
+$$
+\sum_i x_i J(n/q_i)=
+\sum_{\substack{d\mid n\\t_d\le 1/2-\eta}}
+\mu(d)\frac{X-t_d}{1-t_d}.
+$$
+Off the strips of width \(O(\eta)\) about subset sums \(1/2\), this is the Möbius subset sum below \(1/2\) plus \(O(1/\log N)\). Strip mass is \(O(\eta)+o(1)\) in \(M_1\) units: the unweighted model is a bounded-density reciprocal-prime integral on the compact simplex, and the actual mass is controlled by §62; a subset sum involving the omitted \(q_i\) can be replaced by its complement. Complementary subsets cancel the sum for even \(m\); for \(m=3\) the sum is \(-2\) if all \(x_i<1/2\), otherwise zero; for \(m=5\) it is \(6\), since all pairs have sum at most \(1/2+O(1/\log N)\). All sums are symmetric in the prime labels.
+
+**Closed-block budget.** The unweighted model for \(m-1\) slope primes, written with the missing exponent \(x_i=1-\sum_{j\ne i}x_j\), lifts to the simplex measure
+$$
+d\sigma_m=\frac1{m!}\frac{dx_1\cdots dx_{m-1}}{x_1\cdots x_m},
+\qquad x_i\ge\alpha,\quad \sum_i x_i=1,
+$$
+with the \(i\)-th omission weighted by \(x_i\) and summed over \(i\). This is the Mertens reciprocal-prime limit for the \(m-1\) retained labels with symmetry factor \(1/(m-1)!\); \(H(k)=1+o(1)\) on this support. Thus signed closed discrepancy has upper budget
+$$
+2\,\sigma_3(\max_i x_i\le1/2)+6(3+\nu)\sigma_5+O(\eta)+o(1)
+$$
+in \(M_1\) units: the negative block can lose at most its entire model; on the positive block §62 applied to ordinary unweighted omission mass gives actual at most \((4+\nu)\) times the model. For the negative block,
+$$
+2\sigma_3=
+\frac13\left(\int_{1/6}^{1/3}\frac{2\log((1/2)/(1/2-x))}{x(1-x)}\,dx+
+\int_{1/3}^{1/2}\frac{2\log(5-6x)}{x(1-x)}\,dx\right)<0.842.
+$$
+One directed bound uses 1000 equal cells in each interval: take \(1/[x(1-x)]\) at the left endpoint and the logarithm at the right endpoint on the first interval and the left endpoint on the second. Bound each logarithm using the first 16 odd terms in \(2\operatorname{arctanh}((r-1)/(r+1))\) and the geometric upper remainder. The resulting upper sum is less than \(0.841748\). Also \(18\sigma_5\le18\cdot6^5(1/6)^4/(4!\,5!)=0.0375\). Choose \(\nu,\eta\) small in that order of error control, then \(\rho\) small after \(f\); the closed block pays strictly less than \(M_1\).
+**Open slopes exchange to genuinely high slopes.** On a remaining low slope \(k<N^s\), take \(r=P^-(k)\le N^\alpha\) and write \(k=ar\). For an actual tuple \(p+kq=N\), replace it by \(p+jr=N\), \(j=aq\), retaining the label \(q\mid j\). Put \(v=t_a\), \(z=t_q\), \(y=1-t_j\); then \(t_r=y+\log_N(1-p/N)\) and \(t_k=v+t_r\). The ratio of original and partner prime weights is \(z/t_r\). Define
+$$
+D_f(a,y)=\sum_{d\mid a}\mu(d)\big(f(t_d)-f(t_d+y)\big),\qquad
+V(a)=\sum_{\substack{d\mid a,\ P^-(d)>N^\alpha\\t_d\le1/2-\eta}}\frac{\mu(d)}{1-t_d}.
+$$
+Since \(r\le N^\alpha\), the original divisor price depends on \(a\) alone. For squarefree unit \(j\) with \(P^-(j)>N^\rho\), give each label \(q\mid j\), \(a=j/q\), the signed partner weight
+$$
+V(a)\frac{z}{y}D_f(a,y)^2,\qquad
+\rho<y\le\alpha,\quad y<t_{P^-(a)},\quad b_0\le v+y<s,\quad z>\alpha.
+$$
+Here the least-prime upper endpoint for \(a=1\) is omitted. Let \(B(j)\) be the sum of these weights; it is zero elsewhere and bounded depending only on the fixed parameters. The support is \(N^s\le j<N^{1-\rho}<N^T\). In the actual exchange one may discard \(q\mid a\) in the forward direction at cost \(O_\rho((\log N)^2 N^s)\), and \(r\mid a\) on the reverse at cost \(O_\rho((\log N)^2 N^{1-\rho})\): there are at most \(1/\rho\) possible repeated labels per slope. After that the tuples, including their labels, are in bijection except in the \(O(1/\log N)\) endpoint bands. For fixed \(a\) each bad endpoint constrains \(q\) to a constant-ratio prime interval, of harmonic mass \(O_\rho(1/\log N)\), uniformly; \(\sum_{a\text{ rough}} H(a)/a=O_\rho(1)\) on the polynomial range. The analogous bands on the outgoing slopes have the same bound by summing \(r\). Apply the single-slope sieve cap on either side to pay actual mass in those bands. Freezing \(t_r\) at \(y\) off the bands costs \(o(M_1)\) by smoothness and bounded mass; no discontinuous divisor-price factor is frozen, because \(V(a)\) is unchanged. Hence the actual open low sum equals \(\sum_j B(j)C_j+o(M_1)\).
+
+For the model, fix \(a\), factor out \(H(a)/a\), and use Mertens summation for the \(r\)-sum in its exponent \(y\) to get \(V(a)\int D_f(a,y)^2\,dy/y\) on the same admissible interval. On the partner the \(q\)-sum gives \(V(a)\int D_f(a,1-v-z)^2\,dz/(1-v-z)\), identical under \(z=1-v-y\). The convergence is uniform for fixed \(\rho\): the exponent intervals, bounded variation and prime range stay controlled, and primes dividing \(aN\) contribute \(o(1)\). Summation against \(H(a)/a\) preserves the error. This proves the matching model exchange, not just an exchange of model weights.
+
+**Extracting both signs.** The original high sum plus the transferred open sum therefore yields a bounded signed test on squarefree \(N^\rho\)-rough slopes above \(N^s\), with signed discrepancy at least a positive fixed multiple of \(M_1\). A boundary single slope can be discarded using the pointwise cap and \(M_k\le N^{1-s+o(1)}\). Take a second smooth divisor taper \(R\), of support exponent \(r_0<\rho\) and \(2r_0+1-s<1/2\). Its value is one on the rough support. Differencing the moving-cutoff identity (42.1) at \(s\) and \(T\) gives \(\sum_{N^s<k<N^T} R(k)^2\Delta_k=o(M_1)\). The positive weight \(R^2\) thus sees a positive multiple of \(M_1\) in each sign. Remove \(|\Delta_k|\le c_\epsilon M_k\) using \(\sum R^2 M=O(M_1)\) and a small fixed \(c_\epsilon>0\). The single-slope cap and \(\sum R^4 M=O(M_1)\) then give total unweighted model mass \(\gg_\epsilon M_1\) in each remaining sign by Cauchy–Schwarz. Since each slope there has \(M_k\le N^{1-s+o(1)}\), the claimed \(N^{5/6-\epsilon}\) follows. The proof supplies neither a positive Goldbach lower bound nor an upper bound forbidding the necessary sign pattern.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
