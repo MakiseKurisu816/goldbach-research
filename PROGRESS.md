@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### Distinct-row capacities at moving roughness
+
+The unconditional [rank-capacity estimate](notes/moving-prime-rank-capacity.md) determines the logarithmic exponent of the actual number of composite rows with odd cutoff weight and a prime opposite them, with a transition at `b = 1/(2 log 2)` for the moving roughness exponent `t = (log N)^(-b)`. It also constructs both fixed signs at their stated scales. The [opposite-payment estimate](notes/moving-opposite-prime-payments.md) and the [parity-specific capacities](notes/moving-prime-parity-capacities.md) separately assume the stated spectral input and Dirichlet GRH. These are counts of genuine individual rows; they do not bound the signed remainder across both sides or apply in place of the original fixed-power roughness estimates.
+
 ### Conditional same-label matching in polylogarithmic roughness
 
 The independently checked [fixed-target dilation](notes/dilated-target-transfer.md) uses Dirichlet GRH and the stated operator inputs from two public preprints. It balances both parities among genuine composites of growing factor count opposite an actual prime. The [giant-window matching](notes/giant-window-parity.md) produces distinct rows of exact opposite cutoff weights, paired separately for each complete small-factor label and each group rank vector. These conditional matches are below the scale needed by the original comparison and fail its fixed-power roughness gate. They give neither a new bound for the low-rank observable nor a prime pair.
