@@ -46,3 +46,22 @@ assert 100000*Q<96848*B*B
 ~~~
 
 Numerical trials at $`y=8`$ and $`y=8.426`$ trade absolute gap against relative gap. These are tested parameter choices, not a proof of global optimality. The new sufficient lower bound concerns only actual composite-composite pairs with at most four prime factors on each arm.
+
+
+## Sharper disjoint split, still using ordinary BV
+
+Use $`y=8.213`$ and set $`F=A-A_{\le4}`$, the disjoint family of rough composites of rank at least five. The exact identity
+$$
+[A_{\le4},A_{\le4}]
+=[A_{\le4},Z]-[P,Z]+g+[P,F]-[A_{\le4},F]
+$$
+improves the preceding bound without summing overlapping gains. Ordinary product BV and the upper sieve at cutoff $`N^{1/4}`$ with level tending to .5 give $`[P,F]\le4(d-d_4)+o(1)`$. Use the direct upper price $`u=4F_*(y/2)`$ on $`[A_{\le4},Z]`$, the same lower price $`l=4f_*(y/2)`$ on $`[P,Z]`$, and drop the last nonpositive term. Thus
+$$
+[A_{\le4},A_{\le4}]\le (u-4)d_4+4d-l+g+o(1).
+$$
+Using the same directed recurrences with $`H=821300`$, also propagate upper bounds for the three partial convolutions $`p,q,s`$ by replacing each lower-endpoint update with the ceiling of its right-endpoint numerator divided by $`r-1`$. The directed integers at scale $`10^{15}`$ are:
+- upper $`d=3611284180408406`$;
+- lower and upper $`d_4=3578091109775933,\ 3578124191801028`$;
+- independently replayed upper $`F_*(y/2)`$ and lower $`f_*(y/2)`$ give an upper price numerator $`12377216346013819526779780328016`$ at scale $`10^{30}`$.
+
+These give a gap $`>.42550`$ from $`d_4^2`$ and a relative gap $`>.033235`$. A separate lower bound $`[A_{\le4},A_{\le4}]\ge .96677\,d_4^2-o(1)`$, uniformly on large even targets at this same cutoff, would therefore suffice. The lower bound is still open.
