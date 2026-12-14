@@ -91,3 +91,16 @@ At $`c=.699690`$ the same budget is short by about $`9.53\times10^{-6}H_N`$. Thi
 ## Parked: direct target 1+1.5
 
 The rough signed route has a working sufficient threshold $`T_R/H\ge-2.54`$, relaxed from $`-2.195`$. This is not a real lower bound on the correlation. The separate erasure route would need $`C+T/2\le1.69530`$, versus the available upper bound of about 3.28045. Neither criterion is established, and the two are not additive.
+
+## Cubic window and the all-rank parity comparison
+
+The [fixed-target cubic preprint](../papers/gpt-zl-fixed-target-cubic-weights/paper.md) places the actual normalized prime-plus-low-rank sum in $`[5.96059,6.178631]`$ in the limit. Its rank-two through rank-four composite term $`C`$ would settle eventual binary Goldbach if an independent fixed-target upper bound gave $`\limsup C<5.96059`$.
+
+**Comparison calculation.** This window alone does not rule out the [all-rank continuous parity null](semiprimes_parity_layers.md). With the opposite arm prime, the half-line model doubles even-rank intensity and erases odd-rank intensity, giving $`G=0`$ and $`C=2(d_2(A)+d_4(A))`$ after removing the angular floor. The rank-two formula in the preprint gives $`d_2(A)=1+2\log 2`$ by direct integration. Its Fourier formula also holds at rank four: the terms near zero are integrable since $`2\arctan y=O(y)`$, and the formula at infinity is absolutely integrable. Splitting at one and inverting the upper interval gives
+$$
+d_4(A)=\frac{1}{8\pi}\int_0^1
+\left[\left(\frac{2\arctan x}{x}\right)^4+x^2(\pi-2\arctan x)^4\right]\,dx .
+$$
+For a directed check, bound $`2\arctan x`$ from below and above by its alternating series with eight and seven terms respectively, and use $`333/106<\pi<355/113`$. Integrating the resulting polynomials gives $`.64511<d_4(A)<.65614`$. For $`\log 2`$, use $`2\sum_{j=0}^5 3^{-2j-1}/(2j+1)`$ with positive remainder less than $`9/(4\cdot13\cdot3^{13})`$. Thus $`6.06281<C<6.08487`$, wholly inside the preprint's interval. The angular floor can tend to zero by positivity and finiteness of the two weighted integrals.
+
+This is not an example of actual integers violating Goldbach. It identifies a test this particular comparison evades. A positive fixed-target lower bound on the rank-three portion alone would distinguish it immediately, whereas a lower bound pooling ranks three and four need not. Excluding one model is not sufficient to prove $`G>0`$.
