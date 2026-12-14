@@ -1626,6 +1626,22 @@ $$
 The latter uses $[F,W]=(4d(F)+o(1))B$, with fixed-rank product distribution and the same axis truncation. A uniform upper bound strictly below $3.482B$ on the specified nonnegative rank-two-plus-three reflected prime weight would suffice. The same tail estimate applied to $V_-$ does give a genuine improvement: $[P,F]=[P,Q]-g-[P,V]\le(4+4d(V_-)+o(1))B<(5.03+o(1))B$, using only $g\ge0$. This improves on the previous direct bound $[P,F]\le(4d(F)+o(1))B=(12.5106186\ldots+o(1))B$. The new upper bound remains above $3.482B$; no new lower bound for $g$ follows. This is a replacement for an infinite signed tail by a fixed-rank test, not a gain on the retained $8B$ floor.
 
 
+
+**Refined directed price.** Retain the rank-one residual in the preceding marked square identity. On that residual $\frac12 D_{u,v}(x|x|)$ has value $4uv$ at $Y\ge u+v$, so the residual square removed is $64u^2v^2/Y$. Together with the exact derivative integral $64u^2(v-u/3)$ this changes the marked bound to $64u^2v(1-t/3-1/s)$ in $s=Y/v,\ t=u/v$. In the final $t$ integral use Jensen with density proportional to $(s+1+t)^{-2}$ on $[0,1]$. This density has minimum $(s+1)/(s+2)$, so its mean of $t$ is at least $(s+1)/(2(s+2))$. The previous one-dimensional integrand is multiplied by at most
+$$
+\sqrt{1-1/s-\frac{s+1}{6(s+2)}}.
+$$
+The same recurrence, on the grid of width $1/80$ to $1500$, gives absolute moment less than $.18242$. For an exact replay in the checker above, replace $L,A,S$ by $80,1500,10^{14}$, initialize $M=[1]*(K+1)$, and stop the rank loop at $h=79$. The initial ones cover the tail since $M_h(s)\le(\log s)^{h-1}/(h-1)!$ and $2\cdot8^{79}S<79!$. In the last loop replace the square-root line by
+~~~python
+c = 6*(i+1)*(i+2*L)
+a = c-6*L*(i+2*L)-(i+1)*(i+L)
+s = isqrt(M[i+1]*L*S*a//(i*c))+1
+~~~
+using the right endpoint for $s$ in $1/s$ and the left endpoint for $(s+1)/(s+2)$; the tail beyond $1500$ is unchanged. This gives $b=18241298111158$ in those units.
+
+A sharper signed tail bound follows from $d_5=\pi^4/120-(2/3)\pi^2\log 2+3\zeta(3)$, by the same integration by parts and the Fourier series for $\log(2\sin t)$ (or its Abel limit for exchanging sums). Use $333/106<\pi<355/113$, eight terms of the atanh series for $\log 2$ with geometric tail, and the first 100 terms as a lower bound for $\zeta(3)$. These give $d_3>1.12765$, $d_3<1.12775$, and $d_5>-.14305$, so the signed rank-$\ge7$ total $1-d_3-d_5$ is less than $.0154$. Therefore $d(V_+)<.09891$. The fixed-target upper bound is improved to **$[P,F]/B\le4.90664+o(1)$**, and the sufficient strict threshold becomes **$[P,F]/B<3.60436$** with a fixed margin. Equivalently a lower bound for $[F,J]/B$ with fixed margin above $8.90664$ would suffice. The gap remains open.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
