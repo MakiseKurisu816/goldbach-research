@@ -1113,6 +1113,30 @@ For a signed arm with two divisor indices $d,e$, use $\lambda(kv)=\lambda(k)\lam
 
 Finally $\lambda P_0=-P_0$, so $\lambda J=L_0+P_0$. Thus $[\lambda J,J]=4B-g+o(B)$ and $[\lambda J,\lambda J]=g+o(B)$ on the nonexceptional targets. Polarize with $[J,J]=8B+g+o(B)$ to get the displayed matrix.
 
+### Thirty-fifth checkpoint: a fixed-price barrier to 1+1.69
+
+This limits **reweighting the published angular system**, not the factor-restricted problem itself. There is no new claim about the status of the reported $1+1.69$.
+
+Use the [Guo et al. preprint](https://arxiv.org/abs/2612.04463), its Section 2.4 signed comparison and Section 3.4 rates, and the authors' [pinned sieve archive](https://github.com/Nero-17/goldbach-below-two/blob/main/supplements/sieve-170.zip) (the verifier checks its full SHA-256). Retain fixed root coefficient 18, the fixed lower-price data, and all 32,044 angular patterns. Allow arbitrary nonnegative multiples of the 190 signed rows with the eight published price replacements, eight additional negative singleton rows, and all 20 marked-coordinate deductions with no monotonicity constraint. Impose no coefficient cap or good-band requirement. For each pattern grant its most favorable applicable ordinary receipt and, simultaneously, the full allowed marker savings, even when not jointly attainable. Discard the finite errors. These changes make the calculation more favorable.
+
+**Dual certificate.** A pattern has signed weight $W_j=18+A_jx$ and $a_j$ copies of the marked label. With unmarked rate $r_j$ and marker cap $B_{ji}$ on slice $i$, the relaxed positive charge is bounded below by
+$
+ r_j[W_j]_+-\sum_i B_{ji}\min([W_j]_+,a_j z_i).
+$
+Choose $0\le c_{ji}\le B_{ji}$ with $\sum_i c_{ji}\le r_j$ by scaling down and rounding as in the verifier. A further lower bound on the charge is
+$
+ (r_j-\sum_i c_{ji})[W_j]_+
+ +\sum_i c_{ji}[W_j-a_jz_i]_+
+ -\sum_i (B_{ji}-c_{ji})a_jz_i.
+$
+Absorb the last term into a more favorable marker price and discard numerically tiny positive hinges. Write the remaining hinges as $w_i[18+(Gx')_i]_+$ where $x'=(x,z)\ge0$, with corrected price vector $p$. Any $0\le y_i\le w_i$ with $G^\top y\ge p$ bounds the pre-exclusion coefficient by $R-\sum_i y_i$ after dividing by 18, by $[s]_+\ge s$. The fixed base is $R=12.902206637996089$.
+
+The [standalone verifier](papers/factor-restricted-goldbach/verify_angular_cap.py) uses SciPy only to discover a dual; it rounds the candidate into rational capacities and verifies all 218 dual inequalities exactly. On the pinned data the ordinary run verifies a cap below **2.366845** (audited rational value $2.366844287108559$). The excluded-pair price $6.633776680679\log(1/b)$ is above 2.3670496757 at $b=.6999$ and above 2.4615535966 at $b=.69$. The wall crosses band 23 in this range. Granting the entire singleton discount on that strip adds less than $.096$ to its unnormalized column demand, while the exact dual spare margin in that column exceeds $.5$. No other crossing column is activated in this range. Thus the same cap applies and even $1+1.6999$ does not follow in this fixed-price relaxation.
+
+The second run permits a uniformly lower angular rate **6.52** times each pattern mass, and compares with an equally lowered excluded-pair coefficient **6.52**, retaining the more favorable original marker caps. It gives an exact cap below **2.414947**, still short of $6.52\log(1/.69)>2.4193352026$. For reproduction, run the verifier with the pinned ZIP in Python 3.12 and SciPy 1.17, once normally and once with flag --relax-to-6.52 after the archive filename. The logarithm comparisons can be directed with the positive atanh series. Optimizers may discover slightly different rational certificates; the asserted caps are tested independently of floating-point inequalities.
+
+This does not rule out repricing angular cells with new arithmetic estimates, genuinely new lower-price rows, or a different theorem.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
