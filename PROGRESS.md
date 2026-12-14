@@ -4526,6 +4526,50 @@ For this, express each integrand as \(\Delta H g\), where \(\Delta\) is the pane
 
 This prices the positive parts jointly in their actual signed relation: after subtracting the measured angular main, \(D_2\) cancels exactly, leaving \(\mathcal E_2+D_3+((896/249)-1)D_4-A_4+o(1)\). The negative sign and the rank-four receipt are not lost by an absolute \(V\) bound.
 
+### One-hundred-seventh checkpoint: a genuine negative least-factor shell of the signed complement
+
+Keep the actual tagged \(V\), and use the full-GRH evaluated complement (or the weaker-input evaluated region of §93, with its own complement). Let \(W(n,m)=w(n/N)G(m/N)\), \(n+m=N\), and take brackets in \(M_1=N\mathfrak S(N)I_w\) units with logarithmic weights included in their arguments. For fixed \(0<\theta\le.03\) define
+\[
+ S_\theta(n)=\sum_{\substack{d\mid n\\d\le N^\theta}}\mu(d)\log(n/d),
+ \qquad Z_\theta=\{\,N^{\theta/2}<P^-(n)\le N^\theta\,\}.
+\]
+Here \(P(n)=1_{\rm prime}(n)\log n\). Then \([S_\theta,V]=T_{\rm mod}+o(1)\), so the **entire** GRH complementary coefficient equals \([P-S_\theta,V]+o(1)\). In that exact physical representation the contribution of one actual whole least-factor shell satisfies
+\[
+ [1_{Z_{.03}}(P-S_{.03}),\,V]<-.0455+o(1).
+\]
+The same calculation gives, in the order \(N\to\infty\) at each fixed \(\theta\) and then \(\theta\downarrow0\),
+\[
+ [1_{Z_\theta}(P-S_\theta),V]
+ =e^{-\gamma_E}\left(\frac{2\log2-1}{\theta}-1\right)T_{\rm mod}
+       +O\big(\theta^{-1}e^{-c/\theta}\big)+o_\theta(1),
+\]
+for an absolute \(c>0\). This is a genuine signed estimate on a physical subregion, not an assertion about the super-root packet restricted to that same subregion.
+
+**Short normalization.** Ordinary product BV on the actual tagged cofactor product applies to the short modulus \(d\le N^\theta\). Its residue is \(N\), and the labels of \(m\) all exceed \(N^\theta\), so a modulus sharing a prime with \(N\) cannot occur. The relevant harmonic main identity is
+\[
+ \sum_{\substack{d\le Y\\(d,N)=1}}\frac{\mu(d)}{\varphi(d)}\log(Y/d)
+   =\mathfrak S(N)+O_A((\log N)^{-A}),\qquad
+ \sum_{\substack{d\le Y\\(d,N)=1}}\frac{\mu(d)}{\varphi(d)}
+   =O_A((\log N)^{-A}),\quad Y=N^\theta .
+\]
+Extract \(1/\zeta(1+s)\): the remaining Euler correction has value \(\mathfrak S(N)\) at zero, log-powered absolute harmonic norm and a small fixed shifted norm \(N^{o(1)}\), as in §82. Split its shifts at \(\sqrt Y\) and use the ordinary harmonic Möbius PNT on the short part. The identities absorb the central \(\log(n/Y)\) term. The prime-side PNT on the compact angular slots gives the same measured angular main \(T_{\rm mod}\) as §92. No short normalization depends on a Goldbach null.
+
+**Actual shell identity and paired sieve prices.** On the shell \(n\) is composite; at most one prime with logarithmic exponent greater than \(\theta/2\) can enter a contributing \(d\le N^\theta\). Thus, identically on the whole central integer support,
+\[
+ 1_{Z_\theta}(P-S_\theta)
+ =1_{P^->N^{\theta/2}}\!\!\sum_{\substack{p\mid n\\
+                   \theta/2<\log_Np\le\theta}}\log(n/p)
+   -\log n\,\big(1_{P^->N^{\theta/2}}-1_{P^->N^\theta}\big).
+\]
+Work on the three **nonnegative** actual angular rank components of \(V\) separately until recombining their signs. For each term use ordinary product BV and the linear upper/lower sieve on the rough cofactor with level exponent .46; with a marked prime the full modulus is still below .49 after slack. Its local dimension-one density is \(1/(p-1)\) off \(N\) and zero on \(N\). For the marked term all sieve primes are below the tag; the measured logarithmic harmonic factor of the tag is
+\[
+ \sum_{\theta/2<\log_N p\le\theta}\frac{1-\log_Np}{p-1}
+ =\log2-\theta/2+o(1).
+\]
+The two rough cutoffs contribute their respective Mertens factors \(e^{-\gamma_E}/(\theta/2)\) and \(e^{-\gamma_E}/\theta\), with the common singular series canceled by \(M_1\). This gives the stated scalar after recombination. For \(\theta=.03\) all sieve parameters are \(>.46/.03>15\) with slack. The two linear-sieve factors differ from 1 by at most \(F(s)-f(s)=2e^{\gamma_E}\rho_D(s-1)/s\), bounded by \(2e^{\gamma_E}/(15\cdot14!)\) using the Dickman recurrence. This is negligible even after pricing all three unsigned angular components and all three signed terms. The scalar exceeds \(6.6453\), and §106 gives \(T_{\rm mod}<-.00686\), proving the directed \(-.0455\) bound.
+
+**What this leaves.** The entire physical score \([P-S_\theta,V]\) is bounded independently of \(\theta\) in the iterated limit by the actual positive-component sieve caps and its calibrated short main. The isolated negative shell grows like a fixed negative multiple of \(1/\theta\). Its outside portion therefore has a compensating positive term of the same order. One cannot sum the negative shells for different \(\theta\): their underlying short scores change. This reduces a piece of the complement to an actual, strong signed cancellation but leaves a specific outside remainder for the **same** short score, rather than providing the desired total upper.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
