@@ -1899,6 +1899,42 @@ $$
 Finally use the factorized linear price $\rho=896/249$ of checkpoint 45 for both $V_\pm$. In $[F_4,F_4]/B=48-16v+g/B+(2[P,V]+[V,V])/B+o(1)$ the lower correction is at least $(16-2\rho)(.00921)-2\rho(.002195)-2(.248)(.067)>.03204$, and the upper at most $16(.00973)+2\rho(.002195)+(.248)^2<.23299$. This proves (51.1). The bounds use the original actual composite rows throughout and do not change the retained $8B$ floor.
 
 
+
+### Fifty-second checkpoint: a genuine two-tag composite lower bound on the reflected prime line
+
+Use the interval and full binary normalization $B_I=\mathfrak S(N)|I|/(\log N)^2$ of checkpoint 43. Write scaled prime exponents as $x=7\log_N p$. With $d=1/2000$ and $e=1/4000000$, for every sufficiently large even $N$ there are at least
+$$
+ (6.24\cdot10^{-17}-o(1))B_I
+$$
+true rows $m\in I,\ N-m$ prime for which $m$ has exactly two smallest, distinct prime factors with scaled exponents in $[1,1+e)$, and all other prime factors have scaled exponents at least $1+e$. Since $m\asymp N$ and the two tags are near $N^{1/7}$, a nontrivial cofactor is present. This is a strict lower bound on actual rank-$\ge3$ composites, **not** an odd-parity or prime-pair lower bound.
+
+Let $p<q$ be the two tags and $H_e=\tfrac12\log^2(1+e)$ their ordered angular volume. Start at the slightly lower roughness $r'=1-3d$ for the cofactor, with a linear lower sieve of remaining level $D=2+d-3e$ in scaled units. The main lower coefficient in $B_I H_e$ units is
+$$
+\frac{14}{D}\log(D/r'-1).
+$$
+The total level including tags is below $t=4+d$. At this level a direct packing assertion for the whole Rosser support is not valid; one bad family must be paid for. In the later restoration, for the additional small factor $x\in[1-3d,1-10e]$, use upper level $D_0=1-4e$ on the remaining cofactor after three tags, at roughness $D_0/3$. Its upper coefficient in the same units is at most
+$$
+\frac{14}{1-4e}\log(1/(1-3d)).
+$$
+For the remaining thin restoration interval $(1-10e,1+e)$ use a separate elementary upper sieve.
+
+**Packing and the bad prefix.** Use [Lichtman, Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20) and the same roughened prime Heath–Brown decomposition as in checkpoint 43. At a short scale $v$ choose first capacity $A=v-\delta_0$ with $\delta_0\ll e$; for the lower remainder use middle capacity $B=1+3d$ containing the label $q$, and $C=t-A-B$. Place $p$ in $A$ or $C$, then greedily place the remaining descending Rosser exponents $x_i>.45$ in these two groups. The first two fit by $p+2x_1\le3+e-6d$ and $p+x_1+2x_2\le3+d-.45$; here and only in these packing inequalities a prime label denotes its scaled exponent. There cannot be a fourth slot above $.45$. Failure at the third slot forces
+$$
+x_3>.45,\qquad 2-4d<x_1+3x_2\le2+d,\qquad x_2-x_3<3d .
+$$
+Delete that three-prefix branch from the Rosser expansion and pay it separately. Place all smaller slots in the three groups: if none fits, the total spare capacity is at least $2x$, so $B',C'$ together exceed $x$ and the middle capacity can be increased by $x-B'$ at the expense of $C$. Thereafter the two available groups suffice. This keeps $B<1.46$. For the restoration upper use total $t_0=4-e$, start $B=1+e$ with tag $q$, and put the labels $p$ and $x$ into the other two groups first; the inequality $p+2x<3-19e$ is sufficient. The remaining slots are at most $1/3$ and obey the same smaller-slot rule.
+
+The scaled dispersion exponents are $2v+B+2C=2t+2\delta_0-B<7$, $7\theta+v+A+5B+2C=7\theta+2t+\delta_0+3B<13.92$, and the extra factor $2\theta(v+C-B)<7\theta$, with $\theta=7/32$. The restoration has strict slack as well. These checks survive the arbitrarily small pre-sieve factor in $C$. Use prime-slot boxes and downward slack as in checkpoint 43. The removed three-prefix is an actual negative Buchstab branch $-S(\mathcal A_{p_1p_2p_3},p_3)$; below it the lower Rosser expansion is the negative of an upper one. In the independent local-density model its contribution is therefore nonpositive. No arithmetic lower contribution is inferred by discarding it: we subtract a true upper bound for the stopped branch. The small-prime pre-sieve can be handled separately by fundamental-lemma weights with cutoff sufficiently far below $e$; the relative exponential error dominates the fixed reciprocal-mass bounds on medium monomials.
+
+**Actual upper debts.** For a fixed forbidden prefix or a thin restoration label, write $m=D_*c$, with the forced primes absorbed into $D_*$. The cofactors in question are rough at least to $N^{.06}$ and $N-D_*c$ is a genuine large prime. A two-dimensional Selberg upper sieve of divisor cutoff $N^{.18}$ gives a bound $300 B_I/D_*$, uniformly here. Indeed all forced primes exceed $N^{.06}$, the interval for $c$ has length $\gg N^{.42}$, and each sieve prime excludes two residues unless it divides $N$, when it excludes one. In the independent product measure associated to the Selberg denominator, the expected logarithm of the squarefree divisor is at most $.12L+O(1)$ for $L=\log N$, so at least $1/3-o(1)$ of its mass lies below $N^{.18}$. The resulting leading constant is $3e^{-2\gamma}/.06^2<300$, and the floor error at squared level $.36$ is negligible. This argument also covers a repeated restoration label coinciding with a tag. The reciprocal mass of the bad three-prefixes is less than $8.4d^2$ (use $x_2\in(.45,.501)$, widths $5d$ and $3d$, and each exponent $>.45$); the thin restoration mass is less than $11.001e$.
+
+For a directed numerical check put $X=D/r'-2$, $Y=1/(1-3d)-1$. The main difference is at least
+$$
+\frac{14}{D}(X-X^2/2)-\frac{14}{1-4e}(Y-Y^2/2+Y^3/3)>.00346666.
+$$
+Subtracting $300(8.4d^2+11.001e)$ still gives more than $.002=4d$. The restored rough cutoff $1+e$ outside the tag range makes the two tags unique, so there is no multiplicity loss. Thus the actual lower bound is $(4d H_e-o(1))B_I$, with $4d H_e>6.24\cdot10^{-17}$. The small constant is not a positive lower bound for the still missing signed correlation.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
