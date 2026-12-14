@@ -2419,6 +2419,54 @@ For the model, fix \(a\), factor out \(H(a)/a\), and use Mertens summation for t
 **Extracting both signs.** The original high sum plus the transferred open sum therefore yields a bounded signed test on squarefree \(N^\rho\)-rough slopes above \(N^s\), with signed discrepancy at least a positive fixed multiple of \(M_1\). A boundary single slope can be discarded using the pointwise cap and \(M_k\le N^{1-s+o(1)}\). Take a second smooth divisor taper \(R\), of support exponent \(r_0<\rho\) and \(2r_0+1-s<1/2\). Its value is one on the rough support. Differencing the moving-cutoff identity (42.1) at \(s\) and \(T\) gives \(\sum_{N^s<k<N^T} R(k)^2\Delta_k=o(M_1)\). The positive weight \(R^2\) thus sees a positive multiple of \(M_1\) in each sign. Remove \(|\Delta_k|\le c_\epsilon M_k\) using \(\sum R^2 M=O(M_1)\) and a small fixed \(c_\epsilon>0\). The single-slope cap and \(\sum R^4 M=O(M_1)\) then give total unweighted model mass \(\gg_\epsilon M_1\) in each remaining sign by Cauchy–Schwarz. Since each slope there has \(M_k\le N^{1-s+o(1)}\), the claimed \(N^{5/6-\epsilon}\) follows. The proof supplies neither a positive Goldbach lower bound nor an upper bound forbidding the necessary sign pattern.
 
 
+### Sixty-seventh checkpoint: two scoped parity countermodels for the fixed-target tests
+
+The examples below are explicit nonnegative comparison models, **not** arithmetic prime counts, not candidate counterexamples to Goldbach, and not models for all results in this repository. They identify which tests still admit a vanishing prime-pair term.
+
+**Oblique-slope calibration does not exclude opposite parity.** In the notation of §§42, 62, 66 let \(\lambda(k)=(-1)^{\Omega(k)}\), and set, at each fixed target and cutoff,
+$$
+C_k^\star=(1-\lambda(k))M_k,\qquad \Delta_k^\star=-\lambda(k)M_k .
+$$
+Exactly \(C_1^\star=0\), and \(C_k^\star/M_k\) is either zero or two wherever \(M_k>0\), so even the strongest selectable mass conclusion of §62 holds. For every fixed admissible cutoff in (42.1), the weighted calibration holds with arbitrary logarithmic saving. To see this first consider a sharp endpoint \(K\asymp N^{1-\delta}\), uniformly in constant factors multiplying \(K\). For \((d,N)=1\),
+$$
+\sum_{\substack{k<K,\ d\mid k\\(k,N)=1}}\frac{\lambda(k)H(k)}k
+=\frac{\lambda(d)H(d)}{d}\sum_{m<K/d}\frac{b_{N,d}(m)}m,\qquad
+\sum_m\frac{b_{N,d}(m)}{m^s}
+=\frac{\zeta(2s)}{\zeta(s)}
+\prod_{p\mid N}(1+p^{-s})\prod_{p\nmid Nd}\left(1-\frac{p^{-s}}{p-2}\right).
+$$
+The prime 2 is in the first product. For \(p\mid d\) the local factor of the Liouville Dirichlet series stays unchanged, since \(H(dm)\) counts a prime factor only once. Write the product correction as \(\sum a(n)n^{-s}\); at \(1-\rho\), \(\rho=1/\log\log N\), its absolute sum is bounded by a fixed power of \(\log\log N\). The generic Euler product is bounded there, \(p\mid N\) with \(p\le\log N\) use \(p^\rho\le e\) and Mertens, and the remaining divisors of \(N\) have \(p^{-1+\rho}\ll1/\log N\) and cardinality \(O(\log N/\log\log N)\). For \(Y=K/d\) polynomially large, convolve \(a\) with \(\lambda\). On correction indices \(n\le\sqrt Y\) apply \(\sum_{m<x}\lambda(m)/m=O_B((\log x)^{-B})\), from the harmonic Möbius PNT and the square convolution \(\lambda=\mu*1_{\rm square}\). On larger indices pay \(O((1+\log Y)Y^{-\rho/2}\sum_n|a(n)|/n^{1-\rho})\). This proves the bound \(O_B(H(d)(\log N)^{-B}/d)\) for the displayed divisor sum. Summing with the fixed divisor powers costs only log powers, giving (42.1) with arbitrary log gain. The original fixed-\(q\) cutoff follows by integrating these bounds at \(K=N(1-u)/D\); the moving cutoff uses a single endpoint.
+
+On an open slope the labeled exchange \(ar\leftrightarrow aq\) of §66 preserves \(\lambda\) termwise, so the multiplier \(1-\lambda\) can also be inserted in both model integrals. In a closed squarefree block with \(m\) factors it is the common multiplier \(1-(-1)^{m-1}\) on every omission: even blocks are doubled and odd blocks vanish. Thus this obstruction is compatible with the signed exchange and with the necessary two-sided sign populations in §66. It does not predict the genuine \(C_k\); for example a genuinely arithmetic estimate ruling out correlation \(\Delta_k\approx-\lambda(k)M_k\) would add information not contained in these calibrations. On an actual tuple \(p+kq=N\) one has \(\lambda(k)=-\lambda(N-p)\); a signed test on the true slopes therefore asks for a prime-weighted Liouville correlation on actual reflected integers.
+
+For a concrete discriminator let \(\mathcal H=\{N^{5/6}\le k<N^T\}\) and use a short linear divisor taper \(R\) of width \(b\) as in §42, with \(2b_1+1/6<1/2\). The taper model calibration gives \(\sum_{\mathcal H}R^2M=((T-5/6)/b+o(1))M_1\). The preceding Liouville calculation gives \(\sum_{\mathcal H}R^2\lambda M=o(M_1)\), by expanding \(R^2\) and differencing the endpoints. Thus the synthetic value of \(\sum_{\mathcal H}R^2\lambda C^\star\) is \(-((T-5/6)/b+o(1))M_1\). The actual value is exactly
+$
+-\sum_{\substack{p\ \mathrm{prime}\\(p,N)=1}}w(p/N)\log p\,\lambda(N-p)
+ \sum_{\substack{q\mid N-p,\ q\ \mathrm{prime}\\(N-p)/q\in\mathcal H}}
+ R((N-p)/q)^2\log q .
+$
+A fixed relative saving against the model magnitude on the negative side would exclude this particular array. Such a saving, even if proved, is not itself sufficient for Goldbach.
+
+**Joint angular countermodel for the physical parity square.** For \(h>0\) the one-arm measure \(d_h\) is the sum over \(r\ge1\) on \(x_i\ge h,\ \sum_i x_i=1\) with density \((r!)^{-1}\prod_i dx_i/x_i\) on the sum-one slice (integration with a delta function for the sum). Let \(\lambda(x)=(-1)^r\) and \(P=1_{r=1}\), normalized by \(d_h(P)=1\). Define a *single nonnegative joint measure* by
+$$
+{\cal B}_h(f,g)=d_h(f)d_h(g)-d_h(\lambda f)d_h(\lambda g).
+$$
+Its density relative to the product is \(1-\lambda(x)\lambda(y)\in\{0,2\}\), so this is a simultaneous coupling, not independent choices of bounds for pairings of different ranks. In particular \({\cal B}_h(P,P)=0\), and every pair of even-rank supports has zero joint mass.
+
+To check the selected divisor tests, write \(D_\phi(x)=\sum_S(-1)^{|S|}\phi(\sum_{i\in S}x_i)\). Put \(\kappa_h(dt)=1_{t\ge h}\,dt/t\) and let \(R_h=\exp_*(\kappa_h)\), \(M_h=\exp_*(-\kappa_h)\), where the exponential uses additive convolution of measures and includes the atom at zero. The elementary convolution recurrences \(tR_h=1_{t\ge h}dt*R_h\), \(tM_h=-1_{t\ge h}dt*M_h\) give the Buchstab and Dickman densities \(R_h=\delta_0+h^{-1}\omega(t/h)dt\), \(M_h=\delta_0+h^{-1}\rho_D'(t/h)dt\), respectively. Here \(\omega\) is bounded by 1 and \(\rho_D\) is the decreasing Dickman function. In particular \(|M_h|([0,\infty))\le2\), its \(j\)-th absolute moments are \(O_j(h^j)\), and its density is \(O_A(h^A)\) uniformly for \(t\ge c>0\). The last two estimates also follow from the Dickman recurrence and \(\rho_D(u)\le\rho_D(u-1)/u\) for \(u\ge1\).
+
+In \(d_h(\lambda\prod_{i=1}^\ell D_{\phi_i})\), sort each coordinate by the subset of the \(\ell\) tests containing it. A color \(I\) contributes the convolution exponential with sign \((-1)^{|I|+1}\). If each \(\phi_i\) is bounded and supported on \([0,a_i]\) with \(\sum_i a_i<1\), the empty color, which is \(M_h\), must carry mass-coordinate bounded away from zero. Its density then beats any fixed polynomial loss from the other colors. Consequently the signed moment tends to zero, and \({\cal B}_h\) has the limiting product pairing of those divisor tests against any opposite arm with uniformly bounded angular absolute mass.
+
+The critical half-cutoff ramp \(F=D_\phi\), \(\phi(t)=(1/2-t)_+\), also has \(d_h(\lambda F^2)=o(1)\). For the two ramp factors the empty and common colors have \(M_h\) coordinates \(u,v\), the two singleton colors have \(R_h\) coordinates \(x,y\), and \(u+v+x+y=1\). When \(u+v<1/4\), both singleton coordinates must lie within \(O(u+v)\) of \(1/2\) and each ramp has size \(O(u+v)\). The inner density is therefore bounded by \(O((u+v)^3/h^2)\), whose integral against \(|M_h|\otimes |M_h|\) is \(O(h)\); the remaining region is negligible by the signed-density tail. Complementary subsets give \(\lambda F=F-P\) exactly, including the rank-one value \(F=1/2\). We obtain
+$$
+d_h(F)=1+o(1),\quad d_h(\lambda F)=o(1),\quad d_h(F^2)=1/2+o(1),
+$$
+and the simultaneous pairings
+$$
+{\cal B}_h(P,F)=1+o(1),\quad {\cal B}_h(F,F)=1+o(1),\quad {\cal B}_h(\lambda F,\lambda F)=-1+o(1).
+$$
+These are angular counterparts of the normalized prime-arm and parity-square constraints, with prime flag \(P\) corresponding to the logarithmic prime arm divided by its scale. Thus these selected tests cannot give a strictly better lower bound on the last pairing. Actual correlations on integers, other carriers, and target-average information are not asserted to match the model; §34 already shows why a pure opposite-parity coupling fails on almost all actual targets for its original carrier.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
