@@ -65,7 +65,7 @@ The [Liouville criterion and directed replay](quarter-rough-liouville-binary-cri
 - **Second disjoint signed core.** The [three-tag subset](three-tag-symmetric-core.md) contributes more than 0.44045 net, after deducting all higher-rank overcount. Together with the first subset the positive contribution exceeds 1.79225; the disjoint complement remains open.
 - **Coarse local marginals.** [Localized rough-pair estimates](rough-pair-cells-and-marginal-obstruction.md) separate actual cell inequalities from a reweighted countermodel for specified coarse invariants. The comparison is constructed for one good modulus at a time, not as a counterexample to the equal-weight count.
 
-- **Expanded disjoint cores.** The [four verified symmetric subsets](disjoint-signed-cores-expanded.md) contribute more than 2.27380 net. The adverse part can be expressed using smaller positive rows of rank two or three only; a null would force that signed statistic to reach 1.9334. Its needed upper bound is open.
+- **Expanded disjoint cores.** The [four verified symmetric subsets](disjoint-signed-cores-expanded.md) contribute more than 2.27380 net. The adverse part can be expressed using smaller positive rows of rank two or three only; a null would force that signed statistic to reach 1.9334. The unconditional uniform upper is false by the mean-value argument; a null-conditioned or joint bound is open.
 
 ## Checked secondary result: factor-restricted exponent 0.699691
 
