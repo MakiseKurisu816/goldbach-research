@@ -3923,6 +3923,8 @@ The three first-moment products, relative to \(N^2\) up to logs, cost \(1,\tau(N
 
 ### Ninety-second checkpoint: evaluation of the tagged arcs with a fixed zero-free input
 
+**Dependency for the main proof line (December 14).** We use full primitive Dirichlet GRH as an external theorem in the main circle-method route, following the [Alpöge–Claude/Sernau formal proof](https://github.com/lsernau/grh-lean) or the [Dirichlet GRH formalization in OpenAI's December 11 extended-RH release](https://github.com/openai/math/blob/main/lean/docs/384.md). The earlier 7/8 inputs in §§92–93 are deliberately weaker-dependency variants; they are not additional assumptions needed on top of GRH. The preferred full-GRH arc calculation is the parabolic version in §93. Its complementary generic moduli still need a separate cancellation estimate.
+
 This checkpoint assumes a uniform zero-free half-plane \(\Re s>7/8\) for primitive Dirichlet \(L\)-functions, including the zeta case with its pole removed. See the [external \(7/8\) manuscript](https://github.com/openai/math/tree/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026). This is **weaker than GRH** and is not proved here. Under that input, for the exact \(P,V\) of §86 the integrated signed contribution from **all**
 \[
  q\le N^{.310},\qquad |\alpha-a/q|\le N^{.0005}/N,\qquad (a,q)=1
