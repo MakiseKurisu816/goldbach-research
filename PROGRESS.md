@@ -604,6 +604,20 @@ For each such $r$, apply the Selberg upper square to $q(N-rq)$ on $q\le X$, with
 
 These statements improve particular bounds in the cited paper and are weaker than binary Goldbach. No claim of an asymptotic record is made: a [December report](https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm) describes a further Our Proof result at “$1+1.69$”; this checkpoint does not rely on or independently verify that reported result.
 
+### Twenty-first checkpoint: source audit for the reported exponent 0.69
+
+The 10 December [ScienceNet report](https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm) says that Our Proof subsequently reached “$1+1.69$”. In the Li–Liu convention this would mean an exact bound $r\le q^{.69}$ in $N=p+rq$, not merely a decimal abbreviation for the parameter $1.699998$. I did not locate a separate theorem, manuscript, or reproducible proof certificate for $.69$ in the [Our Proof public project repositories](https://github.com/Our-Proof), [arXiv:2612.04463](https://arxiv.org/abs/2612.04463), or the authors' [factor-restricted certificate repository](https://github.com/Nero-17/goldbach-below-two/tree/42aa1e5976dce65dc63631490c0f67958089c104). The latter labels its numerical package as the $.699998$ result and distinguishes kernel-checked numerical pieces from the [explicit analytic premises](https://github.com/Nero-17/goldbach-below-two/blob/42aa1e5976dce65dc63631490c0f67958089c104/lean/PREMISES.md). The status of $.69$ itself is unverified, not refuted. I cannot determine from the report whether it describes a separate result or abbreviates an exponent.
+
+**Arithmetic replay and scale of the gap.** I independently checked the final rational comparison of [Theorem 3.12](https://arxiv.org/pdf/2612.04463#page=34). With $z=(1-b)/(1+b)$, the first 24 terms of $2\sum_{j\ge0} z^{2j+1}/(2j+1)$ bound $\log(1/b)$ below, and $2z^{49}/(49(1-z^2))$ bounds the omitted tail above. Exact rational arithmetic at $b=.699998$ places the paper's printed final margin between $3439258/10^{12}$ and $3439259/10^{12}$ in units of $H_N$. This checks the endpoint arithmetic, not all analytic inputs or the integration certificate.
+
+The published exclusion coefficient in that final comparison is $K=6.633776680679$. Holding the rest of that calculation fixed, replacing $.699998$ by $.69$ raises the angular charge by
+$
+ K\log(.699998/.69)\approx .0954327\,H_N .
+$
+The small unrounded margin from the twentieth checkpoint is about $.00001012H_N$, so rounding slack cannot explain the reported jump. As a sensitivity calculation, if the same lower estimate and ledger could be kept valid, the exclusion coefficient at $.69$ would need to be below approximately $6.37662$, a reduction of about $3.88\%$. This is a benchmark for improving that proof design, not a necessary condition for all methods.
+
+**What to borrow from the public proof.** In [§§2–3](https://arxiv.org/pdf/2612.04463), separate the Chen-type count from the bad semiprime sector before optimizing. On the $(\log r,\log q)$ plane the bad sector's angular integral is $\log(1/b)$, so a method that only improves rounding cannot substitute for a uniform saving on that sector. On the lower-bound side, the public proof's signed, size-dependent weights treat single and paired prime markers differently; the second Buchstab expansion helps estimate selected doubly marked regions instead of charging the entire configuration at the worst bound. On the upper-bound side, recompute the cutoff and admissible factor grouping by region, then certify each numerical upper or lower sum in the required direction. The most direct experiment for this project is to apply the grouped remainder boxes of the eighteenth checkpoint to the excluded semiprime sector, compare the upper constant on the *same* $H_N$ normalization, and check the costs of any extra marker. None of these procedures has yet produced a certificate at $.69$.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
