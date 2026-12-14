@@ -2812,6 +2812,93 @@ $$
 $$
 The subtraction removes the rank-two singleton companion, which otherwise counts two central labels. Removing any further fixed set of ranks changes the limit by zero, by the fixed-rank strip bound. This is a positive **model** mass obstruction to discarding the all-rank even wall in absolute value, not a positive lower bound on those actual integer rows.
 
+### Seventy-fourth checkpoint: a direct balanced signed kernel and a continuous region of exact pair calibration
+
+The balanced localization of §70 can be formulated without inverting a dominant-prime profile. An exchange over every admissible small prime gives a divisor-expanded signed score whose hard part is automatically balanced. On one of its positive pair branches a continuous region of genuine fixed-target signed cancellation can then be certified beyond ordinary BV. Neither step controls the total remaining score.
+
+**Exchange spread over the small prime labels.** Use the notation and cutoffs of §66, with \(\alpha=1/6\), \(s=1-\alpha\), squarefree \(N^\rho\)-rough support, and \(u=1-t_j\) on a high slope. For a low open slope \(k\), put \(S(k)=\sum_{r\mid k,\ t_r\le\alpha}t_r>0\). Split its weight among these prime labels \(r\) with fractions \(t_r/S(k)\) and write \(k=ar,\ j=aq\) on the actual tuple \(p+arq=N\). Keep the label \(q\mid j\); thus tuples from different labels are not conflated. With \(z=t_q\) and the true \(t_r=u+O(1/\log N)\), the ratio of prime weights times the split fraction is \(z/(t_r+S(a))\). The large-divisor price on \(k\) is \(V(a)\), since the exchanged \(r\) is small. The exact divisor difference in this summand is \(D_f(a,t_r)\).
+
+As in §66, discard \(q\mid a\) or \(r\mid a\) at power-small cost, and pay the switching boundaries at \(\rho,\alpha,s\) by fixing \(a\), using fixed-ratio endpoint bands for \(q\) or \(r\), and the actual selectable cap in §62. The same cost covers the change of \(t_r\) to \(u\), since \(S(k)\ge\rho\) and the tag counts are bounded on the fixed rough support. For the harmonic model, the \(r\)-reciprocal sum with its split factor has exponent measure \(du/(u+S(a))\). The partner \(q\)-reciprocal sum with factor \(z/(u+S(a))\) has the identical measure under \(z=1-t_a-u\). Uniform prime harmonic summation after fixing \(a\) gives the same \(o(M_1)\) error. This proves equivalence for both real and model measures. There is no minimum-prime choice; \(0<u\le\rho\) has no exchange.
+
+Put \(D(j,u)=1_{u>\rho}D_f(j,u)\) and \(U_0(j)=\sum_{d\mid j,\ P^-(d)>N^\alpha,\ t_d\le1/2-\eta}\mu(d)\), with \(d=1\) included. Let \(V(j)\) be the price of §66. For a partner label \(q>\alpha\) in exponent, \(S(j/q)=S(j)\) and \(D_f(j/q,u)=D_f(j,u)\). Moreover
+$$
+ \sum_{\substack{q\mid j\\q\ \rm prime,\ t_q>\alpha}}t_q V(j/q)
+       =U_0(j)-(u+S(j))V(j).
+$$
+This follows by fixing a large divisor \(d\): the sum of eligible labels not in \(d\) has exponent \(1-u-S(j)-t_d\). The combined high weight is therefore
+$$
+ W_{\rm diff}(j)=(F(j)^2-D(j,u)^2)V(j)
+       +D(j,u)^2\,\frac{U_0(j)}{u+S(j)}.
+$$
+All closed-block calculations are unchanged, so this form still has true signed value at least \(.120M_1+o(M_1)\) at a null, after the fixed-parameter choices of §66.
+
+**A divisor-signed tail supported on balanced slopes.** For a squarefree divisor \(d\) write \(d=d_Sd_L\), with small versus large prime labels at exponent \(\alpha\). For any \(u>0\) define a nonnegative coefficient
+$$
+ K_u(e)=\int_0^\infty e^{-u t}\prod_{r\mid e}(1-e^{-t_r t})\,dt
+$$
+(the product is one for \(e=1\)). The simple inclusion-exclusion identity \(\sum_{e\mid j_S}\mu(e)K_u(e)=1/(u+S(j))\) gives the exact expansion
+$$
+ W_{\rm diff}(j)=(F(j)^2-D(j,u)^2)V(j)+
+ D(j,u)^2\sum_{\substack{d\mid j\\ t_{d_L}\le1/2-\eta}}\mu(d)K_u(d_S).
+$$
+This formula uses the actual smooth taper even when the tag exponent is below \(b_1\). Extend it to all slopes by taking the displayed squarefree-divisor expansions and distinct prime labels, without claiming exchange there. The contribution of the original dirty slopes is \(O_f(\rho^2)M_1+o(M_1)\) also for partial sums of the expansion: \(K_u\le1/u\), \(D/u\) is a smooth family of divisor tapers with uniformly controlled Fourier norms, and the absolute weights are bounded by a fixed divisor power times \(F^2+u|D/u|^2\). Apply the smooth Euler bound of §65 and the true cap as in §70, and discard large-prime squares by reciprocal summation.
+
+Fix \(2b_1<\kappa\) small and suppress all summands for which \(t_d+u\le1/2-\kappa\), in both displayed terms. For a coarse \(u\)-bin \(I\) use the common threshold \(\lambda_I=1/2-\inf I-\kappa\), with \(2b_1+|I|<\kappa\). Divide each bin more finely for freezing coefficients; split at \(\rho\). Expanding either square gives modulus exponent at most \(\lambda_I+2b_1<1/2-\sup I\), so §42 calibrates each exact moving-endpoint comparison. To undo the finer freezing, \(D/u\) has smooth uniform dependence on \(u\) above the split, and \(|(u^2K_u)'|\le3\) by differentiating its integral. The same signed-cap and Fourier majorants control the errors as mesh tends to zero after \(N\to\infty\). Thus the suppressed signed score is \(o(M_1)\), up to the stated rough-trimming cost. Every **remaining term** has \(t_{j/d}<1/2+\kappa\), while every selected prime of \(d\) lies below \(N^{1/2-\eta}\) (or is small). It follows that the residual is supported on \(P^+(j)\le N^{1/2+\kappa}\), without a separate dominant-profile inversion.
+
+Choose additionally \(\kappa+b_1<\eta\) and \(\rho<b_1\). The first remaining sum is then empty when \(u\le b_1\) and has coefficient zero when \(u>b_1\), since \(D=F\) there. The remaining terms are thus in the single signed sum with the nonnegative \(K_u\) coefficients, and there is no residual at \(u\le\rho\).
+
+**A continuous positive pair region.** In this direct expansion, a divisor of two large tags \(r,s\) with \(t_r+t_s\le1/2-\eta\) and no selected small tag gives the literal positive coefficient \(F^2/u\) on \(u>b_1\), since \(K_u(1)=1/u\). Take \(\eta<.04\), \(b_1<10^{-4}\), \(\delta<.04\). Write \(x=t_r<z=t_s\) for the two labelled peaks, and \(y=u\) for the short genuine prime. The following union of grid cubes lies wholly in \(x+z+y>1/2\), so it is disjoint from the low projection and automatically balanced. Its total actual-minus-model contribution is \(o(M_1)\) on full support, and \(O_f(\rho^2)M_1+o(M_1)\) on the original rough squarefree support.
+
+Here is the criterion for a cube. Take its upper exponent sums and \(X=x^++z^++y^++2\cdot10^{-4}\), including the taper lcm. For disjoint label groups \(A,B\) with \(B\ne\varnothing\), write \(a,b\) for their upper exponents and \(c=X-a-b\); put the taper lcm in the remaining group. Form a union \(G\) of the open intervals
+$$
+ \big(a+10^{-4}1_{a>0},\ \min(1/2-c-b/2,\ 57/32-a-5b-2c)-10^{-4}\big).
+$$
+An exponent \(v\in G\), \(v\ge10^{-5}\), gives an admissible Siegel–Walfisz product slot in [Lichtman Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20). Indeed \(v-a\) has fixed slack, \(2v+b+2c<1\), \(7/32+v+a+5b+2c<2\), and \(v+c-b<1/2\). Apply the rough Heath–Brown identity of order 24 to the true central prime; on a dyadic factor box normalize its at most 48 slot exponents to sum to one, changing true exponents only by \(O(1/\log N)\). If a product group is used as the Siegel–Walfisz slot, at least one factor has exponent \(10^{-5}/48+o(1)\); fix the remainder and use the rough Siegel–Walfisz argument of §69 on that factor, retaining masks and the possible log coefficient. All constituent factors are rough because the prime argument was first restricted to be rough.
+
+For each accepted cube \(G\) contains \((0,.05)\). If there is no admissible non-tiny singleton (exponent at least \(10^{-5}\)), all non-tiny factors are therefore unrestricted or logarithmic, since Möbius factors have exponent at most \(1/24+o(1)\). A single unrestricted factor of exponent \(>X+.0001\) is handled by the rough progression count in Lichtman Lemma 3.4. Below that one-long threshold, put \(v_*=.75X+.001\). The checker ensures that every sum of two closed forbidden pieces below \(v_*\), or its complement to one, lies strictly inside one piece of \(G\). Thus if no admissible product exists, at most one non-tiny factor is below \(v_*\). Two remaining factors above \(v_*\) have product exponent above \(1.5X+.002\), permitting Lichtman Proposition 3.2. If there is only one such factor and only one other non-tiny factor, those two together have exponent at least \(.99952\), enough for the same proposition; if there is just one non-tiny factor it already meets the one-long condition. This covers the full prime expansion. Endpoint freezing, log-power coefficient truncation and harmonic matching of the principal term are the same as §69. All tests have strict slack.
+
+The directed union and its mass can be replayed by the following integer calculation. Each coordinate runs from its index divided by \(D\) to one higher divided by \(D\). A lower Riemann sum for the diffuse branch uses the upper endpoints for \(xzy\); its normalization is \(E_f M_1\) with \(E_f=\int|f'|^2\), from the smooth diagonal taper identity of §42.
+~~~python
+D,S=1200,1200000
+def ok(i,j,k):
+    x,z,y=1000*(i+1),1000*(j+1),1000*(k+1)
+    A=[0,x,z,x+z,y,y+x,y+z,y+x+z]
+    X=A[7]+240
+    G=[]
+    for a in range(8):
+        l=A[a]+120*(a>0); r=0
+        for b in range(1,8):
+            if a&b: continue
+            c=A[7-a-b]+240
+            r=max(r,min(S//2-c-A[b]//2,
+                        57*S//32-A[a]-5*A[b]-2*c)-120)
+        if l<r: G.append((l,r))
+    H=[]
+    for l,r in sorted(G):
+        if H and l<H[-1][1]:
+            H[-1]=(H[-1][0],max(H[-1][1],r))
+        else: H.append((l,r))
+    if not H or H[0][0] or H[0][1]<S//20: return False
+    cut=3*X//4+1200
+    H.append((X+120,X+120))
+    bad=[(r,min(cut,H[t+1][0])) for t,(_,r) in enumerate(H[:-1]) if r<cut]
+    return all(any((u<l+p and r+q<v) or (u<S-r-q and S-l-p<v)
+                   for u,v in H[:-1]) for l,r in bad for p,q in bad)
+n=mass=0
+for i in range(200,250):
+    for j in range(i+1,295):
+        for k in range(max(60,601-i-j), min(166,644-i-j)):
+            if ok(i,j,k):
+                n+=1
+                mass+=10**15//((i+1)*(j+1)*(k+1))
+assert (n,mass)==(26486,3546184259047)
+~~~
+Thus the affected positive model mass is at least \(.003546184259047\,E_f M_1+o(M_1)\). This is **not** a measured positive or negative discrepancy: the selected contribution has vanishing signed discrepancy. For comparison, the entire remaining pure-large pair branch has model mass at most
+$$
+ E_f M_1\int_0^{1-6\eta} \frac{\log(1+t)}{2+t}[-\log(1-6\kappa-t)]\,dt+o(M_1),
+$$
+where \(t=6(x+z)-2\); use \(u>1/2-\kappa-x-z\) from the retained tail. Substituting \(z=t+6\kappa\) and using monotonicity of \(\log(1+t)/(2+t)\) bounds this by \(E_f M_1\int_0^1\log(1+z)(-\log(1-z))/(2+z)\,dz+o(M_1)\). The integral is \(<.197284082389\): substitute \(r=1-z\), expand \((\log2-\sum_{j\ge1}r^j/(j2^j))/(3-r)\), keep 31 nonnegative denominator terms, truncate the subtracted logarithm after 30 terms, and use \(\int_0^1r^h(-\log r)dr=(h+1)^{-2}\) with the geometric upper tail. After subtracting only the certified disjoint union, its model mass is \(<.193737898131 E_f M_1+o(M_1)\). The fringe and all terms with selected small labels are not asserted to have small signed discrepancy. These bounds are in \(E_f M_1\) units, not a comparison with the full \(.120M_1\) target.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
