@@ -979,6 +979,51 @@ $
 $
 The denominator product of the two levels is at most $(Y/(64n))^2$. The result is $25602337215813900353888614/S_0>.00002560233$. Combining these directed sums with the retained balance in checkpoint 28 gives the stated lower bound. There is no implication that the remaining gap is an actual loss rather than an upper-bound deficit.
 
+### Thirty-second checkpoint: first-band determinant as interval discrepancies
+
+The full operator is not needed for this test. Under the null hypothesis of no genuine prime pair, checkpoint 24 already forces a large count in the first physical band itself. The following is an exact determinant formula for a compact subwindow of that band. It includes the true atomic terms; it does not provide their uniform arithmetic bound.
+
+Fix $0<a<b=1/2$, restrict tests to $[a,1-a]$, and impose the extra midpoint trace zero. Fold to $u\in[a,b]$ and write $f(u)=\sqrt u\,h(u)$ and $f(1-u)=\sqrt{1-u}\,j(u)$. In the Riesz norm of checkpoint 24 this change cancels the zeroth-order derivative term before integration by parts. The two Dirichlet norms are
+$
+ \int_a^b p_+(u)|h'(u)|^2\,du,\qquad
+ \int_a^b p_-(u)|j'(u)|^2\,du,\qquad
+ p_+(u)=\frac{\kappa(u)u^3}{2\pi},\quad
+ p_-(u)=\frac{\kappa(1-u)(1-u)^3}{2\pi}.
+$
+The scaled form is purely off-diagonal, with cross map $C$ given by $\int h\bar j\,d\sigma$, where
+$
+ d\sigma=M_N^2\sqrt{u(1-u)}
+ \left[du-\frac{1}{N\mathfrak S(N)}
+ \sum_{\substack{a<m/N<b\\(m,N)=1}}
+ \Lambda(m)\Lambda(N-m)\,d\delta_{m/N}(u)\right].
+$
+In particular the squared compression has two copies of the nonzero eigenvalues of $C^*C$. Its Fredholm determinant is the square of $D_a(z)=\det(I-zC^*C)$. This concerns the compressed operator, not the full Li–Liu determinant.
+
+**Exact expansion.** Let $d\ell_\pm=du/p_\pm(u)$ and $L_\pm=\ell_\pm([a,b])$. For $n\ge0$ integrate over $s_0,\dots,s_n,t_0,\dots,t_n\in[a,b]$ subject to
+$\max(s_{i-1},t_{i-1})<\min(s_i,t_i)$ for $1\le i\le n$. Put $I_i=(\max(s_{i-1},t_{i-1}),\min(s_i,t_i))$. Then
+$
+ D_a(z)=\sum_{n\ge0}\frac{(-z)^n}{L_+L_-}
+ \int \left(\prod_{i=1}^n \sigma(I_i)^2\right)
+        \prod_{j=0}^n d\ell_+(s_j)\,d\ell_-(t_j).
+$
+The $n=0$ coefficient is one. In particular the negative real axis gives a series of nonnegative terms, with no complex phase cancellation required.
+
+To see the formula, the Dirichlet Green function on either arm is $\ell(a,\min(x,y))\ell(\max(x,y),b)/L$. For ordered $x_i,y_i$, its $n$-by-$n$ minor is $L^{-1}$ times the product of the $\ell$-lengths of the gaps between consecutive pairs: the gap runs from $\max(x_i,y_i)$ to $\min(x_{i+1},y_{i+1})$, with the exterior gaps ending at $a,b$. The formula follows by appending $b$ in the min-kernel matrix, taking the Schur complement, and using the step-function integral representation of the min kernel. The coefficient $\|\bigwedge^n C\|_{\rm HS}^2$ is the integral of the product of the two minors against the two ordered copies of $\sigma^n$. Insert one separator from each arm in each of the $n+1$ gaps. For each $i$, the integrations of $x_i,y_i$ now independently range over $I_i$, and give exactly $\sigma(I_i)^2$. Coincident repeated atoms have zero minors; the separator measures are continuous. This proves the same expansion for the mixed continuous/atomic signed measure (one may also use finite Cauchy–Binet and continuous kernel approximation).
+
+**Arithmetic target.** Under the no-prime-pair null, for every fixed threshold $t>0$ the same folded Dirichlet trial estimate as checkpoint 24 gives at least $(c_a-o(1))M_N/\sqrt t$ singular values of $C$ above $t$, where $c_a=(\sqrt{2\pi}/e)\arcsin(1-2a)/\pi$. Therefore at any fixed $y>0$ the null requires
+$
+ \liminf \frac{\log D_a(-y^2)}{M_N}\ \ge\ \pi\sqrt{2y}\,c_a.
+$
+Indeed use the layer cake with derivative $2y^2 t/(1+y^2t^2)$ and Fatou's lemma. A uniform strict deficit in this negative-axis bound on the compression would already force a genuine pair, no estimate for the exterior operator needed. What is missing is a uniform estimate on the sums of squared interval discrepancies in the displayed renewal expansion. Averaged discrepancy estimates do not supply it on every target.
+
+**Absolute comparison to the null model.** On a fixed $[a,b]$, let $C_0$ use the continuous part of $\sigma$ alone, and $D_{a,0}(z)=\det(I-zC_0^*C_0)$. Under the null, every surviving atom has a proper prime-power endpoint. There are $O(\sqrt N/\log N)$ such endpoints (prime squares by the prime number theorem, and a smaller total from higher powers). The two evaluation norms are bounded on this fixed interval, hence
+$
+ \|C-C_0\|_1\ll_a
+   \frac{M_N^2\log N}{\sqrt N\mathfrak S(N)}
+   = O_a((\mathfrak S(N)\log N)^{-1/2}).
+$
+The scalar function $s\mapsto\log(1+y^2s^2)$ on $s\ge0$ has Lipschitz constant $y$. The trace-norm singular-value perturbation inequality gives $|\log D_a(-y^2)-\log D_{a,0}(-y^2)|=o(1)$ under the null for each fixed $a,y$. Thus even a fixed **absolute** separation from this explicit null-model number, in either direction, would force a genuine pair. No such separation uniformly in $N$ is established.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
