@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### Both signs in the actual four-term remainder
+
+The [crossing-sign calculation](notes/selberg-crossing-signs.md) gives fixed-target families with positive and negative **net** contributions to the four-term composite remainder, on the same mask and in both orientations. The exceptional extra crossings are counted with their actual weights. Consequently neither a nonnegative per-row assertion nor a proof based only on retaining one positive family can bound the full remainder without controlling the complement.
+
 ### Two checked regimes in the original fixed-gap mixed terms
 
 The [fixed-gap estimate](notes/fixed-gap-wall.md) controls the mixed terms in the original fixed bins at \(O_{\rm ls}(\eta^{.041})\) on each of two supports: all actual rows of rank at least five, and all rows with \(\gamma\le5/64\). It retains the original divisor exclusion and signed cofactor, using a true single-wall estimate on the arithmetic line. It does not bound the \(U\times U\) product or the remaining right rank-three strip.
