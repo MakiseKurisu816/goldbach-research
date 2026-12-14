@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### An independent lower estimate on the small–small block
+
+The [small–small Selberg estimate](notes/selberg-small-small-rank-mass.md) gives \(\liminf [J_s,J_s]/B>.47045\). It applies distribution only to fixed finite prime-factor boxes, then sums the lower limits by an all-rank Laplace identity and a finite numerical certificate. This block is disjoint from the rough–small cross, so together they give \(>1.39559B\). This is not an estimate of the rough–rough block or a total exceeding \(8B\).
+
 ### The restored gate for the longer regular cofactor
 
 The [outer-gate reduction](notes/regular-outer-gate.md) replaces the full regular single-high contribution by a signed discrepancy on `B/Y^a<rf\le B`, with the original cofactor test and entire small-prime sieve sum retained, at cost `O_{\rm ls}(\eta^{.59})`. The bound `\nu f\le .168` is used only on the reduced discrepancy, not to redefine its original range. It leaves open the estimate of that discrepancy.
