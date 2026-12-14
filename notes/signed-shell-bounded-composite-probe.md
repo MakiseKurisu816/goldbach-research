@@ -23,3 +23,17 @@ $$
 At $`\beta=.498`$ this is $`0.97599987-g-o(1)`$. In ordinary one-arm angular normalization the mass of the probe is $`1+c_\beta+(2/\ell)\log(\beta/(\ell-\beta))`$ (about $`19.607586`$ at $`\beta=.4939`$).
 
 A separate arithmetic upper bound strictly below $`0.97599987`$ at $`\beta=.498`$ would exclude $`g=0`$ for sufficiently large even targets. We do not establish that upper bound here. The statement is for $`Y_1`$; no extension to the second signed shell is used.
+
+
+## Two nonnegative composite probes
+
+Take $`U`$ to be the ordinary upper sieve with cutoff $`N^a`$ and level $`N^\ell`$, and set $`G_0=U-P`$. Then $`G_0\ge0`$, equals zero on prime rows, and has angular mass $`d_0=2/\ell-1`$. Write $`d=1+c_\beta-\mathcal P(R)+o(1)`$ for the angular mass of $`E_\beta`$, or equivalently use its limiting expression above. For the mixed pair, CRT gives $`[R,U]=\mathcal P(R)\mathcal P(U)+o(1)`$. Ordinary prime and product Bombieri–Vinogradov give $`[Z_\beta,U]=(1+c_\beta)\mathcal P(U)+o(1)`$ and $`[P,R]=\mathcal P(R)+o(1)`$. Subtraction yields
+$$
+[E_\beta,G_0]-dd_0=1-g+c_\beta-[P,C_\beta]+o(1)
+  \ge 1-g-3c_\beta-o(1).
+$$
+At $`\beta=.4939`$, $`d\approx19.60758609`$, $`d_0\approx3.01042711`$, and the null lower bound for the excess is $`0.92679636-o(1)`$. It follows that the independent uniform upper bound
+$$
+[E_\beta,G_0]\le 1.01569\,dd_0+o(1)
+$$
+would suffice to rule out $`g=0`$ for all sufficiently large even targets. The arithmetic input now involves only two nonnegative probes supported on composite rows. It remains unproved; replacing $`G_0`$ by the unmasked upper sieve would not give this result.
