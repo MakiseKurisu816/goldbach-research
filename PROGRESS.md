@@ -1196,6 +1196,73 @@ $
 $
 in $H_N$ units. The resulting margin exceeds **$6.217\cdot10^{-7}$** in the limit, as checked with rational positive-series upper bounds for both logarithms. This step uses no extrapolation of the signed-weight transfer to the new wall: only the two-prime-product thin-strip estimate is used below $b=.7$.
 
+### Thirty-eighth checkpoint: approximate the prime-pair count by a pure composite square
+
+The cubic identity extends to a single family for which the odd-composite error tends to zero. This is a transfer of the **unknown sign**, not a proof of that sign.
+
+For an integer $k\ge1$, set $f_k(x)=x[1-(1-x^2)^k]$ and
+$
+ R_k(m)=\mu^2(m)\sum_{d\mid m}\mu(d) f_k((1-2\log_m d)_+),\qquad
+ C_k=R_k1_{\lambda=+1}.
+$
+Here brackets are still on the original primitive smooth line. For $g=[P_0,P_0]$ and $\gamma=(3-2\sqrt2)/4>0$, we obtain
+$
+ \limsup_{N\to\infty,\ 2\mid N}
+ \left|\frac{[C_k,C_k]-g}{B}\right|\ll k^{-\gamma}.
+$
+The limit in $N$ is first, with fixed $k$; this does not supply a joint uniform range for $k,N$ or an explicit finite-$k$ threshold. In particular, a fixed positive fraction of $B$ for the pure even-composite square at arbitrarily large fixed $k$ would force a positive prime-pair lower bound. No such lower bound is proved here.
+
+**Pairing and weighted angular estimate.** The cutoff $f_k$ vanishes cubically at zero, so for each fixed $k$ the cutoff and signed-dispersion argument of checkpoint 36 applies term by term to give $[\lambda R_k,R_k]=o_k(B)$. Complementary divisors give $R_k1_{\lambda=-1}=P_0+T_k$. On odd squarefree rank $l\ge3$, with normalized prime logarithms $u_i>0$, $\sum u_i=1$,
+$
+ T_k(u)=-\frac12\sum_{\epsilon_i=\pm1}
+      \left(\prod_i\epsilon_i\right)g_k\!\left(\sum_i\epsilon_i u_i\right),
+ \qquad g_k(x)=x(1-x^2)^k.
+$
+It vanishes above the degree $2k+1$. Notice that pointwise approximation by the linear cutoff alone is insufficient because the rank and reciprocal angular density must also be controlled.
+
+Put $\sigma=k^{-1/2}$, $r=c\sigma$ for a sufficiently small absolute $c$, $\alpha=\sqrt2$, $t=1/\alpha$, and $\Phi(u)=\alpha\min(1,u/r)$. Let $d\nu_l(Y)$ be $1/l!$ times $\prod_i du_i/u_i$ on $\sum u_i=Y$, eliminating the last differential. Then
+$
+ \sum_l\int_{Y=1}\prod_i\Phi(u_i)\,d\nu_l\ll r^{-\alpha},
+ \qquad
+ \sum_{l\ge3\ {\rm odd}}\int_{Y=1}
+       \frac{|T_k(u)|^2}{\prod_i\Phi(u_i)}\,d\nu_l
+       \ll \sigma^{3-2t}.
+$
+The first bound follows by inserting $1=\sum u_i$ to integrate one coordinate and summing the exponential series for the remaining factors.
+
+For the second bound, write $D_hG=\sum_\epsilon(\prod_i\epsilon_i)G(\sum\epsilon_i y_i)$. If $Y\in[3/4,1]$ and both $\widehat G,\widehat{xG'}$ are bounded by $C_G\sigma^2(1+\sigma|\xi|)^{-4}$, then
+$
+ \sum_{h\ge1}t^h\int|D_hG|^2\,d\nu_h(Y)\ll C_G^2\sigma^{3-2t}.
+$
+Indeed use Sobolev point evaluation in the total scale on $[1/2,2]$ (the derivative inserts $xG'$), and dominate by the integral over unrestricted positive coordinates with factor $e^{-\sum y_i}$. Fourier expansion and the exponential series give kernel
+$
+ \left(\frac{1+(\xi+\eta)^2}{1+(\xi-\eta)^2}\right)^t-1.
+$
+This uses the elementary Laplace integral of $4\sin(\xi u)\sin(\eta u)/u$. The denominator kernel is integrable since $t>1/2$; the numerator costs $O((1+|\xi|)^{2t}+(1+|\eta|)^{2t})$, giving the stated power. Fourier decay also dominates partial kernel sums, so these operations are valid for the compactly supported smooth functions used here.
+
+To use this estimate, partition the coordinates at $r$. Condition on $j$ small coordinates $z_i<r$, and incorporate their differences into $G$ before summing the other coordinates. For $jr\le1/4$, multiply by a fixed smooth cutoff equal to one on $[-1,1]$. Cauchy's estimate for $g_k$ on a complex circle of radius $\sigma\sqrt{j+1}$ followed by integrating the $j$ central differences gives
+$
+ C_G\ll C^{j+1}\sqrt{j!}\prod_i(z_i/\sigma).
+$
+For clarity, the Gaussian estimate comes from $|1-(x+w)^2|\le1-c_0x^2+C|w|^2$ on the fixed real interval and the small circles. It gives derivative norms up to order five, sufficient for four Fourier integrations by parts for $G$ and $xG'$. The small-coordinate factors $tr/z_i$ then integrate against $dz_i/z_i$, with $1/j!$, to a geometric series in $C^2tc^2$. For $jr>1/4$, use the absolute sign sum and the same Cauchy derivative bound on the actual shift interval $[-1,1]$. The remaining-coordinate density of intensity $s$ and cutoff $r$ is at most $s r^{-s}/Y$ for $Y\ge r$, by the same insertion of $\sum y_i/Y$ as above; take $s=4t$ to cover the absolute sign multiplicity. This costs a fixed power of $r^{-1}$ times the geometric $j$-tail, hence is negligible. If there are no remaining coordinates, imposing their total drops one small integral, at cost at most $O(r^{-1})$ in the same geometric tail. This proves the weighted estimate including arbitrarily small prime exponents.
+
+**Transfer to reflected integers.** For a squarefree operand use the product of the factors $\Phi(\log_N p)$ over its primes. For $U=|T_k|$ or $U=|T_k|^2/\Phi$, the fixed-rank angular weight divided by $\prod u_i$ is continuous and bounded at fixed $k$ by the finite differences. On a fixed exponent mesh expand that weight into ordered prime products, retaining one long prime slot and absorbing repeated factors into a positive majorant. Bilinear Bombieri–Vinogradov follows by using the long prime's Siegel–Walfisz bound for small conductors and the product large-sieve argument of checkpoint 34 for large conductors; the other factor has bounded representation multiplicity. Its principal totals give the above angular integrals by PNT and reciprocal prime summation as the mesh is refined.
+
+In particular, the switched upper estimates give
+$
+ \limsup_N [U,\mu^2\Phi]/B\ll r^{-\alpha}\sum_l\int U\,d\nu_l,\qquad
+ \limsup_N [U,P_0]/B\ll \sum_l\int U\,d\nu_l,
+$
+with an absolute implied constant in the main bounds. To obtain the first, in the opposite operand take the largest ascending prime prefix $a\le N^{.1}$. If the next prime lies in $(N^{1/(b+1)},N^{1/b}]$, the remaining weight is at most $\alpha^{b+1}$. For $b\ge20$ the prefix exceeds $N^{.05}$; Rankin with $a^{100b/\log N}$ gives decay $e^{-5b}$, and its prime Euler weight is $\ll\exp(\sum\Phi(p)/p)\ll r^{-\alpha}$. For the other factor after $a$, an upper sieve through $N^{1/(100(b+1))}$ costs $O((b+1)\mathfrak S/\log N)$, with the standard omitted-prime factors at $a$ and at the first operand. The former are absorbed by the Euler bound, the latter are $1+o_k(1)$ on angular average. For example one may use adjacent upper Bonferroni weights in successive halved log-bands with even orders increasing linearly; their factorial remainder costs a bounded total factor and the resulting moduli, including $a$, are below $N^{.22}$. The tail $b\gg\log\log N$ is negligible by the same Rankin decay and trivial counting before dispersion. The prime version uses $a=1$ and sieve limit $N^{.01}$. All prime sums and errors here take the $N$ limit at fixed polynomial before refining the angular mesh.
+
+By symmetry and weighted Cauchy–Schwarz,
+$
+ [|T_k|,|T_k|]\le [|T_k|^2/\Phi,\mu^2\Phi],
+ \qquad
+ \sum_l\int|T_k|\,d\nu_l\ll\sigma^{(3-2\sqrt2)/2}.
+$
+The switched bounds give the same last power for $[|T_k|,P_0]/B$ and its square for the two-triple-type term. Finally $[\lambda R_k,R_k]=[C_k,C_k]-[P_0+T_k,P_0+T_k]$, proving the assertion. The remaining task is an actual positive lower bound for the signed composite square, not a faster approximation of the identity.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
