@@ -44,6 +44,8 @@ The [Liouville criterion and directed replay](quarter-rough-liouville-binary-cri
 
 ### Additional fixed-target parity and covariance checks
 
+- The [two- to four-factor criterion](two-to-four-factor-covariance.md) needs only ordinary distribution estimates for its necessary upper bound. An independent lower bound above 96.85% of the angular product would exclude a null.
+
 - The [rough-composite covariance criterion](rough-composite-covariance-binary-goldbach.md) uses only an indicator of rough composites with two to six factors; the directed deficit under a null is greater than 0.04581757. An independent lower bound is missing.
 - The [near-half-wall parity criterion](half-wall-signed-parity-reduction.md) localizes the required signed discrepancy to small-factor rows and balanced odd-rank composites.
 - The [second-shell two-tag contrast](signed-shell-two-tag-contrast.md) preserves the old negative shell and gives a working signed inequality. Its two terms cannot be treated as independent gains.
