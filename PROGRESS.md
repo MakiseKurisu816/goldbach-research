@@ -3811,6 +3811,69 @@ Rounding each cell up at \(10^{-13}\) gives 12576248196 units. The selector cap 
 \]
 Subtract the two rank-four charges and the small-residual rank-three charge from the common calibration 2. This gives the two stated constants and retains the signed rank-five and higher sum in \(T_K\).
 
+### Ninetieth checkpoint: genuine signed tests exclude radial pair-color substitutions
+
+This is a method restriction with a genuine arithmetic input, **not** exclusion of a true Goldbach null. Consider the reciprocal angular model with density \(f=1+\lambda(1-g)\), where \(\lambda=(-1)^{\Omega}\), and a bounded radial two-tag correction
+\[
+ g=2\sum_{i\ne j}\frac{x_i x_j}{1-x_i}A(x_i+x_j),
+ \qquad 0\le A\le1,\quad A(u)=0\ \ (u\ge1/2).
+\]
+The sum of the ordered size-biased sampling weights is one, so the model density is nonnegative. It annihilates primes and keeps every rank-two angular subtotal equal to twice its ordinary model value. We show that if it also matches the two genuine signed tests below, then \(A=0\) almost everywhere on \((.4965,.5)\). Its rank-two plus rank-four settlement \(d(fW)\), with the \(W\) of §82, is then \(<1.99757\), below the required value 2. No statement about a nonradial color or an arbitrary fixed-target arithmetic distribution follows.
+
+**Two actual tests.** Fix \(b<10^{-5}\) and roughness \(h\ll b\) before taking \(N\to\infty\). On the genuine reflected prime arm mark divisors \(D=qrsd\ell^j\) for \(j=0,1\), with exponents
+\[
+ x\in(.0928,.093),\quad y\in(.1908,.191),\quad z\in(.2159,.2201),\quad
+ v=\log_N\ell\in(.00002,.00004)\quad(j=1).
+\]
+The \(d\)-labels are above \(N^h\), distinct, with total \(t\le b\), including \(d=1\). On the squarefree \(N^h\)-rough reflected integer use weight \(\mu(D)z\chi(R)\kappa(v)^j/b\), where \(R=1-\log_N D\), \(\chi\) is any smooth compact test in \(I=(.4965,.5)\), and \(\kappa\) is any smooth compact test in the \(v\)-band (omitted if \(j=0\)). The relation \(z=1-R-x-y-t-jv\) stays inside the displayed band. The §75 grouped charts with the §78 upper/lower signed sieve apply: attach the sieve divisor of exponent at most .00005 to \(d\ell^j\), so the small group remains below .00010, has uniquely separable labels, and fits the strict chart slack. Refine fixed boxes to the smooth tests. Repeated primes cost a power for fixed \(h\). The weight \(z\) cancels the reciprocal \(z\) denominator. Consequently the genuine principal value is proportional to
+\[
+ (-1)^{3+j}\frac{\rho_D(b/h)}b
+ \int \chi(R)\omega(R/h)\,\frac{dR}{h},
+\]
+times the reciprocal masses of the fixed primes and optional \(\ell\). It vanishes faster than any power of \(h\) as \(h\downarrow0\) at fixed \(b\). Here \(\rho_D\) and \(\omega\) denote the Dickman and Buchstab functions; the signed small-factor measure includes its unit atom.
+
+**Consequence in the proposed model.** On each marked row \(\mu(D)\lambda(m)=\lambda(m/D)\), exactly. Thus no relative alternating sign between the two tests survives in the density discrepancy. The residual signed measure is
+\[
+ M_h=\delta_0+h^{-1}\rho_D'(y/h)\,dy=d(1_{y\ge0}\rho_D(y/h)).
+\]
+For bounded kernels tending in \(L^1\) to \(F\), testing \((F_h*M_h)/h\) against smooth \(\chi\) gives \(e^{\gamma_E}\langle F',\chi\rangle\): integrate by parts to obtain \(-\int F_h(y)\int_0^\infty\rho_D(t)\chi'(y+ht)\,dt\,dy\). This requires no derivative or pointwise trace of the measurable \(A\). Constant and fully marked terms are factorial-small because \(R\) stays bounded away from zero. A pair involving one of the three large fixed labels and a free label leaves the signed complement bounded away from zero as well. The two free labels give the kernel
+\[
+ F_h(y)=2A(y)1_{2h\le y\le1/2}\int_h^{y-h}\frac{dx}{1-x}
+ \longrightarrow -2\log(1-y)A(y)=F(y)
+\]
+and have positive two-label sign, so enter the discrepancy with a minus. An optional fixed small label \(\ell\) paired with one free label has the opposite sign and kernel
+\[
+ G_v(y)=2v\left(\frac1{1-v}+\frac1{1-y}\right)A(y+v).
+\]
+Crosses involving a \(d\)-label have bounded kernel norm \(O(t)\). The unsigned \(d\)-mass has \(h/b\) times its total tending to \(e^{-\gamma_E}\) at fixed \(b\), so the \(O(t)\) crosses disappear as \(b\downarrow0\) after the roughness limit. The two genuine vanishing tests thus require \(F'=G_v'=0\) on \(I\), with the latter for almost every \(v\) by the arbitrary \(\kappa\) test.
+
+Write \(L(y)=-\log(1-y)\). The first equation gives \(A(y)=C/L(y)\) almost everywhere on \(I\). If \(C>0\), the second has a strictly decreasing smooth representative on \((.4965,.5-v)\): the logarithmic derivative of \(1/(1-v)+1/(1-y)\) is less than 2 there, while the logarithmic derivative of \(L(y+v)\) is at least \(e\). This contradiction gives \(C=0\).
+
+**Directed residual price.** For \(A\) supported below \(c=.4965\) its nonnegative rank-four gain is largest at \(A=1_{u<c}\). The gain on the ordered four-label integral can be computed by fixing the first pair's sum \(u\), taking the two remaining labels \(.5-v\) and \(.5-u+v\), and using layer cake for \(\min(x,u-x,v,u-v)\). Expanding the resulting two log ratios as atanh series and changing variables \(V=c/(1-c)\) gives
+\[
+ I(c)=16\sum_{k,l\ {\rm odd}\ge1}\frac1{klr}
+ \int_0^V\frac{v^r}{(1+v)^2(2+v)^k}\,dv,\qquad r=k+l+1 .
+\]
+The directed replay below expands the denominator at \(v=V\); all coefficients in \(1-v/V\) are nonnegative. Price the omitted coefficients by the fifth power and the omitted \(k,l\) by \((1+v)^{-2}(2+v)^{-k}\le2^{-k}\).
+~~~python
+from fractions import Fraction as F
+from math import comb
+V=F(993,1007)
+up=F(32,2**15*16)+F(8,99**2)
+for k in range(1,16,2):
+    C=[sum((j-b+1)*comb(k+b-1,b)*V**j/
+           ((1+V)**(j-b+2)*(2+V)**(k+b)) for b in range(j+1)) for j in range(5)]
+    C.append(F(1,2**k)-sum(C))
+    for l in range(1,100,2):
+        r=k+l+1
+        be=F(1,r+1)
+        for j,t in enumerate(C):
+            if j: be*=F(j,r+1+j)
+            up+=16*V**(r+1)*t*be/(k*l*r)
+assert up<F(17953,100000)
+~~~
+The total settlement is bounded by \(2d(W)+I(c)\), with \(d(W)<.909016895\) from §82, proving the stated exclusion within this family. The signed probes test divisor configurations beyond the half cutoff, not only marginal prime-factor counts.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
