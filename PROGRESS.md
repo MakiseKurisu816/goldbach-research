@@ -3811,6 +3811,19 @@ Rounding each cell up at \(10^{-13}\) gives 12576248196 units. The selector cap 
 \]
 Subtract the two rank-four charges and the small-residual rank-three charge from the common calibration 2. This gives the two stated constants and retains the signed rank-five and higher sum in \(T_K\).
 
+**Selective repricing.** Both low-rank debits can be paid by the same selected upper sieve. For fixed \(\beta\), let \(B_k\) be the nonnegative sum on the second arm of the small-residual rank-three weight and the whole rank-four weight. Then \(B_k/M_k=O_\beta(1)\): fix the mandatory tag \(p'\), use the two-form upper bound on \(q'\) and the residual rough cofactor \(m'/p'\) at a small positive exponent below \(\min(.07,\beta/2)\), and sum the tag harmonically. Its progression length is at least \(N^{.157}\). Product BV with the actual nonnegative mask \(B_k/M_k\) on the first arm gives
+\[
+ \sum_k R(k)^2\frac{B_k}{M_k}C_{2,k}
+ \ \le\ \frac{2H}{\ell-.008}\sum_k R(k)^2B_k+o_\beta(A).
+\]
+Indeed mark the first arm's tag \(p\) of exponent at most .008, upper-sieve its residual prime at parameter 3 and remaining level \(\ell-\nu p\), and then sum the reciprocal tag mass; take \(\ell=.499\) by ordinary product BV or \(\ell=.533\) by the same §69 split, here with just the one tiny tag slot. This is a single upper estimate on actual selected rows, not the uniform two-form cap multiplied by an independently optimized angular estimate.
+
+The unselected rank-three small-residual angular value per unit \(h\) is at most \(2\log(.997/.897)<.211390\). The whole rank-four value is \(<.00525\) by extending the preceding directed grid to \(i=0,\ldots,3333\) (sum 52435653128 units of \(10^{-13}\)). Hence the combined debit in units \(hJ_2A\) is at most
+\[
+ \frac{2H}{(\ell-.008)J_2}(.211390+.00525).
+\]
+The same \(X_{23}\) inequality therefore holds with **\(\gamma=1.121\)** by ordinary BV or **\(\gamma=1.178\)** with grouping, after taking the original fixed-cutoff limit. The independent unselected ceiling .620 does not change. A vanishing crossing must force an actual signed enrichment exceeding .50 even by the ordinary estimate; no upper bound on that enrichment is supplied.
+
 ### Ninetieth checkpoint: genuine signed tests exclude radial pair-color substitutions
 
 This is a method restriction with a genuine arithmetic input, **not** exclusion of a true Goldbach null. Consider the reciprocal angular model with density \(f=1+\lambda(1-g)\), where \(\lambda=(-1)^{\Omega}\), and a bounded radial two-tag correction
@@ -3873,6 +3886,12 @@ for k in range(1,16,2):
 assert up<F(17953,100000)
 ~~~
 The total settlement is bounded by \(2d(W)+I(c)\), with \(d(W)<.909016895\) from §82, proving the stated exclusion within this family. The signed probes test divisor configurations beyond the half cutoff, not only marginal prime-factor counts.
+
+**One-test extension to nonradial kernels.** The same arithmetic chart excludes every nonnegative bounded **ordered** two-tag kernel \(0\le A(x,y)\le1\) supported on \(x+y\le.5\), with \(A(x_i,x_j)\) replacing \(A(x_i+x_j)\) in \(g\). Use only the \(j=0\) genuine test, but take \(\chi\) supported in \(I^+=(.4965,.50004)\), crossing the half endpoint. For the same \(x,y,t_d\) the resulting \(z=1-R-x-y-t_d\) still lies inside \((.2159,.2201)\) and enjoys the same sieve slack. The two free tags now give, in the limit,
+\[
+ F(s)=2\int_0^s \frac{A(x,s-x)}{1-x}\,dx .
+\]
+The preceding distributional calculation (with \(j=0\)) still implies \(F'=0\) throughout \(I^+\); none of the terms with one large fixed tag has residual support close to \(R\). The kernel vanishes on the open interval \((.5,.50004)\), so the constant is zero. By nonnegativity \(A(x,y)=0\) almost everywhere for \(x+y\in(.4965,.5)\). The same \(I(.4965)\) is an upper bound for the remaining rank-four gain by pointwise domination. Thus the exclusion extends beyond radial mixtures, but only to this bounded nonnegative two-tag family, not general parity trades.
 
 ## 2026-12-13
 
