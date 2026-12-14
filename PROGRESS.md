@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### Sharper unconditional bounds on the actual cubic observable
+
+The audited [Fourier price estimate](notes/cubic-fourier-price.md) applies to the same fixed-target integer quantity and divisor cutoff as the next entry. The positive higher-rank tail is below `0.044H` and the negative magnitude below `0.199H`. In the prescribed iterated limits this puts the normalized sum of the low-rank observable and the net prime payment between `5.956` and `6.199`, and in particular gives an actual upper bound of `6.199` for the normalized low-rank observable. A uniform upper strictly below `5.956` with fixed slack would suffice; it is still missing. The width of these bounds measures the gap between available estimates, not distance to a proof.
+
 ### Three composite ranks now suffice for the original prime comparison
 
 The independently checked [cubic antichain estimate](notes/cubic-antichain.md) works on the actual fixed-target reflected line with the original divisor cutoff. The cubic weight vanishes at odd ranks above three and is nonpositive at rank six. A Selberg upper sieve and a rational antichain certificate bound the entire positive higher-rank tail by `0.727H`. It is therefore sufficient to bound the weighted contribution of composite integers with two, three, or four distinct prime factors opposite an actual prime by `5.27H`, in the order of limits stated in the note. That upper bound is not proved. The reference-density calculation is not an estimate on the true line. No positive net prime-pair contribution has been established.
