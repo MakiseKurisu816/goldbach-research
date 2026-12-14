@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### Two checked regimes in the original fixed-gap mixed terms
+
+The [fixed-gap estimate](notes/fixed-gap-wall.md) controls the mixed terms in the original fixed bins at \(O_{\rm ls}(\eta^{.041})\) on each of two supports: all actual rows of rank at least five, and all rows with \(\gamma\le5/64\). It retains the original divisor exclusion and signed cofactor, using a true single-wall estimate on the arithmetic line. It does not bound the \(U\times U\) product or the remaining right rank-three strip.
+
 ### A fixed-target reduction with only composite endpoints in the remainder
 
 The [two-ended high-lcm calculation](notes/selberg-joint-lcm.md) evaluates the smooth low portion of the actual paired divisor tests and reduces the weighted prime-pair count to a known term and four signed terms on real composite–composite rows. Their values are not determined by this reduction. A uniform lower bound for their sum is still required; the positive known term is not a lower bound on the prime-pair count by itself.
