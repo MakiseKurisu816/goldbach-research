@@ -4425,6 +4425,63 @@ For the first, the residual translated simplex has \(S=.385-a\in(.275,.285)\), a
 \]
 Meanwhile the prime major-arc energy is \((.5+o(1))NL W_2\) by the GRH pole approximation and \(\sum_{q\le P_*}\mu^2(q)/\varphi(q)\sim \frac12 L\). For the **particular** packet of §103, the norm of the subtracted term is at most \((.011+o(1))\sqrt{NLW_2}\). Hence the Cauchy–Schwarz upper budget from these two norms is itself at least \((.0172+o(1))NL\|w\|_2\|G\|_2\), far above the required \(N\mathfrak S(N)\) scale. This does not preclude better Hilbert projections, and says nothing about a lower bound for the actual signed complement. It does explain why the Type II target must exploit covariance or more cancellation rather than just the small norm decrement already proved.
 
+### One-hundred-fifth checkpoint: 57 disjoint super-root packets in the same signed subtraction
+
+Keep the full Dirichlet GRH route, exact tagged \(V\), and \(\mathcal U\) of §§92–104. Extend §103 by 57 disjoint packets on exponents \((.501,.558)\). Combined with the packet in §103, they give a true complementary squared-norm decrement exceeding **\(.008961\,NW_2\log N\)**, with no change in the signed complementary integral up to \(o(N)\). It is about \(0.8961\%\) of the original prime energy scale. It is not a \(0.8961\%\) estimate on the signed remainder and does not settle the §104 Type II sum.
+
+**Directed packets.** For integers \(t=502,\ldots,558\), take a smooth \(0\le F_t\le1\) supported strictly in \(((t-1)/1000,t/1000)\), equal to one except for fixed endpoint collars, with \(\int F_t\ge.000999\). Write \(\omega_i(q)\) for the number of prime factors in the exponent interval \((i/1000,(i+1)/1000)\), and let
+\[
+ {\cal E}_t=\{(i,j):\max(4,t-499)\le i\le98,\quad
+ 100\le j\le259,\quad2i+j\ge2t-779,\quad3(j+1)-i\le1671-2t\}.
+\]
+Use the §103 Ramanujan coefficient with weight \(F_t(\log_N q)X_t(q)\), \(X_t=\sum_{(i,j)\in{\cal E}_t}\omega_i(q)\omega_j(q)\). Let \(A_t\) be the resulting packet, and subtract their directed positive multiples given below, along with the earlier §103 packet. The weights count the actual ordered pair of band tags, including multiplicity.
+
+**Arithmetic cancellation and major transfer.** For \(d\mid q\) outside ordinary BV, \(l=q/d\le N^{t/1000-.5}(\log N)^C\) cannot consume either selected tag. Group the tag exponents \(x,y\) as the first two modulus groups. For the genuine \(V\) prime SW length of exponent \(a\in(.10,.11)\), use \(g_0=a-x>0\), and write \(t'\le t/1000\) for the modulus exponent. The [Lichtman Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20) walls obey
+\[
+ 2t'+2g_0-y\le.999,\qquad 7/32+2t'+g_0+3y\le1.99975 .
+\]
+Also \(g_0+t'-2y<.465\), so the separate fourth wall is no larger. The same box separation, coprime weights, divisor recombination and singular tail as §103 therefore give \(\int A_t V e(-N\alpha)=o(N)\) for every fixed bin.
+
+In the main-union transfer, the exact zero progression principal for either residue still holds, since \(q>N^{.501}>h\) for every \(h\le P_*\). The \(N\)-residue product BV proof of §103 continues to apply: after removing \((h,N)\le N^{.1}\), the unrestricted complementary integer has length at least \(N^{.342+o(1)}\), and the other factor can be cut at \(N^{.1}\) as before. For the zero residue, use Poisson rounding on \([d,h]\). On \([d,h]\le N^{.9995}\) its error is power-small by smoothness. Otherwise put \(g=(d,h)\); then \(d/g\ge N^{.4995}\), so \(g\) and \(q/d\) both have exponent at most \(t/1000-.4995\) and neither contains a selected tag. After extracting them, the free Möbius variable has exponent at least \(.4995-r_t/1000\), where \(r_t=\max_{{\cal E}_t}(i+j+2)\le354\). The same smooth \(\mu(z)z/\varphi(z)\) contour as §103 on real part .53 saves \(N^{.47(.4995-r_t/1000)+o(1)}\), sufficient against the \(N^{t/1000+.5+o(1)}\) absolute count in each bin. The directed check below verifies even the corresponding double-bin inequality. Hence the two transfers on \(\mathcal U\) are negligible, by the same actual \(P,V\) mean-square pole approximation. The number of bins is fixed, not growing with \(N\).
+
+**Same Hilbert ledger with no overlap charge.** Extend the full Euler/Mellin Gram of §103 to the finite paired band sums. The integer Mellin tag exponent is at most .708 over two copies; on real part .9 the shifted-contour error is still power-small. The endpoint in the residue inversion remains inactive: \(\gamma-\max(\alpha,\beta)\le.354<1-.558\). Solo marks cancel as before. Hence all cross-bin leading terms have the product \(F_tF_{t'}=0\); overlaps of prime **bands** cause only the indicated shared-label factorial terms within the Gram, not a cross-bin energy. This also applies to the earlier §103 packet. One may equivalently prove full Gram diagonalization by two smooth Möbius sums in the lcm floor error; the last margin assertion below accommodates both exponents. We do not assert separate orthogonality of the packets **restricted to** \(\mathcal U^c\). Instead for their combined subtraction \(T\) use
+\[
+ \|P\|^2_{\mathcal U^c}-\|P-T\|^2_{\mathcal U^c}
+ \ge2\Re\langle P,T\rangle_{\rm full}-\|T\|^2_{\rm full}
+       -2\Re\langle P,T\rangle_{\mathcal U}.
+\]
+The last term is \(o(NL)\) by the transfer, so only full Gram orthogonality is needed.
+
+For a reproducible directed price, set \(T_0=10^{12}\). In each bin the replay gives a first-moment lower \(M/T_0^2\) and second-moment upper \(Y/T_0^4\). Its four second-moment pieces distinguish both prime labels shared, just the first shared, just the second shared, or neither shared. Marked products above the bin are omitted only if already excluded by the sum of their lower endpoints. Thus the checker is an upper even in boundary cells. The multiplier of \(A_t\) is \(h/1000\) in the code.
+~~~python
+from fractions import Fraction as F
+T=10**12; a={}
+for i in range(4,261):
+    x=F(1,2*i+1)
+    a[i]=int(T*2*sum(x**k/k for k in range(1,16,2)))
+    assert 2*T*x**17/(17*(1-x*x))<1
+b={i:a[i]+2 for i in a}
+total=0
+for t in range(502,559):
+    E=[(i,j) for i in range(max(4,t-499),99) for j in range(100,260)
+       if 2*i+j>=2*t-779 and 3*(j+1)-i<=1671-2*t]
+    M=sum(a[i]*a[j] for i,j in E)
+    U=sum(b[i]*b[j] for i,j in E)
+    H=[0]*(t+1); r=max(i+j+2 for i,j in E)
+    P=[[] for _ in range(261)]; Q=[[] for _ in range(261)]
+    for i,j in E:
+        H[i+j]+=b[i]*b[j]; P[i].append(j); Q[j].append(i)
+    B=sum(H[s]*sum(H[:t-s]) for s in range(t))
+    C=sum(b[i]*b[j]*sum(b[k] for k in P[i] if k<t-i-j) for i,j in E)
+    D=sum(b[i]*b[j]*sum(b[k] for k in Q[j] if k<t-i-j) for i,j in E)
+    Y=U*T*T+B+(C+D)*T
+    h=M*1000*T*T//Y
+    total+=(2000*h*M*T*T-h*h*Y)//(T**4)
+    assert 47*(1999-2*t-2*r)>200*(t-500)
+assert total==8849853
+~~~
+Since \(\int F_t^2\le\int F_t\), the sum of the new bin decrements is \(>.000999\cdot8.849853\,NW_2 L>.008841\,NW_2 L\). Adding §103 costs no full Gram cross term and yields the stated .008961. All packets are compensations of actual prime energy with genuine signed transfer, not auxiliary angular counts being added to the original \(8B\) lower-bound ledger.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
