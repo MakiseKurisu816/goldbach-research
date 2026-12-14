@@ -4273,6 +4273,63 @@ Thus \(\xi=\delta_P-R\,d\nu\) has zero mass and density bounded by one in absolu
 
 **Genuine beyond-half distinction.** In the true signed chart of §90 (no optional fourth large tag), use exponent bands \((.0928,.093),(.1908,.191),(.2169,.2171)\), so the sum lies in \((.5005,.5011)\). Choose a nonzero nonnegative smooth test of the residual exponent supported inside the resulting interval, and take the tiny divisor cutoff \(b<10^{-5}\). All chart estimates remain within §75's strict grouped region, with the \(z\) weight canceling its denominator as in §90. The actual normalized signed test tends to zero as roughness tends to zero with the tiny cutoff fixed. In the reserve there are no tiny tags, and the only possible completion is a balanced rank-four row with residual exponent in \((.4989,.4995)\). Its difference from the independent prime arm is a nonzero signed reciprocal integral: with \(\mu(D)\) as in §90 the integral is negative, proportional to \(-c\int\chi(1-x-y-z)\,dx\,dy\,dz/[xy(1-x-y-z)]\). Thus the genuine beyond-half input separates this specific reserve. It does not prove that every nonnegative coupled angular comparison, let alone every arithmetic null, must fail.
 
+### One-hundred-second checkpoint: a compensated real prime packet on the remaining circle
+
+Use the full Dirichlet GRH main-route input of §92 and its parabolic union \(\mathcal U\) from §93, with arbitrarily large logarithmic slack. Keep genuine \(P,V\). Let \(Q=\lfloor\sqrt N\rfloor\), \(W_2=\int |w|^2>0\) and choose a fixed small \(c>0\) as below. In the root dyad \(cQ/2<q\le cQ\), let \(\mathcal F\) consist of denominators having at least one prime in each of
+\[
+ I=(N^{.047},N^{.095}),\qquad J=(N^{.130},N^{.238}).
+\]
+Define the full periodized prime packet
+\[
+ A(\alpha)=\sum_{q\in\mathcal F}\frac{\mu(q)}{\varphi(q)}
+       \sum_{a\bmod q}^{*}\sum_n w(n/N)e(n(\alpha-a/q)).
+\]
+Then **as a true signed coefficient on the complement**
+\[
+ \int_{\mathcal U^c}PV e(-N\alpha)\,d\alpha
+ =\int_{\mathcal U^c}(P-A)V e(-N\alpha)\,d\alpha+o(N).
+\]
+At the same time, its prime-side squared norm decreases by a fixed directed amount:
+\[
+ \int_{\mathcal U^c}|P|^2-\int_{\mathcal U^c}|P-A|^2
+ \ >\ .094\,N W_2
+\]
+for all sufficiently large \(N\). This is an absolute decrement on the \(NW_2\) scale, **not** a 9.4% claim about the entire prime energy, nor a gain of .094 in Goldbach representations. It is a compensated projection, not deletion of a clipped literal Farey-cell axis.
+
+**Arithmetic cancellation of the full packet.** Integrating first gives the exact Ramanujan sum on the genuine weight \(v_m w((N-m)/N)\) of the \(V\) arm:
+\[
+ \int A V e(-N\alpha)=
+ \sum_{q\in\mathcal F}\frac{\mu(q)}{\varphi(q)}
+       \sum_m v_m w((N-m)/N)c_q(N-m),
+ \qquad v_m=\log m\,b(m).
+\]
+Open \(c_q\) over \(d\mid q\), \(l=q/d\). For \(d\le\sqrt N/(\log N)^J\) ordinary product BV suffices as in §92; the \(l\)-multiplicity costs log powers. Otherwise \(l\) is polylogarithmic, and \(d\) retains both prime bands. In each term fix \(l\), pick \(p\in I,r\in J\), and group \(Q_1=p,Q_2=r,Q_3=h=d/(pr)\). If there are multiple eligible pairs, give them combined normalization \(1/[(1+\omega_I(h))(1+\omega_J(h))]\) in the third-group coefficient; \(l\) contains no band prime, so this counts each original \(q\) once. Squarefree restrictions and coprimality to \(l\) are coefficient masks. Separate the modulus sizes with fixed-slack boxes; their boundary errors are negligible at a log mesh. Here only the \(V\) distribution is needed, not a new prime distribution theorem for the other arm.
+
+For the actual tiny SW label of \(V\), exponent \(a\in(.10,.11)\), subtract \(u=\log_N p\) and put \(g_0=a-u\in(.005,.063)\). With \(v=\log_N r\in(.130,.238)\), the [Lichtman Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20) inequalities have slack: \(2g_0-v\le-.004\), \(7/32+g_0+3v\le.99575\), and \(a+\log_N h-v\le g_0+.5-2v\le.303\) for the separate fourth wall. Thus the grouped progression errors save arbitrary log powers. Any unit-mask correction to its principal term requires a common prime exceeding \(N^{.1+o(1)}\); the total of those reciprocal corrections is power-small by \(\sum_{p>N^{.1}}1/p^2\ll N^{-.1}\), up to constants and log powers. Actual nonunit residues \((d,N)>1\) likewise require a polynomial-size divisor of \(N\) in \(m\), and trivial progression bounds summed over its multiples suffice. Recombining the principal terms leaves only the tail of the absolutely convergent singular-series Ramanujan factor at \(q\asymp Q\), negligible by a fixed Rankin tilt. Thus the full signed packet coefficient is \(O_A(N(\log N)^{-A})\).
+
+Write \(S_{\mathcal F}=\sum_{q\in\mathcal F}\mu(q)^2/\varphi(q)\). Choose
+\[
+ c\le\min\!\left(\tfrac12,
+ \left(\frac{3W_2}{5\|(|w|^2)''\|_1}\right)^{1/4}\right).
+\]
+All rational centers in the periodized lift are separated by at least \(1/(c^2N)\), including across the circle endpoint. With \(f=|w|^2\), two integrations by parts give the off-diagonal row sum \(\sum_{\rho'\ne\rho}|\widehat f(N(\rho-\rho'))|\le c^4\|f''\|_1/12\le W_2/20\), by summing inverse squares on both sides. Poisson and the Schur bound therefore give
+\[
+ .95\,NW_2 S_{\mathcal F}\le\|A\|_2^2\le1.05\,NW_2 S_{\mathcal F}.
+\]
+The prime-packet inner product is exactly \(S_{\mathcal F}\sum_{p}\log p\,|w(p/N)|^2=(NW_2+o(N))S_{\mathcal F}\), since every central prime is larger than every denominator. The contributions on \(\mathcal U\) to these two norm comparisons and to the signed packet coefficient are negligible: \(|\mathcal U|\ll(\log N)^{1-2B}\), while \(\|A\|_\infty\ll_w\sqrt N(\log N)^C\) by the same spacing and rapid decay of the smooth packets. Pair with the true \(P\) or \(V\) by Cauchy and choose \(B\) large. This proves the signed identity and a squared-norm drop of at least \((.95-o(1))NW_2 S_{\mathcal F}\).
+
+**Directed size of the family.** For \(x=\omega_I(q),y=\omega_J(q)\), let \(a=\log(95/47)\), \(b=\log(238/130)\). In the root dyad,
+\[
+ \sum_q\frac{\mu^2(q)}{\varphi(q)}xy=(\log2)ab+o(1),\qquad
+ \sum_q\frac{\mu^2(q)}{\varphi(q)}x^2y^2
+ \le(\log2)(a^2+a)(b^2+b)+o(1).
+\]
+Expand the factorial moments. With a marked product \(t\le N^{.5-\delta}\) the remaining dyadic reciprocal squarefree totient mass is \(\log2+o(1)\), by its absolutely convergent correction to the zeta series. The coprimality correction to the marked primes costs a power. For larger \(t\) the dyadic mass is uniformly \(O(1)\); holding all but one marked prime fixed puts the last in an exponent strip of width \(\delta+o(1)\), so Mertens bounds its harmonic mass by \(O(\delta)+o(1)\). Let \(\delta\downarrow0\) after the limit. Cauchy on these two moments gives
+\[
+ \liminf S_{\mathcal F}\ge\frac{(\log2)ab}{(1+a)(1+b)}>.09945 .
+\]
+The last directed bound follows already from \(\log z\ge2(z-1)/(z+1)\) for each of the three logarithms. The claimed .094 decrement now follows. The calculation does not bound the signed interaction of \(P-A\) with \(V\).
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
