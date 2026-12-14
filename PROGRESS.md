@@ -620,6 +620,10 @@ The small unrounded margin from the twentieth checkpoint is about $.00001012H_N$
 
 **What to borrow from the public proof.** In [§§2–3](https://arxiv.org/pdf/2612.04463), separate the Chen-type count from the bad semiprime sector before optimizing. On the $(\log r,\log q)$ plane the bad sector's angular integral is $\log(1/b)$, so a method that only improves rounding cannot substitute for a uniform saving on that sector. On the lower-bound side, the public proof's signed, size-dependent weights treat single and paired prime markers differently; the second Buchstab expansion helps estimate selected doubly marked regions instead of charging the entire configuration at the worst bound. On the upper-bound side, recompute the cutoff and admissible factor grouping by region, then certify each numerical upper or lower sum in the required direction. The most direct experiment for this project is to apply the grouped remainder boxes of the eighteenth checkpoint to the excluded semiprime sector, compare the upper constant on the *same* $H_N$ normalization, and check the costs of any extra marker. None of these procedures has yet produced a certificate at $.69$.
 
+### Preprint release: GPT and ZL
+
+[Explicit refinements of factor-restricted Goldbach bounds](papers/factor-restricted-goldbach/README.md) is available as a [PDF preprint](papers/factor-restricted-goldbach/paper.pdf), with LaTeX source and reproducible checks. It develops three factor-restricted refinements (including all-even exponent $0.999585$ and $0.69999792$ at the earlier explicit threshold) and gives a self-contained single-modulus reduction. The paper identifies its cited inputs and does not claim binary Goldbach, a new asymptotic record, or verification at exponent $.69$. The full-conjecture research continues separately.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)

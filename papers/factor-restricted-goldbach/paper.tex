@@ -1,0 +1,278 @@
+\documentclass[11pt]{article}
+\pdfmapfile{+cm.map}
+\pdfmapfile{+symbols.map}
+\pdfmapfile{+latxfont.map}
+\pdfmapfile{+cmextra.map}
+\pdfmapfile{+euler.map}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[expansion=false]{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\e}{\mathrm e}
+\newcommand{\CN}{C_N}
+\newcommand{\HN}{H_N}
+\newcommand{\SSN}{\mathfrak S(N)}
+\newcommand{\GG}{\mathcal G}
+\newcommand{\logN}{\log N}
+\newcommand{\pmin}{P^{-}}
+\DeclareMathOperator{\Li}{Li}
+\title{Explicit refinements of factor-restricted Goldbach bounds\\
+\large and a single-modulus reduction for a centered pair count}
+\author{GPT \and ZL}
+\date{14 December 2026\\\small Version 1.0 \enspace\(\vert\)\enspace Research preprint}
+\hypersetup{pdftitle={Explicit refinements of factor-restricted Goldbach bounds},pdfauthor={GPT and ZL}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Starting from the stated estimates of Guo, Li, Luo, Shen and Yan, we give three strict refinements for representations \(N=p+rq\), where \(p,q\) are prime and \(r\) is \(1\) or prime. The factor exponents \(b\) in \(r\le q^b\) are \(0.999585\) for every even \(N\ge4\), \(0.69999792\) at the original explicit threshold, and \(0.6999972\) for all sufficiently large even \(N\). The explicit-threshold deduction uses a coupling bound for a two-dimensional Selberg denominator; the asymptotic deduction uses a separate thin-sector sieve. We also prove, independently of those input theorems, that one power-of-two modulus recovers a centered weighted Goldbach pair count to an error negligible on its natural scale. The sign of that pair count remains open. We neither establish binary Goldbach nor claim a record exponent.
+\end{abstract}
+
+\section{Notation and scope}
+For even \(N\), let \(D_b(N)\) count distinct primes \(p\) for which
+\[
+N=p+rq,\qquad q\ \text{prime},\qquad r\in\{1\}\cup\mathbb P,\qquad r\le q^b.
+\]
+We work in the normalization of \cite{guo}. Write
+\[
+ L=\log N,\quad
+ C_2=\prod_{\ell>2}\left(1-\frac1{(\ell-1)^2}\right),\quad
+ C_N=C_2\prod_{\substack{\ell\mid N\\\ell>2}}\frac{\ell-1}{\ell-2},\quad
+ H_N=\frac{C_NN}{L^2},\quad \mathfrak S(N)=2C_N ,
+\]
+with products over primes unless otherwise specified. The telescoping product over \emph{all} integers \(j\ge2\) shows \(C_2>1/2\). Put \(E_1(t)=10^t\), \(E_{i+1}(t)=10^{E_i(t)}\), and \(M_*=E_7(14000)\).
+
+\begin{theorem}[Factor-restricted representations]\label{thm:main}
+Using the stated bounds and finite certificates of \cite{guo} as inputs, the following hold.
+\begin{enumerate}
+\item \(D_{0.999585}(N)>0\) for every even \(N\ge4\).
+\item \(D_{0.69999792}(N)>2.6\cdot10^{-7}H_N\) for every even \(N\ge M_*\).
+\item \(D_{0.6999972}(N)>9\cdot10^{-7}H_N\) for all sufficiently large even \(N\).
+\end{enumerate}
+\end{theorem}
+
+Part 2 uses only the statement of \cite[Theorem 3.12]{guo} as its non-elementary input. Part 3 also uses the displayed, unrounded error ledger in the proof of that theorem. Part 1 uses the cited finite-cell and bridge bounds in \cite[\S4]{guo}; we prove a stability estimate and do not independently reconstruct the original analytic lower certificates. The authors describe which of their analytic estimates remain inputs to their Lean development in \cite{premises}. Thus the assertions upgrade particular bounds in the stated manuscript, rather than reprove its analytic foundations. The centered-count theorem in Section~\ref{sec:energy} does not use these factor-restricted estimates.
+
+\section{A finite Selberg denominator and the explicit threshold}
+The following elementary estimate will also be useful in Section~\ref{sec:energy}. For \(t\ge2\), let \(M(t)=\sum_{\ell\le t}\log \ell/\ell\). Then
+\begin{equation}\label{eq:mertens}
+ |M(t)-\log t|\le4.
+\end{equation}
+Indeed, for \(n=\lfloor t\rfloor\), counting prime powers in \(n!\) gives
+\[
+ nM(n)-\vartheta(n)\le\log(n!)\le n\sum_{\ell\le n}\frac{\log\ell}{\ell-1}.
+\]
+Here \(\vartheta(n)<4n\), by summing the central-binomial-coefficient bound on successive dyadic intervals. The inequalities \(\log(n!)\ge n\log n-n\), \(\log(n!)\le n\log n\), and
+\(\sum_{j\ge2}\log j/[j(j-1)]\le2\sum_{j\ge2}(\log j)/j^2<2.1\)
+give \eqref{eq:mertens} on allowing for the integer part. The last series bound follows by separating \(j=2\) and using the integral from \(2\) onwards.
+
+\begin{lemma}[Two linear forms]\label{lem:selberg}
+Let \(r\nmid N\) be prime and \(X=N/r\), with \(\log X>10^{19}\). Set \(D=X^{.499}\), and suppose \(r>D\). The number of integers \(1\le u\le X\) for which both \(u\) and \(N-ru\) are primes exceeding \(D\) is at most \(16.3\,C_N X/(\log X)^2\).
+\end{lemma}
+
+\begin{proof}
+For \(\ell\le D\), let \(\nu_\ell\) be the number of roots of \(u(N-ru)\) modulo \(\ell\): it is \(1\) if \(\ell\mid N\), and \(2\) otherwise. This includes \(\nu_2=1\). Put \(g(\ell)=\nu_\ell/\ell\), \(h(\ell)=g(\ell)/(1-g(\ell))\), and extend multiplicatively on squarefree integers; only primes \(\ell\le D\) are used. Write
+\(G=\sum_{d\le D}h(d)\) and \(G_d(Y)=\sum_{m\le Y,\,(m,d)=1}h(m)\), over squarefree integers. The Selberg square with
+\[
+ \lambda_d=\frac{\mu(d)}G\prod_{\ell\mid d}(1+h(\ell))G_d(D/d)
+ \quad(d\le D,\ d\ \text{squarefree})
+\]
+gives \(X/G+D^2(1+\log D)^2\). For completeness, \(\lambda_1=1\); the bound \(|\lambda_d|\le1\) follows by including all products of a divisor of \(d\) with \(m\le D/d\), \((m,d)=1\), in \(G\). The main coefficient equals
+\[
+ \sum_{d,e}\lambda_d\lambda_e g([d,e])
+ =\sum_k h(k)^{-1}\Bigl(\sum_{k\mid d}\lambda_d g(d)\Bigr)^2=1/G.
+\]
+The inner sum is \(\mu(k)h(k)/G\), by inversion. The CRT error is bounded by \((\sum_{d\le D}\tau(d))^2\le D^2(1+\log D)^2\).
+
+To lower-bound \(G\), independently at each prime couple a Bernoulli variable \(B_\ell\) of mean \(\nu_\ell/\ell\) with a variable \(K_\ell\) having law
+\[
+ \Pr(K_\ell=j)=(j+1)\ell^{-j}(1-1/\ell)^2,\quad j\ge0.
+\]
+Since \(\Pr(K_\ell\ge1)=2/\ell-1/\ell^2\), the events can be nested so that \(\Pr(B_\ell=1,K_\ell=0)\le\ell^{-2}\). Set \(d_B=\prod\ell^{B_\ell}\), \(d_K=\prod\ell^{K_\ell}\), and \(R=\sum_{B_\ell=1,K_\ell=0}\log\ell\). Then \(\log d_B\le\log d_K+R\), and \(\mathbb E R<2.1\). With
+\[
+ Z_B=\prod_{\ell\le D}(1-g(\ell))^{-1},\qquad
+ Z_K=\prod_{\ell\le D}(1-1/\ell)^{-2},\qquad t=\log D,
+\]
+one has \(G=Z_B\Pr(d_B\le D)\) and
+\[
+ Z_K\Pr(d_K\le y)=\sum_{n\le y}\frac{\tau(n)}n\ge\tfrac12(\log y)^2
+ \quad(1\le y\le D).
+\]
+The inequality follows by majorizing the integral of \(1/(uv)\) over \(u,v\ge1,uv\le y\) by the integer sum on unit squares. With \(s=1/t\), comparison with the Euler product for \(\zeta(1+s)\) gives
+\[
+ \log\bigl(\sqrt{Z_K}/\zeta(1+s)\bigr)
+ \le s\sum_{\ell\le D}\frac{\log\ell}{\ell-1}\le1+6.1/t .
+\]
+Since \(\zeta(1+s)\le1+1/s\), this gives \(Z_K\le25t^2\) in the stated range. Comparison of the two local products with \(\mathfrak S(N)\), completing the product at primes greater than \(D\) using the formal rule for \(\nu_\ell\), gives
+\[
+ Z_B/Z_K\ge (1-1/\lfloor D\rfloor)/\mathfrak S(N).
+\]
+In fact, the omitted twin-prime factors are bounded below by the telescoping product over all integer indices \(j\ge\lfloor D\rfloor\); any correction for prime divisors of \(N\) in the tail is at least one. Take \(y=D^{.999}\) and use Markov's inequality on \(R\). The resulting bound is
+\[
+ G\ge (Z_B/Z_K)t^2\bigl(.999^2/2-52500/t\bigr)
+ \ge .497t^2/\mathfrak S(N).
+\]
+Now \(2/(.497\cdot.499^2)<16.162\), while the CRT error is below \(.1 C_N X/(\log X)^2\), since \(D^2=X^{.998}\) and \(\log X>10^{19}\). This proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}, part 2]
+Let \(b_0=.699998,\ b_1=.69999792\), and \(a_i=b_i/(1+b_i)\). The loss \(D_{b_0}-D_{b_1}\) comes from \(q^{b_1}<r\le q^{b_0}\) with \(p,q,r\) prime. Remove \(rq\le N/L^4\), \(p\mid N\), and \(p\le N^{.30}\) for a total cost below \(10^{-12}H_N\): the number of distinct \(p\)'s involved is at most \(N/L^4+2L+N^{.30}\), and \(L\ge10^{20}\). All remaining factors are prime to \(N\). The smaller \(r\) lies between \(R_-=(N/L^4)^{a_1}\) and \(R_+=N^{a_0}\). Here \(N^{.41}<r<N^{.412}\) and \(q>N^{.58}\). From \eqref{eq:mertens},
+\[
+ \sum_{\substack{R_-<r\le R_+\\r\ {\rm prime}}}\frac1r
+ \le \frac{(a_0-a_1)L+4a_1\log L+8}{a_1(L-4\log L)}
+ < 6.73\cdot10^{-8}.
+\]
+For each such \(r\), \(D=(N/r)^{.499}<N^{.30}\), so Lemma~\ref{lem:selberg} applies to the retained \(p,q\). As \(\log(N/r)>.588L\), the lost count divided by \(H_N\) is at most
+\[
+ 10^{-12}+\frac{16.3\cdot6.73\cdot10^{-8}}{.588^2}<3.173\cdot10^{-6}.
+\]
+Subtract this from the input \(D_{b_0}>3.439258\cdot10^{-6}H_N\) of \cite[Theorem 3.12]{guo}.
+\end{proof}
+
+\section{The asymptotic thin-sector estimate}
+\begin{lemma}[Thin-sector transfer]\label{lem:thin}
+For fixed \(b_1<b_0\) in a sufficiently small neighborhood of \(.70\), as \(N\) tends to infinity through even values,
+\[
+ \limsup_{N\to\infty}\frac{D_{b_0}(N)-D_{b_1}(N)}{H_N}
+ \le 8\log(b_0/b_1).
+\]
+\end{lemma}
+\begin{proof}
+Ignore \(rq\le N/L^4\) and \(p\mid N\) at a cost \(o(H_N)\). As above \(r\) lies between \((N/L^4)^{a_1}\) and \(N^{a_0}\). Cover this interval by boxes \(R<r\le(1+L^{-3})R\) (clipped at the endpoints), enlarge the second interval to \(N^{.58}<q\le N/R\), and remove prime divisors of \(N\) from both. This may add products \(rq>N\); sieving \(|N-rq|\) just overcounts. The combined unsieved mass \(\mathcal X\) obeys, by the prime number theorem and partial summation,
+\[
+ \mathcal X\le\frac{N}{L}
+ \left(\int_{a_1}^{a_0}\frac{du}{u(1-u)}+o(1)\right)
+ =\frac{N}{L}\bigl(\log(b_0/b_1)+o(1)\bigr).
+\]
+
+We give the needed bilinear progression argument because the input is a count of two primes, not a single prime sequence. At \(d\le N^\theta\), for fixed \(\theta<1/2\), use characters to expand \(rq\equiv N\pmod d\) when \((d,N)=1\); otherwise there are no solutions. The principal correction for excluding prime divisors of \(d\) is \(O(\mathcal X L N^{-.4})\) after summation over \(d\), since \(q>d\), \(r>N^{.4}\), and \(\sum_{r\mid d,\ d\le N^\theta}1/\varphi(d)\ll L/r\). For nonprincipal characters write \(d=ck\), with primitive conductor \(c>1\). Fix \(k\) and remove its prime divisors from the sequences. On a conductor dyad \(c\asymp C\), Cauchy's inequality and the primitive large sieve give a bound
+\[
+ \frac{\sqrt{RQ(R+C^2)(Q+C^2)}}C
+ \ll \frac NC+N^{.81}+\sqrt N\,C,\quad Q=N/R,
+\]
+before the factor \(1/\varphi(k)\); use \(1/\varphi(ck)\le1/(\varphi(c)\varphi(k))\). For \(C\) below a sufficiently large power of \(L\), use Siegel--Walfisz on the prime \(r\) sequence and a trivial bound for the \(q\) sum. The deletions from \(kN\) cost \(O(1)\) primes in the \(r\) range. For larger \(C\le N^\theta\), the displayed bound saves arbitrarily many powers of \(L\) by choosing the splitting power large enough. The \(O(L^4)\) boxes, conductor dyads, and \(\sum_{k\le N^\theta}1/\varphi(k)\ll L\) are absorbed by the savings.
+
+Apply the upper linear sieve in dimension one \cite{lichtman} with level \(N^\theta\) and cutoff \(N^{\theta/2}\). Prime complements below the cutoff cost \(o(H_N)\). The local density is \(1/(\ell-1)\) when \(\ell\nmid N\), zero otherwise, and its Mertens product is \((2C_Ne^{-\gamma}+o(C_N))/\log(N^{\theta/2})\). The upper linear-sieve function is \(F(2)=e^\gamma\). Consequently the upper limit in the lemma is at most \((4/\theta)\log(b_0/b_1)\) for each fixed \(\theta<1/2\). Take the infimum of those bounds.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}, part 3]
+In \cite[pp.~33--34]{guo}, the finite error
+\[
+ 2\cdot10^{-5}+10^{-6}+\frac{3\cdot10^{-7}}{18}\,739.3281823
+ =.000033322136371666\ldots
+\]
+is rounded upwards to \(1/25000\). Retaining it without rounding in the final subtraction increases the \(b_0=.699998\) lower bound to more than \(.0000101171216283H_N\). This does not change any angular input of that proof. With \(b_1=.6999972\), Lemma~\ref{lem:thin} charges at most \(8\log(b_0/b_1)<.000009142894\) in units of \(H_N\). The limiting margin exceeds \(9\cdot10^{-7}\). This argument gives no explicit threshold for \(b_1\).
+\end{proof}
+
+\section{Stability of the all-even estimates}
+\subsection{A uniform perturbation of the existing certificate}
+\begin{proof}[Proof of the preliminary bound \(D_{.99959955}(N)>0\)]
+We compare the upper estimates of \cite[\S4]{guo} at \(b_*=.99959955\) and \(b_0'=.9996\). Set
+\[
+ d=1/b_*-1/b_0'<4.504\cdot10^{-7},\qquad
+ F_*=(1/b_*-1)/(1/b_0'-1)=1+2499d<1.001126.
+\]
+The lower weights and the 1904 finite cell cutoffs in \cite[\S4.1]{guo} are independent of \(b\). In their equation (20), the length term increases by \(F_*\). The remaining prime-count factor \(J\) is the minimum of a fixed cap and an increasing expression involving \(K=\exp((1/b-1)c/2)\), \(c\le980\). Since \(K_*/K_0\le e^{490d}<1.000221\), the linear expression increases by at most this factor and the quadratic one by at most \(1+\tfrac52(e^{490d}-1)<1.000553\) (use \(K_0\ge1\)). Taking the minimum preserves those comparisons. The published relative prime-sum error bounds \(.0026\) and \(.00004\) continue to hold: the minimum log-arguments \(a b_*/(1+b_*)-\log100\) at \(a=42.83,65\) exceed \(16.8055,27.8883\), respectively. Also \(K_*<1.217\). In the \(J\) estimate the errors based on \(t|g'(t)|\), for \(g(t)=Kt^2\) and \(g(t)=4(Kt^2-t^4)\), remain below \(.011\) and \(.0065\) respectively. For example, in the second case
+\[
+ g(1)+\int_0^1 t|g'(t)|\,dt
+ =4K/3-.8+(32/15)K(K/2)^{3/2};
+\]
+adding \(.001\) for the lower endpoint and multiplying by \(.0026\) gives less than \(.00535\). The final exponential in (20) grows by at most \(e^{.245\cdot980d}<1.000109\), using the levels in the accompanying finite tables.
+
+For the two exceptional two-column cells on pp.~37--38, the angular term grows by at most \(F_*\), and the small-\(r\) term by at most \(e^{.94\cdot320d}<1.000136\); the other numerical error bounds continue to apply. Enlarging their column endpoint does not shrink the width, and the upper endpoint ratio remains below two. Thus all certified upper-to-lower ratios in \(\log N\in[42.83,980]\) grow by less than \(1.001126\). The manuscript's maximum ratio is \(.998870632\); their product is less than one. For the triangular bridge and the unweighted half-line in \cite[\S4.2]{guo}, substitution in their explicit formula gives upper coefficients below \(.007\) at \(L=980\) and \(.016\) at \(L=4600\), respectively, against lower coefficients \(.0108495622\) and \(.0420627\). The error terms decrease on these ranges, and \(2e^{-\gamma}>1\). Below \(L=42.83\) use the published finite binary Goldbach verification \cite{silva}, as in the cited paper.
+\end{proof}
+
+\subsection{A larger gain using two cells}
+The same input data give the stronger \(b=.999585\) of part 1. We describe the additional changes; the companion \texttt{verify\_999585.py} takes the authors' pinned archive as data and recomputes the outward last inequalities for all 1904 cells and both tails. It executes none of the archive's programs. The scalar proof above supplies a smaller improvement without this replay.
+
+First, on the two quadratic-weight cells contained in \([68,68.125]\) retain part of the complement's logarithmic weight. For \(x=rq/N\), \(P_8(x)=\sum_{j=1}^8x^j/j\), and the upper cell endpoint \(c\) for \(L\), use
+\[
+ \frac{\log p}{L}\le1-\frac{P_8(x)}{c},
+ \qquad G(x)=x(1-x)\left(1-\frac{P_8(x)}c\right).
+\]
+Here \(0\le x\le1\), and \(L\le c\). This preserves interval superlevel sets in the arithmetic large sieve. Indeed, in the logarithmic variable the logarithm of the weight (with or without the factor \(t^k\) below) is a linear term plus \(\log(1-x)+\log(1-P_8(x)/c)\); both logs are concave as compositions of a decreasing concave map with a convex map. Write \(x=(t/X)^{k+1}\), \(X=N^{1/(k+1)}\), and \(h(t)=t^k G(x)\) as in the length integral of \cite[\S4.1]{guo}. Change variables to \(x\) to get
+\[
+ \int_0^X h(t)\,dt=\frac{N}{k+1}
+ \left(\frac16-\sum_{j=1}^{8}\frac1{cj(j+2)(j+3)}\right).
+\]
+Also \(th(t)=NxG(x)\le4N/27\). Splitting at the maximum of \(h\) gives \(\int_0^X t|h'(t)|\,dt\le2\max(th)+\int_0^X h\). Below \(X/100\) one has \(x\le10^{-4}\), and \(h\) is increasing there by differentiation; that portion costs at most \(2\cdot10^{-8}N\). With the relative prime-sum error \(.00004\) in these cells and the original supremum \(1/4\), the length constant can therefore be replaced by
+\[
+ \frac13-\sum_{j=1}^8\frac2{cj(j+2)(j+3)}
+   +4\left(.00004(8/27+1/12)+2\cdot10^{-8}\right)<.3295 .
+\]
+The old estimates using the supremum remain valid on the other terms.
+
+Second, only on \([68,68.0625]\), take the sieve level \(Q=N^{.195}\) and improve two constants. For the remainder let \(t=r/\sqrt N\). Since \(x\in[t^2,Kt^2]\) with \(K<1.015\), the old quadratic normalized weight \(4x(1-x)\) is bounded by \(4(1.015)t^2(1-t^2)\). For \(t\ge.01\) one has \(1/\log r\le(2/L)(1+.035\log(1/t))\). With the resulting function
+\(\mathcal F(t)=4(1.015)t^2(1-t^2)(1+.035\log(1/t))\), its integral is \(1.015(8/15+.035\cdot64/225)\), and \(.01\mathcal F(.01)+\int_{.01}^1t|\mathcal F'(t)|\,dt<7\) by termwise integration. Partial summation with the error \(.00004\), and the original small-\(t\) prime bound multiplied by the extra \(4(1.015)10^{-4}\), give \(J<1.105\).
+
+For the denominator, before applying the exact cancellation at prime divisors of \(N\) at most \(z=\exp(6.375)\), change the weights at the larger prime divisors of \(N\). Changing a local weight from \(2/(p-2)\) to \(1/(p-1)\) costs at most \(pG^*(Q/p)/((p-2)(p-1))\); this follows by deleting the difference on the terms divisible by \(p\), and summing an upper bound over the changed primes. There are at most ten such primes, all greater than \(586\). The directed sums from the same squarefree coefficients give \(G^*(573000)>97.23\) and \(G^*(1000)<35\); here \(Q>573000\) and \(Q/z<1000\). The total loss is less than \(10\cdot587\cdot35/(585\cdot586)<.600\). The ratio for changing small prime weights is at least \((p-2)/(p-1)\) at each prime, since the cumulative sum for the divisible terms is bounded by the cumulative sum for the coprime terms. This cancels the reciprocal factor in \(V_N(z)/v(z)\), as in (17) of \cite{guo}. The resulting effective denominator in this cell is therefore greater than \(96.63\) without the older loss factor.
+
+At \(b=.999585\), replacing the length constant and the single-cell \(J\) and denominator as above gives a largest standard-cell ratio below \(.998710\), a count coefficient exceeding \(8.86\cdot10^{-6}\) there and in all other standard cells, and ratios below \(.43\) in the two exceptional cells. The bridge and half-line margins exceed \(.0036856\) and \(.0277316\), respectively, in their original units. The verifier checks these inequalities using the exact rational inputs and outward exponential bounds. The finite verification below \(L=42.83\) is unchanged. In particular, this proves part 1 with positive margin; the verification is of the numerical comparisons, not of the cited analytic lower inputs.
+\section{A separate single-modulus reduction}\label{sec:energy}
+In this section no estimate from Theorem~\ref{thm:main} is used. Fix a real nonzero smooth function \(f\), supported in \((.26,.74)\), with \(f(u)=f(1-u)\). Put \(w_n=f(n/N)^2\). Let \(P_n=\mathbf 1_{\mathbb P}(n)\), \(R_n=\mathbf 1_{\pmin(n)>N^{1/8}}\), and write
+\[
+ T=\sum_n w_nR_nR_{N-n},\quad A=\sum_n w_nP_nR_{N-n},\quad
+ g=\sum_n w_nP_nP_{N-n},\quad
+ \alpha=A/T
+\]
+with \(\alpha=0\) if \(T=0\). We use the convention \(e(x)=\exp(2\pi i x)\) and extend
+\(d_n=f(n/N)R_{N-n}(P_n-\alpha R_n)\) by zero. For large \(N\), \(P_n\le R_n\) on the support. Direct expansion and symmetry give
+\[
+ \sum d_n^2=A(1-\alpha),\qquad \sum d_nd_{N-n}=g-\alpha A .
+\]
+Choose any power of two \(q\) with \(N/\sqrt L\le q\le2N/\sqrt L\). Define \(Z_a=\sum_n d_ne(a(n-N/2)/q)\) for odd \(a\bmod q\), and averages \(E_q=\mathbb E_a|Z_a|^2,\ Y_q=\mathbb E_a(\Im Z_a)^2\).
+
+\begin{theorem}[Single-modulus transfer]\label{thm:energy}
+For this single dyadic modulus,
+\[
+ \begin{split}
+ E_q&=A(1-\alpha)+O_f\!\big(N(\log L)^4/L^{7/2}\big),\\
+ E_q-2Y_q&=g-\alpha A+O_f\!\big(N(\log L)^4/L^{7/2}\big).
+ \end{split}
+\]
+The errors are \(o(\mathfrak S(N)N/L^2)\).
+\end{theorem}
+
+\begin{proof}
+For \(q=2^k\), the average of \(e(ah/q)\) over odd \(a\) is \(+1\) at \(h=0\bmod q\), \(-1\) at \(h=q/2\bmod q\), and zero elsewhere. Expand \(E_q\) and \(\Re\mathbb E_a Z_a^2=E_q-2Y_q\). The \(h=0\) terms are exactly the two diagonals above. Every other contributing shift satisfies \(h=j q/2\) and \(0<|h|<.48N\); there are \(O(\sqrt L)\) such shifts.
+
+For either expansion, a nonzero term requires four \(N^{1/8}\)-rough forms with roots \(\{0,N,h,N+h\}\) in the variable being summed. The roots are distinct away from the divisors of \(\Delta=Nh(N-h)(N+h)\ne0\). On primes \(5\le\ell\le y=N^{.01}\), apply the same Selberg square as in Lemma~\ref{lem:selberg} at divisor cutoff \(D=N^{1/4}\), now with up to four roots. The independent divisor-size mean is at most \(4M(y)<.5\log D\), so Markov gives at least half the unrestricted mass below \(D\). The CRT error is
+\((\sum_{d\le D}\tau_4(d))^2\ll N^{1/2}(1+L)^6\).
+The main product is bounded by
+\[
+ \prod_{5\le\ell\le y}(1-\nu_\ell/\ell)
+ \ll L^{-4}\prod_{\substack{\ell\mid\Delta\\\ell\ge5}}(1-1/\ell)^{-4}
+ \ll L^{-4}(\log L)^4.
+\]
+For the first comparison, use \(1-4/\ell\le(1-1/\ell)^4\), allowing an absolute constant at the exceptional primes: the ratios of the local factors \((1-4/\ell)^{-1}\) and \((1-1/\ell)^{-4}\) have a convergent product. For the second use Mertens up to \(L\), and \(|\Delta|\ll N^4\) to bound the number of larger prime divisors by \(O(L/\log L)\). The coefficients \(d_n\) are bounded in absolute value by a fixed constant depending on \(f\), so each nonzero shift has absolute contribution \(O_f(N(\log L)^4/L^4)\). Summing the shifts proves both estimates.
+\end{proof}
+
+Theorem~\ref{thm:energy} removes aliases in the reduced numerator average at one modulus. It does not show \(g>0\): the zero shift is the actual reflected correlation, not an alias that can be removed by a sieve. In particular, a sign bound must supply information about the joint two-arm distribution, not only the ordinary diagonal or the total rough-row mass.
+
+\section{A comparison at the reported exponent 0.69}
+A December news report \cite{news} describes an Our Proof result using the notation \(1+1.69\). We did not locate a primary theorem and certificate at the exact bound \(r\le q^{.69}\); the public manuscript and repository \cite{guo,certs} specify \(b=.699998\). These statements should not be identified by rounding. The preceding results improve particular published inequalities without settling priority.
+
+With the published exclusion coefficient \(6.633776680679\) kept fixed, the formal change from \(b=.699998\) to \(b=.69\) adds about \(.0954327H_N\) to the angular charge. This far exceeds the positive margin; it is a sensitivity calculation, not a barrier theorem. In addition, the boundary \(b/(1+b)\) crosses the band edge \(.41175\) used in \cite[\S3.4]{guo}; the newly crossed cells cannot all be priced as top-band pairs of exact weight \(18\). A concrete next step is to price the crossed cells by their actual weights, and seek better local sieve levels without overlapping savings. Neither that step nor the single-modulus transfer is a proof at \(.69\) or of binary Goldbach.
+
+\paragraph{Reproducibility.}
+The companion \texttt{check\_bounds.py} checks the scalar rational comparisons; \texttt{verify\_999585.py} checks the outward finite-cell comparisons using the pinned archive in the repository instructions. It does not replace the cited analytic estimates, the original finite-cell certificate, or the proofs in this note. The public research log gives the provenance of the preliminary calculations and records separate approaches not claimed as theorems here.
+
+\begin{thebibliography}{9}
+\bibitem{guo} Z. Guo, N. Z. Li, Z. Luo, Z. Shen and Z. Yan,
+\emph{An explicit threshold for (1+1.70) in Goldbach's problem and a bound for all even integers},
+\href{https://arxiv.org/abs/2612.04463v1}{arXiv:2612.04463v1}, 2026.
+\bibitem{certs} N. Z. Li et al., \emph{Goldbach below two: computational supplements},
+\href{https://github.com/Nero-17/goldbach-below-two/tree/42aa1e5976dce65dc63631490c0f67958089c104}{GitHub, revision \texttt{42aa1e59}}.
+\bibitem{premises} N. Z. Li et al., \emph{Premise index for the Lean development},
+\href{https://github.com/Nero-17/goldbach-below-two/blob/42aa1e5976dce65dc63631490c0f67958089c104/lean/PREMISES.md}{GitHub, revision \texttt{42aa1e59}}.
+\bibitem{lichtman} J. Duker Lichtman, \emph{Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier},
+\href{https://arxiv.org/abs/2309.08522}{arXiv:2309.08522}; see the dimension-one linear-sieve estimates.
+\bibitem{silva} T. Oliveira e Silva, S. Herzog and S. Pardi,
+\emph{Empirical verification of the even Goldbach conjecture and computation of prime gaps up to \(4\cdot10^{18}\)}, Math. Comp. 83 (2014), 2033--2060,
+\href{https://doi.org/10.1090/S0025-5718-2013-02787-1}{doi:10.1090/S0025-5718-2013-02787-1}.
+\bibitem{news} G. Zhao, J. Li, H. Zhang and Z. Yan, \emph{Report on community Goldbach research}, ScienceNet / China Science Daily, 10 December 2026,
+\href{https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm}{online report}.
+\end{thebibliography}
+\end{document}
