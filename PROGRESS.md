@@ -4117,6 +4117,39 @@ where here \(M_1(y)=\sum_{d\le e^y}\mu(d)(y-\log d)/d\) is the scalar harmonic r
 
 **Negative support.** Only primes of exponent below \(r\) can enter a contributing divisor. With no such label the score on a squarefree composite is 1; with just one label \(u\) it is \(1-h(u)\ge0\). With at least two labels whose total is at most \(b\), all their subsums see the affine function \(1-t\), whose Boolean difference is exactly zero in degree at least two. A negative value therefore needs at least two such labels with total greater than \(b\). Finally expand \([Y_+-Y_-,Y_+-Y_-]\) in the symmetric bracket to obtain the true opposite-sign condition.
 
+### Ninety-eighth checkpoint: real cancellation on a complete variance slab
+
+Use exactly the selector, normalizations, and signed residual of §96. Keep the second-arm slab \(I=[.488,.489]\) in \(t=\nu(p'u)\) and its short cutoff at total level .490, so \(\theta=.490-t\). Let \(F_I=B_{k,I}/(hM_k)\) be the genuine prime-terminal part of this slab, and \(b_I=2\log(.512/.511)\) its measured mean. Write \(F=B_k/(hM_k)\) for the genuine first-arm score. There are two overlapping conclusions, which must not be added:
+\[
+ \text{signed residual on all of }I < .01254+o(1),\qquad
+ \text{signed residual on the subregion }P^-(v)\ge N^{\theta/2}
+      < -.6008+o(1).
+\]
+The second includes both formerly isolated signs and the prime-terminal term. It supplies an actual joint cancellation, not a bound on the whole variance.
+
+**A shared upper for the genuine prime-terminal arm.** For any nonnegative bounded actual \(k\)-selector, its weighted \(F\) first moment is at most \(C_F\) times its model mass, where \(C_F<4.576\). On the residual \(n=m/p'\) take the nonnegative square of
+\[
+ \sum_{d\mid n}\mu(d)(1-\nu d/r)_+,\qquad r=.248 .
+\]
+The square's principal calibration is \(1/r\) per unit \(h\), by the harmonic lcm diagonal of §42 (equivalently the normalized constant mode of §47). It applies with the tag \(p'\le N^{.003}\) and level \(2r+.003=.499\) by ordinary product BV; occurrences of the tag in the lcm cost a power in the harmonic main factors. On a genuine \(n=uv\) in the compact §96 window its unsquared response is exactly \(\min(\nu u/r,1)\) since \(v>N^{.5009}\). Thus the uncovered \(2\nu u\) debit has positive part only for \(x=\nu u\le2r^2\), and is at most \(2x-x^2/r^2\) there. Mark \(p'u\) and upper-sieve the terminal prime at remaining level \(2r-x\). Its normalized cost is bounded by
+\[
+ \int_0^{2r^2}\frac{2(2-x/r^2)}{2r-x}\,dx
+   =4+4(1/r-1)\log(1-r).
+\]
+Together \(C_F=1/r+4+4(1/r-1)\log(1-r)<4.576\). This is one square price plus its nonnegative genuine residual, not an independence estimate.
+
+For the actual bounded selector \(F_I\), this gives \(\int FF_I\,d\mu\le C_F b_I+o(1)\), reversing the two copies if necessary, since the product keeps the same \(k\). The **complete** signed residual on the slab is \(\int FF_I-b b_I+o(1)\) by the short calibration of §96, with all \(F\)'s integrated against the genuine slope measure. Thus it is at most \((4.576-1.370294)b_I+o(1)<.01254+o(1)\). No analogous cap near the global variance threshold follows by summing this small slab alone.
+
+**A signed rough subregion.** Put \(z=\theta/2\) and on \(P^-(v)\ge N^z\) write the short complement exactly as \(1-\sum_{z\le\nu p\le\theta,\ p\mid v}(1-\log_v p)\). Two distinct marked primes cannot both divide a contributing short divisor, and repeated powers and equality faces are negligible under fixed interior boxes. The signed long part is the prime indicator minus that complement. Evaluate the rough indicator from below and each marked rough term from above using sieve parameter 5 at roughness \(z\). All moduli fit the ordinary product-BV level, because \(t+\theta+5z\le .495\) on \(I\). The normalized linear-sieve lower factor is at least \(2\log4/5>.5545\) and the upper factor is less than .565. For the latter one may use the directed upper sum
+\[
+ .4\left(1+\sum_{i=0}^{127}\frac{\log(1+(i+1)/64)}{128+i}\right)<.565.
+\]
+The actual two nonprime terms together therefore contribute at most
+\[
+ -4b\big(.5545-.565\log2\big)\log2+o(1)<-.61879+o(1).
+\]
+Here \(\log2\) in the first parentheses is the marked-prime integral \(\int_z^\theta dy/y\); the last \(\log2\) is \(\int_I dt/(.490-t)\). The factor \(2dt\) in the angular row score cancels the \(u\)-reciprocal density, and the same actual first-arm selector is used for both sieve estimates. The prime indicator term is restricted to this rough subregion automatically on the compact terminal window and costs at most \(4.576b_I+o(1)<.01790+o(1)\) by the shared upper just proved. This yields the asserted negative upper. The complementary small-factor subregion is part of the full signed residual and cannot be discarded on the strength of this inequality.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
