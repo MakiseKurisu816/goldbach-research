@@ -4,6 +4,10 @@
 
 ## 2026-12-14
 
+### Smaller support for the signed primitive-conductor remainder
+
+The [middle-divisor estimate](notes/primitive-middle-divisor.md) controls the conductors with a divisor in the closed exponent window \([.1+20000\kappa,1/6-20000\kappa]\), including arbitrary phases of the original integer label, not arbitrary conductor phases. Its separate geometric classification describes the conductors outside that window. The [two-intermediate-prime estimate](notes/primitive-two-intermediates.md) then controls the residual shapes \((j,m)=(1,2),(1,3)\) with cancellation inside each label. These deletions leave other shapes and do not determine the sign on the remaining support.
+
 ### An independent lower bound on the full rough–small cross
 
 The [rough–small Selberg cross](notes/selberg-full-rough-small-cross.md) gives \(\liminf 2[J_r,J_s]/B>.92514\) from actual fixed-\(N\) rows, via an ordinary factorable upper linear sieve and a disjoint priority rule. This replaces earlier lower estimates on the same region; it is not additive with them or with a retained-region estimate that includes those rows. The diagonal blocks \([J_s,J_s]+[J_r,J_r]\) still need an independent lower bound above \(8-C_{rs}\) with a fixed margin.
