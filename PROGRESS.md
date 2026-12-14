@@ -2319,6 +2319,35 @@ On the lower side use the accessible physical mask with the larger tag, strict s
 
 **Scoped upper limit for the frozen direct menu.** With the old score and markers fixed, even arbitrary nonnegative pair tilts on the sixteen bands cannot reach .6997 under this same direct fixed-cutoff menu and physical incremental tariff, taking the exact credited old budget and the same .5881 strip. This is a limit of the certificate class, not of the arithmetic count. Rank-3 residuals above .2945 and rank-4 with both residuals above .2945 force mandatory cost on the part of each coefficient exceeding its old slack. At residual sum v≥.75 a disjoint rank-five family forces an additional charge. Their directed marginal charge exceeds the direct receipt by more than .07019 wherever the latter is positive, so only the seven slack families can contribute. In addition, each rank-six word whose unmarked score dominates all its maximum micro penalties charges the full new incidence. These costs are separate from ranks 3–5; a directed lower bound uses the endpoint minimum of the log-concave unweighted simplex slice and the AM–GM bound on the reciprocal density. The replay gives allowable gain at most 1420071853216/10^15 even when all new fees are dropped. Thus .6997 misses by more than .00028107139 H_N and .699728 by more than .00000889 H_N within this menu. A different old score, signed allocations, a real angular repricing, moving-cutoff Buchstab or a better strip transfer are not covered by the obstruction.
 
+### Sixty-fifth checkpoint: a fixed null would force many genuine surpluses AND deficiencies
+
+Use the true oblique counts C_k, models M_k and the moving cutoff of checkpoint 42, and put Delta_k=C_k−M_k, M1 the ordinary model at slope 1. For every fixed epsilon>0, there is a fixed T<1 such that, if a sufficiently large even N has no genuine prime pair in the central window, then among k<N^T there are at least N^(.5−epsilon) different slopes of **each** of the following kinds:
+
+    C_k > (1+(log N)^−18)M_k,
+    C_k < (1−(log N)^−18)M_k.
+
+The two slope sets need not coincide or lie in the same interval. The relative separation tends to zero; this is not the fixed percentage surplus statement of checkpoint 42. This is a necessary sign pattern at a null, not a contradiction.
+
+**Two tapers with nonoverlapping scale ranges.** It suffices to take epsilon≤.1. Put b0=.5−epsilon/2, b1=.5−epsilon/4, a0=epsilon/16, a1=epsilon/8. Let F be the linear divisor taper between b0,b1 as in checkpoint 42, and G the same construction between a0,a1. Choose h>0 sufficiently small after fixing the taper endpoints, then delta=h/2, T=1−delta. Require b1+a1+delta<.5, T>2b1 and h<epsilon/16. For example h=epsilon²/10^7 works throughout this range. Since the lcm of an F-divisor and a G-divisor is at most N^(b1+a1), the signed log calibration (42.1) gives
+
+    sum_(k>1) F(k)G(k) Delta_k = M1 + o(M1)
+
+at a null: the unit slope has F(1)=G(1)=1 and C1=0. The entire sum below N^b0 vanishes by the exact cancelling taper F.
+
+**The gap near the square-root slope is too small to pay for that identity.** Split at N^(.5−h) and N^(.5+h). On the gap the fixed-slope upper gives |Delta_k|≤20 M_k for all sufficiently large N. Cauchy bounds the absolute mixed gap sum by 20 times the square root of the F² and G² model masses on it. The former is at most the full mass, (1+(T−(b0+b1)/2)/(b1−b0)+o(1))M1. The latter is (2h/(a1−a0)+o(1))M1 by differencing the Euler model calibration at its two endpoints (both past the G² divisor scale). Choose h so the product with 20 is less than .5 M1. This argument needs no first-moment theorem for F² on this gap.
+
+**If one sign is sparse, both tails fail.** Fix a sign sigma. On the low range k≤N^(.5−h), apply (42.1) with divisor d=k and the divisor weights. It is admissible since .5−h+delta<.5. Pointwise positivity gives
+
+    sum_low |FG| (sigma Delta)_+
+       ≤ sum_low tau(d)^2 |sum_(d|j) Delta_j|
+         + sum_(j≥N^b0) tau(j)^3 (−sigma Delta_j)_+.
+
+If the opposite sign above the stated relative threshold occurs on fewer than N^(.5−epsilon) slopes, its second term is o(M1). The large discrepancies use the polynomial separation b0>(.5−epsilon) and the bound tau(j)^3 |Delta_j|≤N^(1−b0+o(1)), with the uniform fixed-slope sieve upper and the explicit model. The remaining discrepancies cost at most O(L^(8−18)log L) in M1 units by the harmonic divisor moment. The same sparse-sign bound applies to the other sign once the prefix identity is used in reverse, so neither low contribution can pay the mixed identity.
+
+For the high range, the unweighted signed sum is O_A(N L^−A) for every A: difference the d=1 moving-cutoff identities at exponents T and .5+h (a single boundary term is negligible). Thus under either single-sign sparsity assumption the normalized high absolute sum is O(L^−17 log L) plus a power-small term. Its tau^4-weighted absolute sum is O(L^16 log L) by the explicit model, the pointwise upper and the ordinary harmonic divisor moment. Cauchy–Schwarz then bounds the normalized high mixed sum by O(L^−1/2 log L)+o(1), since |FG|≤tau². This deals with the actual arithmetic counts and not merely their predicted density.
+
+The gap cannot supply M1, and the low and high parts cannot under either sparsity assumption. This proves both sign necessities. It does not say how frequently such sign patterns actually occur at a fixed target; in particular it supplies no upper bound that excludes them.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
