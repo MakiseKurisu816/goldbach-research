@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### Actual labels resolved into small residue classes
+
+The [two-window profile](notes/single-giant-label-two-windows.md) and [polylogarithmic bin estimate](notes/single-giant-polylog-bins.md) hold on the original integer labels, with the actual centering term. The [arithmetic profile](notes/single-giant-arithmetic-profile.md) refines those bins by the stated residue classes using the [twisted](notes/single-giant-twisted-switch.md) and [nonunit-aware](notes/single-giant-twisted-nonunit.md) switches. The [maximal divisor-residue estimate](notes/maximal-divisor-residues.md) attaches the phase to the actual divisor, retains the unit atom and keeps the permitted ranges of moduli and windows. These are signed divisor statistics, not bounds on prime-pair counts, and they do not give two-sided absolute control at individual primes.
+
 ### Both directed strips with the actual opposite cells
 
 The [joint directed estimates](notes/joint-directed-gap-strips.md) separately bound both original strip terms, preserving the complete integer small-prime label, the opposite endpoint's actual prescribed gap cell and its sign. The [soft low-gap calculation](notes/low-strip-alternation.md) also verifies the alternating principal contribution in a narrower real regime, not on the hard column. In the original doubly rough comparison the two prime payments still require a strict comparison. Arbitrary two-cell or row-by-row choices are not covered.
