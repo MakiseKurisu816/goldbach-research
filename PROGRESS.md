@@ -50,6 +50,29 @@ One obtains $Y(.08)=.0284070929\ldots$. Directly applying the same union estimat
 
 A sufficient next estimate is a separate lower bound on $[J-H_{.08},J-H_{.08}]/B$ strictly above $7.97159291$ with a fixed positive margin. No such bound, and no proof of strong Goldbach, is asserted here.
 
+### Fourth checkpoint: a transport certificate and a residue-block obstruction
+
+This is an auxiliary tool for combining a sieve estimate of the marginals with arithmetic restrictions on a joint carrier. It does not assume that independent marginals determine the actual row weights.
+
+**Finite certificate.** Give the two sets of labels nonnegative masses $a_i,b_j$ of total $M$, and a verified graph of possible pairings. Let $P_L,P_R$ be designated prime labels. Assume feasibility on the full graph (for example, the actual weighted rows give one coupling). Delete the single edge $P_LP_R$ and write $\Gamma_0(S)$ for the remaining neighbors of a left set $S$. The least mass forced on $P_LP_R$ by these data is exactly
+$$
+\max_{S\subseteq L}\bigl(a(S)-b(\Gamma_0(S))\bigr)_+.
+$$
+Give the designated edge capacity $c$, all other allowed pairing edges effectively infinite capacity, and the two marginal edges their specified masses. Max-flow/min-cut gives the formula: every deficient cut at $c=0$ crosses the designated edge, since the full graph was feasible. For a rigorous lower certificate one can insert a proven lower bound for $a(S)$ and upper bound for $b(\Gamma_0(S))$. This makes the missing arithmetic input explicit: the neighbor set must be genuinely smaller, or the joint data genuinely stronger, than what one-arm marginals alone allow.
+
+**Why one residue partition is insufficient.** Fix $\varepsilon>0$ and use the unweighted true rows $m+n=N$ with $.26N<m<.74N$ and $(m,N)=1$. For any one modulus $q\le N^{1-\varepsilon}$, preserve the exact number $M_r$ of rows in each left residue $r$ and the two exact prime counts $L_r,R_r$ in that block (the right residue is $N-r$). The smallest number of prime-prime rows possible in this relaxation is
+$$
+\sum_{r\bmod q}(L_r+R_r-M_r)_+.
+$$
+This value is zero for all sufficiently large $N$, uniformly over such $q$. Indeed, either $M_r=0$ or Möbius inversion over prime divisors of $N$ not dividing $q$ gives
+$$
+M_r=\frac{.48N}{q}\prod_{\substack{p\mid N\\p\nmid q}}\left(1-\frac1p\right)+O(2^{\omega(N)})
+\gg \frac{N}{q\log\log N}.
+$$
+For a nonunit residue a prime in the central interval cannot contribute once $q<.26N$. For a unit residue, [Brun–Titchmarsh](https://londmathsoc.onlinelibrary.wiley.com/doi/pdf/10.1112/S0025579300004708) gives $L_r,R_r\ll N/(\varphi(q)\log(N/q))$. Using $q/\varphi(q)\ll\log\log N$, each is $o(M_r)$. The same obstruction applies to finitely many partitions whose joint least common multiple lies in this range, by taking the joint partition.
+
+The construction changes the coupling of prime labels inside each block; it is **not** a counterexample on the true integers. It is also not an assertion about individual bounds for the Selberg-weighted carrier or simultaneous constraints beyond this joint partition. It rules out a particular bridge: refining only these unweighted residue marginals cannot establish a positive deficit. A useful next bridge must bring in arithmetic joint information (for example, correlations across larger overlapping moduli, or a tensor comparison with an independently proved arithmetic input).
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
