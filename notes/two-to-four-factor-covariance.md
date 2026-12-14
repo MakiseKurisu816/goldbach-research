@@ -108,3 +108,39 @@ assert LOW*100000>=90238*b1*b1
 assert HIGH*100000<=95212*b0*b0
 ~~~
 Thus the actual lower bound is at least $`90.238\%`$ of $`b^2`$ even dropping $`g`$, and $`95.212\%`$ is an upper coefficient under a binary Goldbach null. An independent lower bound at $`95.213\%`$, for example, would exclude that null. The gap is now about five percentage points; it has not been closed.
+
+
+## Two true labels bound the high-rank self-pairing
+
+Keep the same $`y=8.213`$, and put $`t=1/y`$, $`f_0=D(F)=d-b`$. Take $`w=.46`$ and $`\ell=.4999`$. On every $`F`$-row, with factor exponents $`x_i>t`$ and $`k=\Omega\ge5`$, the actual unordered label sum satisfies
+$$
+\sum_{i<j}(w-x_i-x_j)_+\ge {k\choose2}w-(k-1)\ge .60.
+$$
+Thus $`[F,F]`$ is bounded by an upper sieve on the cofactor after two true labels in its second arm. The first arm remains the full actual $`F`$ sequence. Ordinary product BV supplies level $`\ell`$ for the combined modulus. At fixed labels $`x,y>t`$ with $`x+y<w`$, use residual level $`\ell-x-y`$ and cutoff $`\min(t,(\ell-x-y)/2)`$. The normalized upper price is $`2/(\ell-x-y)`$, since its sieve $`s`$ is between 2 and 3. The two marked primes exceed the cofactor sieve primes, so the modulus determines the two labels up to their order. Congruence overlaps and repeated primes have negligible cost. Refining fixed angular cells and integrating gives
+$$
+[F,F]\le K_F f_0+o(1),\qquad
+K_F=\frac{2}{.60}\int_{2t}^{w}
+     \frac{(w-s)\log((s-t)/t)}{s(\ell-s)}\,ds .
+$$
+A directed bound is $`K_F\le .697664069049180`$. For reproduction:
+~~~python
+M,T=2048,10**15
+A,B,C=(10**7)*M,(8213*4600)*M,(8213*4999)*M
+D=(B-2*A)//M
+def up(a,b): return -(-a//b)
+K=0
+for i in range(M):
+    S=2*A+i*D
+    N,Q=S+D-2*A,S+D
+    J=1+sum(up(2*T*N**j,j*Q**j) for j in range(1,70,2))
+    K+=up(2000*D*J*(B-S),S*(C-S)*600)
+assert K==697664069049180
+~~~
+The smooth prefactor is decreasing and the logarithm increasing. The added unit in $`J`$ covers the positive series tail.
+
+Now $`[B,F]=[Z,F]-[P,F]-[F,F]`$. The preceding $`.555`$ prices and this new bound give
+$$
+[B,F]\ge .284603378637666\, f_0-o(1)
+          \ge .009432351799127-o(1).
+$$
+Here a directed interval for $`f_0`$ is $`[.033142093548846,.033176081253847]`$. The positive cross term may now be subtracted in the previous upper calculation; it was previously dropped. Thus $`[B,B]-g\le 12.180347446+o(1)`$, or a relative upper coefficient below .95139. The actual lower bound on $`[B,B]`$ from the preceding section is unchanged. This is a small improvement in the sufficient threshold, not an exclusion of the null.
