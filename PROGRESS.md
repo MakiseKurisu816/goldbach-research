@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### The neighboring moving band on both actual ranks
+
+The [moving-interval estimate](notes/moving-completion.md) controls the designated mixed strip for \(.098<\gamma\le .1-\eta^{.6}\), with normalized binwise cost \(O_{\rm ls}(\eta^{.399})\) on actual rank-five rows and \(O_{\rm ls}(\eta^{.064})\) on the right rank-three rows. The angular and cofactor tests are those of the original strip. Together with the terminal estimate it covers the corresponding three-prime mixed region above \(.098\), not the smaller-gap region, other fixed tests or the sign of the complete residual.
+
 ### The two-large-prime conductor shape is fully controlled
 
 The [outer estimate](notes/primitive-two-large-outer.md), together with the earlier centre, covers the full \((2,0)\) shape in the designated signed primitive-conductor band. It uses the [ramified trilinear estimate](notes/trilinear-ramified-pair.md) on genuine composite slots and pays the thin walls on actual rows. Within the preceding classification this leaves only \((1,0)\) and \((1,1)\). The sign on these remaining one-large-prime shapes is not estimated.
