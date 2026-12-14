@@ -187,6 +187,67 @@ $$
 $$
 This limiting statement means that fixed finite grids can approximate the displayed quantities to any prescribed accuracy. The support of $T$ gives $[R_0,R_0]\ge|\mathcal L(T)|^2/\mathcal V(T)$. Numerically the resulting lower bound in units of $B$ is $I^2/(I+2K_tJ_2+K_t^2I^2)>.02355236$. Since the support excludes both old tail arms exactly, adding only the independent tail lower bound from the third checkpoint gives a combined explicit contribution above $.05195945B$ in the limiting sense. This contribution is far below the needed total $8B$, and cannot be added to the old retained-row floor.
 
+### Ninth checkpoint: a directional cross term inside the true complement
+
+Keep $R_0=J-H_{.08}$ and $Q_0=P_0+H_{.08}$, so $R_0+Q_0=W$ on the actual weighted line. Use a single exact-support witness $F=\Delta-C$ from the eighth checkpoint with $\Delta=A_D-A_{N^x}$, $1/4<x<5/19$. Write $a=1/4$, $t=.08$, and choose $b=.5-x-\epsilon$ with fixed small $\epsilon>0$, $d=N^b$ and $G=A_d-A_D$. Normalize limits in units of $B$, and put
+$$
+\delta=4-\frac1x,\quad \alpha=\frac1b-4,\quad
+v=\delta+K_t\delta^2,\quad
+q_0=1+16(-t-\log(1-t)),\quad r_0=4-q_0.
+$$
+
+**The short-cutoff correction.** Orthogonality of $C$ against $A_D$ does **not** imply orthogonality against the shorter $A_d$. If $p$ is the small tag of exponent $u$, condition on $X_p=1$. The orthogonal indices in $A_d$ then start just above $d/p$, and those of $B_p$ end at $D/p$. Their intersection has logarithmic length $\min(u,a-b)$. The one-arm product asymptotic gives, in the independent model,
+$$
+\frac{L}{\mathfrak S}\mathbb E_i(A_d C)\longrightarrow
+\kappa=\frac{\delta}{b}\int_0^t\frac{\min(u,a-b)}{a-u}\,du\ge0.
+$$
+Consequently $A_dF$ has normalized one-arm mean $\delta-\kappa$, whereas $A_DF$ has mean $\delta$.
+
+**Transfer on the same carrier.** With the true reflected bilinear form and the weights of the eighth checkpoint, the relevant limits and upper bounds are
+$$
+[A_DF,W]/B\to4\delta,\quad
+[A_dF,Q_0]/B\to q_0(\delta-\kappa),\quad
+[G^2,Q_0]/B\to q_0\alpha,\quad
+\limsup [F^2,W]/B\le4v,\quad
+[A_DF,A_DF]/B\to\delta^2.
+$$
+Here the $A_dF$ modulus is below $N^{.5-\epsilon}$, and the $G^2$ moduli are at most $D^2$. On the $P_0$ part use prime progression estimates; on the $H_{.08}$ part use the two-prime convolution with a short tagged prime and its long prime cofactor. The short-prime terms up to a fixed power of $\log N$ are lower order by the small-cofactor estimates from [row encoding §2](notes/composite-witness-row-encoding.md#2-the-large-prime-tail) and Cauchy–Schwarz. The other arms use [the actual two-leg transfer](notes/composite-witness-beyond-half.md). Its largest exponents for $F^2,W$ are $(2x,.5)$, with first error exponent $.5+1.90x<1$; the other pairs have room as well. Removing common-prime hits from signed numerators uses Cauchy–Schwarz against the original $A$ squares, not independent-model orthogonality after conditioning.
+
+Put $c=[A_DF,R_0]/B$, $z=[F^2,R_0]/B$. The identity $A_D=A_d-G$ and Cauchy–Schwarz on the $Q_0$ rows give
+$$
+r_0\delta+q_0\kappa\le |c|+\sqrt{q_0\alpha(4v-z+o(1))}+o(1).
+$$
+Use the symmetric two-arm witness
+$$
+T(m,n)=F(m)A_D(n)1_{C}(n)+F(n)A_D(m)1_C(m),
+$$
+where $C$ is the composite endpoint category outside the old tail. Both summands are supported on $C\times C$. Its numerator is $2cB$ and its square norm is $(2z+2\delta^2+o(1))B$. Cauchy–Schwarz on true rows and then on the previous displayed inequality yield
+$$
+\liminf\frac{[R_0,R_0]}B\ \ge\
+\frac{2(r_0\delta+q_0\kappa)^2}{4v+\delta^2}-2q_0\alpha.
+$$
+Let $N$ tend to infinity at fixed positive margins first, then take $\epsilon\downarrow0$ and $x\uparrow5/19$. The numerical value of this lower bound is about $.36654$, before adding the disjoint $.02840709$ tail contribution. This is a new witness on the **same** complement, not another term to add to the eighth checkpoint's witness there or to the earlier retained-row floor. The independent combined bound is still far below $8B$.
+
+**Two-direction refinement.** On the same $Q_0$-weighted line, $[A_DG,Q_0]/B\to0$ and $[A_D^2,Q_0]/B\to4q_0$ by the same subcritical transfers. Thus Bessel's inequality applied to $A_D,G$ gives
+$$
+4v-z\ \ge\ \frac{(4\delta-c)^2}{4q_0}
++\frac{(c-c_0)^2}{h_0}+o(1),\qquad
+c_0=r_0\delta+q_0\kappa,\quad h_0=q_0\alpha.
+$$
+With $g_0=4v+\delta^2$, put
+$$
+A=g_0-\frac{4\delta^2}{q_0}-\frac{c_0^2}{h_0},\qquad
+B_1=\frac{\delta}{q_0}+\frac{c_0}{h_0},\qquad
+D_1=\frac1{4q_0}+\frac1{h_0}.
+$$
+Then $z+\delta^2\le A+2B_1c-D_1c^2+o(1)$. Near the limiting parameters, $A<0$ and $B_1,D_1>0$, so $c$ is bounded away from zero on the positive side. Maximizing this upper bound divided by $c^2$ as a quadratic in $1/c$ gives the sharper limiting lower bound
+$$
+ \liminf_{N\to\infty,\ 2\mid N}[R_0,R_0]/B
+ \ \ge\ -\frac{2A}{B_1^2+AD_1}
+ \ =\ .4320509207\ldots .
+$$
+The last value uses the same order of limits, with $x\uparrow5/19$ and $\epsilon\downarrow0$ after the arithmetic limit. Adding only the disjoint tail estimate gives an independent combined floor of about $.46045801 B$. This neither exceeds $8B$ nor adds a term to the old retained-row floor.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
