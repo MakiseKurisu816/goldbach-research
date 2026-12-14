@@ -338,6 +338,41 @@ At $s=1/2+i\pi/\log z$, the factors from $(z,2z]$ satisfy $\log|1-p^{-s}|\gg z^{
 
 Now use Fu's progression transfer with sampling scale $8X/3$. Both $P,Q$ are at most $X^{1/64}$, so its error is smaller than the main term; the support of its broad test places the resulting even modulus in $[X,5X/3]$. The transfer has $H\asymp P$ and gives $\sqrt N\,\|T_N\|\gg R(a)/\sqrt P$. This gives the stated lower bound at a true even modulus. The allegedly zero-free width for the displayed $h$ would instead give $\sqrt N\|T_N\|\ll\mathfrak S(N)\exp(\sqrt{\log N}/(\log\log N)^2)$ by Li–Liu Theorem 6.1, a contradiction for the constructed moduli. This is a lower bound on the residual norm, not a failure of the Goldbach statement at those moduli and not a full sign estimate.
 
+### Thirteenth checkpoint: tighter centered energy bounds and almost-all local spectral counts
+
+These two estimates concern separate carriers. The spectral estimate is for a central **compression**, not the full Li–Liu operator.
+
+**Tighter centered energy bounds.** Retain $A,T,B,\alpha,E,Y$ from the eleventh checkpoint and write
+$$
+ a=4\log3,\qquad b=4\left(1+\int_0^1\frac{\log(1+x)}{2+x}dx\right).
+$$
+The linear sieve now gives both $a-o(1)\le A/B\le b+o(1)$. Use two independent upper/lower linear sieve brackets on the two rough endpoints to obtain
+$$
+ b(2a-b)-o(1)\le T/B\le b^2+o(1).
+$$
+Here independence concerns the main-term calculation, not the actual integer rows. To see the transfer, first sieve primes $p\le(\log N)^{10}$ jointly by CRT with the actual two-root densities. For larger primes use one-dimensional brackets $l\le r_{\rm large}\le u$ with divisor cutoff $N^{1/2-\epsilon}$ and $u\ge0$ on each arm. The product bracket is $l_nu_m+u_nl_m-u_nu_m\le r_{\rm large}(n)r_{\rm large}(m)\le u_nu_m$. In the separated CRT main term, restoring the excluded coincident large prime costs $O_f(N(\log N)^2/(\log N)^{10})$; the original two-root densities for the small primes are not replaced by independent ones. Truncated small-prime CRT rounding is $N^{o(1)}$ per pair of larger sieve divisors, so the strict margin $\epsilon>0$ controls the sum of errors. Mertens and the linear sieve functions at $s=4$ give the two stated constants after $N\to\infty$ and then $\epsilon\downarrow0$.
+
+In particular $.20868466-o(1)\le \alpha\le .23809436+o(1)$. In the same sharp frame at $P=N/\sqrt{\log N}$ this proves $Y/E\le .65624924+o(1)$. If there is no prime pair, $Y/E\ge .63185935-o(1)$. Hence the improved sufficient target is $Y\le .63E$, which would give $g\ge(.01293142-o(1))B$. The upper bound obtained here still does not reach that target.
+
+**Mesoscopic arithmetic controls the central spectral compression for almost all even $N$.** Use the accepted *global* primitive Dirichlet GRH input (not just conductors dividing the target $N$). For any fixed $0<a<1/2$, use the central Hardy compression given by all tests supported in $[a,1-a]$. Write $n_{a,\pm}(\delta_N)$ for the count above $\delta_N$ for the corresponding sign of this compression, and $M=\sqrt{\mathfrak S(N)/\delta_N}$. For $X\le N\le 2X$ one obtains
+$$
+ X^{-1}\sum_{N\ {\rm even}}\left(\frac{n_{a,\pm}(\delta_N)}M\right)^4
+ \ll_a X^{-1/18+o(1)}.
+$$
+Thus, outside $O_a(X^{35/36+o(1)})$ targets in this interval, each compressed count is at most $M X^{-1/144}$. These are counts for the specified compressed test spaces, not upper bounds for the full operator's dangerous eigenvalues.
+
+For the arithmetic step, partition the first summand into fixed global intervals $J$ of length $H=X^{13/18}$, and put $P=X^{1/6}$. The GRH prime progression estimate on $b/q+\beta$ has error $O(X^{1/2}q^{1/2}(1+X|\beta|)(\log X)^2)$ for each interval, by expanding the additive character on the units and partial summation. Dirichlet approximation of order $X^{2/3}$ bounds the error outside the arcs $q\le P,\ |\beta|\le P/X$ by $X^{5/6+o(1)}$. Parseval for the product of the first sum over $J$ and the other over $[0,3X]$, and the truncated Ramanujan series for the main term, then give
+$$
+ \sum_{X\le N\le2X,\ J\subset[aN,N/2]}
+ \left|\sum_{m\in J}\Lambda(m)\Lambda(N-m)-H\mathfrak S(N)\right|^2
+ \ll X^{5/3+o(1)}H+X^{2+o(1)}P^2+X^{1+o(1)}H^2/P^2
+$$
+uniformly **for each fixed** $J$. For the second term one integrates the square of the major-arc error against the other main sum, using $|V_{[0,3X]}(\beta)|\ll X/(1+X|\beta|)$. On complete interior intervals the continuous convolution truncated at $P/X$ is $H+O(H/P)$; the arithmetic factor is $\mathfrak S(N)+O(X^{o(1)}/P^{1-o(1)})$. Proper powers and pairs with nontrivial common factor can be omitted at a smaller scale. Summing and using Cauchy–Schwarz, the **total absolute error across the intervals**, divided by $N\mathfrak S(N)$, has mean square $\ll X^{-1/18+o(1)}$. No uniform estimate in every bin at a fixed target is asserted.
+
+For the spectral step, let $k\asymp M$ and use the central Liouville coordinate from the eleventh checkpoint, retaining its exact Hardy derivative coefficient. Replace the atomic pair measure by its density $V$ averaged on the corresponding intervals. A two-root upper sieve bounds each interval's mass by a constant times its length $b_0\asymp H/N$. The replacement error in the quadratic form is $O_a(b_0k)(\|g\|^2+k^{-2}\|g'\|^2)$, by $\int|(g^2)'|\le2\|g\|\|g'\|$. The $L^1$ error $\int |1-V|$ is controlled by the arithmetic total absolute error above. Thus the positive index is bounded by that of a form with derivative term $-\tfrac12 k^{-2}\int|g'|^2$ and nonnegative potential of total mass $O_a(d_N+b_0k+k^{-2})$, where $d_N$ is the normalized aggregate arithmetic error. Prüfer comparison with reference frequency $k\sqrt{d_N+b_0k+k^{-2}}$ bounds the index by $O_a(k\sqrt{d_N+b_0k+k^{-2}})$. Taking fourth powers and using the mean-square bound yields the stated result. To accommodate arbitrary profiles, impose a zero value at the midpoint at the cost of at most one dimension, and fold the two half-profiles as $F(u)=f(u)$ and $G(u)=f(1-u)$. On the fixed window the exact Hardy norm dominates the sum of their Dirichlet energies, while the arithmetic term couples them by the product $FG$. The cell averaging error is bounded by $O_a(b_0\int|(FG)'|)$ and $2|FG|\le |F|^2+|G|^2$. Both signs of the folded form are therefore bounded above by two copies of the same scalar potential-versus-Dirichlet form, to which the phase argument applies. This exploits mesoscopic pair distribution, not simply a known almost-all bound on total prime-pair counts.
+
+**Reference clarification.** The Euler-factor phase alignment in the twelfth checkpoint is adapted from [Granville–Soundararajan, *An uncertainty principle for arithmetic sequences*, §3](https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n2-p06.pdf#page=20); the new application there uses the zero-integral opposite-shift kernel and Fu's transfer. No priority claim is made.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
