@@ -651,6 +651,75 @@ where $I_h=I\cap(N+h-I)$ and $\nu_p(N,h)$ is the number of distinct residues in 
 
 **Scope.** The labels are artificial, and the residue assertion compares them to their own carrier model, not to genuine prime counts at every modulus. Here $z=\exp(\sqrt L)$; this is not a realization on the stricter $N^{1/8}$-rough support of the centered dyadic sieve. The exact central zero is obtained by an orbit coupling. The result excludes a deduction based only on the presence, asymptotic size, and admissibility of nearby nonzero labels and coarse first marginals; it does not exclude deductions using stronger prime-specific information or genuine joint arithmetic. No bound on the actual prime-pair count is claimed.
 
+### Twenty-third checkpoint: a row ledger and a common Gram calculation
+
+This audit separates two improvements: a net correction on the retained-row floor and a joint but **independent** witness outside the larger tail. Only the first changes the floor in the eighteenth checkpoint.
+
+**Exact row partition.** Let $s=.03<t=.08$, let $h_b(n)$ indicate the true semiprime tail defining $H_b=W h_b$, and restrict the following indicators to composite-composite rows. Define
+$
+ U_b(m,n)=h_b(m)+h_b(n)-h_b(m)h_b(n).
+$
+Since $h_s\le h_t$, the indicators $U_s,\ U_t-U_s,\ 1-U_t$ are a disjoint partition of that carrier. Integrating $U_b$ against $W(m)W(n)$ on composite pairs, and using $J=W-P_0$, gives exactly
+$
+ \mathsf{mass}(U_b)=2[H_b,W]-2[H_b,P_0]-[H_b,H_b].
+$
+Thus the third checkpoint's $.02840709B$ is a lower bound on $U_t$; both the eighth and ninth checkpoints test $1-U_t$. The eighteenth checkpoint's retained rows are outside $U_s$ (up to the already charged negligible exceptional rows), so they can meet $1-U_t$. The partition does not justify adding a test supported on $1-U_t$ to the retained lower bound.
+
+In the retained calculation the term $2[H_s,W]$ cancels against the lost-tail allowance. The effective upper charges left are $2[H_s,P_0]$ and $[H_s,H_s]$. Using the eighteenth checkpoint's integral and the same $1000$ by $1000$ lower sum for its unique-tag saving, the first upper charge is about $.04967994B$ and the other $.00018834716B$. These are charges in a proof, **not lower bounds on the actual losses**. About $99.6\%$ of their sum comes from the prime-complement charge. Even eliminating the old overlap charge altogether would leave almost all the gap.
+
+**A smaller overlap charge.** Order the two short prime exponents $v<u<s$, using the larger $u$ as the short prime convolution variable. Put the $v$ tag in $Q_1$ and leave the remaining space under $u$ available to that group. The overlap upper sieve can use
+$
+ \Xi(u,v)=153/256-3u/8-5v/8
+$
+as a level, approached from below. Here is the fixed-box allocation. Impose a fixed margin $\sigma>0$ and omit $u-v\le2\sigma$ to the old bound, then let $\sigma\downarrow0$. The sieve box exponents have total $X$, with loss parameter $h=\Xi-\sigma-X$, and their subset gaps are at most $h$ by the eighteenth checkpoint's prefix lemma. Take the largest subset $a\le u-v-\sigma$, so $a\ge u-v-\sigma-h$, and put it in $Q_1$ with the tag. The remaining subset gaps are at most $h+a$. For $X>.45$, choose the exponent $b$ of $Q_2$ between
+$
+ b_{\min}=2u+2X-2a-1,\qquad
+ b_{\max}=(2-7/32-u-v-2X+a)/3.
+$
+The difference $b_{\max}-b_{\min}-(h+a)$ is at least $(4\sigma+h)/3$, and $.19<b_{\max}<.30<X-a$. As before, take the last subset sum before $b_{\max}-\sigma/3$. With $c=X-a-b$, the exponents $(v+a,b,c)$ satisfy all of [Lichtman Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20) with margin: $v+a<u$, $2u+b+2c\le1-\sigma$, $7/32+u+v+a+5b+2c\le2-\sigma$ and $u+c-b\le1/2$. If $X\le.45$, put the entire box in $Q_3$ with only the tag in $Q_1$. The regrouping is on each independently ranged [Iwaniec Theorem 4](https://bibliotekanauki.pl/articles/1393119.pdf#page=3) box, before dispersion; it is not a per-modulus refactorization of arbitrary coefficients. After allowance for the box widths and small auxiliary divisor, use the same squarefree and principal-density exclusions as in the third and eighteenth checkpoints.
+
+The resulting overlap charge is
+$
+ \mathcal O_{\rm new}(s)=1024\iint_{0<v<u<s}\frac{uv}{(1-u)\Xi(u,v)}\,du\,dv
+ =.0001836057147\ldots.
+$
+This replaces, rather than adds to, the old $.0001883471602\ldots$. To check it without numerical quadrature, put $A_*=153/256,\ b_*=3/8,\ c_*=5/8$. Expand $(1-u)^{-1}(A_*-b_*u-c_*v)^{-1}$ into its positive series. The integral is
+$
+ \frac{1024}{A_*}\sum_{p,k\ge0}\sum_{i=0}^k
+ \binom{k}{i}\frac{b_*^{k-i}c_*^is^{4+p+k}}
+                    {A_*^k(i+2)(4+p+k)} .
+$
+Keeping $p,k<20$ leaves at most $128s^4[s^{20}+(s/A_*)^{20}]/[A_*(1-s)(1-s/A_*)]$. Refining only the old one-tag lower sum from $1000$ to $3000$ intervals in each variable gives a lower sum above $.00012661$, using the same rectangle minima and directed $2\operatorname{atanh}$ series as before. With the safe endpoints $.05877856$, $.008976$, $.000183606$, and $.00012661$ for the four entries, the same-carrier floor becomes
+$
+ [J,J]/B\ \ge\ 7.95014-o(1).
+$
+The new lower bound is not a demonstrated unavoidable deficit of $.04986B$. As a limitation of the current three-box allocation, however, at $u=.03$ that allocation cannot cover every admissible box at any level strictly above $.5889285715$ up to $153/256$. To see this, choose $17T$ strictly between $17(1-u)/28$ and the proposed level, and take exponents $(3,3,3,3,1,1,1,1)T$ followed by equal pairs $T/3,T/9,\ldots$, truncated after a sufficiently long fixed tail. The prefix-plus-three constraints hold with slack (small perturbations can enforce strict prime ordering). A subgroup below $u<T$ uses only the geometric tail. If its exponent is $a$, the second group's exponent is either at most $6T-a$ or at least $6T$. The former is below the required lower endpoint $2u+2X-2a-1$, since $28T>1-u$, and the latter exceeds the allowed upper endpoint $(2-7/32-u-2X+a)/3$, since $52T>2-7/32$. The finite tail is chosen after these strict margins. This only rules out covering every box by these slots, not a different dispersion estimate, a sieve avoiding those boxes, or the route in general.
+
+**Combine two witnesses by their covariance, not by their supports.** Here use $t=.08$ again and the ninth checkpoint notation. Let $F$ be its long corrected sieve difference at exponent $x\uparrow5/19$, let $F_s$ be the eighth checkpoint's first corrected sieve difference with short exponent $x_s=.2574$ (the subscript now labels a witness, not the $.03$ tail), and let $T_9$ be the directional symmetric witness. Both $T_9$ and $T_s(m,n)=F_s(m)F_s(n)$ are supported on $1-U_t$. Use the exact test $T_9-\eta T_s$, with $\eta=13/20$, so its denominator includes the cross term. With $a=1/4$ set
+$
+ \delta_s=4-1/x_s,\quad v_s=\delta_s+K_t\delta_s^2,\quad
+ \mu_s=\delta_s+K_t\delta\delta_s.
+$
+The one-arm product $\mathbb E_i(F F_s)$ has normalized limit $\mu_s$: the orthogonal increments nest, and the two tag-correction covariance factors are the same as in the eighth checkpoint. The actual cross term and the square test have
+$
+ \langle T_9,T_s\rangle/B\ \longrightarrow\ 2\delta_s\mu_s,\qquad
+ \limsup\|T_s\|^2/B\le v_s^2,\qquad \mathcal L(T_s)/B\longrightarrow\delta_s^2 .
+$
+Indeed the two directional cross terms are $[FF_s,A_D F_s]$ by exact support. Their modulus exponents are $(x+x_s,1/4+x_s)$; the first [Bettin--Chandee transfer error](notes/composite-witness-beyond-half.md#2-an-actual-calculation-through-joint-level-n515) has exponent at most $.99971$, and the second is below one. The $T_s$ square is strictly within the eighth checkpoint grid range. For the signed cross, remove the common-hit difference between the true local two-root model and the independent product by Cauchy--Schwarz between the $F^2 A_D^2$ and $F_s^2 F_s^2$ moments. The former common-hit part is negligible: in the one-arm orthogonal expansion $\sum_p\mathbb E(X_p F^2)/\mathbb E(F^2)\ll\log N$, by degree and orthogonality, while for $p>(\log N)^2$ the $A_D^2$ hit probability is $O(1/(\log N)^2)$; for smaller $p$ their sum is $o(1)$ by the truncated Selberg-square estimate. The latter moment is bounded by the norm calculation of the eighth checkpoint. No assumption of independence on actual rows is needed.
+
+Write $A,B_1,D_1,c$ as in the ninth checkpoint. By its Bessel bound and the three moments above, with $s_0=\eta\delta_s^2/2$ and $u=c-s_0$, the new squared numerator is $(2uB)^2+o(B^2)$, and half its norm divided by $B$ is at most
+$
+ A'+2B_1'u-D_1u^2+o(1),\quad
+ A'=A+2B_1s_0-D_1s_0^2-2\eta\delta_s\mu_s+\eta^2v_s^2/2,\quad
+ B_1'=B_1-D_1s_0.
+$
+As $A'<0$ this forces $u$ away from zero. The quadratic in $1/u$ gives
+$
+ \liminf [R_0,R_0]/B \ \ge\ -2A'/\big((B_1')^2+A'D_1\big)
+ =.43487118\ldots>.43487 .
+$
+The computations use the same iterated parameter limits as that checkpoint. Adding only the disjoint third-checkpoint tail gives a combined independent lower bound above **$.46327B$**. This is a legitimate combination of pieces of the eighth and ninth witnesses, not a sum of their headline bounds, and it is still not an increment to $7.95014B$. To reach $8B$ by the retained-row strategy, an estimate must improve the much larger prime-complement charge or provide an independent positive contribution not already recovered from the identity $[J,J]=8B+g+o(B)$.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
