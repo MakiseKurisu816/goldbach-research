@@ -3723,6 +3723,43 @@ Thus, for every fixed \(\epsilon\),
 \]
 At a null this forces a positive actual signed two-arm remainder after excluding the stated compact rank-four/five sector and deleting the entire low–low term. It supplies no upper bound on that remainder and hence no Goldbach exclusion.
 
+### Eighty-eighth checkpoint: a hybrid marked and half-ramp pressure
+
+Use the symmetric version of the central bracket of §82 (replace \(w(x)\) by \((w(x)+w(1-x))/2\)), in the same normalized units, and let \(C=[P,P]\). Let \(B_0=-1_{\Omega=2}D_2+1_{\Omega=3}J\), \(U_0=T_2-D_4\), where \(T_2=2v\,1_{\Omega=2}\) and \(D_4=4\min(x_{\min},(1/2-x_{\max})_+)1_{\Omega=4}\). Put \(B_\epsilon=B_0\,1_{P^->N^\epsilon}\), \(U_\epsilon=U_0\,1_{P^->N^\epsilon}\), and
+\[
+ H_\epsilon=J+P/4-B_\epsilon,\qquad
+ V_\epsilon=\Phi-P-U_\epsilon .
+\]
+Thus \(H_\epsilon\) keeps the marked rank-four and higher terms, \(V_\epsilon\) the even-rank half-ramp at rank six and higher, plus the explicit leftover low-rank small-factor rows in each. The cutoff is fixed first. Then
+\[
+\begin{split}
+[H_\epsilon,H_\epsilon+V_\epsilon]-[B_\epsilon,B_\epsilon+U_\epsilon]
+\ \ge\ &.4843075+\tfrac5{48}C\\
+ &+[P,F_3/6+Z_3/2+D_4/4+v(-h(v))_+1_{\Omega=2}]
+   -o_{\epsilon\to0}(1)-o_{N\to\infty;\epsilon}(1),
+\end{split}
+\]
+where \(F_3\) is the squared-ramp rank-three term of §45, \(Z_3\) the §81 rank-three term, and \(h(v)=8(v-1/4)(v-5/12)\). The errors are taken with \(N\) first. The positive mixed pressure is not a null-specific upper bound or a proof of a positive \(C\).
+
+For \([J,\Phi]=o(1)\), use the same §87 CRT and Poisson calculation with the marked score on just one arm and the scalar half-ramp on the other. In the principal term each shifted first-arm combination tends to \(4-13+6+3=0\); the other shifted scalar tends to 2. Compact products satisfy \([J,B_\epsilon]=[J,U_\epsilon]=o(1)\) and \([B_\epsilon,\Phi]=2d(B_\epsilon)+o(1)\). The two expansions therefore give, up to \(o_\epsilon(1)\) as \(N\to\infty\),
+\[
+ [H_\epsilon,H_\epsilon]-[B_\epsilon,B_\epsilon]=C/16-[P,B_\epsilon]/2,\qquad
+ [H_\epsilon,V_\epsilon]-[B_\epsilon,U_\epsilon]
+ =1/2-2d(B_\epsilon)-C/4+[P,B_\epsilon]-[P,U_\epsilon]/4 .
+\]
+No positivity of the reflected bracket is used. Let \(\epsilon\) decrease only on the compact densities and prime-side low-rank receipts, using the fixed-rank small-factor estimate; no interchange of full two-arm angular tails is needed.
+
+The constant \(1/2-2d(B_0)=14\log2+11\pi^2/12-16.5\). In fact \(d(D_2)=6\log2-7/2\), \(d(F_3)=4\log2-\pi^2/6\), and \(d(Z_3)=5-\pi^2/2\). For the last, use \(y_i=1-2x_i\) on the positive simplex: the density to integrate is \(2\prod y_i/(1-y_i)\) on \(\sum y_i=1\). Expanding the product, the integrals with zero, one, two and three denominators \(1-y_i\) are \(1/2,1,\pi^2/6,\pi^2/4\); the last follows by multiplying by \(\sum_i(1-y_i)=2\).
+
+The combined prime debit is \([P,-B_0/2+U_0/4]\); charge it with just \(7/24\) of the **joint** §45 \(C+[P,F_2+F_3]\) bound, not independent rank-two and rank-three prices. On rank three the residual is \(-F_3/6-Z_3/2\); on rank four it is \(-D_4/4\); on rank two it is \(v h(v)\). For its only positive part, §47 gives the true rank-two cost
+\[
+ \int_0^{1/2}\frac{2h(v)_+}{(1-v)\ell(v)}\,dv
+ =14-\frac{19436}{171}\log\frac{51}{43}
+       +\frac{1792}{57}\log\frac43-\frac{64}{3}\log\frac76
+ <.362336799.
+\]
+Here \(\ell(v)=153/256-3v/8\) on \([0,1/4]\) and \(1-v\) on \([5/12,1/2]\); the positive part vanishes on the intermediate interval. The negative rank-two part is kept as a nonnegative actual receipt. Combining \(7(4.815612)/24\) with the directed integral and the constant gives the claimed .4843075. Both nonnegative prime prices transfer to logarithmic normalization by the central-window comparison, with vanishing errors.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
