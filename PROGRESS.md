@@ -4056,6 +4056,36 @@ On the support where \(\chi'\ge0\) and \(s\le1/2\), the odd \(r\ge3\) kernels ha
 \]
 The probe has actual value zero in the stated limit. Any model in this family matching it misses the required value 2 by at least .01628. This is a bound on the single joint observable, not a claim that individual errors have a sign.
 
+### Ninety-sixth checkpoint: a single true slope variance and a mixed-sign remainder
+
+Use the genuine slopes and \(A,h,H,J_2,R(k),M_k\) of §89. Write \(d\mu(k)=R(k)^2M_k/A\) (total \(1+o(1)\)) and \(X_k=C_{2,k}/(J_2M_k)\) (mean \(1+o(1)\)). The selective upper gives \(\int X b\,d\mu\le C\int b\,d\mu+o(1)\) for every bounded nonnegative actual \(k\)-mask, with \(C=2H/[(\ell-.008)J_2]\), \(\ell=.499\) or .533. With \(D_k\) the normalized rank-three plus rank-four \(G\) total for the second arm, the enrichment in §89 is \(-\mathrm{Cov}_\mu(X,D)+o(1)\); the full calibrated \(G\) cancels between the two measures. Fixed roughness is sufficient when applying the selective upper, before taking the iterated limit.
+
+It suffices to control one simpler variance on fixed compact, genuine rank-three rows. Define \(B_k\) by keeping \(p'\) in \([.002,.003]\), the smaller residual prime \(u\) in \([.002,.496]\) on the exponent scale, and the remaining factor \(v\) prime, \(m=p'uv=N-kq\). Thus \(v\) is larger than \(N^{.5009}\) for large \(N\); the rank-three score is \(2\log_m u\). Give \(B_k\) this score and the original row weight. Put \(F_k=B_k/(hM_k)\). Its actual mean is
+\[
+ b=\frac2h\int_{.002}^{.003}\log\frac{.998-a}{.504-a}\frac{da}{a}
+ \ \ge\ 1.370294-o(1).
+\]
+The omitted unselected nonnegative rank-three and rank-four means together are less than \(2\log2+.00525-1.370294<.021251\). The selective cap yields \(\mathrm{Var}_\mu X\le C-1+o(1)\) (use the uniformly bounded \(X\) as mask). Thus the required enrichment admits the one-sided upper
+\[
+ \Delta \ \le\ .021251+\sqrt{(C-1)\mathrm{Var}_\mu F}+o(1).
+\]
+Indeed the omitted score enters with factor \(1-X\le1\). Consequently \(\mathrm{Var}_\mu F<.0749\) suffices for \(\Delta<.50\) with ordinary BV, or \(\mathrm{Var}_\mu F<.0820\) with grouping (fixed strict margins). Neither variance bound is established here.
+
+**A signed remainder with just one genuine terminal prime.** Keep the first \(B_k\) genuine. On the second copy replace the terminal prime indicator by the long Möbius part
+\[
+ L(v)=\frac1{\log v}\sum_{\substack{r\mid v\\r<m/D_0}}\mu(v/r)\log r,
+ \qquad D_0=N^{.4995},
+\]
+retaining the original window, \(p',u\) labels, and weight. Denote that sum \(L_k\). The short complement \(p'u d\le D_0\) calibrates by product BV against the actual first-arm selector \(R^2B_k/M_k\), whose boundedness follows by fixing \(p'\) and sieving the two forms \(q\) and \(m/p'\) (the latter is \(N^{.002}\)-rough). Its principal is \(bh M_k\): the short μ sum is the logarithmic harmonic Möbius ramp at the residual \(d\)-cutoff, with local factors for \(Nk\) excluded as in §80. Uniformity is on fixed angular boxes, or choose the smaller fixed cutoff on a fixed box as below, and refine. Prime powers in \(\Lambda(v)/\log v\) cost a power by bounding the weighted exceptional \(m\)-support. Thus
+\[
+ \mathrm{Var}_\mu F=\frac1{Ah^2}\sum_k R(k)^2\frac{B_k L_k}{M_k}+o(1).
+\]
+For a prime \(v\) the signed long part is zero; this is a genuine prime terminal on the first arm and a signed **composite** residual on the second. Diagonal \(q=q'\) and shared prime-factor rows cost \(o(1)\): at each fixed first row every prime divisor \(p\mid m\) satisfies \(p\gg N^{.002}\), is coprime to \(k\), and \(p\mid m'\) imposes \(q'\equiv q\bmod p\). The loss \(O(N/(kp)+1)\) per such prime is power-small relative to \(M_k\gg N^{.16}\) after divisor-bounded weights. No average over \(N\) or missing-prime assumption is used.
+
+**Two genuine pieces already exceed the desired upper scale.** On the fixed second-arm subblock \(.488\le \nu(p'u)\le.489\) use \(D_0=N^{.490}\) instead; the same short calibration leaves the variance unchanged. The residual short \(d\)-cutoff exponent is \(\theta=.490-\nu(p'u)\in[.001,.002]\). If the least factor of \(v\) lies in \([.0021,.003]\), only the unit survives that short sum, and \(L(v)=-1\). If \(v\) has two primes with exponents in \([.51\theta,.99\theta]\) and the remaining cofactor has no factor below \(N^{.00201}\), the short sum has just the unit and those two primes, since their product exceeds the cutoff. Then \(L(v)>.992\). For the negative piece require the cofactor after its marked prime to be \(N^{.00301}\)-rough. All repeated primes on these fixed rough regions are power-negligible.
+
+Lower-sieve these remaining cofactors at level exponent \(l=.00749\). Total divisor levels are below .4995 on both regions: on the positive one subtract the two tag exponents through \(t+1.98(.490-t)\) with \(t=\nu(p'u)\), then add \(l\). Ordinary product BV with the real weight \(R^2 B_k/M_k\) therefore applies. The small cofactor lower-sieve multipliers are \(2\log(l/z-1)/l\) at rough cutoffs \(z=.00301\) and \(z=.00201\). The common angular factor per \(h\) is .002, and the additional reciprocal factors are \(\log(.003/.0021)\) and \(\tfrac12\log^2(.99/.51)\), respectively. Multiplying by \(b\) for the first arm and by the signed score lower magnitudes 1 and .992 gives a contribution at most **\(-.10380+o(1)\)** and another at least **\(.16016-o(1)\)** in variance units. These are disjoint true components, not summable estimates of the net score. Both exceed the .0820 target in magnitude. Absolute treatment of either loses a genuine cancellation; the remaining task is to bound the coupled signed remainder.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
