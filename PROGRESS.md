@@ -2,6 +2,20 @@
 
 **Status: No proof of the strong Goldbach conjecture is claimed.** This log distinguishes checked intermediate results, claims in the literature, and open steps. We make no claim of priority.
 
+## 2026-12-14
+
+### Six-route follow-up: tighter bounds and remaining sign problems
+
+**Status.** No proof of strong Goldbach is claimed. The estimates below concern different carriers and cannot be added. The input assumptions are those of the linked reductions unless specified otherwise.
+
+- **Two-sided moment certificate.** On a rough composite endpoint the weight can be nonzero only at $pq$, with $z<p<Z<z^2$ and $q$ above the endpoint's large-factor cutoff. Use a bipartite graph whose edges represent actual two-composite rows, labelled by the small prime on each side. With separate normalized polynomials, eliminating the exact loss is equivalent to placing a root at an endpoint of every edge. The minimum total degree is consequently the maximum matching size. This removes an error term, not the need to prove the optimized certificate positive.
+- **[Double-rough product](notes/two-sided-profile-erasure.md).** On the five-prime column with gap $.072\le\gamma\le .1-\eta^{.6}$, using the product of the two smallest prime slots as the short variable gives a second angular window overlapping the [original one](notes/adaptive-angular-cutoff.md) and reaching $.20-O(\theta)$. The signed comparison costs $O_{\rm ls}(\delta H)$ using the same distribution and rough reciprocal estimates. The sign of the remaining product is open.
+- **[Terminal triple](notes/trimmed-switch-wall.md).** Removing the nearly half-sized slot pairs before opening the high variable leaves a three-slot overshoot in the short single-high region with cofactor exponent at most $.01$. The original two-slot and high-overshoot estimates then cover this region at the original error scale. The long branch remains open.
+- **[Primitive conductors](notes/primitive-split-deletion.md).** The same split test bounds the small-factor exponent sum at a higher cutoff $N^{1/52-10\lambda}$. Take the shortest decreasing prefix with exponent sum $S\ge .1+\lambda$. A subset with exponent in $[2.5(S-.1+\lambda),(S-\lambda)/2]$ gives the required split: take the first two terms for a six-term prefix, use partial sums for eight or more, and use partial sums or the first three for seven. The residual support has at most 26 factors above the new cutoff, down from 31; no cancellation is inferred.
+- **[True composite-tail mass](notes/composite-tail-gain.md).** A bilinear-remainder linear sieve and a separate bound for the actual two-arm overlap raise the fixed-parameter contribution from $0.00187307B$ to $0.00701505B-o(B)$. Exponent slicing gives a candidate gain of $0.00792250B$, for a combined floor of about $7.94914B$, still below $8B$. This floor is on true row mass, not on the prime-pair count.
+- **[Finite prime-pair energy](notes/direct-finite-prime-band.md).** A truncated Möbius inversion localizes the denominator weight. At the original power scale this yields short-window signed averages under the stated RH/GRH inputs. A separate candidate at $P=N/(\log N)^b$ makes the complementary moduli polylogarithmic, allowing an unconditional transfer using Siegel–Walfisz. Neither version independently bounds the sign.
+- **[Reflected semiprime moments](notes/all-rank-reflected.md).** A single Möbius kernel cancels all squarefree ranks above two and, with a bounded-variation estimate and the stated reflection hypothesis through $N^{1-\varepsilon}$, improves a fixed sector's error to $O_{a,b}(\varepsilon)+o(1)$. The required strict saving for the actual right-prime column remains open; saturation for an artificial column is not a counterexample for primes.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
