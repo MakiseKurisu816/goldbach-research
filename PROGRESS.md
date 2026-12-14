@@ -526,6 +526,27 @@ The tail subtraction is less than $.05877856$, the overlap is less than $.000188
 
 Therefore the lower bound on the original carrier is **$7.95013B-o(B)$**, replacing $7.94969749B-o(B)$. It does not reach $8B$.
 
+### Nineteenth checkpoint: a single modulus suffices for the energy test
+
+Use the same centered coefficients $d_n$ and definitions of $A,\alpha,g,B$ as in the eleventh and seventeenth checkpoints. Put $L=\log N$. Instead of the full band of moduli, choose just one
+$
+ N/\sqrt L\le q\le 2N/\sqrt L.
+$
+For reduced $a$ modulo $q$, set $Z_{qa}=e(-Na/(2q))\sum_n d_ne(an/q)$. Write $E_q,Y_q$ for the averages of $|Z_{qa}|^2$ and $(\Im Z_{qa})^2$ over those $a$. Then
+$
+\begin{split}
+ E_q&=A(1-\alpha)+O_f\!\left(\frac{N(\log L)^4\,2^{\omega(q)}}{L^{7/2}}\right),\\
+ E_q-2Y_q&=g-\alpha A+O_f\!\left(\frac{N(\log L)^4\,2^{\omega(q)}}{L^{7/2}}\right).
+\end{split}
+$
+In particular both errors are $o(B)$ for a single prime $q$, a power of two in the band, or uniformly when $2^{\omega(q)}\le L^{3/2-\epsilon}$ for any fixed $\epsilon>0$. The mean absolute error over the whole band is $O_f(BL^{-1/2}(\log L)^4)$.
+
+Indeed, $d_n$ is supported on rows with both endpoints $N^{1/8}$-rough. For $0<|h|\le .48N$, an overlap between the restrictions on $n,N-n$ and those on a shift or a translated reflection puts four linear forms under one upper sieve. Their four roots are distinct except at primes dividing $\Delta=N h(N-h)(N+h)\ne0$. A Selberg upper sieve over $5\le p\le N^{.01}$, with divisor cutoff $N^{1/4}$, bounds each such absolute overlap by $O_f(N(\log L)^4/L^4)$. To see the uniformity, the unrestricted Selberg reciprocal mass has logarithmic divisor-size mean at most $4(.01)L+O(1)$, so a fixed fraction lies below the divisor cutoff by Markov. The CRT remainder is $O(N^{1/2}L^6)$ from $\sum_{d\le N^{1/4}}\tau_4(d)$. The loss at exceptional primes is at most $\prod_{p\mid\Delta,\ p\ge5}(1-4/p)^{-1}\ll(\log L)^4$, by Mertens up to $L$ and the size bound $|\Delta|\ll N^4$ above $L$.
+
+Expand the two averages with Ramanujan sums $c_q(h)$. The zero shift is the exact physical diagonal, respectively the exact reflected pair term. All other contributing shifts are within $.48N$ and can use the absolute sieve bound. Since $\sum_{h\bmod q}|c_q(h)|=2^{\omega(q)}\varphi(q)$ by the prime-power formula and CRT, the off-target loss has the stated size after division by $\varphi(q)$. The mean bound uses $2^{\omega(q)}\le\tau(q)$. For $q=2^k$ the only surviving shifts are $0$ and $2^{k-1}$ modulo $2^k$, with respective signs $+$ and $-$.
+
+Thus a uniform $Y_q\le .637E_q$ at just $q=2^{\lceil\log_2(N/\sqrt L)\rceil}$ would imply the positive prime-pair lower bound of the seventeenth checkpoint, with its fixed margin. This reduces the required frequency family; it does **not** establish that inequality or the sign of the exact reflected pair term.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
