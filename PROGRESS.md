@@ -753,6 +753,33 @@ $
 $
 The integrand tends to $(\sqrt{2\pi}/e)/\sqrt{u(1-u)}$ and is bounded by $C/\sqrt u$ on this range. The limiting half-band integral gives the stated constant. The first-band result neither forces a large count when true prime pairs exist nor proves any uniform full-spectrum upper bound. Sharper average compression estimates address a different question.
 
+### Twenty-fifth checkpoint: many exact prefix signs on genuine composite rows
+
+This result is about a **moving polylogarithmic roughness threshold**, not the fixed-power WP carrier or the $8B$ lower bound. Let $L=\log N$, $l=\log L$, $H=\mathfrak S(N)N/(2L^2)$ with the Goldbach singular series, $D=\sqrt N/L^A$, and fix $A\ge10^6$. On squarefree integers with least prime factor greater than $L^{3A}$ put $M_0(n)=\sum_{d\mid n,\,d\le D}\mu(d)$. Uniformly for all sufficiently large even $N$, each sign $e\in\{-1,1\}$ occurs as $M_0(n)=e$ on $\gg_A H L^{.80}$ distinct genuine composite integers $N/4<n<N/2$ for which $N-n$ is prime. Any fixed positive-length subinterval of these proportions works, with a constant depending on it.
+
+For a proof put $\nu=\log_N$, $s=Al/L$, $\beta=L^{-.998}$, $\tau=L^{-.999}$, $z=N^\tau$, and choose $k=\lfloor.4426\log(1/\beta)\rfloor$ or $k+1$ according to the desired parity. Choose primes $p,q,r$ with exponents in $(4s,5s]$, $(.030,.03001]$, $(.075,.07501]$, respectively. Let $Q$ have $k$ distinct prime factors in $(N^\beta,N^{.01}]$, $\nu Q\le .10$. Set $h=qrQR$ with $R$ prime and $D<ph\le N^{.5-s/2}$, so $\nu R>.294$. The integers counted are $n=phf$ with $P^-(f)>z$ and $N-n$ prime in $(N/2,3N/4)$. In particular $N^{.5+s/2}/4<f<N^{.5+s}/2$. Restrict the prime labels to units modulo $N$.
+
+At every geometric exponent scale $d$ (dyadic, starting at $\beta/2$), limit the numbers of factors of $Q$ below $N^{2d}$ and of $f$ below $N^{D_d}$ by
+$
+ .4428\log(2d/\beta)+.0001l,\qquad
+ 1.0002\log(D_d/\tau)+.0001l,\qquad D_d=\min(1,3(k+3)d),
+$
+respectively. With $V=\sum_{N^\beta<t\le N^{.01},\,t\ {\rm prime}}1/t=\log(.01/\beta)+o(1)$, the allowed harmonic mass of $Q$ is $\gg V^k/k!$. For independent reciprocal draws the exponent sum has mean below $.006$, repeated slots have negligible mass, and the prefix means are at most $.4427\log(2d/\beta)+o(1)$. A fixed exponential Markov parameter just above one and a union bound over $O(l)$ scales therefore remove a negligible mass of draws for the prefix restrictions.
+
+The lower linear sieve on $f$ uses level $N^{.00001}$ against $z$, so its sieve parameter tends to infinity. Local densities for a sieve prime $t$ are $1/(t-1)$ off $Nph$, $1/t$ if $t\mid ph$, and zero if $t\mid N$; their product is comparable to $\mathfrak S(N)/\log z$ uniformly. The true prime errors in $N-phf$ are summed by [Maynard III, Theorem 1.2](https://arxiv.org/pdf/2006.08250#page=3): take $(Q_1,Q_2,Q_3)=x^{(.39506,.03002,.07502)}$ at the two endpoints $x$, with factor components $(pQRc,q,r)$ for the sieve divisor $c$. The first component is at most $N^{.39501}$; its factors above $N^\beta$ give $QR$, and once $p$ is chosen $c$ is fixed. Log-power multiplicity is absorbed in the error. The residue is always $N$ and meets the theorem's common-residue condition. Thus before the restrictions on $f$ the lower bound is $\gg H s V^k/(\tau k!)$. Nonsquarefree rows are negligible by discarding integers with a square factor above $z$ and using divisor moments for the labels.
+
+For the $f$ restriction use $t=1.0002$: the harmonic sum of $t^{\omega_{\le N^{D_d}}(f)}$ on the stated $f$ range with $P^-(f)>z$ is $\ll s\,l\,\tau^{-1}(D_d/\tau)^{t-1}$. Indeed if $f$ has $j$ primes, the largest has exponent at least $.49/j$ and harmonic cost $O(js)$ in this window; the other slots are bounded by the weighted Euler product and its first moment. Markov at the displayed cap leaves $o(s/\tau)$ after all scales. In transferring this deletion to real rows, for fixed $p,q,r,Q,f$, an upper two-root sieve on $R,N-pqrQfR$ costs $\ll H/(pqrQf)$: the $R$ window lies at exponent $>.294$, and all prime factors of $pqrQf$ exceed $L^{4A}$. The same upper bound transfers the following deletion.
+
+If $xu\in(D/p,D]$ for $1<x<h$, $x\mid h$, $u\mid f$, let $(y,w)=(x,f/u)$ when $R\nmid x$ and $(h/x,u)$ otherwise. Then $1<y\mid qrQ$ and $|\nu y-\nu w|\le7s$. Bin the largest prime in $y$ at scale $[d,2d]$, so $\nu w\le D_d$. For each $f$ there are at most $2^{1.0002\log(D_d/\tau)+.0001l}$ choices of $w$ and at most $4\cdot2^{.4428\log(2d/\beta)+.0001l}$ choices of the factor-index subset of $y$ when the factors of $Q$ are sorted. The largest slot of $y$ is confined by the product condition to a reciprocal prime sum $O(s/d)$; removing one $Q$ slot only changes the remaining harmonic bound by $O(k/V)$. The total relative deletion is at most
+$
+ l^{O(1)}s L^{.0002\log 2}\beta^{-.4428\log2}
+ \tau^{-1.0002\log2}\max_d d^{1.443\log2-1}
+ =L^{-.0009571\ldots+o(1)}.
+$
+Here $1.443\log2>1$. The remaining $n$ have $f>D$, $f/z<D/p$, $hz>D$, and $D/p<h\le D$. Hence the only divisor of $n/p$ in $(D/p,D]$ is $h$. Pairing divisors by the unique least prime $p$ gives $M_0(n)=\mu(h)=(-1)^{k+3}$. This crossing also uniquely recovers $h$ from $n$, and its disjoint factor windows recover the labels, so the counts are distinct. Stirling gives $sV^k/(\tau k!)=L^{.8007516\ldots+o(1)}$.
+
+**Scope.** These are actual opposite-prime rows with many composite factors and both prefix signs. Their least prime factor is below $L^{5A}$, outside the fixed-power WP carrier. The opposite prime also makes the composite–composite term identically zero on these rows. Neither sign family is a new payment for the $8B$ ledger or evidence that the genuine prime-pair term is positive.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
