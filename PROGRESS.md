@@ -3630,6 +3630,69 @@ The only possible nonunit label on \(V\) is the tag \(r\mid q\), with \(r^2\nmid
 \(\sqrt{gdf}/[d,f,g]\le\sqrt{(d,f,g)}=\sqrt{(d,f,N)}\).
 The divisor count \(N^{o(1)}\) is absorbed in the power saving. Before correcting the nonunit tag remove rows \(m\) sharing a label with \(N\), at integrated cost \(O(N^{.95}(\log N)^C)\) by Parseval and the \(O(N^{.90})\) exceptional support. Then \(r\nmid N\) and the corresponding factor \(r\sqrt{gdf}/[d,rf,g]\) is at most \(\sqrt{(d,f,N)(d,r)}\). Thus the surviving terms in this range have two primitive conductors sharing a large divisor of the fixed target. They have not been bounded here.
 
+### Eighty-seventh checkpoint: a genuine marked two-arm remainder
+
+Use the oriented bracket \({\cal B}\), central window and unit mask of §82. Here \(J=Z-W/4\) is specifically the **marked** §81 score, so \(J=2\Phi_1-\tfrac{13}{4}\Phi_2+\Phi_3-12A\), and \(J(P)=-1/4\). For each fixed \(0<\epsilon<1/6\) put
+\[
+ L_\epsilon=1_{P^->N^\epsilon}(1_{\Omega=2}D_2-1_{\Omega=3}J),
+ \qquad H_\epsilon=J+P/4+L_\epsilon .
+\]
+On ranks at least four \(H_\epsilon=J\); it also retains the small-factor rank-two and rank-three rows omitted by \(L_\epsilon\). This leakage is explicit and is not silently dropped from any two-arm sum.
+
+**Marked square.** In both orientations \({\cal B}(J,P)={\cal B}(J,L_\epsilon)=o(1)\), and \({\cal B}(J,J)=o(1)\). For the square open the same squarefree tags and CRT identity as §82; powers of the logarithmic ramps and one additive mark per arm are still divisor bounded after normalization, with log-Lipschitz cutoff freezing. The same Poisson and trilinear power savings apply. In the principal Euler product for \(p\nmid N\), write \(F_p(s,t)=1-2/p^2-(p-1)(p^{-s}+p^{-t})/p^2\). A marked selected prime on the first arm multiplies by \(-(p-1)p^{-s}\log^2p/(p^2F_p)\). Replace the sum of these multipliers by \(-\sum_p\log^2p/p^{1+s}\), with absolute coefficient error \(O(1+\sum_{p\mid N}\log^2p/p)\); the two-mark product excludes its same-prime diagonal, of bounded absolute coefficient norm. This is harmless after normalization by the squared logarithm for each mark. After pulling out the harmonic Möbius factors, the residual Euler product has absolute norm and first logarithmic moment bounded by powers of \(\log\log N\). For every Euler shift \(u\), put \(Y=\log(\sqrt m/u)\) and \(M_j(Y)=\sum_{d\le e^Y}\mu(d)(Y-\log d)^j/d\) (zero if \(Y<0\)). The prime number theorem gives \(M_1(Y)=1+O_A((1+Y)^{-A})\) for \(Y\ge0\), and integration treats \(M_2,M_3\). The normalized scalar shifted values are \(2j+O((1+\log u)/\log N)\); the marked value is
+\[
+ -\frac{2}{(\log m)^2}\sum_p\frac{\log^2p}{p}M_1(Y-\log p)
+ =-\frac14+O((1+\log u)/\log N).
+\]
+Their \(J\) combination vanishes. The single-ramp transfer against \(P\) or any compact fixed-rank angular profile follows from §82 with single-side Euler factor \(1-1/(p(p-1))-p^{-1-s}\) and the identical mark calculation. In the §63 strip argument, a mark in its small tag product is handled by removing that prime from the signed finite difference and translating the strip; summing the removed prime costs at most \(\sum_{p\le z}(\log p/\log N)^2/(p-1)=O(1)\). Marks in the large divisor and the scalar higher ramps preserve the strip saving. This uses the square directly, not an uncontrolled absolute two-arm tail.
+
+It follows that
+\[
+{\cal B}(H_\epsilon,H_\epsilon)-{\cal B}(L_\epsilon,L_\epsilon)
+=\tfrac14[{\cal B}(P,L_\epsilon)+{\cal B}(L_\epsilon,P)]+\tfrac{g}{16}+o_\epsilon(1)
+\ \ge\ .076560768150-\tfrac{g}{128}-o_\epsilon(1).
+\]
+For the inequality use the §85 directed debit proof before restoring the omitted nonnegative terms: the rough weight \(cR\) is inside the compact cutoff and the same triple corrections work on both orientations; the discarded coefficients of \(D_2-J_3\) are nonnegative when the least label is below \(\epsilon\). Unused compact nonnegative debits only strengthen the bound.
+
+**Removing actual sectors.** Let \(E\) be rank four or five with least exponent at least \(a=.18\), and \(U=1_E J\ge0\). The part of the \(H_\epsilon\)-square with either arm in \(E\) is at most \({\cal B}(U,H_\epsilon)+{\cal B}(H_\epsilon,U)\), since its double overlap is nonnegative. Mixed compact cancellation replaces \(H_\epsilon\) in this upper bound by \(L_\epsilon+P/4\). Likewise the only positive terms of \(-{\cal B}(L_\epsilon,L_\epsilon)\) are the two orientations between \((J_3)_+\) and the nonnegative rank-two/negative-rank-three score.
+
+For a nonnegative compact angular source, the latter opposite score, with or without \(P/4\), costs at most \(20/9+2\log(3/2)-\log(2)/3<2.803\) times the angular source density. To see this, sieve the opposite arm with product BV and level \(1/2\), partitioning by its zero, one, or two labels below \(r=1/6\). No tags: the score is at most \(1/4\), and upper sieve multiplier \(4\) suffices. One tag \(u\): the score is at most \(u(16u^2-13u+3)\); upper sieve level \(1/2-u\) and cutoff \(r\) give price \(11/9+\log(3/2)\). Two tags \(u,v\): the giant triple has debit \(2uv\); upper sieve at level \(1/2-u-v\), cutoff \(\min(r,(1/2-u-v)/2)\), gives price \(\log(3/2)-\log(2)/3\). These are disjoint opposite sectors, with the tagged moduli counted in the total level. All tags on \(L_\epsilon\) are compact; extending their nonnegative integrals to zero only increases the upper bound.
+
+For \(U\) on rank four put \(h=\min(x_{\min},1/2-x_{\max})\). By §81 and AM–GM, \(J\le4h(1-2h)(1-4h)+(2/9)(1-4h)^3\), bounded above by .26 below .06 and decreasing on \([.06,.25]\). The ordered area at largest label \(d\) is \([(1-d-3a)^2-3(1-2d-2a)_+^2+3(1-3d-a)_+^2]/12\), and the product of the other labels is at least \(a^2(1-d-2a)\). On rank five all pair labels lie below \(1/2\); \(J=6.5-38\sum x_i^2+48\sum x_i^3\le .82\) by tangency at \(1/5\) since \((x-1/5)^2(48x-18.8)\le0\) on this support. For \((J_3)_+\) use the rank-three positive parabola of §85. Exact endpoint rounding:
+~~~python
+from fractions import Fraction as F
+from math import isqrt
+a,m,T=F(9,50),2000,10**12
+def up(x): return -(-x.numerator//x.denominator)
+def pos(x): return max(0,x)
+h=(F(3,4)-3*a)/m; V=0
+for i in range(m):
+    x=F(1,4)+i*h; y=x+h
+    A=((1-x-3*a)**2-3*pos(1-2*y-2*a)**2+3*pos(1-3*x-a)**2)/12
+    u=min(a,F(1,2)-y)
+    B=F(26,100) if u<F(6,100) else 4*u*(1-2*u)*(1-4*u)+F(2,9)*(1-4*u)**3
+    V+=up(T*h*A*B/(x*a*a*(1-y-2*a)))
+Z=up(T*F(82,100)*(1-5*a)**4/(120*24*a**4*(1-4*a)))
+D=0
+for i in range(m,2*m):
+    a,b=F(i,6*m),F(i+1,6*m)
+    M=15*b*b/2-12*b**3-b; R=22-48*b
+    if M<=0: continue
+    q=min((1-3*a)/2,b/2,F(isqrt(int(T*T*M/R)),T))
+    s=q+F(1,T)
+    v=(M*q-R*q**3/3+M/T)/(a*((1-b)**2/4-s*s))
+    D+=up(T*v/(6*m))
+cap1=up(2*F(2803,1000)*(V+Z))
+cap2=up(2*F(2803,1000)*D)
+assert (V,Z,cap1,D,cap2)==(7482831205,96866435,42491784970,4668010826,26168868691)
+~~~
+Thus, for every fixed \(\epsilon\),
+\[
+{\cal B}(1_{E^c}H_\epsilon,1_{E^c}H_\epsilon)
+   \ \ge\ .007900114489-\tfrac{g}{128}-o_\epsilon(1).
+\]
+At a null this forces a positive actual signed two-arm remainder after excluding the stated compact rank-four/five sector and deleting the entire low–low term. It supplies no upper bound on that remainder and hence no Goldbach exclusion.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
