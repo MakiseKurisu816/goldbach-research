@@ -112,3 +112,12 @@ def run(D):
     assert pos+neg==793664238949282
 run(20)
 ```
+
+## A stop rule for this direct pricing class
+
+The calculation above should not be extrapolated by simply extending the marked interval. Even assigning every source cell the ideal total level $`L_*=153/256`$, the same base-minus-two-debits calculation with the specific ordered-pair credit from $`X=(.13,.14)`$, $`Y=(.14,.18)`$, cannot certify the deletion of every semiprime mark through .24. In $`D_3`$ units the base lower-sieve price is at most $`e^{-\gamma}/.13<4.3193`$. Since $`F_*\ge1`$, the original debit price and the extra prime-quotient debit through .24 are at least
+$$
+I=\int_{.13}^{.465}\frac{2(.465-x)}{.395\,x(L_*-x)}\,dx>3.6048,\qquad
+J=\int_{.13}^{.24}\frac{2(x-.07)}{.395\,x(L_*-x)}\,dx>.8351.
+$$
+Even dropping the rank-seven charge, the specific ordered-pair credit is at most $`.556(4.3193)\log(14/13)\log(18/14)<.045`$. Thus the most favorable price in this class is below $`-.075`$. This does not bound the real signed coefficient from above, and it does not rule out a different switching identity or other joint arithmetic input.
