@@ -1137,6 +1137,45 @@ The second run permits a uniformly lower angular rate **6.52** times each patter
 
 This does not rule out repricing angular cells with new arithmetic estimates, genuinely new lower-price rows, or a different theorem.
 
+### Thirty-sixth checkpoint: a cubic weight isolates the odd ranks 1 and 3
+
+On the original central primitive reflected rows let
+$
+ R_3(m)=\mu^2(m)\sum_{d\mid m}\mu(d)(1-2\log_m d)_+^3,\qquad
+ C_3=R_3\,1_{\lambda=1},
+$
+and let $P_0$ be the unit-prime flag. Write
+$
+ T_3(m)=24\,1_{\mu^2(m)=1,\ \Omega(m)=3}\prod_{p\mid m}\log_m p.
+$
+Then the **exact** odd-parity part of $R_3$ is $P_0+T_3$ on these rows. For every large even target, the original smooth symmetric bracket satisfies
+$
+ [\lambda R_3,R_3]=o(B),\qquad
+ [C_3,C_3]=g+2[P_0,T_3]+[T_3,T_3]+o(B),
+ \qquad g=[P_0,P_0].
+$
+In particular the signed even-parity composite weight $C_3$ has nonnegative reflected square to leading order, even though the reflected form on signed functions is indefinite. The two triple terms on the right are nonnegative, but no small upper bound on them is asserted. Thus the identity is not a proof of $g>0$.
+
+**Finite-difference identity.** For squarefree $m$ of odd rank, pair a divisor $d$ with $m/d$. The Möbius signs are opposite and $(x)_+^3-(-x)_+^3=x^3$. The weight is therefore one half of the full cubic finite difference in the prime log fractions. At rank 1 this is one; at rank 3 it is $24$ times the product of the three fractions; at larger odd ranks it is identically zero. Squareful inputs vanish. For reflection at $N$, symmetry of the weight then cancels the two mixed even–odd terms in $[\lambda R_3,R_3]$.
+
+**Why the cubic cutoff is transferable.** Put $L=\log N$ and $D_0=\sqrt N\exp(-L^{1/8})$. On the central interval, replace the sum by the raw cubic polynomial for $d\le D_0$. The omitted and cutoff-transition terms are bounded by $O(L^{-21/8})$ times the number of divisors in $(D_0,\sqrt N]$. Grouping pairs of these divisors by their gcd bounds the second moment of the difference by
+$
+ O\left(N L^{-21/4}\sum_{D_0<d,e\le\sqrt N}\frac1{[d,e]}\right)
+ =O(N/L^4);
+$
+each harmonic interval after division by the gcd has length $O(L^{1/8})$ in logarithmic coordinates, and the remaining gcd harmonic sum is $O(L)$. Floor terms obey the same bound.
+
+The central mean square of the original or truncated weight is $O(N/L)$. Indeed after expanding $(\log(m/N)+2\log(\sqrt N/d))^3/(\log m)^3$ the four raw divisor sums have a common scale $L^{-3}$ and smooth multipliers. For the untruncated polynomial bounds use the gcd identity for the mean square. At gcd $r$ the inner sum has the form
+$
+ L^{-3}\sum_{b\le\sqrt N/r,\,(b,r)=1}
+ \frac{\mu(b)}b\log^j(\sqrt N/(rb)),\quad 0\le j\le3.
+$
+For $j\ge1$ it is $O(L^{j-4}r/\varphi(r))$ by partial summation of the Möbius prime number theorem (the resulting logarithmic integral of the absolute summatory remainder is finite); removing the primes of $r$ costs at most $\prod_{p\mid r}(1-1/p)^{-1}$. For $j=0$ the trivial harmonic estimate suffices. The mean-square main terms are bounded using $\sum_{r\le\sqrt N}1/\varphi(r)\ll L$; the floor term is $O(N/L^6)$. Thus Cauchy–Schwarz on the reflected rows costs $O(N/L^{5/2})=o(B)$ in replacing the original weights by the truncated polynomial.
+
+**Signed dispersion.** Expand each $\mu^2$ as $\sum_{t^2\mid m}\mu(t)$, truncating at $t\le L^J$ for fixed large $J$. The omitted rows cost arbitrary log powers by the square-divisor tail and fixed divisor moments. The effective divisor $[d,t^2]$ is still at most $\sqrt N\exp(-.9L^{1/8})$ for large $N$, with divisor-bounded coefficients and the above smooth multipliers. Restrict these divisors to units modulo $N$ and open the common row gcd once. The harmonic tail of $a\mid N$ above $\exp(L^{1/8})$ is $\exp(-L^{1/8}/16+O(L^{1/16}))$ by Rankin, so these factors cost negligibly by divisor moments. For the remaining $a$, the available divisor level is below $\sqrt{N/a}\exp(-.4 L^{1/8})$. The proof of the pointwise mixed Liouville cancellation in checkpoint 34 applies with these effective divisors and the smooth multipliers: Liouville Bombieri–Vinogradov for small convolution factors, and the primitive-character large-sieve split for the rest. It depends on divisor bounds and coprimality, not on the effective factors being squarefree. This proves the claimed signed transfer after restoring the truncations.
+
+What is new here is the finite-degree isolation and its compatible fixed-target signed transfer. It does not replace the unresolved prime–triple and triple–triple arithmetic.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
