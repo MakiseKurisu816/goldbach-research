@@ -114,6 +114,36 @@ There are $\gg N/\log^2 y$ true central ordered rows with both endpoints $y$-rou
 
 This shows that same-line pairing, binarity, a growing roughness gate and super-logarithmically accurate comparison of the two columns' one-arm residue data can coexist with completely different joint counts. It does **not** say that either column matches the actual prime marginals, that all higher-order tests are preserved, or that true Goldbach pairs can vanish. A proof must use arithmetic information that distinguishes the genuine primes from these couplings; matching one-arm tests between arbitrary rough binary columns is insufficient.
 
+### Seventh checkpoint: residue stability on genuine prime support
+
+The fifth checkpoint's arbitrary signed perturbation need not respect prime support. Here is a lower bound that uses the actual small-prime exclusions. Fix $0<\eta<1/3$ and $N^{2/3+\eta}\le Q\le N$. If $(A_m)_{1\le m\le N}$ is any complex sequence supported on primes $m>\sqrt N$, then
+$$
+\sum_{Q/2<q\le Q}\ \sum_{r\bmod q}
+\left|\sum_{m\equiv r\ (q)} A_m\right|^2
+\gg_\eta Q\sum_m |A_m|^2.
+$$
+In fact it suffices that every supported integer avoid every prime at most $\sqrt Q/20$. This proves stability in this norm and range, not recovery from the particular errors in a prime-distribution theorem.
+
+**Move mass out of the sparse-sampling intervals.** Write $F(x)=\sum_m A_m e(mx)$ and $R=K N/Q$ for a large fixed constant $K$. Let the bad set be the union of arcs of radius $16/(rQ)$ about reduced fractions $a/r$ with $r\le R$. For each such fraction use primes
+$$
+N^{\eta/4}R/r<p<\sqrt Q/(20r),\qquad p\nmid r.
+$$
+Their reciprocal sum is bounded below in terms of $\eta$ by Mertens' theorem, uniformly in $r$: the ratio between the endpoints is $\gg_K N^{5\eta/4}$, and the finitely many omitted divisors of $r$ are negligible. Since the support avoids $p$, $\sum_{j=0}^{p-1} F(x+j/p)=0$, so
+$$
+\frac{|F(x)|^2}{p-1}\le\sum_{j=1}^{p-1}|F(x+j/p)|^2 .
+$$
+The shifted centers have reduced denominator $s=rp$ with $R<s\le\sqrt Q/20$. Distinct such centers are separated by at least $400/Q$; the shift arcs have radii at most $16/Q$. They avoid the original bad arcs: the spacing from a reduced fraction with denominator $r'\le R$ is at least $1/(sr')\gg_K Q^{-1}N^{3\eta/2}$. An identical shifted center can occur only $O_\eta(1)$ times, since each possible $p$ divides $s$, is larger than $N^{\eta/4}$, and then the original numerator and shift are determined modulo $r$ and $p$. Integrating gives $\int_{\rm bad}|F|^2\ll_\eta\int_{\rm good}|F|^2$, with constant independent of the fixed $K$ for large $N$.
+
+**Sample on the good set.** Put $h=\xi/N$ with $\xi>0$ a small constant, then choose $K\ge100/\xi$. Dirichlet approximation gives a reduced $a/r$ for each good $x$, with $R<r\le Q/8$ and $|x-a/r|\le16/(rQ)$. In each complete block of $r$ consecutive denominators in $(Q/2,Q]$, the values $qx$ modulo one are a rotated $1/r$ grid up to shifts of at most $16/Q\le2/r$. Hence at least $rhQ/2$ of them have distance at most $hQ/2$ to an integer, and each gives a point $b/q$ at distance at most $h$ from $x$. Complete blocks cover at least $Q/4$ denominators, yielding at least $hQ^2/8$ samples, counted with their denominator multiplicities. By the fundamental theorem of calculus and Cauchy–Schwarz, averaging over these samples and integrating gives
+$$
+\int_{\rm good}|F|^2
+\le \frac{32}{Q^2}\sum_{Q/2<q\le Q}\sum_{b\bmod q}|F(b/q)|^2
+   +4h^2\|F'\|_2^2.
+$$
+The derivative term is at most $16\pi^2\xi^2\|F\|_2^2$. Choose $\xi$ small enough to absorb it after the bad-set comparison, and apply finite Parseval modulo each $q$. This proves the displayed lower bound.
+
+This is a concrete way arithmetic support can defeat a signed-sequence instability. It does not connect the remaining two-arm \(m+n=N\) sign to a sufficiently small **one-arm** discrepancy. No prime-pair lower bound or proof of the conjecture is claimed.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
