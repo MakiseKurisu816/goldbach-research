@@ -1851,6 +1851,54 @@ $$
 Insert $|v|<.0152$, $d(V_+)<.00808$, $d(V_-)<.02328$ and the bound on $[|V|,|V|]$. This gives (50.1) and the sufficient prime upper threshold. The independent angular prediction for the positive square is $(7-v)^2\ge49$; it is not a lower bound on any actual fixed target, and the small relative gap is not a probability of success.
 
 
+
+### Fifty-first checkpoint: an unconditional strict quartic composite-square lower bound
+
+Continue with exactly the true rank-2-to-5 nonnegative carrier $F_4$ of checkpoint 50, with no change in weighting or normalization. Refining the signed mixed tail gives, uniformly at fixed even targets,
+$$
+48.03204+\frac gB-o(1)\ \le\ \frac{[F_4,F_4]}B
+       \ \le\ 48.23299+\frac gB+o(1).
+\tag{51.1}
+$$
+In particular $[F_4,F_4]\ge48.03204B-o(B)$ unconditionally. This is a real lower bound on the positive composite square above its central algebraic term $48B$. It does not prove $g>0$: the same argument would need a lower bound above $48.23299B$ with fixed margin. The new single-prime bounds are $[P,F_4]/B+g/B\le8.042911+o(1)$ and $g/B\ge7.9921015-[P,F_4]/B+o(1)$.
+
+**Sharper three-mark variance.** Use the marks and variables $(a_1,a_2,u,Y)$ of checkpoint 50, $C=192a_1a_2u$, and $G(x)=C\mathbb E(x+T)_+$ where $T$ is the sum of the three centered uniform shifts. Write $z=u/Y\le1/4$ and $q=(1+(a_1/u)^2+(a_2/u)^2)/3$, so $1/3\le q\le1$ and $\operatorname{Var} T=q u^2$. The full second moment is $C^2(2Y-\mathbb E|T-T'|)$ by integrating the distribution of the maximum of two shifts; the rank-one term is $C^2Y$. The rank-two term is at least
+$$
+C^2Y\int_0^1\frac{2(1-\sqrt{t^2+qz^2})_+^2}{1-t^2}\,dt
+$$
+because $D_2G(x,Y-x)=C(Y-\mathbb E|Y-2x+T|)$ and the second-moment bound controls the last absolute expectation. For the first saving, write $T-T'=A+D$ where $A$ is the difference of the largest two uniform variables. The triangular density gives $\mathbb E|A+y|\ge2u/3+y^2/(2u)-|y|^3/(12u^2)$. The other shifts give $\mathbb E D^2=2(a_1^2+a_2^2)/3$ and $\mathbb E D^4\le3(\mathbb E D^2)^2$, hence $\mathbb E|D|^3\le2u\mathbb E D^2$. Consequently $\mathbb E|T-T'|\ge u(4/9+2q/3)$. After subtracting ranks one and two, the remaining squared moment is at most $.237C^2Y$.
+
+Here is a directed integer audit of the last constant. The integrand is decreasing in $t$ on its positive range and decreasing in $q,z$; take right endpoints for the integral and left endpoints for the linear saving:
+~~~python
+from math import isqrt
+Z, Q, T, S = 48, 12, 192, 10**12
+def check(z,q):
+    cost = (4*Q+6*q)*z*S//(9*Q*Z)
+    for i in range(1,T):
+        root = isqrt(S*S*(i*i*Q*Z*Z+T*T*(q+1)*(z+1)**2)
+                         //(T*T*Q*Z*Z))+1
+        cost += 2*T*max(0,S-root)**2//(S*(T*T-i*i))
+    return S-cost
+assert max(check(z,q) for z in range(Z//4)
+                      for q in range(Q//3,Q)) == 236199831121
+~~~
+Multiply the two integrals in checkpoint 50 by at most $\sqrt{.237}<.487$. This gives $b<.248$ in the two-arm Cauchy estimate and $d(|V_{\ge9}|)<.00394$ (the latter uses only residual even ranks $\ge6$).
+
+**Separate positive-tail marking and signed mass.** Rank seven is nonpositive. For the positive part of the higher tail take its four least factors $a_1<a_2<a_3<u$, set $s=Y/u\ge5$, and use the opposing square cutoff $N^{c_+(s)u}$, $c_+(s)=(1-\eta)\min(1,(s-4)/4)$. This again has total exponent below $1/2$. The four differences now have derivative equal to $24$ times the convolution of the four centered box indicators. Young's inequality gives residual square at most $(384a_1a_2a_3)^2u$. Integrating the three ratios to $u$ gives a separate Cauchy price
+$$
+b_+\le64\int_5^\infty\frac{ds}
+     {\sqrt{\min(1,(s-4)/4)}(s+1)(s+2)(s+3)(s+4)}<.067.
+$$
+For the bound $.067$, use mesh $1/100$ to $100$, with upper left endpoints and tail $64/(3\cdot100^3)$; the rounded upper is $.066776760709$. The same cross-Cauchy argument as in checkpoint 50 applies with different mark counts: price each of the two opposing nonnegative products by $b_+b$. Thus $[V,V]/B\ge-2(.248)(.067)+o(1)$; the upper bound is $[V,V]/B\le(.248)^2+o(1)$.
+
+The alternating angular formula of checkpoint 50 gives $-.00973<v=d(V)<-.00921$ and $0\le d(V_{\ge9})<.00045$. To reproduce the directed bounds, write the rank $h$ integrand as $t^{h-5}\cos^3t/(\sin t/t)^5$. On mesh $1/2000$ to $\lceil2000(11/7)\rceil/2000$ use alternating Taylor bounds through degrees $6,8$ for cosine and $4,6$ for $\sin t/t$, with negative cosine lower bounds clipped to zero. Monotonicity of cosine and of $\sin t/t$ supplies endpoint bounds; the mesh only overcovers the interval for upper bounds, while the lower cosine polynomial vanishes after clipping past $\pi/2$. The lower $h=7$, upper $h=9$ and upper $h=7$ integral sums in units $1/(2000\cdot10^{12})$ are respectively $597709516173197$, $477842070055350$, and $601362896897089$. Multiply by $4\cdot2^h/(\pi h!)$ using the directed rational bounds on $\pi$ and alternate the ranks. Because rank seven is nonpositive,
+$$
+d(V_+)\le \tfrac12(d(|V_{\ge9}|)+d(V_{\ge9}))<.002195.
+$$
+
+Finally use the factorized linear price $\rho=896/249$ of checkpoint 45 for both $V_\pm$. In $[F_4,F_4]/B=48-16v+g/B+(2[P,V]+[V,V])/B+o(1)$ the lower correction is at least $(16-2\rho)(.00921)-2\rho(.002195)-2(.248)(.067)>.03204$, and the upper at most $16(.00973)+2\rho(.002195)+(.248)^2<.23299$. This proves (51.1). The bounds use the original actual composite rows throughout and do not change the retained $8B$ floor.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
