@@ -3468,6 +3468,68 @@ In the final loop replace the wall lines by
 ~~~
 leaving the credit and tail unchanged. The integer results are \(140798678656,\ 64673158018,\ 23799722606\), hence credit \(.052325798032B\) from the original §47 bound. This is a further refinement of the same joint upper, not an additional payment to add to the previous wall saving.
 
+### Eighty-fourth checkpoint: a variational obstruction to the low single-tag repair
+
+A possible repair of the §83 square is to replace the target by \(\Phi_1-\lambda Z\) with \(\lambda\ge0\), using the marked \(Z\) of §81, and to seek a lower tag credit near exponent \(u=.10\). Ranks three, four, and five then have nonpositive weights, and the main term remains \(2M_1\). The semiprime weight, however, becomes \(T_\lambda(u)=u(2+\lambda p(u))\) with \(p(u)=16u^2-12u+3\). For the repair restricted to **one** §47 additive-profile square and credits on \([.08,.14]\), with cofactor roughness at least \((1-u)/5\), total lower-sieve level at most .57, and the §47 residual semiprime price, the relaxed certified budget is still at least
+$$
+ 3.47669414829+2.2212305354\,\lambda .
+$$
+This lower bound is on this proof budget, not on the true arithmetic sequence or on possible other sieve arguments. Even allowing the rank-three to rank-five credits to be free does not get this particular repair below the current upper or near \(2\).
+
+**Dual lower bound for the budget.** Write \(F(u)=z\min(4u,1)+(R b)(\min(4u,1))\), the actual §47 singleton response, with the second term zero when \(4u\ge1\). The square cost is \(4(z^2+\langle b,Rb\rangle)\), the inner product here taken against \(dx/x\). Put \(K(u)=2/(\ell(u)(1-u))\) with the original factored §47 exponent \(\ell\). If the tag lower per \(du/u\) is \(L(u)\) and an extra nonnegative credit \(A(u)\) is claimed on the indicated interval, preserving rank-two rows requires a residual positive part \((T_\lambda+A-F^2)_+\). In the stated tag range the ordinary lower linear-sieve coefficient is at most \(2.7\): for cofactor level \(y\le .57-u\), \(r\ge(1-u)/5\), it is zero if \(y/r\le2\), and otherwise \(2\log(y/r-1)/y\le (2\log2/3)/r<2.7\) since \(y/r<3\). For any function \(t(u)\) with \(L1_{[.08,.14]}\le t\le K\), the budget is therefore at least
+\[
+ 4(z^2+\langle b,Rb\rangle)
+       +\int_0^{1/2} t(u)\big(T_\lambda(u)-F(u)^2\big)\,du/u .
+\]
+This uses \(K(s)_+\ge t s\), and only then discards \((t-L)A\ge0\); it does not lower-bound a real count by a model count.
+
+**A norm certificate valid for the entire additive-profile family.** In the \(x=4u\) variable put \(D=1-x\), \(g=Db\), \(V=Rb\), and use the Hilbert space \(L^2(dx/(xD))\) on \((0,1)\). The §47 operator is \(V=(I-T)g\), where the kernel of \(T\) against this measure is the Dirichlet Green kernel \(\min(x,1-y)-x(1-y)\). Its eigenfunctions are \(q_n=x(1-x)P_n^{(1,1)}(2x-1)\) with eigenvalues \((-1)^n/[(n+1)(n+2)]\): differentiate the Green relation twice, use reflection of the Jacobi polynomial, and then Jacobi orthogonality and completeness. In particular, writing \(s=24/7\) and \(R_0=192/7\),
+\[
+ 4\langle b,Rb\rangle
+ \ge s\|V\|_{L^2(dx/(xD))}^2+R_0\left(\int_0^1 V(x)\,dx\right)^2 .
+\]
+The constant mode has squared norm \(1/6\) and inverse eigenvalue 2; all other inverse eigenvalues are at least \(6/7\).
+
+Read \(t=t(x/4)\) in the next integrals. Completing the square in \(V\) around \(z x t D/(s-tD)\), then minimizing the remaining rank-one penalty, gives
+\[
+ 4(z^2+\langle b,Rb\rangle)\ge \int_0^{1/2}t(u)F(u)^2\,du/u
+\]
+provided \(tD<s\) and \(H-R_0 I^2/(1+R_0 J)\le4\), where
+\[
+ H=\int_0^1\frac{s t x}{s-tD}\,dx+\int_1^2\frac{t}{x}\,dx,\quad
+ I=\int_0^1\frac{x tD}{s-tD}\,dx,\quad
+ J=\int_0^1\frac{xD}{s-tD}\,dx .
+\]
+This is a dual certificate for every allowed profile \(b,z\), not a numerical search around the old coefficients. A directed replay is:
+~~~python
+from fractions import Fraction as F
+from math import isqrt
+N=6000;Q=10**12;s=F(24,7);R=F(192,7)
+def up(x):return -(-x.numerator//x.denominator)
+def p(u):return 16*u*u-12*u+3
+H=I=J=C=T=0
+for j in range(2*N):
+ a=F(j,N);b=F(j+1,N);u=a/4
+ if j<N:
+  K=2/((F(153,256)-3*u/8)*(1-u))
+  t=s*(1-F(1143,1000)*F(isqrt(j*10**12//N),10**6)*(1-F(718,1000)*(1-a)))/(1-a)
+  t=max(F(0),min(K,t))
+  assert s>(1-a)*t
+  H+=up(Q*s*t*b/(s-(1-a)*t)/N)
+  I+=int(Q*a*(1-b)*t/(s-(1-b)*t)/N)
+  J+=up(Q*b*(1-a)/(s-(1-a)*t)/N)
+  if F(8,100)<=u<F(14,100):assert t>=F(27,10)
+ else:
+  K=2/(min(1-u,F(57,160)+F(3,5)*u)*(1-u))
+  t=K if a>=F(1143,1000)**2 else F(0)
+  H+=up(Q*t/(a*N))
+ C+=int(Q*t/(2*N))
+ T+=int(Q*t*p(max(u,min(b/4,F(3,8))))/(4*N))
+assert F(H,Q)-R*F(I,Q)**2/(1+R*F(J,Q))<4
+assert (C,T)==(3476694148290,2221230535400)
+~~~
+Here \(H,I,J\) are rounded upper, lower, upper respectively, in units \(10^{-12}\); their integer values are \(4977533018302,398851048492,125932957880\). The certified sufficient expression is below \(3.997911\). The two lower sums \(C,T\) are respectively lower bounds for \(\int_0^{1/2}2t(u)\,du\) and \(\int_0^{1/2}t(u)p(u)\,du\) in the same units. Thus the square terms cancel in the dual lower bound, leaving the claimed numerical obstruction. This rules out changing only the additive square coefficients and the single low-tag receipt in this specific repair; a genuinely joint estimate or a different witness remains open.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
