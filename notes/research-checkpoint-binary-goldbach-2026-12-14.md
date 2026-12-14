@@ -7,6 +7,8 @@ The main target is two primes for every even integer greater than 2. No binary G
 - The [cellwise tagged note](cellwise-tagged-rough-sieve.md) bounds the signed coefficient by $`.00915969719950-A_4+o(1)`$. Two further least-prime Buchstab subdivisions give working savings of 0.00004198409182 and 0.00002376373134, for a working upper bound $`.00909394937634-A_4+o(1)`$. The standalone derivation for these two subdivisions is pending. A uniform lower bound on $`A_4`$ above the new threshold would determine the sign of this coefficient; a separate link to the Goldbach conclusion is still needed.
 - The [pure-composite probe](signed-shell-pure-composite-test.md) gives $`[Y_i,H]\ge .9267-g-o(1)`$, where $`g`$ is the normalized prime-pair mass. An independent uniform upper strictly below 0.9267 would exclude $`g=0`$ for sufficiently large even targets. No such upper is proved here.
 
+- **Tagged-model limitation.** The [bilateral comparison](bilateral-tagged-rank-four-comparison.md) matches the specified divisor main terms in either orientation and can erase an entire rank-four box in the model. It is not a coupled process on real additive rows.
+
 ### One mixed moment detects a specified shell transfer
 
 Use the [signed-shell pairing](../papers/signed-shells-beyond-half/paper.tex) on ordered central unit rows $`m+n=N`$, with fixed smooth symmetric weight $`w`$, $`I_w=\int_0^1w`$, and row measure $`d\mu=w(m/N)\log m\log n/(\mathfrak S(N)NI_w)`$. Let $`P`$ be the prime indicator, $`g=[P,P]_\mu`$, and $`\omega_A(n)`$ count distinct prime divisors with exponents $`t_p=\log p/\log N`$ in $`A`$. Define
