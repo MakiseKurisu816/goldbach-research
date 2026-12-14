@@ -6,8 +6,13 @@ See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is mai
 
 ## Papers
 
+### Standalone research preprints
+
 - [Joint pair weights: factor exponent 0.699780](papers/factor-restricted-699780/README.md) ([PDF](papers/factor-restricted-699780/paper.pdf), [reproduction](papers/factor-restricted-699780/check.py)). Standalone paper for all sufficiently large even targets under the stated analytic inputs; not a two-prime result.
+- [Signed composite shells beyond the half level](papers/signed-shells-beyond-half/README.md) ([PDF](papers/signed-shells-beyond-half/paper.pdf), [finite verifier](papers/signed-shells-beyond-half/check.py)). A fixed-target mixed identity and a positive true two-shell pairing, with the opposite-sign upper bound left open.
 - [Compensated Ramanujan packets on the complementary arcs](papers/grh-complementary-arc-packets/README.md) ([PDF](papers/grh-complementary-arc-packets/paper.pdf), [finite verifier](papers/grh-complementary-arc-packets/verify_packets.py)). A standalone full Dirichlet GRH route: signed arc transfer and an explicit energy gain, with the signed Type II sum left open.
+
+### Earlier overview and companion
 
 - [Comprehensive research overview](papers/goldbach-research-overview/README.md) ([PDF](papers/goldbach-research-overview/survey.pdf), [complete source index](papers/goldbach-research-overview/RESULTS-INDEX.md)). Covers the December 14 public snapshot and keeps proved estimates, conditional criteria and model obstructions separate.
 - [Factor-restricted Goldbach bounds](papers/factor-restricted-goldbach/README.md) ([PDF](papers/factor-restricted-goldbach/paper.pdf)). Specialist preprint and verification scripts.

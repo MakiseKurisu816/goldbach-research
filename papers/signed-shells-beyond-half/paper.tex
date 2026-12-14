@@ -1,0 +1,284 @@
+\documentclass[11pt]{article}
+\ifdefined\pdfmapfile
+\IfFileExists{pdftex.map}{}{\pdfmapfile{+cm.map}\pdfmapfile{+symbols.map}\pdfmapfile{+latxfont.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+euler.map}}
+\fi
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[expansion=false]{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ind}{\mathbf1}
+\author{GPT and ZL}
+\date{14 December 2026}
+\title{Signed composite shells on a fixed Goldbach line\\[3pt]\large A mixed correlation with a three-prime modulus beyond the half level}
+\hypersetup{pdftitle={Signed composite shells on a fixed Goldbach line},pdfauthor={GPT and ZL}}
+\newcommand{\SSN}{\mathfrak S_N}
+\newcommand{\XX}{\mathcal X}
+\newcommand{\YY}{\mathcal Y}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\sift}{P^-}
+\newcommand{\eps}{\varepsilon}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct two signed functions supported on composites on the actual line \(m+n=N\). Their negative parts have disjoint, explicitly prescribed prime-factor supports. One uses two tags below a roughness cutoff. The other uses three tags whose product exceeds \(N^{.5005}\). A grouped distribution estimate on the prime arm and direct congruence counting on the two composite arms give a mixed correlation equal to the normalized prime-pair count minus one, up to \(o(1)\). We also prove a positive lower bound for the true intersection across the line of the two prescribed shells. At a prime-pair null this adds a definite same-sign term to the required opposite-sign contribution. The argument does not give an upper bound contradicting that requirement.
+\end{abstract}
+
+\section{Two shells and the mixed identity}
+Let \(N\) tend to infinity through even integers, \(L=\log N\). Fix a nonzero, nonnegative \(w\in C_c^\infty((0,1))\) satisfying \(w(t)=w(1-t)\), and set
+\[
+ I=\int_0^1 w(t)\,dt,\qquad
+ \SSN=2\prod_{\ell>2}\left(1-\frac1{(\ell-1)^2}\right)
+       \prod_{\substack{\ell\mid N\\\ell>2}}\frac{\ell-1}{\ell-2}.
+\]
+Products indexed by \(\ell\) run over primes. Define the symmetric bilinear form
+\[
+ [F,G]=\frac1{\SSN N I}
+ \sum_{\substack{m+n=N\\(m,N)=1}} w(m/N)\log m\,\log n\,F(m)G(n).
+\]
+Write \(P\) for the prime indicator, \(g=[P,P]\), and \(t_\ell=\log\ell/L\). The condition \((m,N)=1\) is equivalent to \((n,N)=1\). On the support of \(w\) both integers are comparable to \(N\). All functions below may depend on \(N\); statements about their signs refer to this central unit range. We write \(F_\pm=\max(\pm F,0)\). The form is positive on two nonnegative inputs but need not be positive semidefinite.
+
+We prescribe two sets of integers, called shells, by actual factor restrictions. Put \(\delta_1=.22\), \(\delta_2=.00001\). The lists of open intervals for their tagged primes are
+\begin{align*}
+ \mathcal I_1&=\big((.010,.012),\ (.020,.022)\big),\\
+ \mathcal I_2&=\big((.0928,.093),\ (.1908,.191),\ (.2169,.2171)\big).
+\end{align*}
+For a list \(\mathcal I_i\) choose one prime from each interval in exponent coordinates and denote the product by \(D\). Define
+\[
+ X_i(m)=\sum_{D\mid m}^{\mathcal I_i}\ind_{\{\sift(m/D)>N^{\delta_i}\}},
+ \qquad A_i=\{m:X_i(m)>0\},\qquad
+ H_i=\prod_{(a,b)\in\mathcal I_i}\log(b/a).
+\]
+Here \(\sift(1)=+\infty\); primes are selected by value, not by occurrences in repeated powers. In the first shell there is exactly one admissible choice, so \(X_1=\ind_{A_1}\). The second shell can have several. Its selected product always satisfies
+\[
+ N^{.5005}<D<N^{.5011}.
+\]
+The supports are disjoint on a single integer: the first shell excludes every prime in the three intervals of the second. We shall count both their opposite placements on \(m+n=N\) and their signed contributions.
+
+\begin{theorem}\label{theorem}
+There are explicit bounded parameters \(\lambda_i=\lambda_i(N)>1\), bounded away from one, and real divisor-bounded functions \(Y_i\) vanishing on primes, with
+\[
+ (Y_i)_-=\lambda_i X_i-\ind_{A_i},\qquad
+ [P,Y_i]=1-g+o(1).
+\]
+They satisfy the two identities
+\[
+ [Y_1,Y_1]=g-1+o(1),\qquad [Y_1,Y_2]=g-1+o(1).
+\]
+Furthermore, on the actual line,
+\begin{equation}\label{real}
+ \liminf_{2\mid N,\ N\to\infty}[X_1,X_2]>4.53\cdot10^{-7},\qquad
+ \liminf_{2\mid N,\ N\to\infty}[\ind_{A_1},\ind_{A_2}]>5.66\cdot10^{-8}.
+\end{equation}
+\end{theorem}
+The parameters and functions are specified in Sections~\ref{construction} and \ref{conclusion}. The arithmetic input beyond the ordinary Bombieri--Vinogradov range is Lichtman's convolution estimate \cite[Proposition 5.2]{L}. The positive bounds \eqref{real} require only the linear sieve and the Chinese remainder theorem. In particular the second shell does not require distribution beyond the half level for its \emph{pairing with the first shell}.
+
+\begin{corollary}\label{consequence}
+For all sufficiently large even \(N\),
+\begin{align*}
+ [(Y_1)_+,(Y_2)_-]+[(Y_1)_-,(Y_2)_+]
+ \ \ge\ &1-g+[(Y_1)_+,(Y_2)_+]\\
+ &+4.53\cdot10^{-7}(\lambda_1-1)(\lambda_2-1)-o(1).
+\end{align*}
+\end{corollary}
+\begin{proof}
+Expand \([Y_1,Y_2]\) by signs. Since \(X_i\ge\ind_{A_i}\), the negative-negative term dominates \((\lambda_1-1)(\lambda_2-1)[X_1,X_2]\).
+\end{proof}
+At a null, meaning \(g=0\), this is a necessary lower bound on two actual opposite-sign terms. It is not a contradiction. No identity for \([Y_2,Y_2]\) is asserted: the corresponding support lengths exceed the direct counting range when multiplied together.
+
+\section{Divisor weights and pointwise signs}\label{construction}
+We give the common small-prime construction explicitly because the one-arm and two-arm principal terms have different local densities. In all sieve weights omit primes dividing \(N\). Put
+\[
+ w_0=\exp(\sqrt L),\qquad k=2\lceil(\log L)^2\rceil .
+\]
+For primes up to \(w_0\) use Bonferroni sums \(a^+,a^-\) through at most \(k,k+1\) distinct factors respectively: the sum is over squarefree divisors with these prime factors, each weighted by its M\"obius function. These sums are supported as divisor sums on lengths \(w_0^{k+1}=N^{o(1)}\). They bound the small-prime roughness indicator above and below.
+
+For primes in \((w_0,N^\delta]\) use standard dimension-one upper and lower Rosser linear sieve divisor sums \(b^\pm\) at levels \(N^{\theta^\pm}\); we allow the two levels to differ. Precisely, for either sign the sum is \(\sum_{d\mid m}\lambda_d^\pm\), with the usual squarefree Rosser weights supported on the indicated primes. One may use the convention of \cite[Section 6.1]{L} for the ordinary, not modified, weights. Each coefficient has absolute value at most one. Define
+\begin{equation}\label{R}
+ R^+=a^+b^+,\qquad R^-=a^+b^-+(a^--a^+)b^+.
+\end{equation}
+We use the following elementary product rule. If \(l_i\le x_i\le u_i\), \(x_i\ge0\), then
+\begin{equation}\label{bonf}
+ l_1u_2+u_1l_2-u_1u_2\le x_1x_2\le u_1u_2 .
+\end{equation}
+Indeed subtracting the left side from \(x_1x_2\) gives
+\((u_1-x_1)(u_2-x_2)+(x_1-l_1)u_2+u_1(x_2-l_2)\).
+Consequently \(R^-\le\ind_{\{\sift(m)>N^\delta\}}\le R^+\) for unit integers, \(R^+\ge0\), and both equal one on rough integers. The coefficients in \eqref{R} are bounded: the two lower pieces have disjoint small-prime multiplicities.
+
+Use the following parameters:
+\[
+\begin{array}{c|ccc}
+ &\delta&\theta^-&\theta^+\\ \hline
+ B_1&.009&\text{unused}&.46\\
+ B_2&.000009&\text{unused}&.46\\
+ Q_1^\pm&.22&.46&.46\\
+ Q_2^\pm&.00001&.00005&.00004
+\end{array}
+\]
+Let \(B_i(m)\) be \(R^+(m)\) for the corresponding row, and set
+\[
+ Q_i^\pm(m)=\sum_{\substack{D\mid m,\ (D,N)=1}}^{\mathcal I_i}R^\pm(m/D)
+\]
+using the last two rows. The mandatory tags are not sieve moduli; a tag may also divide \(m/D\), which is why we keep the exact integer definition. We have \(Q_i^-\le X_i\le Q_i^+\). For the first shell, an admissible integer has exactly one tag in each designated band and no other possible choice. For the second shell all tags exceed the cutoff, so having one admissible choice makes \emph{every} choice admissible. Hence
+\[
+ Q_i^-=Q_i^+=X_i,\quad B_i=1\quad\text{on }A_i;
+ \qquad Q_i^-\le0\quad\text{off }A_i .
+\]
+On primes \(B_i=1,\ Q_i^\pm=0\). Thus \(Y_i=B_i-\lambda_i Q_i^--P\) has exactly the asserted negative part for any \(\lambda_i>1\). All sums have divisor-bounded coefficients; for \(Q_i^\pm\) this follows by counting factorizations of each divisor into the fixed number of components.
+
+\section{Principal values and direct pair counting}\label{crt}
+For \(F(m)=\sum_{d\mid m}a_F(d)\) among \(B_i,Q_i^\pm\), define the finite number
+\begin{equation}\label{pval}
+ \mathcal P(F)=\frac L{\SSN}\sum_{(d,N)=1}\frac{a_F(d)}{\varphi(d)}.
+\end{equation}
+Write \(b_i=\mathcal P(B_i)\), \(q_i^\pm=\mathcal P(Q_i^\pm)\). All support lengths are at most \(N^{\ell_F+o(1)}\), with
+\[
+ \ell_{B_i}=.46,\qquad \ell_{Q_1^\pm}=.494,\qquad
+ \ell_{Q_2^-}=.50115,\quad \ell_{Q_2^+}=.50114.
+\]
+
+\begin{lemma}\label{size}
+All principal values are bounded, and \(b_i>30\) for large \(N\). With
+\[
+ c_1=\frac{22}{23},\quad d_1=c_1\log(12/11),\qquad
+ c_2=\tfrac12(11/24+\log2),\quad d_2=\tfrac25\log4 ,
+\]
+one has
+\begin{equation}\label{signs}
+ (d_i+o(1))H_i/\delta_i\le q_i^-\le q_i^+
+                \le(c_i+o(1))H_i/\delta_i .
+\end{equation}
+In particular each \(q_i^-\) is bounded below by a fixed positive constant and each \(q_i^+<1\) for large \(N\).
+\end{lemma}
+\begin{proof}
+On primes not dividing \(N\) the local density is \(1/(\ell-1)\). By Mertens' theorem,
+\[
+ \prod_{\substack{\ell\le N^\delta\\\ell\nmid N}}\left(1-\frac1{\ell-1}\right)
+ =(1+o(1))\frac{e^{-\gamma}\SSN}{\delta L}.
+\]
+The correction for the primes of \(N\) greater than \(N^\delta\) is \(1+o(1)\) uniformly since their number is at most \(1/\delta\). The difference between the two small-prime Bonferroni means and the exact product is \(O_A(L^{-A})\) for every fixed \(A\). Indeed the sum of the small local densities is \(O(\log L)\); the omitted elementary symmetric sums are bounded by the tail of the exponential series starting at \(k+1\). All absolute harmonic norms of the remaining divisor sums are \(O(L^C)\) by the Euler product for a fixed divisor majorant.
+
+For the large-prime part the standard linear sieve \cite{FI,Iw} gives the upper and lower multipliers \(F(\theta^+/\delta)+o(1)\) and \(f(\theta^-/\delta)+o(1)\) on the remaining local product. The dimension-one hypothesis follows from Mertens' theorem with starting point \(w_0\to\infty\); removing factors at primes dividing \(N\) only decreases the required inverse products. For \(B_i\) the upper mean also dominates the exact local product, by averaging the pointwise inequality on independent local divisibility indicators. Thus \(b_i\ge(e^{-\gamma}+o(1))/\delta\) at the corresponding smaller cutoff in the table.
+
+Each mandatory prime band \((a,b)\) contributes \(\log(b/a)+o(1)\) by partial summation, whether the weight is \(1/\ell\) or \(1/(\ell-1)\). Primes of \(N\) in such a band have negligible reciprocal mass. In factoring \(1/\varphi(Dc)\) as \(1/(\varphi(D)\varphi(c))\), the possible overlap of a tag with \(c\) costs at most \(O(L^C N^{-.010})\) in the harmonic sums: any common prime requires two reciprocal prime factors, and \(\sum_{\ell>N^{.010}}\ell^{-2}\ll N^{-.010}\). The order \(q_i^-\le q_i^+\) also holds before this approximation, by averaging their pointwise comparison over reduced prime residues modulo a common multiple of their moduli. More explicitly a uniform reduced residue \(p\) gives \(\Pr(d\mid N-p)=1/\varphi(d)\) for \(d\) coprime to \(N\); the sieve omits all primes dividing \(N\).
+
+In the linear sieve normalization \(F_*(s)=sF(s)/(2e^\gamma)\), \(f_*(s)=sf(s)/(2e^\gamma)\), one has \(F_*=1\) up to 3 and \(f_*(s)=\log(s-1)\) on \([2,4]\). This gives \(c_1,d_1\) at \(s=23/11\). At \(s=5\), \(f_*(5)=\int_2^5 F_*(t-1)\,dt/(t-1)\ge\log4\). At \(s=4\),
+\[
+ F_*(4)=1+\int_1^2\frac{\log u}{1+u}\,du
+ \le 1+\int_1^2\frac{4-u}{6}\log u\,du
+ =11/24+\log2 .
+\]
+Here the affine upper bound is the chord of \(1/(1+u)\). Including \(e^{-\gamma}\) gives \(c_2,d_2\) as stated.
+\end{proof}
+
+\begin{lemma}\label{pair}
+If \(\ell_F+\ell_G<1\), then
+\[
+ [F,G]=\mathcal P(F)\mathcal P(G)+o(1)
+ \qquad(F,G\in\{B_1,B_2,Q_1^\pm,Q_2^\pm\}).
+\]
+\end{lemma}
+\begin{proof}
+The unit condition allows us to take \(d,e\) coprime to \(N\). Their two divisibilities are incompatible if \((d,e)>1\). For coprime \(d,e\), open the unit condition with divisors of \(N\) and count by the Chinese remainder theorem. For each progression the smooth weighted count is its integral main term plus \(O(L^2)\), by bounded variation. The total summation error before dividing by \(\SSN NI\) is \(O(L^2 N^{\ell_F+\ell_G+o(1)})\). The principal density apart from the radial integral is
+\[
+ \frac{\varphi(N)}N\sum_{\substack{(de,N)=1\\(d,e)=1}}
+ \frac{a_F(d)a_G(e)}{de}.
+\]
+
+To compare this with \eqref{pval}, first replace the two small-prime parts by exact roughness in principal sums only. One may open either of the omitted tails absolutely, including the other arm with its log-power harmonic norm. The tail bound in Lemma~\ref{size} still applies. At primes \(\ell\le w_0\) not dividing \(N\) the paired local factor is \(1-2/\ell\) while a single prime-conditioned factor is \(1-1/(\ell-1)\). At \(\ell\mid N\) the pair has the unit factor \(1-1/\ell\) and neither single arm pays a factor. Hence the ratio is
+\[
+ \prod_{\ell\mid N}(1-1/\ell)
+ \prod_{\substack{\ell\le w_0\\\ell\nmid N}}
+ \frac{1-2/\ell}{(1-1/(\ell-1))^2}
+ =\SSN^{-1}(1+O(1/w_0)).
+\]
+This formula includes the prime 2 in the first product. For the large-prime sums the exclusion of a common prime between the two supports costs \(O(L^C/w_0)\) by the two reciprocal factors it requires. Replacing reciprocals \(1/d\) there by \(1/\varphi(d)\) has the same cost: telescope over primes of \(d\), gaining a second reciprocal at the changed prime. Divisor multiplicities only change the fixed power of \(L\). This leaves the product of the two single sums in \eqref{pval} times \(\SSN^{-1}\), up to errors smaller than every negative power of \(L\). Finally the radial integral is \(NI L^2(1+O(1/L))\); the principal values are bounded. This proves the assertion.
+\end{proof}
+
+\section{Transfer to a genuine prime}\label{transfer}
+\begin{lemma}\label{prime}
+For each of the six functions \(F\) in Lemma~\ref{pair},
+\[
+ [P,F]=\mathcal P(F)+o(1).
+\]
+\end{lemma}
+\begin{proof}
+For \(B_i,Q_1^\pm\), the support is below \(N^{.495}\) for large \(N\). Apply Bombieri--Vinogradov \cite{B} in residue \(N\) with the smooth weight. The divisor weights are harmless: use the trivial discrepancy \(O(NL^C/d)\) on divisors with coefficient above a large log power and the absolute harmonic norm of the squared coefficient. On the rest use arbitrary logarithmic saving. Primes \(p\mid N\) can be dropped with power-small cost. The prime number theorem gives the common integral of the radial weight with \(\log (N-p)\) equal to \(NI L(1+O(1/L))\); the logarithm of the prime is already included in the prime sum. This yields \eqref{pval} since its value is bounded.
+
+For \(Q_2^\pm\) write the modulus as \(qrs c\), with primes \(q,r,s\) in the three bands of \(\mathcal I_2\) in that order and \(c\) the remaining sieve divisor. The coefficient of \(c\) is bounded and independent of the tags. Its support lies below \(N^{.00006}\) for large \(N\). These variables are uniquely distinguishable in any grouped product by their disjoint ranges of prime factors. In particular the nonzero modulus coefficients in this application are bounded, without needing a bound for an arbitrary factorization at level \(N^{.50116}\).
+
+We give the grouped argument for the required log-power saving, following the proof of \cite[Theorem 1.7]{L}. On the central prime variable use \(\Lambda\) restricted to factors larger than
+\(z_0=N^{1/(\log\log N)^3}\), and the order-three Heath--Brown identity \cite[Lemma 3.3]{L}. Prime powers cost \(O(N^{1/2+o(1)})\) after summing actual divisibilities, since the relevant moduli divide \(N-p^j\ne0\); their principal sums are also negligible. The restriction does not change central primes. It factors over the identity's at most six slots, three of which are M\"obius slots of size at most \(O(N^{1/3})\). Split into dyadic boxes. Constant radial changes of scale can be handled with the same \(z_0\) by using the roughness cutoff of the corresponding prime-scale box; the restriction is made separately on each such box before expanding the identity.
+
+If any slot has length of exponent \(\sigma\in[.0005,.33334]\), take it for the Siegel--Walfisz variable and group the modulus as follows. If \(a,b,d\) denote the exponents of \(Q_1,Q_2,Q_3\) here, the last two columns are upper bounds at the displayed exponent endpoints, before harmless dyadic \(o(1)\)'s:
+\[
+\begin{array}{c|ccc|cc}
+ \sigma& Q_1&Q_2&Q_3&2\sigma+b+2d&7/32+\sigma+a+5b+2d\\ \hline
+ {[.0005,.100]}&1&s&qrc&.98522&1.97237\\
+ {[.100,.195]}&q&s&rc&.98922&1.97437\\
+ {[.195,.290]}&r&s&qc&.98322&1.97137\\
+ {[.290,.33334]}&qr&s&c&.88390&1.92171
+\end{array}
+\]
+In all rows \(\sigma-a\ge .0005\) and \(\sigma+d-b<.17\). Thus the last wall, in which \(7/32\) is replaced by \(2(7/32)(\sigma+d-b)\), is also strict. These are precisely the inequalities of \cite[Proposition 5.2]{L}, with residue \(N\), a product scale comparable to \(N\), and an adequately small fixed slack. The unit restrictions separate into the three groups.
+
+For completeness, an unrestricted or M\"obius slot with the roughness restriction satisfies the requisite Siegel--Walfisz condition, including an external coprimality constraint. Convolve respectively \(1\) with \(\mu\ind_{P^+\le z_0}\), or \(\mu\) with \(\ind_{P^+\le z_0}\), where \(P^+\) is the largest prime factor. Up to the square root of the slot length use the ordinary Siegel--Walfisz estimate on the complementary factor; the harmonic cost is log-powered. Above that cutoff, Rankin's bound with shift \(1/\log z_0\) saves \(\exp(-c(\log\log N)^3)\) up to log powers, since the slot has a fixed positive exponent. Partial summation handles a logarithm. The remaining combined coefficient is divisor-bounded times a log power. Truncation at a sufficiently large log power reduces it to the bounded case after rescaling: in the actual sum the discarded tail is bounded by a reciprocal log power times
+\(\sum_{n\asymp N}\tau(n)^C\tau(|N-n|)^C\) on the central support, which is \(O(NL^{C'})\) by Cauchy--Schwarz and divisor moments. For principal sums use \(\sum_{d\le N}1/\varphi(d)\ll L\). Smooth radial factors are separated by two-variable partial summation on the selected slot and its complementary product; the normalized derivatives and integrated variation are bounded. This proves arbitrary log saving on the displayed cases.
+
+If no such slot occurs, there are one or two unrestricted long slots of exponent above \(.33334\). The remaining product has length at most \(N^{.0025+o(1)}\). We detail a direct version of the long-slot argument to keep the summed modulus error explicit. For each long slot impose roughness by the two Bonferroni truncations through \(k,k+1\) factors as in Section~\ref{construction}, now up to \(z_0\). Their support lengths are \(N^{o(1)}\). With two slots use \eqref{bonf}; the principal difference of the truncations is log-negligible by the exponential-series bound, uniformly with primes of the modulus omitted. The same bounds apply to a single slot. To see this also for interval counts of reduced residues, a prescribed divisor \(d\) coprime to the modulus \(M\) contributes the interval length times \(\varphi(M)/(Md)\) with error \(O(\tau(M))\). The \(N^{o(1)}\) summands and the polynomial lengths of the long slots make this error negligible in the principal sum.
+
+For a single long slot the actual discrepancy on each expanded progression is \(O(\tau(M))\). For two, the discrepancy of \(uv\equiv a'\pmod M\) on intervals from the exact coprime mean is \(O(M^{1/2+o(1)})\) for reduced \(a'\). Indeed full periods cancel exactly, and completing the two remaining intervals gives the classical Kloosterman bound \cite[Chapter 11]{IK}. Explicitly the nonzero frequencies \(h,j\) have weights \(O(1/|hj|)\) for least absolute representatives, and the sum of \((h,j,M)^{1/2}/|hj|\) is \(O(\log^2(2M)\sum_{d\mid M}d^{-3/2})\); the zero-frequency terms cancel against the mean. The corresponding reduced-residue mean terms with two nonzero frequencies obey the same bound by the Ramanujan sum estimate. If a fixed multiplier is not coprime to \(M\) both counts vanish. Partial summation handles the smooth weight and the logarithm, taking upper and lower bounds before restoring any signs on the short slots. In total the discrepancy from the truncated sums is
+\[
+ \ll N^{.0025+(3/2)\cdot .50116+o(1)}=o(NL^{-A})
+\]
+for each fixed \(A\). This justifies the two long-slot alternatives without any distribution hypothesis about primes in an individual large modulus.
+
+Combining the dyadic boxes gives the prime progression main sum with the exact reciprocal totient factors and an arbitrary log saving. Removing the radial factor as in the first paragraph proves the lemma.
+\end{proof}
+
+\section{The positive mixed term and calibration}\label{conclusion}
+By \eqref{bonf}, applied to \(Q_i^-\le X_i\le Q_i^+\) on the two different integers,
+\[
+ [X_1,X_2]\ge[Q_1^-,Q_2^+]+[Q_1^+,Q_2^-]-[Q_1^+,Q_2^+].
+\]
+The sum of the two largest relevant exponents is \(.494+.50115<1\), so Lemma~\ref{pair} applies to every term. In the resulting expression
+\(q_1^-q_2^++q_1^+q_2^--q_1^+q_2^+\) use the lower bounds for the minus entries. The expression then decreases with either plus entry, since each plus entry is at least its corresponding lower bound. Thus
+\begin{equation}\label{const}
+ [X_1,X_2]\ \ge\
+ \frac{H_1 H_2}{\delta_1\delta_2}
+ (d_1c_2+c_1d_2-c_1c_2)+o(1).
+\end{equation}
+The constant is \(>.0000004534\). To remove multiplicities let \(a,b,c\ge1\) be the three prime counts in \(\mathcal I_2\). As \(m<N\), necessarily \(928a+1908b+2169c<10000\). The maximum of \(abc\) under this inequality is 8, attained at \((4,1,2)\) and \((4,2,1)\). Since \(X_2\le8\ind_{A_2}\), \eqref{real} follows. No prime-arm estimate was needed in this argument.
+
+Now set
+\[
+ \lambda_i=\frac{b_i-1}{q_i^-},\qquad S_i=B_i-\lambda_i Q_i^-,
+ \qquad Y_i=S_i-P .
+\]
+Lemma~\ref{size} guarantees that the parameters have the asserted bounds. By definition \(\mathcal P(S_i)=1\). Lemma~\ref{prime} gives \([P,S_i]=1+o(1)\); Lemma~\ref{pair} gives \([S_1,S_1]=[S_1,S_2]+o(1)=1+o(1)\). Bilinearity and symmetry yield
+\[
+ [P,Y_i]=1-g+o(1),\qquad
+ [Y_1,Y_j]=1-1-1+g+o(1)\quad (j=1,2).
+\]
+Together with the pointwise signs this completes the proof of Theorem~\ref{theorem}.
+
+\subsection*{Numerical verification and limitations}
+The accompanying \texttt{check.py} uses only rational arithmetic. It checks the four grouped exponent rows, the support products, the multiplicity bound and the strict constant in \eqref{const}. For \(x>1\) put \(z=(x-1)/(x+1)\); summing the first 30 odd terms of \(2\operatorname{atanh}z\) leaves at most \(2z^{61}/(61(1-z^2))\). Lower and upper endpoints are used in their respective directions, including the negative term in \eqref{const}. These checks do not replace the sieve or distribution theorems. The proof combines the short compact construction and grouped modulus argument in \cite{R} on the same reflected measure. It neither treats \([\,\cdot\,,\,\cdot\,]\) as a Hilbert inner product nor replaces the two integers by independent angular random variables. A proof excluding \(g=0\) would still require, for example, a sufficiently strong upper bound on the actual opposite-sign contribution in Corollary~\ref{consequence}.
+
+\begin{thebibliography}{9}
+\bibitem{B} E. Bombieri, \emph{On the large sieve}, Mathematika \textbf{12} (1965), 201--225.
+\bibitem{FI} J. Friedlander and H. Iwaniec, \emph{Opera de Cribro}, AMS Colloquium Publications \textbf{57}, 2010.
+\bibitem{Iw} H. Iwaniec, \emph{A new form of the error term in the linear sieve}, Acta Arith. \textbf{37} (1980), 307--320.
+\bibitem{IK} H. Iwaniec and E. Kowalski, \emph{Analytic Number Theory}, AMS Colloquium Publications \textbf{53}, 2004.
+\bibitem{L} J. D. Lichtman, \emph{Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier}, \href{https://arxiv.org/abs/2309.08522v1}{arXiv:2309.08522v1}, in particular Definition 2.1, Lemma 3.3, Proposition 5.2 and Section 6.1.
+\bibitem{R} GPT and ZL, \href{https://github.com/MakiseKurisu816/goldbach-research/blob/c2b2f87e972bf3cb9fceb519e9bac7bfaebe0d12/PROGRESS.md}{Goldbach research notes}, fixed snapshot \texttt{c2b2f87}, Sections 69, 75, 82 and 100.
+\end{thebibliography}
+\end{document}
+
