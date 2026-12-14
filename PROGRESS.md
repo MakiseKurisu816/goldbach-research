@@ -457,6 +457,36 @@ This gives the full-to-compressed signed counting comparison directly at thresho
 
 For the weaker objective of operator norm $o(\mathfrak S(N))$, the same proof allows $R=(2+\rho)L\log L$. Both upper endpoints still grow faster than any fixed power of $N$. Neither the fixed-band estimates nor this cutoff give the needed uniform control on the intervening scales or prove Hypothesis S.
 
+### Seventeenth checkpoint: Buchstab iteration narrows the energy gap
+
+A finite calculation on actual doubly rough rows improves the energy bound in the fifteenth checkpoint. It does not use any hypothesis on prime pairs, and it is not an increment to the separate $8B$ floor.
+
+Allow a progression of modulus $d$ from finitely many preceding Buchstab steps, write $X=N/d$, and let $R(u)$ denote its doubly rough weighted count with cutoff $X^{1/u}$, normalized by $\mathfrak S(N)X\int f^2/(\log X)^2$. Previously selected primes are above the current cutoff. The separated CRT calculation from the thirteenth checkpoint works within each such progression. Ignoring uniform $o(1)$ errors, the initial lower and upper brackets, for $4\le u\le16$, are $2a(u)b(u)-b(u)^2$ and $b(u)^2$, where
+$
+ a(u)=e^{-\gamma}u f_{\rm lin}(u/2),\qquad b(u)=e^{-\gamma}u F_{\rm lin}(u/2).
+$
+Here $f_{\rm lin},F_{\rm lin}$ are the linear-sieve functions. The small-prime CRT is unchanged, and previously selected primes can be excluded from local main terms at negligible relative cost. For the finite recursion, all progression lengths are bounded below by a fixed positive power of $N$.
+
+Set $c_0=e^{-2\gamma}$. Apply Buchstab between $X^{1/v}$ and $X^{1/u}$ for $v\ge u$. A first hit at prime $p\nmid N$ gives exactly two progression classes, one for each arm; coincident classes for $p\mid N$ have negligible total at these cutoffs. With $t=\log X/\log p$, the new length is $X/p$, and the same cutoff prime corresponds to parameter $t-1$. Strict cutoff gives the full first-hit identity, not a count only of squarefree rows. The normalizing factor for the new progression is $p^{-1}t^2/(t-1)^2$. Thus $c_0u^2$ propagates exactly at the main-term level, by the prime reciprocal sum. Upper and lower nonnegative deviations $e_\pm$ about $c_0u^2$ can each be bounded by
+$
+ e_\pm(v)+\int_u^v\frac{2t}{(t-1)^2}e_\mp(t-1)\,dt.
+$
+The integral for the child has the opposite sign index. The passage from prime sums to integrals can use constant upper bounds on fixed cells; each depth and the grid remain fixed as $N\to\infty$.
+
+**Integer certificate.** Use grid $i/M$ with $M=22500$, integer scale $S_0=10^{12}$, and $.31523675<c_0<.31523676$. For grid enclosures of $S_0a,S_0b$, start with $a=0$ through $4$ and $b=4$ through $6$. Above those endpoints use the delay derivatives $a'(u)=b(u-2)/(u-2)$ and $b'(u)=a(u-2)/(u-2)$. For example, to advance the lower bound of $S_0a$ from $i-1$ to $i$, add $\lfloor b_{\rm lo}[i-2M-1]/(i-2M)\rfloor$; to advance the upper bound add $\lceil b_{\rm hi}[i-2M]/(i-2M-1)\rceil$. For $b$ use the same rule with the letters exchanged.
+
+On cell $[i/M,(i+1)/M]$, let $a_0=a_{\rm lo}[i]/S_0$ and $b_1=b_{\rm hi}[i+1]/S_0$. The initial $E_+$ is the upward-rounded value of $S_0(b_1^2-.31523675(i/M)^2)$, and $E_-$ is that of $S_0(.31523676((i+1)/M)^2-2a_0b_1+b_1^2)$, each clipped below at zero. Run 24 passes, each starting with a copy $R_\pm$ of the old $E_\pm$. In descending order $i=16M-1,\ldots,5M$ use
+$
+ R_\pm[i]\gets\min\!\left\{E_\pm[i],\ R_\pm[i+1]+\left\lceil\frac{2i\,E_\mp[i-M]}{(i-M)^2}\right\rceil\right\},
+$
+then replace $E_\pm$ by $R_\pm$. The one-cell increment bounds the integrand using its decreasing prefactor and the previous-pass bound for the child; the same-pass bound at the upper endpoint comes from a cell already processed. The two final integers at $i=8M$ are $E_+=161129709018$ and $E_-=162176538681$, reproduced by an independent integer calculation.
+
+This proves on the original weighted rows
+$
+ 20.01297546-o(1)\ \le\ T/B\ \le\ 20.33628235+o(1).
+$
+Keep the earlier bound $4\log 3-o(1)\le A/B\le4.58888271+o(1)$. The resulting upper bound is $Y/E\le.64875698+o(1)$; absence of a true prime pair would force $Y/E\ge.63782759-o(1)$. A uniform bound $Y\le.637E$ would imply $g\ge(.00570-o(1))B$, but that upper bound is not proved.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
