@@ -1643,6 +1643,14 @@ A sharper signed tail bound follows from $d_5=\pi^4/120-(2/3)\pi^2\log 2+3\zeta(
 
 
 
+
+**Sharper arithmetic price on the signed tail.** For any normalized profile of rank $h\ge5$, there is a factorized upper level at least $\ell=249/448$, interpreted with arbitrarily small downward slack. Put $\tau=25/224$, $A=149/448$, $D=199/448$. If the least factor exponent $u\le\tau$, the independent grouping of checkpoint 18 gives $\Lambda(u)=153/256-3u/8\ge\ell$, using the empty third group when the second capacity can hold all remaining factors. Otherwise there is a subset with sum $v\in[A,D]$:
+- Every triple is greater than $3\tau>A$, so if there is no desired sum then every triple exceeds $D$. For $h\ge7$ its mean is $3/h<D$, a contradiction.
+- If $h=6$, some pair exceeds $D$ because the mean pair is $1/3>A$. Add a further coordinate to give a triple exceeding $D+\tau=1-D$, contradicting its complementary triple.
+- If $h=5$, a singleton exceeding $D$ would leave a triple below $1-D-\tau=D$, so every singleton is below $A$. Call a coordinate high if it exceeds $A-\tau$. A pair containing a high would exceed $D$ and a pair of lows would be below $A$ (its sum is at most $2(A-\tau)<D$). Two highs yield two disjoint large pairs and another coordinate, exceeding $2D+\tau=1$; at most one high yields two small pairs and a singleton, less than $3A<1$.
+
+Use that subset product as the Siegel–Walfisz variable in [Lichtman's Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20); the two-factor groups give level $\min(1-v,57/160+3v/5)\ge\ell$. Fix compact angular cells first, shrink the level and separate with fixed small boxes, and remove the axes as above. This charges either sign of $V$ at most $(896/249)d(V_\pm)B+o(B)$ rather than $4d(V_\pm)B+o(B)$. The existing directed angular constants thus give **$[P,F]/B+g/B\le4.815612+o(1)$** and **$g/B\ge 3.64408289-[P,F]/B+o(1)$**. Only the stated upper estimate is new arithmetic; the sufficient lower-band separation is still open.
+
 ### Forty-sixth checkpoint: same-scale cancellation of a reflected parity moment under GRH
 
 This concerns the primitive-character window of checkpoint 40, not the full $8B$ line. It suppresses actual fixed-target signed matrix entries, but leaves a different mixed term at the scale of the desired main term. Assume Dirichlet GRH throughout this checkpoint.
@@ -1729,6 +1737,36 @@ $(\mathcal R x^n)(x)=(1-x)x^n-[(1-x)-(1-x)^{n+1}]/(n(n+1))$.
 For the lower sector set $x=4u$, $P(x)=1/2-f(x)^2/x$ (a degree-11 polynomial). Split $x\in[0,1]$ into 20,000 equal intervals. On each, express $P$ in the local degree-11 Bernstein basis; the mean of its positive part is bounded by the mean of the positive parts of the Bernstein coefficients. Use the decreasing denominator at the right end. For the upper sector use 20,000 equal intervals on $[1/4,1/2]$, convexity of the positive-part numerator, and the lower bound for the denominator from endpoint values. Round each bound upward in $10^{-18}$ units. With the two parameter sets, respectively, the square terms are $361524473/123200000$ and $1251543741131/415800000000$; the integral terms in integer units are $(96807018083865916,456650663972488163)$ and $(93704121658405722,441788829221603277)$. The full directed sums are $268569037143339264083/77000000000000000000$ and $7371008550534538708921/2079000000000000000000$. The supplied coefficients and inequalities, not the optimizer that found them, are the certificate.
 
 This is a different observable from checkpoint 45. It cannot be compared directly with checkpoint 45's threshold or stacked with another credit from the same square.
+
+
+
+### Forty-eighth checkpoint: the signed critical strip has unconditional divisor level 10/19
+
+Use the physical unit window and smooth signed strip $E_b=T_b^+-T_b^-$ of checkpoint 46. This statement does **not** assume RH or GRH. For any fixed $\epsilon>0$, fixed $A_0\ge0$ and fixed $C>0$,
+$$
+\sum_{\substack{q\le N^{10/19-\epsilon}\\(q,N)=1}}\tau(q)^{A_0}
+   \big|[{\bf1}_{q\mid\cdot},E_b]\big|\ll_{\epsilon,A_0,C}L^{-C}.
+\tag{48.1}
+$$
+In particular this is an absolute divisor estimate at one target, not an average over even targets. It does not assert cancellation against the prime indicator at the opposite endpoint.
+
+To see (48.1), allow arbitrary signed coefficients $|\xi_q|\le\tau(q)^{A_0}$. In this combination freeze the already-smoothed strip at $\sqrt{N/2}$ before expanding: its derivative bounds the change on each row by $O((H/N)\tau(n))$, and $\sum_{q\mid m}|\xi_q|$ is bounded by a fixed divisor power. Short-band divisor moments make the normalized weight change $O((H/N)L^{O_{A_0}(1)})$, smaller than any log power. The actual strip divisor $e$ now lies in $\sqrt{N/2}\exp([-b,b])$. Expand the squarefree mask on this side and the common unit mask. Truncate the auxiliary divisors as in checkpoint 46: Rankin at $1/\log L$ on the unit inclusion and the square-divisor tail, followed by Cauchy with divisor moments, costs arbitrary log savings. The surviving moduli are $a=cq$, $d=[e,j^2]$ with separated divisor-bounded coefficients and $(a,d)=1$. Here $a\le N^{10/19-\epsilon+o(1)}$ and $d=N^{1/2+o(1)}$, both above and below on the strip side.
+
+The principal contribution for each $q$ has series
+$$
+\frac1{qF}\prod_{p\nmid qN}\left(1-\frac1{p^2}-(p-1)p^{-2-s}\right),
+\qquad F=N/\varphi(N).
+$$
+The density $1/q$ forces $n$ to be a unit at primes dividing $q$; the common unit mask contributes $1/F$. Removing $\zeta(1+s)^{-1}$ leaves a residual Euler series whose absolute coefficient sum at zero is $O(qN/\varphi(qN))=O(\log L)$ and whose absolute sum tilted by $r^{1/4}$ is $N^{o(1)}$ uniformly in $q$. In the harmonic convolution for a hard cutoff $R=\sqrt{N/2}\exp(\pm bu)$, split the residual index at $\sqrt R$. Below it, the classical Möbius prime-number theorem with arbitrarily many log savings replaces the inner harmonic logarithmic sum by $1$ to log accuracy; above it the tilted norm and a trivial logarithmic bound give a power-small tail. The two principal terms for the plus and minus cutoffs therefore cancel to $O_C(L^{-C}/q)$, uniformly before smoothing. Sum with divisor weights, increasing the number of log savings.
+
+For the nonzero Poisson frequencies, discard dyadic products $AD<N^{1-\eta}$ by the direct CRT error. For the others write $AD=N^{1+v}$, so $-\eta\le v\le1/38-\epsilon+o(1)$, with $D=N^{1/2+o(1)}$. Smooth decay reduces the frequency blocks $K=N^u$ to $u\le v+\eta$. As in (46.1) the phase is $\exp(2\pi i kN\bar a/d)$ and the scaled smooth multiplier costs $(AD)^{-1}N^{O(\eta)+o(1)}$ by three-variable partial summation. This time use the **whole frequency block** as the third sequence in [Bettin–Chandee, Theorem 1](https://arxiv.org/pdf/1502.00769#page=2), with numerator parameter $N$. The coefficient norms are at most $(ADK)^{1/2}N^{o(1)}$ and the numerator factor at most $N^{\eta/2+o(1)}$. For $v\ge0$, the two exponents after normalization and maximization over $u$ are
+$$
+-1/40+(19/20)v+O(\eta)+o(1),\qquad
+-1/16+v+O(\eta)+o(1);
+$$
+blocks with $v<0$ only improve the bound up to the same slack. They are strictly negative on the asserted range when $\eta$ and the theorem's loss are chosen small relative to $\epsilon$. This yields power savings for the Poisson remainder and completes (48.1). Taking signs of the actual correlations gives the absolute sum.
+
+The missing step from checkpoint 46 is the mixed strip–prime term, not an absolute linear-divisor error. The coefficients in (48.1) can depend on the target; no inference about genuine primality follows from this improved divisor level alone.
 
 
 ## 2026-12-13
