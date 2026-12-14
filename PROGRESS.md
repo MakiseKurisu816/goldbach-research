@@ -36,6 +36,8 @@ A separate [divisor-closed square and reverse switch](notes/single-giant-divisor
 
 The [switched Rosser upper bound](notes/single-giant-rosser-0748.md) reduces the same scalar upper limit further to below 4.961 by applying the reverse progression to one specified ordinary upper sieve at exponent .748. It does not give distribution at that level for arbitrary weights, or a bound on the absolute sum over integer labels.
 
+Counting and subtracting actual [first Rosser failures](notes/single-giant-rosser-debit.md) on those same bins sharpens the upper limit to below 4.945. The accompanying [integer verifier](notes/verify-single-giant-rosser-debit.py) checks the finite debit. This uses the same .748 sieve, not a new distribution level, and it still does not resolve the scalar sign.
+
 ### The two-small region in the original unpurified residual
 
 The [original-residual reduction](notes/raw-double-small.md) controls its internal paired error in the full integer-label norm and separates the cross term against the original column. The remaining real-prime payment is an explicit signed sum on \(B<q\le BN^{2\chi}\), with a unique split into the prime ranges through \(Y\), between \(Y\) and \(Z\), and above \(Z\). It is not bounded by this reduction. The [separated-scale calculation](notes/one-scale-dickman-gap.md) cancels only the difference of the already bounded pieces at two selected scales; the conductors with an intermediate prime and the final residual inequality remain.
