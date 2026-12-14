@@ -3893,6 +3893,34 @@ The total settlement is bounded by \(2d(W)+I(c)\), with \(d(W)<.909016895\) from
 \]
 The preceding distributional calculation (with \(j=0\)) still implies \(F'=0\) throughout \(I^+\); none of the terms with one large fixed tag has residual support close to \(R\). The kernel vanishes on the open interval \((.5,.50004)\), so the constant is zero. By nonnegativity \(A(x,y)=0\) almost everywhere for \(x+y\in(.4965,.5)\). The same \(I(.4965)\) is an upper bound for the remaining rank-four gain by pointwise domination. Thus the exclusion extends beyond radial mixtures, but only to this bounded nonnegative two-tag family, not general parity trades.
 
+### Ninety-first checkpoint: a sparse-conductor extension of the tagged arc reduction
+
+Keep the exact tagged \(P,V\) of §86. The common-shift deletion and the logarithmic core reduction extend to **every** denominator \(q\le D=N^{.223}\) for \(|Nt|\le N^{.0009}\). More precisely, on a signed dyadic shift band \(H\le |Nt|\le2H\) in this range, with a bounded number of subintervals per denominator, the sum of absolute contributions **after** numerator summation and integration per denominator is \(O(N(\log N)^C H^{-1/2})\). Above a sufficiently large logarithmic threshold this is negligible. In the logarithmic core the reduction to exceptional primitive pairs, nearly inverse outside a polylogarithmic part of the modulus, remains valid. No statement is made for larger offsets or for the rest of the circle.
+
+**Sparse hybrid spacing.** Take Mellin height \(J=N^{.001}\), and classify denominators by \(k=q/(q,N)\). For \(k\le N^{.002}\), every primitive conductor \(d\mid q\) has \(d/(d,N)\le N^{.002}\). In a dyadic conductor block with exponents \(\Delta+O(1/\log N)\), consider reduced fractions \(a_i/d_i\) in an interval of length \(O(J/Y)\), \(Y\gg N^{.4}\). For \(\Delta<.1995\) ordinary spacing already suffices away from the endpoint; otherwise
+\[
+ \log_N(d_i,d_j)\le 2\Delta-.399+O(1/\log N).
+\]
+Indeed distinct fractions differ by at least \((d_i,d_j)/(d_i d_j)\) (two distinct numerators for the same denominator do not crowd). With \(g_i=(d_i,N)\) and \(M\) fractions in the interval, prime-power Cauchy gives
+\[
+ 2\sum_{i<j}\log(g_i,g_j)\ \ge\
+ \frac{(\sum_i\log g_i)^2}{\log N}-\sum_i\log g_i.
+\]
+To see it, at each \(p^a\mid N\) count the \(g_i\) it divides, with weight \(\log p\), and apply Cauchy to those counts. Thus crowding is bounded whenever \((\Delta-.002)^2>2\Delta-.399\), with fixed slack. This holds throughout \(.1995\le\Delta\le.223\), since the difference is decreasing and is positive at \(.223\). Color into a bounded number of \(J/Y\)-separated sets on each dyad. Gauss orthogonality and the additive large sieve, followed by the short log-window proof of the hybrid bound in §86, now give the hybrid second-moment factor \(O(Y)\) on this restricted primitive family, up to log powers.
+
+For \(N^{.002}<k\le N^{.12}\), group conductors by the exact \(g=(d,N)\mid N\). In one group the reduced fractions are separated by at least \(g/(d_i d_j)\ge1/(D N^{.12})\), larger than \(J/Y\). The hybrid bound therefore costs only \(\tau(N)\) per arm. For \(k>N^{.12}\) use the full large sieve. In the \([.4,.6]\) grouped splits the shorter list incurs factor at most \(N^{.0235}\) in the primitive first moment and the longer list is at least on the \(N^{.5}\) scale. The two ungrouped Heath–Brown cases of §86 still save a power (the exponents are .9595 and .8845, keeping the smooth radial cutoff outside the unrestricted slots). Prime powers cost a power as well.
+
+In each regime sum the exact numerator coefficient with the descent \(h=\mathrm{cond}(\chi\psi)\mid k\) of §86. For fixed pair \(d,f\), total modulus weight over \(k\ge K\) is
+\[
+ \ll(\log N)^3 K^{-1/2}\,\frac{\sqrt{df}}{[d,f]}
+ \le(\log N)^3 K^{-1/2}.
+\]
+The three first-moment products, relative to \(N^2\) up to logs, cost \(1,\tau(N)^2,N^{.047}\), respectively; the savings from this coefficient are \(1,N^{-.001},N^{-.06}\). The two latter regimes are already negligible on the logarithmic core. For the first one use §86's unitary numerator transform and the just-proved sparse first moments to discard every term outside the two polylogarithmic exceptional sets. In the high-shift range use §86's common-shift kernel, uniformly in each subinterval, giving the asserted \(H^{-1/2}\). The discarded radial Mellin tails beyond \(N^{.001}\) are power-small.
+
+**Nonunit correction.** At most one label \(\ell\) on the tagged row can divide \(q\), because any product of two such prime labels exceeds \(N^{.30+o(1)}\). Replace its formal expansion by the exact \(q/\ell\) expansion on \(m/\ell\), which is a unit. Its primitive cofactor first moments for \(f\le D/\ell\) are \(O((N/\ell)(\log N)^C)\): if \(\ell\) is the tiny tag, the remaining cofactor slots split into two groups of minimum exponent at least \(.296+o(1)\); if it is a larger cofactor prime, use the tiny tag as one group. In both cases the restricted conductor square times Mellin height stays below the two group lengths. The \(q\)-summed coefficient is at most log powers times \(\ell\sqrt{df}/[d,\ell f]\), which is at most \(\sqrt\ell\) and at most one when \(\ell\nmid d\). When \(\ell\nmid dN\), a first power of \(\ell\) in \(q\) gives the additional final Ramanujan factor \(1/(\ell-1)\) relative to the trivial numerator bound; at the second power the final Gauss sum vanishes, as the product conductor then has \(\ell\)-exponent at most one. Higher powers cannot occur in this range. The formal subtraction obeys the same estimate by the lift conditions. Thus the total correction costs at most \(N^{-.05+o(1)}\) relative to the first-moment product before the full \(P\)-arm cost \(N^{.0235}\), and remains negligible even on the low-shift core.
+
+**Separate external zero-free input.** In the logarithmic core, any uniform fixed Dirichlet zero-free half-plane \(\Re s>\theta\) with \(\theta<1\) removes the nonprincipal exceptional twists, by the usual character prime-number theorem with power-saving error and partial summation at polylogarithmic Mellin heights. In the tagged arm one may apply it in a single polynomial-length prime slot after the other primes are fixed. One source for such an input is OpenAI's [\(7/8\) preprint](https://github.com/openai/math/tree/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026); the reduction above is unconditional and does not rely on that manuscript. Taking that input is not taking full GRH and does not bound the complementary arcs.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
