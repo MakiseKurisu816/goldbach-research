@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### Nonempty quotient matching when a two-prime partner is allowed
+
+The [quotient matching](notes/chen-quotient-matching.md) proves a positive supply and a same-integer-label matching on real fixed-target rows, preserving whether the opposite endpoint is a prime or a product of two primes and its stated angular cells. It does not prove that any matched source has a prime partner, even at the unit label. It is a constrained 1+2 result, not a Goldbach lower bound.
+
 ### Joint true labels and the restricted sign classes
 
 The [joint-label prefix estimate](notes/joint-label-prefix.md) keeps both the complete cofactor of the measured least prime and the reflected integer's complete small-prime part. It permits an interval and cutoff chosen jointly for each such pair of labels, under the stated bounded-variation hypothesis. The selected signed contribution balances on nonempty reflected labels; the empty label still has an explicit negative prime payment. No condition depending arbitrarily on the remaining reflected cofactor is allowed.
