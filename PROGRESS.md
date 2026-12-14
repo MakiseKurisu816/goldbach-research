@@ -4482,6 +4482,46 @@ assert total==8849853
 ~~~
 Since \(\int F_t^2\le\int F_t\), the sum of the new bin decrements is \(>.000999\cdot8.849853\,NW_2 L>.008841\,NW_2 L\). Adding §103 costs no full Gram cross term and yields the stated .008961. All packets are compensations of actual prime energy with genuine signed transfer, not auxiliary angular counts being added to the original \(8B\) lower-bound ledger.
 
+### One-hundred-sixth checkpoint: the actual signed price of the remaining tagged profile
+
+Let \(A_j\) be the actual nonnegative mass in \(M_1\) units of the §86 tagged amplitude \(2\min(2a,(1-2d)_+)\) on ranks \(j=3,4,5\) in the reflected prime arm. Let \(D_k\) be the corresponding angular mass when the cofactor has \(k=j-1\) primes, so \(T_{\rm mod}=D_2-D_3+D_4\). With the full-GRH parabolic subtraction the exact target is
+\[
+ \mathcal R/M_1=A_3-A_4+A_5-T_{\rm mod}+o(1).
+\]
+The following directed inequalities are for the genuine fixed target:
+\[
+ T_{\rm mod}<-.00686,\qquad
+ A_3+A_5<.00942+o(1),\qquad
+ \mathcal R/M_1<.01630-A_4+o(1).
+\]
+The weaker-data rectangle of §93 has the same main coefficient and hence the same conditional complement relation on that different region. In particular \(A_4>.00942\) with fixed margin would suffice to make the **total tagged signed coefficient negative**. No such actual lower is proved here, and a negative tagged coefficient would still need its separate link to the intended Goldbach conclusion.
+
+On rank three choose the smaller of the two cofactor prime exponents \(u\), which lies above .39 on the nonzero support. Apply the true two-group upper price \(2/\ell\) of §47 to that polynomial prime anchor with the complementary factor now the ordered tagged product; the prime still supplies the Siegel–Walfisz slot and the other coefficient remains divisor bounded. Here \(\ell=\min(1-u,57/160+3u/5)\). On rank five the tiny tag \(a\in(.10,.11)\) supplies the prime slot; the grouped §18 upper price is \(896/249\) times the compact angular mass (the same true price used in §45). Actual central weights permit fixed box refinement and shrinking angular slack as there. Thus \(A_3\le D_2+\mathcal E_2+o(1)\), \(A_5\le(896/249)D_4+o(1)\), with \(\mathcal E_2\) the rank-three angular integral weighted by \(2/\ell-1\).
+
+**Directed numerical audit.** For \(a\in(.10,.11)\), \(R=1-a\), and \(0<\tau<1\), split the rank-three variable \(u\) into panels with endpoints \((.5-a,103/256,R/2)\), and use \(u=(1-\tau)u_i+\tau u_{i+1}\). The integrand in \(da\,d\tau\) is
+\[
+ \frac{(u_{i+1}-u_i)4(u-.5+a)}{a\,u(R-u)} .
+\]
+For \(\mathcal E_2\) multiply by \(2/\ell-1\). Split the rank-four largest cofactor variable \(z\) into panels with endpoints \((R/3,(R-.205)/2,.5-a,R-.41)\), put \(K=R-z\) and \(x=\max(.205,K-z)\). Its integrand is
+\[
+ \frac{(z_{i+1}-z_i)\,2\min(2a,1-2z)}{a z K}\,
+       \log\frac{K-x}{x}.
+\]
+These panels resolve all switches. Rank five obeys \(D_4\le(.08^4-.07^4)/(144\cdot .205^3\cdot .275)<.000049684\): the four residual labels are each at least .205, their product is at least \(.205^3(R-.615)\), and the translated simplex sum ranges from .07 to .08.
+
+For reproduction use \(256\) midpoint cells on each axis of each panel, outward rounding at scale \(10^{15}\). At each point bound \(\log y\) by \(\sum_{k=0}^9 2\xi^{2k+1}/(2k+1)\) and the same sum plus \(2\xi^{21}/[21(1-\xi^2)]\), \(\xi=(y-1)/(y+1)\le.27\). Rounding each logarithm term in the directed sense before multiplying, the four sums in the order \(D_2\) up, \(\mathcal E_2\) up, \(D_3\) down, \(D_3\) up are
+\[
+ 17224539034506232975,\quad
+ 43241693278767795900,\quad
+ 62622259279961460654,\quad
+ 62622259279964321329,
+\]
+in units \(1/(100\cdot256^2\cdot10^{15})\). A safe total midpoint error over five panels is
+\(5\cdot .01(45000\cdot .01^2+400)/(24\cdot256^2)<.000012859\).
+For this, express each integrand as \(\Delta H g\), where \(\Delta\) is the panel width and \(H\) the ramp on that panel. Use \(\Delta\le.1,|\Delta_a|\le1,\Delta_\tau=0\), \(H\le.44,|H_a|\le4,|H_\tau|\le.4\) and the affine denominators. Direct reciprocal and log differentiation gives \(|g|\le300,|g_a|\le9000,|g_{aa}|\le540000,|g_\tau|\le900,|g_{\tau\tau}|\le5400\), yielding bounds \(45000,400\) for the two pure second derivatives. This keeps a fixed margin in all three displayed decimal results.
+
+This prices the positive parts jointly in their actual signed relation: after subtracting the measured angular main, \(D_2\) cancels exactly, leaving \(\mathcal E_2+D_3+((896/249)-1)D_4-A_4+o(1)\). The negative sign and the rank-four receipt are not lost by an absolute \(V\) bound.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
