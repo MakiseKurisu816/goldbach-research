@@ -99,3 +99,31 @@ assert root-discprice-doubletriple>Q*131//1000
 
 
 ~~~
+
+
+## Actual low-rank parity reduction
+
+Write $`L=\log N`$, $`l=\log L`$, $`\delta=l^{-1/2}`$, $`D=N^{.5-\delta}`$, $`E=N^{\delta/2}`$, $`Y=N^{1/l^3}`$, $`J=\lfloor .05\log l\rfloor`$. Let $`\Phi(m)`$ be the signed quarter-rough weight defining $`T`$, and let $`Q_D(n)=\sum_{d\mid n,d\le D}\mu(d)`$. Then
+$$
+\sum_{m+n=N}\Phi(m)1_{P^-(n)>Y}Q_D(n)=O_A(NL^{-A}) .
+$$
+For this transfer, separate the three ranks of $`\Phi`$. Rank one uses ordinary BV; the other two use convolution BV with a genuine prime slot and a polynomial-length complementary product. Boundaries can be tiled by relative log-power meshes, with the small boundary errors controlled by the second divisor moment. A nonunit row requires a common factor of $`N`$ above $`N^{1/4}`$, costing a power saving. On surviving rows $`d`$ is $`Y`$-rough. Upper and lower fundamental-lemma weights at level $`E`$ for primes up to $`Y`$ have relative error smaller than any log power, since $`\log E/\log Y=l^{5/2}/2`$. Separate the signs before applying them. The sieve factor is $`Y`$-smooth, so its product with $`d`$ identifies both factors and stays below $`DE=N^{.5-\delta/2}`$, in the convolution BV range. The recombined principal sum contains
+$$
+\sum_{\substack{d\le D,\ (d,N)=1\\ P^-(d)>Y}}\frac{\mu(d)}{\varphi(d)}=O_A(L^{-A}).
+$$
+Extract $`1/\zeta(1+s)`$ from the corresponding Dirichlet series. The remaining Euler factor has absolute-series norm bounded by a log power on $`\Re s=-1/\log Y`$. Its tail beyond $`\sqrt D`$ is $`O(L^C e^{-c l^3})`$; on the rest use the usual log-power-saving harmonic Möbius prime number theorem.
+
+Let $`\mathcal C`$ be the remaining real rows with $`m,n`$ squarefree, $`n>N/L^{12}`$, $`(n,N)=1`$, and $`n`$ composite with $`Y<P^-(n)\le P^+(n)\le N/D`$. The removed short $`n`$-interval costs $`O(N/L^{11})`$ by the first divisor moment. Nonsquarefree $`Y`$-rough $`n`$ cost $`O(NL^{3/2}/\sqrt Y)`$ by the square-divisor count and the second divisor moment; repeat factors on the quarter-rough $`m`$-arm cost a power saving. On the prime $`n`$-arm $`Q_D=1`$. For a composite with $`P^+(n)>N/D`$, the complementary cofactor is in $`(1,D)`$, and the Möbius sum is zero. Therefore $`T=-\sum_{\mathcal C}\Phi(m)Q_D(n)+o(H_N)`$.
+
+For $`j=\Omega(n)\le J`$, the absolute mass of rows with any divisor exponent within $`2\delta`$ of $`1/2`$ is $`o(H_N)`$, even weighted by $`|Q_D|`$. Indeed, choose one prime in each complementary group with exponent at least $`1/(3j)`$. Fix the complementary product $`R=n/p`$ to the first chosen prime and put $`X=N/R`$. The elementary two-linear-form Selberg upper sieve for $`p`$ and $`N-Rp`$ to cutoff $`X^{1/20}`$ gives $`O(C_NXj^2/L^2)`$: the second form only needs to be rough, not prime. The local root count is one on primes dividing $`RN`$, and two otherwise; the finite Selberg sum at level $`X^{1/4}`$ captures at least half the full Euler product since its mean log-index is at most $`2\log(X^{1/20})+O(1)`$. The lcm error is $`O(\sqrt X\log^5X)`$, which is absorbed. The second chosen prime lies in an exponent interval of width $`O(\delta)`$, with reciprocal sum $`O(j\delta)`$. Sum the remaining $`j-2`$ primes unordered, with reciprocal mass bounded by $`(3\log l+O(1))^{j-2}/(j-2)!`$, and allow $`2^j`$ group assignments and $`|Q_D|\le2^j`$. The resulting relative cost is
+$$
+\ll\delta\sum_{2\le j\le J} j^3 4^j\frac{(3\log l+O(1))^{j-2}}{(j-2)!}
+\le l^{-.5+.05\log(12e/.05)+o(1)}=o(1).
+$$
+Outside this strip, each complementary divisor pair contributes exactly one divisor to $`Q_D`$. Even ranks therefore vanish, since the two Möbius signs agree. The surviving low-rank rows are odd, with all prime factors below $`N^{.5-2\delta}`$; rank three has $`Q_D=-2`$. If $`\mathcal C^*`$ denotes these surviving low-rank rows, then
+$$
+T=2\sum_{\mathcal C^*,\,j=3}\Phi(m)
+-\sum_{\mathcal C^*,\,5\le j\le J,\ j\ {\rm odd}}\Phi(m)Q_D(n)
+-\sum_{\mathcal C,\,j>J}\Phi(m)Q_D(n)+o(H_N).
+$$
+This is a support reduction on actual rows. It neither estimates the signed low-rank terms nor discards the high-rank tail.
