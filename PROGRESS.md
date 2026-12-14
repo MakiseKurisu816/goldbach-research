@@ -2228,6 +2228,10 @@ After all charges, at b=.699792 the directed margin exceeds **1.69·10^−6 H_N*
 
 This is a factor-restricted improvement, not a bound for prime pairs, a new finite threshold, or a literature-priority claim.
 
+**Closed-cell refinement gives .699788.** On the same clipped (15,0) family, keep the two nonnegative directed atanh terms in the ordinary lower contribution instead of one, and for each rectangle use the minimum over all **intersecting closed cells** of the inherited tier-zero H40 table rather than its common minimum for the entire family. The rectangle masks and all angular uppers are unchanged. This selects 8,496 cells in the same 100 runs, so the additional 150-unit finite reserve is unchanged. The gross replacement credit for this family becomes 79346973303198/10^17 H_N (not an addition to its previous credit).
+
+The [exact closed-cell replay](papers/factor-restricted-goldbach/verify_clipped_subrows_699788.py) gives paid margin greater than 9.43·10^−6 H_N at b=.699788, and the same comparison is negative at .699787. The same adaptive strip remains valid: the relevant short exponent is still above .41169 with fixed slack after the low-product truncation. Thus **1+1.699788** is the current asymptotic factor-restricted conclusion under the same inherited inputs. No explicit starting point or genuine two-prime result is asserted.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
