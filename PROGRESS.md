@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### A fixed-target reduction with only composite endpoints in the remainder
+
+The [two-ended high-lcm calculation](notes/selberg-joint-lcm.md) evaluates the smooth low portion of the actual paired divisor tests and reduces the weighted prime-pair count to a known term and four signed terms on real composite–composite rows. Their values are not determined by this reduction. A uniform lower bound for their sum is still required; the positive known term is not a lower bound on the prime-pair count by itself.
+
 ### The neighboring moving band on both actual ranks
 
 The [moving-interval estimate](notes/moving-completion.md) controls the designated mixed strip for \(.098<\gamma\le .1-\eta^{.6}\), with normalized binwise cost \(O_{\rm ls}(\eta^{.399})\) on actual rank-five rows and \(O_{\rm ls}(\eta^{.064})\) on the right rank-three rows. The angular and cofactor tests are those of the original strip. Together with the terminal estimate it covers the corresponding three-prime mixed region above \(.098\), not the smaller-gap region, other fixed tests or the sign of the complete residual.
