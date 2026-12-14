@@ -2467,6 +2467,94 @@ $$
 $$
 These are angular counterparts of the normalized prime-arm and parity-square constraints, with prime flag \(P\) corresponding to the logarithmic prime arm divided by its scale. Thus these selected tests cannot give a strictly better lower bound on the last pairing. Actual correlations on integers, other carriers, and target-average information are not asserted to match the model; §34 already shows why a pure opposite-parity coupling fails on almost all actual targets for its original carrier.
 
+### Sixty-eighth checkpoint: symmetry lowers the genuine rank-seven quartic self-price
+
+This changes the sufficient quartic comparison of §51, on the same actual composite carrier, to
+$$
+48.07540548+g/B-o(1)\ \le\ [F_4,F_4]/B\
+\le\ 48.15793564+g/B+o(1).
+$$
+The floor is unchanged. The strict sufficient threshold falls from \(48.16145590B\) to \(48.15793564B\). Neither threshold has been exceeded by a uniform lower bound.
+
+First, a two-region split illustrates the exchange. Let \(L_7=|V_7|\), and in the rank-seven mark coordinates of §51 put \(s=Y/v\), \(\theta=1+a/v+b/v\). Decompose \(L_7=L_A+L_D\) at \(s=11/2\), with \(L_A\) the short part \(4\le s<11/2\). Put \(h(\theta)=\min(\theta-1,3-\theta)\). The four residual prime exponents, divided by \(v\), all exceed one and sum to \(s\). For \(y_i\ge1\) their product is at least \(s-3\) by expanding \(\prod(1+(y_i-1))\). Hence their density is at most \((s-4)^3/(144(s-3))\), by the simplex volume and \(4!\) symmetry. The old pointwise bound \(L_7\le192abv(Y-v)\) then gives
+$$
+d(L_A)\le96\int_4^{11/2}\int_1^3
+\frac{h(\theta)(s-1)(s-4)^3}{144(s-3)(s+\theta)^4}\,d\theta\,ds
+<0.000653043079.
+$$
+The genuine survival-layer arithmetic upper price of §51 on \(L_D\), against any nonnegative compact rank-at-least-seven source of unit angular mass, is at most
+$$
+c_D=96\int_{11/2}^\infty\int_1^3
+\frac{h(\theta)}{(s+\theta)^4}
+\,4\int_0^{(s-1)/4}\max\!\left(\frac{2}{3\max(1,z)},\frac1C\right)dz\,d\theta\,ds
+<0.381232156,\quad C=\frac{.544(s+\theta)-\theta}2.
+$$
+The grouped-level sufficient condition \(2(.544(s+\theta)-\theta)\ge\theta-1\) holds throughout this region, so no fallback is needed. This is a direct restriction of the arithmetic integral, not subtraction of two upper bounds.
+
+For clarity, the directed numerical bounds use outer mesh \(1/100\), the exact triangular \(\theta\)-cell integral, the left endpoints in \(s+\theta\), the right endpoint for the layer length, and the lower cell value \(C=(68i-57(j+1))/25000\) at \(s=i/100,\theta=j/100\). Use 128 left rectangles in \(z\), and add \(32/50^2\) beyond \(s=50\). For the short-mass integral bound \(s-1\) and \((s-4)^3\) at the right endpoint and \(s-3\) at the left. Integer upward rounding gives upper sums \(653043078232\) and \(381232155285328\), respectively, in units \(10^{-15}\).
+
+In the actual bracket use symmetry to price the *other* arm of \([L_A,L_7]\), which gives \(.718d(L_A)B\), and price \(L_D\) in \([L_D,L_7]\), which gives \(c_D d(L_7)B\). Together they replace the old \(.718d(L_7)B\) price for the self-bracket alone. No mixed higher-rank charge is changed. The saved amount in \(B\) units is at least
+$$
+(.718-c_D)d(L_7)-.718d(L_A)
+\ >\ (.718-.381232156)\cdot.0096967742
+     -.718\cdot.000653043079
+\ >\ .00279667.
+$$
+Here the **lower** mass bound \(d(L_7)\ge-d(V)+d(V_{\ge9})>.0092853+.0004114742\) is from §51. Thus the high survival price of the short region is charged only against its small actual one-arm mass; the genuine self-correlation cannot simultaneously spend that price on the entire arm.
+
+**Ordered exchange and refined angular mass.** In the rank-seven marked ramp proof of §51, write \(y_1\le y_2\le y_3\le y_4\) for the residual exponents. The two trapezoid terms are bounded by \(2(y_1+y_2)-2\min(|T|,y_2)\) for the centered mark shift \(T\): if both are present use the sum of their two absolute arguments, otherwise use their single height \(2y_1\). As the largest mark is \(v\le y_2\), averaging its uniform shift gives the sharper envelope \(192abv(2(y_1+y_2)-v)\). At \(t=s-4\), take \(W_i=y_i/v=1+tZ_i\) with \(Z\) uniform on the four-coordinate simplex before sorting, \(P=\prod_i W_i\), \(D=(1+t/4)^4\). Write \(G=s-2(W_{(1)}+W_{(2)})\ge0\). The simplex moments give
+$$
+1+t\le P\le D,\qquad p=\mathbb E(P-1-t)=3t^2/10+t^3/30+t^4/840,\qquad
+\mathbb EG=7t/12.
+$$
+Indeed the first two expected ordered \(Z_i\) are \(1/16\) and \(7/48\). The identity \(1/P=(1-(P-1-t)/P)/(1+t)\) and \(P\le D\) imply \(\mathbb E(1/P)\le(1-p/D)/(1+t)\), while \(\mathbb E(G/P)\ge7t/(12D)\). Thus the factor \((s-1)/(s-3)\) of the angular mass bound can be replaced by
+$$
+\frac{s-1}{s-3}(1-p/D)-\frac{7t}{12D}.
+$$
+
+Now use a first bin \(A\) with \(s<5\), then cells \(I_i=[4+i/100,4+(i+1)/100)\) for \(100\le i<275\), and a final region \(D'\) with \(s\ge6.75\). Let \(c_i\) be the survival price restricted to \(I_i\), \(C_{>i}\) the price of its entire right tail, and \(c_\infty\) that of \(D'\); let \(d_A,d_i\) denote respective angular masses. For the first bin pay \([L_A,L_7]/B\le.718d_A\) and \([L_7-L_A,L_A]/B\le C_{\ge5}d_A\). For each subsequent cell charge its diagonal and both orientations of its right-tail pairings to that cell as source, for \((c_i+2C_{>i})d_i\). The remaining square is charged to \(c_\infty\). Each ordered pair lies in exactly one of these charges. Therefore
+$$
+[L_7,L_7]/B\le c_\infty d(L_7)+Z_*+o(1),\quad
+Z_*=(.718+C_{\ge5}-c_\infty)d_A+
+\sum_{i=100}^{274}(c_i+2C_{>i}-c_\infty)d_i.
+$$
+The coefficients in \(Z_*\) are nonnegative. The directed upper bounds are \(c_\infty\le .258988451432109,\ C_{\ge5}\le .459804738181297,\ Z_*\le .000930666068412932098\); use the same \(\text{chosen}\) upper tail prices in this formula when subtracting \(c_\infty\). A replay is below. Using \(d(L_7)>.00969677\), the resulting saving from the old price is strictly greater than \(.00352026\). This gives the stated endpoint \(48.15793564\).
+
+~~~python
+M,R,T,S=100,128,50,10**15
+def up(a,b): return -(-a//b)
+c=[]; d=[]
+for i in range(4*M,T*M):
+    y=i+1-M; price=mass=0; H=[0]
+    for n in range(R):
+        H.append(H[-1]+up(8*S*M*R,3*max(4*M*R,n*y)))
+    for j in range(M,3*M):
+        w=2*min(j-M,3*M-1-j)+1
+        den=(i+j)**4
+        if i<7*M:
+            q=i-4*M; D=840*(4*M+q+1)**4
+            P=256*(252*q*q*M*M+28*q**3*M+q**4)
+            U=y*(D-P)-490*256*q*(i-3*M)*M**3
+            assert U>=0
+            mass+=up(48*S*w*U*(q+1)**3,144*(i-3*M)*M**2*den*D)
+        if i>=5*M:
+            v=68*i-57*(j+1)
+            assert 2*v>=125*(j+1-M)
+            if 2*v<=750*M:
+                price+=up(48*S*w*y*250*M,v*den)
+            else:
+                n=min(R,up(8*R*v,750*y))
+                W=H[n]+(R-n)*up(250*S*M,v)
+                price+=up(48*w*y*W,R*den)
+    c.append(price); d.append(mass)
+b=up(32*S,T*T)+sum(c[275:]); tail=b; Z=0
+for k in range(274,99,-1):
+    Z+=d[k]*(2*tail+c[k]-b)
+    tail+=c[k]
+Z+=sum(d[:100])*(718*S//1000+tail-b)
+assert (b,tail,Z)==(258988451432109,459804738181297,930666068412932097582950840)
+~~~
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
