@@ -1769,6 +1769,46 @@ blocks with $v<0$ only improve the bound up to the same slack. They are strictly
 The missing step from checkpoint 46 is the mixed strip–prime term, not an absolute linear-divisor error. The coefficients in (48.1) can depend on the target; no inference about genuine primality follows from this improved divisor level alone.
 
 
+
+### Forty-ninth checkpoint: an unconditional small-factor Type II estimate for the signed strip
+
+Use the physical unit window and the signed square-root strip $E_b$ of checkpoints 46 and 48. Let $\epsilon>0$ be fixed, $N^\epsilon\le K\le N^{1/72-\epsilon}$, and let $\alpha_k,\beta_l$ be arbitrary coefficients bounded by fixed divisor powers. Then, unconditionally, for every fixed $A>0$,
+$$
+\sum_{\substack{k\sim K,\ l\ge1\\(kl,N)=1}}
+   \alpha_k\beta_l\,w\!\left(\frac{N/2-kl}{H}\right) E_b(N-kl)
+ \ll_A H(\log N)^{-A}.
+\tag{49.1}
+$$
+In particular one may take the small-factor sequence to be the indicator of **genuine primes** in a fixed range of polynomial size. Unlike checkpoint 48, the complementary factor may have arbitrary divisor-bounded coefficients. The range is small and is not enough to replace the full prime detector in checkpoint 46.
+
+**Cauchy and the two congruences.** Freeze the smooth strip at $\sqrt{N/2}$ before taking Cauchy–Schwarz in $l$. The freezing error is $O((H/N)H L^C)$: group $kl=m$, use the divisor multiplicity of $m$, and apply short-interval divisor moments in the smooth central window. The Cauchy factor is $\sum|\beta_l|^2\ll (N/K)L^C$, so the target for the expanded correlation is $O_A(H^2 K/(N L^A))$. On both strip copies open the squarefree condition; write $d_i=[e_i,h_i^2]$ where the strip divisor $e_i=N^{1/2+o(1)}$. Keep the unit conditions $(d_i,Nk_i)=1$ and open $(l,N)=1$ by $c\mid N,\ c\mid l$. Diagonal terms are $O(NL^C)$ and negligible for $K\ge N^\epsilon$. Write $Y=\exp(b_*)$, with $b_*=20(\log L)^3$, and truncate the auxiliary square divisors at $Y$, and the unit inclusion at $c\le Y$. Also discard pairs with $g=(k_1,k_2)>Y$ and any $k_i$ whose squarefull part exceeds $Y$. These errors have arbitrary log savings: the unweighted ambient count is $O(NK)$ and every fixed divisor moment on it is $O(NK L^C)$, by grouping $k_i l$ and using Hölder. The large-$g$ fraction is $O(1/Y)$, the squarefull tail is $O(Y^{-1/2})$ by writing a powerful integer as $u^2v^3$, and the square-divisor tail is controlled by $\sum_{h>Y}1/h^2$ with divisor multiplicity absorbed by Hölder. For the unit inclusion $\sum_{c\mid N,c>Y}1/c$ is small by Rankin at $1/\log L$. All these savings beat any fixed power of $N/H$ as well as powers of $L$.
+
+For $k_1\ne k_2$ put $a=k_1/g,\ a'=k_2/g$, $h=(d_1,d_2)$, $D_i=d_i/h$. The congruences require $h\mid k_2-k_1$ and $(h,k_1k_2)=1$, hence $h\mid a'-a$. With $u=(N-k_1l)/d_1$ the exact congruences are
+$$
+d_1u\equiv N\pmod{agc},\qquad
+a'D_1u\equiv (a'-a)N/h\pmod{aD_2}.
+$$
+Their residues agree modulo $a$. Here $(gc,D_2)=1$ and $(a'D_1,aD_2)=1$. Put $a_0=(a,g^\infty)$ (the full part of $a$ supported on primes dividing $g$), $A_1=a/a_0$, $M_0=a_0gc$. The truncations imply $M_0=N^{o(1)}$ and $(M_0,A_1D_2)=1$. The exact CRT phase for Poisson frequency $t$ of $u$ splits as
+$$
+e\!\left(\frac{tN\overline{d_1}\ \overline{A_1D_2}}{M_0}\right)
+e\!\left(\frac{t((a'-a)N/h)\ \overline{M_0a'D_1}}{A_1D_2}\right),
+\qquad e(z)=\exp(2\pi i z).
+$$
+The first factor is constant or separated after splitting $t,D_1,D_2$ into residue classes modulo $M_0$, at subpolynomial cost.
+
+**Nonzero frequencies.** Work for fixed $k_1,k_2,h,c$ (possible $h$ divide $k_2-k_1$), with the coefficient sequences altered by the small CRT splitting. Normalized by $H/K$, the Poisson multiplier has size $O(hN^{-1+o(1)})$, and smooth decay restricts $|t|\le(K/h)N^\delta$ for arbitrarily small fixed $\delta>0$. The derivative losses in partial summation are at most $N^{O(\delta)+o(1)}$, since the center phase at those frequencies is also of that size in scaled derivatives. The two BC moduli have size at most $(K/h)\sqrt N\,N^{o(1)}$ with sparse coefficient norm product at most $(\sqrt N/h)N^{o(1)}$. The frequency norm is at most $(K/h)^{1/2}N^{\delta/2+o(1)}$. With numerator parameter $(a'-a)N/h$, apply [Bettin–Chandee, Theorem 1](https://arxiv.org/pdf/1502.00769#page=2). The two bracket terms, including the normalized multiplier, give at most
+$$
+N^{O(\delta)+o(1)}\left(N^{-1/40}(K/h)^{9/5}
+                         +N^{-1/16}(K/h)^{15/8}\right).
+$$
+The first exponent gives the limit $1/72$; both save a power with the stated slack. Sum the subpolynomial choices of $h,c$ and dyadic blocks. Only $O(K^2H/N+K)$ pairs have intersecting smooth windows, since $|k_1-k_2|\ll KH/N$. Multiplying their count by $H/K$ gives the required scale for the expanded correlation.
+
+**The zero frequency.** Before splitting the common divisors, the principal term is simply the complete mean of the two divisibility conditions in $l$. Off the prime divisors of $Nk_1k_2(k_1-k_2)$, the zeros of the two linear forms are distinct. The local Euler series is
+$1-2/p^2-(p-1)(p^{-s}+p^{-t})/p^2$ there, as in checkpoint 46. At $p\mid N$ the unit mask supplies $1-1/p$; at the other exceptional primes the constant differs from $1$ by $O(p^{-2})$ and the remaining coefficients are $O(1/p)$, including when the two roots coincide. Divide by the two zeta inverses. The residual has absolute coefficient mass at most a fixed power of $\log L$ and tilted mass at exponents $1/4,1/4$ at most $N^{o(1)}$, uniformly in the pair. As in checkpoint 48, split each harmonic Möbius convolution at the square root of its endpoint, and use the unconditional Möbius PNT below it and the tilted mass above it. Each cutoff gives the same main term independently of its plus or minus sign, so the two strip differences cancel the zero frequency with arbitrary log savings. Restore the auxiliary truncations in the main term by their Euler tails. This proves (49.1).
+
+This covers an additional band of bilinear tests; it does not establish a sign for the mixed strip–prime term. In particular it leaves configurations in which the source factors are all too large to furnish the small Type II variable.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
