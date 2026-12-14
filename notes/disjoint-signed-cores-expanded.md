@@ -86,3 +86,31 @@ for the upper area use the larger wall and the closest point to its
 center $`2a`$, for the lower use the smaller wall and the lesser endpoint
 value with $`e=10^{-6}`$. The root and numerator bounds follow the
 same directions as in the three-tag calculation.
+
+
+## Reduction of the adverse contribution to smaller rank-two and rank-three positives
+
+Put $`W=W_{25}`$ and $`W_\pm=\max(\pm W,0)`$. Define the genuine signed statistic
+$$
+Z_{23}=2[\,W_+1_{n<N/2,\ \Omega(n)=2\ {\rm or}\ 3},\, W_- - W_+\,].
+$$
+All negative smaller-summand rows may be treated together by the compact zero-slope transfer. Indeed
+$$
+2[-W_-1_{n<N/2},W]=2[W_-1_{n<N/2},P]+2[W_-1_{n<N/2},C_{25}]+o(1).
+$$
+The first term includes the four disjoint nonnegative prime pairings already measured. The absolute error for the second term is less than $`2\cdot12000\cdot44\cdot10^{-12}+o(1)`$, by the one- and four-tag upper prices in the finite-square proof.
+
+For the positive smaller-summand ranks other than two and three, the same transfer prices the entire part against $`P`$ and $`C_{25}`$, rather than pricing its positive and negative products separately. Rank four has exact positive angular mass
+$$
+d(W_{4,+})\le\frac{16\pi}{15\cdot20^{3/2}}<.03747.
+$$
+To see this, in the simplex $`\sum_i x_i=1`$ the weight is $`192\prod_i x_i(3-10\sum_i x_i^2)_+`$. The harmonic denominators cancel. The positive set is a three-dimensional ball of radius $`1/\sqrt{20}`$ about $`(1/4,1/4,1/4,1/4)`$, contained in the simplex; projection onto the first three coordinates scales its Euclidean volume by $`1/2`$. Integrate the positive quadratic on that ball and divide by $`4!`$. The rank-five, six and seven weights are nonpositive by the [exact sign formulas](quarter-rough-finite-rank-taper.md#signs-at-the-retained-ranks) and even ranks at least eight vanish. The remaining positive angular mass above rank seven is at most .005074. Ordinary product BV and the prime-arm upper sieve charge at most $`8(.03747+.005074)`$ for these higher positive ranks in the symmetric sum; the half-interval cancels the factor two.
+
+Use the four directed prime receipts from the linked proofs and the same $`C_{25}`$ price for the higher positive part. After the finite-square error, this yields the conservative necessary localization
+$$
+g\ge 1.9334-Z_{23}+o(1).
+$$
+For example, the directed budget is at least
+\(1.75211865+.440454072966+.018520953625+.0627233270438066
+-8(.03747+.005074)-4(12000)(44\cdot10^{-12})-.000000466>1.9334\).
+Thus a null must have $`Z_{23}\ge1.9334-o(1)`$. This condition is not a bound on $`Z_{23}`$; the needed upper bound to exclude a null remains unproved. The four positive receipts are used once, in the first paired term, and are not added independently to this localization.
