@@ -4382,6 +4382,49 @@ Now
 \]
 Here the full norm of \(A\) in the debit is a safe upper on its complementary norm. No implication about the size or sign of the remaining true integral is inferred from this Hilbert norm inequality alone.
 
+### One-hundred-fourth checkpoint: the exact beyond-BV Type II target and a norm-only obstruction
+
+Use full primitive Dirichlet GRH as cited in §92, the GRH parabolic union \(\mathcal U\) of §93, and the genuine tagged \(P,V\). Write \(v_m=G(m/N)\log m\,b(m)\) with the smooth radial guard \(G\) of §99. Let \(D=N^u,E=N^v\) for fixed positive \(u,v\) with \(u+v<.5\). Then the signed complement is, up to \(o(N)\),
+\[
+ \int_{\mathcal U^c} PV e(-N\alpha)\,d\alpha
+ =\sum_{\substack{de+m=N\\d>D,\ e>E}}
+ \mu(d)\left(\sum_{\substack{\ell\mid e\\\ell>E}}\Lambda(\ell)\right)
+ w(de/N)\,v_m .
+\]
+Thus with \(u=v=.249\) it suffices for this tagged route to prove a strictly signed upper below \(.00359M_1\) on a single balanced Type II sum, in which the actual \(V\) sign is still rank three minus rank four plus rank five. This is a target, not an asserted estimate or a Goldbach proof.
+
+Indeed apply the two-cutoff Vaughan identity
+\[
+ \Lambda=\Lambda_{\le E}+\mu_{\le D}*\log
+       -\mu_{\le D}*\Lambda_{\le E}*1+\mu_{>D}*\Lambda_{>E}*1.
+\]
+On the center the first term is zero; prime powers in \(\Lambda\) cost a power. The second and third progressions have levels \(D\) and \(DE\) with fixed slack below the root. The tagged product BV calculation of §92 applies to the actual radial angle weights and these divisor-bounded selectors. In the second term the harmonic Möbius convolution with \(\log(n/d)\) has principal \(\mathfrak S(N)\) by the same inverse-zeta normalization as §82; if a divisor hits a \(V\) label, the restriction to admissible units in the principal is retained. Such changes at prime factors \(\gg N^{.1}\) cost a power after reciprocal averaging. In the third term, at fixed \(\ell\), \(\varphi(d\ell)^{-1}=\varphi(\ell)^{-1}\varphi(d)^{-1}\prod_{p\mid(d,\ell)}(1-1/p)\). The Möbius main now has no logarithmic factor, so its harmonic inverse-zeta zero makes it arbitrarily log-small; \(\ell\) is a prime power and the one altered local factor has uniform bounded moments. Summing its \(\Lambda(\ell)/\varphi(\ell)\) costs only logs. Thus the short terms give \(M_1T_{\rm mod}+o(N)\), exactly the already evaluated parabolic contribution, and subtracting it leaves the stated Type II sum. Different fixed cutoffs under the same level constraint yield the same residual up to \(o(N)\).
+
+**Why a small additional Hilbert-norm gain is not the signed estimate.** There is a compact genuine composite witness \(Z\) for which \(\int_\mathcal U|Z|^2\ll_A NL^{-A}\), while the whole-circle Hilbert interaction with \(V\) is of order \(NL\) and nonzero. This gives a quantitative lower bound on the current Cauchy–Schwarz budget, not a lower bound on the signed \(P,V\) interaction.
+
+Here is an explicit witness. On unordered rank-four labels \(a,x,y,z\) use a nonnegative \(U(a,x,y,z)\) supported in \(a\in(.10,.11)\), \(x,y,z\in(.205,.38)\), symmetric in the last three labels. Take \(U\) to be the box indicator with inner smooth collars of log-size \(L^{-2}\), so the directed constants below survive as \(o(1)\). Set \(Z_4=U\) and
+\[
+ D(a)=\frac16\int U(a,x,y,z)\,\frac{dx\,dy}{xyz},\quad z=1-a-x-y,
+\]
+\[
+ Z_3(a,x,g)=-\frac g2\int U(a,x,y,g-y)\frac{dy}{y(g-y)},\quad g=1-a-x,
+ \qquad Z_2(a,1-a)=2(1-a)D(a).
+\]
+All other ranks vanish. Form the Fourier sequence \(G(m/N)\log m\) times this exact squarefree angular weight. Every short selected-label marginal (total at most .5) is zero: on rank four the only short pairs are \((a,x),(a,y),(a,z)\); their completion integrals cancel the rank-three giant completion exactly. Each \(x\)-type singleton follows from its unique pair with \(a\). The \(a\)-singleton and the empty marginal have cancellations \(D-3D+2D=0\). The collar construction preserves these exact equalities.
+
+For integer transfer on the major union, partition by \(h=(m,q)\), with squarefree \(h\) consisting only of polynomial-sized labels, and expand the lift from \(q/h\) on \(m/h\). All free labels avoid \(q\); allowing the original \(N\)-unit mask only removes finitely many additional primes. Since \(h\le P_*\), its normalized log is below .5 at every central radial point. The all-continuous principal slot product therefore vanishes pointwise by the above marginal identities, including \(h=1\). For the error, the smooth angular collars have log-powered Fourier separation norms in log-prime coordinates; use a radial smooth guard and separate those coordinates exactly. GRH twisted prime-slot errors are \(O(\sqrt Y L^C)\) at polynomial Mellin heights on each free length \(Y\). The all-error product costs \(O((N/h)H_q L^C)\) in squared \(ds\)-norm by radial Plancherel. A mixed principal product has at least one continuous and one error slot; its squared norm costs \(O((N/h)^2N^{-.099}L^C)\) by continuous-slot Mellin decay. Distinct-slot enforcement may use the partition expansion: any repeated block of multiplicity \(j\ge2\) has trivial length at most the square root of its total product scale and acts as an error slot. Summing Gauss lifts and \(q\le P_*\), as in §103, gives \(O(P_*^2 L^C+N^{.901} L^C)\) after \(ds/N\). Thus arbitrary log savings follow from the choice of \(P_*\).
+
+On the whole circle the \(V,Z\) interaction comes only from rank four, where \(b(m)=-4a\) on this box. The directed angular checks are
+\[
+ .13865<D(a)<.16003,\quad .0132<d(Z_4)<.01526,\quad
+ |Z_3|<.618,\quad Z_2<.289,\quad d(Z^2)<3.432\,d(Z_4).
+\]
+For the first, the residual translated simplex has \(S=.385-a\in(.275,.285)\), area \([S^2-3(S-.175)^2]/2\), and product between \(.205\cdot.38\cdot.305\) and \(.3^3\); the other checks follow by the two-label log ratio and \(d(|Z_3|)=3d(Z_4)\), \(d(Z_2)=2d(Z_4)\). The genuine central Hilbert inner products follow by prime-slot PNT and the angular Jacobian of §92. Since \(-d(bZ)\ge .4d(Z_4)\), Parseval and true Cauchy on the complement imply
+\[
+ \int_{\mathcal U^c}|V|^2\ \ge\ (.000615+o(1))\,NL\int G^2 .
+\]
+Meanwhile the prime major-arc energy is \((.5+o(1))NL W_2\) by the GRH pole approximation and \(\sum_{q\le P_*}\mu^2(q)/\varphi(q)\sim \frac12 L\). For the **particular** packet of §103, the norm of the subtracted term is at most \((.011+o(1))\sqrt{NLW_2}\). Hence the Cauchy–Schwarz upper budget from these two norms is itself at least \((.0172+o(1))NL\|w\|_2\|G\|_2\), far above the required \(N\mathfrak S(N)\) scale. This does not preclude better Hilbert projections, and says nothing about a lower bound for the actual signed complement. It does explain why the Type II target must exploit covariance or more cancellation rather than just the small norm decrement already proved.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
