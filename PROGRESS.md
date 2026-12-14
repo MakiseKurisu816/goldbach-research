@@ -3256,7 +3256,7 @@ $$
  {\cal B}(X,Y)=M_1^{-1}\sum_{\substack{m+n=N\\(m,N)=1}}
  w(m/N)\log m\,\log n\,X(m)Y(n).
 $$
-Its orientation is retained; \(w\) need not be symmetric. Put \(P=1_{\rm prime}\) on the central support, take the squarefree half-ramp \(\Phi\) of §80, and put \(V=\Phi-P\). Write \(W=2v\,1_{\Omega=2}-2D\,1_{\Omega=4}\) on squarefree rows, \(D=\min(a,(1/2-d)_+)\) for their ordered extremal exponents \(a,d\), and \(H=V-W\). Thus \(H\) contains precisely the signed even ranks at least six. Let \(g={\cal B}(P,P)\) and \(d(W)\) denote the one-arm angular integral of \(W\). Then
+Its orientation is retained; \(w\) need not be symmetric. Put \(P=1_{\rm prime}\) on the central support, take the squarefree half-ramp \(\Phi\) of §80, and put \(V=\Phi-P\). Write \(W=2v\,1_{\Omega=2}-4D\,1_{\Omega=4}\) on squarefree rows, \(D=\min(a,(1/2-d)_+)\) for their ordered extremal exponents \(a,d\), and \(H=V-W\). Thus \(H\) contains precisely the signed even ranks at least six. Let \(g={\cal B}(P,P)\) and \(d(W)\) denote the one-arm angular integral of \(W\). Then
 $$
  {\cal B}(\Phi,\Phi)=4+o(1),\qquad {\cal B}(V,V)=g+o(1),\qquad
  {\cal B}(\Phi,W)={\cal B}(W,\Phi)=2d(W)+o(1).
