@@ -2620,6 +2620,40 @@ $$
 $$
 For \(a=.02,b=.04,m=8,r_0<1/150\) this is less than \(0.00017\) of the taper model mass, for either parity class, and the no-tag bound is less than \(1.33\cdot10^{-6}\) of that mass. This is a signed arithmetic bound for parity **inside one stated prime-exponent band**. It does not control the full Liouville sign, which includes every factor outside that band.
 
+### Seventieth checkpoint: the fixed-null signed obstruction localizes to balanced high slopes
+
+Let \(\epsilon>0\) be fixed. Call a high slope \(j\) balanced here if \(P^+(j)\le N^{1/2+\epsilon}\). If the central prime-pair term vanishes at a sufficiently large fixed even \(N\), the genuine high-slope discrepancy can be forced on such balanced slopes: there are at least \(N^{5/6-\epsilon'}\) distinct balanced slopes with a fixed relative discrepancy of **one common sign**, for every fixed \(\epsilon'>0\). The sign may depend on the target. This is stronger localization than §66, not a claim that both signs occur within the balanced sector and not a contradiction.
+
+**The exchanged score on a dominant-prime slope.** Choose the small constants of §66 so that at a null the exchanged high score obeys \(\sum W(j)\Delta_j\ge .120M_1+o(M_1)\), where \(W=J+B\) on its original squarefree \(N^\rho\)-rough support, and is zero elsewhere. This numerical margin follows from the closed-block directed bound \(.841748+.0375\) in §66, choosing the strip and rough-removal errors smaller than the remaining slack. Put \(\delta=\rho/2\), \(\alpha=1/6\), \(u=1-t_j\), and work on \(\delta\le u\le\alpha\). On an unbalanced slope \(j=aP\) with \(P>N^{1/2+\epsilon}\) that prime is unique, and \(t_a<1/2-u-\epsilon\). Define \(g(a,u)=0\) if \(a\) is not squarefree and \(N^\rho\)-rough. Otherwise set
+$$
+\begin{split}
+g(a,u)={}&F(a)^2 V(a)\\
+&+\frac{1_{\rho<u\le\alpha,\ u<t_{P^-(a)}}}{u}
+\left((1-u-t_a)V(a)D_f(a,u)^2
+ +\sum_{\substack{q\mid a,\ q\ \mathrm{prime}\\t_q>\alpha}}
+   t_q V(a/q)D_f(a/q,u)^2\right).
+\end{split}
+$$
+Here \(V,D_f,F\) are those of §66 and \(t_{P^-(1)}=+\infty\). Then \(g(a,u)=W(j)\) exactly on unbalanced slopes, even if the original rough/squarefree support fails. Indeed \(F,V,D_f\) never see the dominant prime in the relevant divisors. For each label \(q>\alpha\) in the exchange, the condition \(t_{j/q}+u<5/6\) is precisely \(t_q>\alpha\). The common least-factor condition is \(u<t_{P^-(a)}\); removing any eligible \(q\mid a\) cannot change it for \(u\le\alpha\). The lower plateau cutoff \(b_0\) is automatic for \(q\mid a\) and, when \(q=P\), the difference \(D_f(a,u)\) is already zero if \(t_a+u\le b_0\). The factor \(1-u-t_a\) is the exponent of \(P\). Thus \(g(a,u)\) is bounded and uniformly piecewise Lipschitz in \(u\) for fixed \(\rho,f\), with only the moving breakpoint \(u=t_{P^-(a)}\) and the fixed cutoff \(\rho\). The cutoff in \(V\) depends only on \(a\) and is not frozen.
+
+**Calibrated removal by divisor inversion.** Choose a short smooth divisor taper \(R\) with support exponent \(r_0<\min(\rho,\epsilon/8)\); it equals one on every \(N^\rho\)-rough integer. Partition \([\delta,\alpha]\) into fixed bins \(I\) of maximum width \(h<\epsilon/4\), split at \(\rho\). Choose \(u_I\in I\) and put \(\lambda_I=1/2-\sup I-\epsilon/2\). Define the test on its bin by
+$$
+Z(j)=R(j)^2\sum_{\substack{d\mid j\\ t_d\le\lambda_I}} U_I(d),
+\qquad
+U_I(d)=\sum_{e\mid d}\mu(d/e)\,g(e,u_I).
+$$
+The coefficients are divisor-bounded. Expanding \(R^2\) leaves every calibration modulus at exponent at most \(\lambda_I+2r_0<1/2-\sup I\), so differencing the two moving cutoffs in (42.1) gives \(\sum Z(j)\Delta_j=o(M_1)\) for every fixed partition. For an unbalanced \(j=aP\), all divisors of \(a\) and none involving \(P\) are present. Exact Möbius inversion gives \(Z(j)=g(a,u_I)\): when \(g\ne0\), \(R(j)=1\), and if \(a\) is not clean the inversion gives zero anyway. It is important **not** to trim the intermediate \(U_I(d)\) to rough \(d\).
+
+The smooth freezing error on these unbalanced slopes is \(O_{\rho,f}(h)M_1+o(M_1)\), using fixed rough reciprocal mass and the arithmetic cap of §62. For the moving breakpoint, fix a rough \(a\) and sum the companion \(P\) over the band \(|1-t_a-t_P-t_{P^-(a)}|\le h\). By Mertens its relative reciprocal mass is \(O(h+1/\log N)\), uniformly in \(a\); summing \(H(a)/a\) over those rough \(a\) is bounded depending on \(\rho\). The actual error follows by the same cap. The fixed cutoff at \(\rho\) was a bin boundary. Consequently the entire dominant sector of \((W-Z)\Delta\) has only arbitrarily small fixed signed mass, after choosing \(h\) sufficiently small.
+
+**Extract a true balanced sign population.** Globally \(|Z|\ll_{\rho,f} R^2\tau(j)^2\). The Fourier–Euler estimate of §65 with two extra divisor powers gives a bounded model moment and bounds its weighted mass on \(P^-(j)\le N^\zeta\) by \(O_{R,\rho,f}(\zeta^2)M_1+o(M_1)\): a forced small prime contributes \(|1-p^{it/\log N}|^2/p\) times a bounded local divisor-power factor, and the unrestricted Euler growth is polynomial in the Fourier frequency. The corresponding actual mass is bounded by the fixed-\(\delta\) sieve cap. Squares of primes \(>N^\zeta\) cost \(N^{-\zeta+o(1)}M_1\) by reciprocal summation. Choose a new tiny \(\zeta<\rho\) after the partition and taper; this second roughness removal is needed only on balanced slopes. Therefore
+$$
+\sum_{\substack{N^{5/6}\le j<N^{1-\delta}\\P^+(j)\le N^{1/2+\epsilon}\\
+j\ {\rm squarefree},\ P^-(j)>N^\zeta}}
+(W(j)-Z(j))\Delta_j\ \ge\ .11M_1
+$$
+eventually at a null. The remaining weight is bounded since fixed-rough squarefree slopes have at most \(1/\zeta\) prime factors. Their total model mass is \(O_\zeta(M_1)\). Removing \(|\Delta_j|\le c M_j\) with a sufficiently small fixed \(c>0\) leaves at least \(.10M_1\) of the signed sum. One of the two common signs of \(\Delta_j\) supplies at least half of this; by the fixed-slope upper bound and bounded weight it carries \(\gg M_1\) of model mass. Since \(M_j\le N^{1/6+o(1)}\) there, its cardinality is at least \(N^{5/6-\epsilon'}\) for every fixed \(\epsilon'>0\). The remaining arithmetic task is to estimate the signed residual on these genuinely balanced rows.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
