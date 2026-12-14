@@ -30,6 +30,8 @@ Let $`D\ge g`$ be the added $`J`$ mass in (ii). Removed prime pairs contribute z
 
 This excludes the specified transfer as a way to erase positive $`g`$ while preserving the extra moment exactly. It does not apply to every reweighting, to the [simple four-block reweighting](signed-shell-null-reweighting.md) without (iii), or to the original arithmetic rows as a proof of positivity. Preserving only an asymptotic moment still allows $`g=o(1)`$.
 
+**Shorter-modulus variants, under an extra condition on recipients.** If recipients have no labels in $`I_{.15}`$, the single probe $`T(0.8\omega_{I_{.34}}+0.2\omega_{I_{.15}})`$ drops by at least $`2g/5`$. If they have no labels in $`I_{.17}`$, the probe $`T(\omega_{I_{.34}}+\omega_{I_{.17}})/2`$ drops by at least $`g/2`$. Both use moduli at most $`N^{.349}`$. To see this, write $`r=\Delta\omega_{I_{.34}}\ge1`$ and let $`h\le2`$ count donor labels above 0.34, so $`\Delta J\le r+h`$. For the first probe, $`0.8r\ge0.4(r+h)`$ if $`h\le1`$; if $`h=2`$, at least two of the four donor labels must lie below 0.15, since $`2(.34)+3(.15)>1`$. For the second probe at least $`h`$ of the four donor labels must lie below 0.17: the prohibitive exponent sums for $`h=1,2`$ are $`.34+4(.17)>1`$ and $`2(.34)+3(.17)>1`$. These are conditional refinements of the detection inequality, not a new assertion about the available transfer mass.
+
 ## Checked secondary result: factor-restricted exponent 0.699691
 
 The [1+1.699695 preprint](../papers/factor-restricted-goldbach-1.699695/README.md) extends to 1+1.699691 with the same analytic inputs, signed chart at 0.7, and fixed thin-strip level 0.5881. This concerns sufficiently large even targets, without a new effective starting point.
