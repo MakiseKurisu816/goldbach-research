@@ -65,3 +65,17 @@ Using the same directed recurrences with $`H=821300`$, also propagate upper boun
 - independently replayed upper $`F_*(y/2)`$ and lower $`f_*(y/2)`$ give an upper price numerator $`12377216346013819526779780328016`$ at scale $`10^{30}`$.
 
 These give a gap $`>.42550`$ from $`d_4^2`$ and a relative gap $`>.033235`$. A separate lower bound $`[A_{\le4},A_{\le4}]\ge .96677\,d_4^2-o(1)`$, uniformly on large even targets at this same cutoff, would therefore suffice. The lower bound is still open.
+
+
+## An actual baseline lower bound
+
+The same disjoint identity also gives a true lower bound, rather than just a sufficient target. Use $`[A_{\le4},Z]\ge l\,d_4+o(1)`$ by the ordinary lower sieve on the product boxes, $`[P,Z]\le u+o(1)`$, $`[P,F]\ge0`$, and $`[A_{\le4},F]\le[Z,F]\le u(d-d_4)+o(1)`$. Therefore
+$$
+[A_{\le4},A_{\le4}]\ge l\,d_4-u(1+d-d_4)+g-o(1).
+$$
+At $`y=8.213`$, conservative upward and downward endpoint sieve values at scale $`10^{15}`$ are $`F_*^+=1172310703312304`$ and $`f_*^-=1133524326395966`$. Combining the upper bounds for $`d,F_*`$ and lower bounds for $`d_4,f_*`$ gives
+$$
+[A_{\le4},A_{\le4}]\ge 11.378520078806421+g-o(1)
+ \ge .88874\,d_4^2+g-o(1).
+$$
+The first displayed decimal is rounded downward. Comparing with the $`96.677\%`$ sufficient target leaves about $`0.999`$ in absolute normalized units, or about 7.8 percentage points of $`d_4^2`$, even after dropping the unknown nonnegative $`g`$ from this actual lower bound.
