@@ -3530,6 +3530,70 @@ assert (C,T)==(3476694148290,2221230535400)
 ~~~
 Here \(H,I,J\) are rounded upper, lower, upper respectively, in units \(10^{-12}\); their integer values are \(4977533018302,398851048492,125932957880\). The certified sufficient expression is below \(3.997911\). The two lower sums \(C,T\) are respectively lower bounds for \(\int_0^{1/2}2t(u)\,du\) and \(\int_0^{1/2}t(u)p(u)\,du\) in the same units. Thus the square terms cancel in the dual lower bound, leaving the claimed numerical obstruction. This rules out changing only the additive square coefficients and the single low-tag receipt in this specific repair; a genuinely joint estimate or a different witness remains open.
 
+### Eighty-fifth checkpoint: a fixed-target signed floor above rank three
+
+Use the same genuine central prime-arm measure, unit restriction, and fixed-cutoff limits as §81. Set \(J=Z-W/4\), \(c=9/64\), and let \(R\) indicate that every prime factor of \(m=N-p\) exceeds \(N^{1/6}\). Write \(H=\langle 1_{\Omega\ge4}J\rangle\) for the full **signed** higher-rank sum, \(C=\langle1_{\Omega=1}\rangle\), and \(D_2(v)=v(16v^2-13v+3)\) for the positive rank-two debit. Then
+$$
+H\ \ge\ .1531215+\tfrac7{64}C+U_2+U_3-o(1),\qquad
+U_2=\langle D_2-cR\rangle_{\Omega=2},\qquad
+U_3=\langle(-J-cR)_+\rangle_{\Omega=3}.
+$$
+Both \(U_i\) are nonnegative: \(D_2-c=16(v-3/8)^2(v-1/16)\) on the rough rank-two range and \(D_2\ge0\) everywhere. This improves the mandatory actual replacement floor, not the \(8B\) ledger, and does not bound \(H\) from above or exclude a null.
+
+Indeed \(J\) has total \(o(1)\) and prime value \(-1/4\). Decomposing the rank-three positive and negative parts **after** adding \(cR\) gives
+$$
+H=\tfrac7{64}C+U_2+U_3+c\langle R\rangle
+  -\langle(J+cR)_+\rangle_{\Omega=3}
+  -c\langle R\rangle_{\Omega=4,5}+o(1).
+$$
+Ranks at least six cannot occur on \(R\), since \(m<N\). Repeated prime factors on \(R\) cost a power, and all three charged rough pieces lie within any fixed §81 cutoff below \(1/6\). Boundary shifts between \(\log N\) and \(\log m\) vanish by fixed interval approximation and the same sieve upper bounds. No absolute values of high-rank signed contributions have been inserted into \(H\).
+
+Apply the untagged lower sieve of §43 with \(z=1/6\) and level \(t=111/200\); its first lower slot is at most \(z<.2204\) and the same packing and endpoint slack apply. Thus \(c\langle R\rangle\ge 2c\log(2.33)/t-o(1)>.428649459920-o(1)\). For the switched rank-three upper estimate the shortest prime supplies the Siegel–Walfisz slot on \([1/6,1/3]\), exactly within §43's packing range. Sieve \(N-abc\) at level \(t\), cutoff \(t/3\), and use upper multiplier \(2/t\) on the ordered angular integral. Reverse the original window \(w(p/N)\) in this switch, keeping its integral unchanged. The compact rank-four and rank-five rough terms have angular upper multiplier \(4+o(1)\) by §62 with the least prime as a polynomial-length anchor and the ordered remaining product as its coefficient.
+
+For the triple integral write the ordered exponents as \(u,(1-u)/2-q,(1-u)/2+q\), \(0\le q\le(1-3u)/2\). Direct substitution in §81 gives
+$$
+J_3=\begin{cases}
+  15u^2/2-12u^3-u-(22-48u)q^2,&q\le u/2,\\
+  -u(1-u)+2uq,&q\ge u/2 .
+\end{cases}
+$$
+It is nonpositive for \(u\le1/6\). The first constant term is increasing on \([1/6,1/3]\); the second is bounded above by \(-a(1-a)+2bq\) for \(a\le u\le b\). The ordered angular measure is \(du\,dq/[u((1-u)^2/4-q^2)]\), with no permutation multiplicity. The following directed rational sums certify the triple debit and the rough rank-four and rank-five debit. In the last recurrence the lower limits are the convolution support cutoffs; on each cell use the upper previous value and the lower reciprocal denominator.
+
+~~~python
+from fractions import Fraction as F
+m,n,U=500,16,10**12
+c,t=F(9,64),F(111,200)
+def up(x): return -(-x.numerator//x.denominator)
+T=0
+for i in range(m,2*m):
+    a,b=F(i,6*m),F(i+1,6*m)
+    Q=(1-3*a)/2; P=min(Q,b/2); R=min(Q,a/2)
+    for L,H,D,E,G in [(0,P,c+15*b*b/2-12*b**3-b,0,48*b-22),
+                      (R,Q,c-a*(1-a),2*b,0)]:
+        if H==L: continue
+        for j in range(n):
+            x=L+(H-L)*j/n; y=x+(H-L)/n
+            assert D+E*x+G*x*x>=0 and D+E*y+G*y*y>=0
+            d=a*((1-b)**2/4-y*y)
+            assert d>0
+            f=D*(y-x)+E*(y*y-x*x)/2+G*(y**3-x**3)/3
+            T+=up(U*2*f/(6*m*t*d))
+L=2000; p=[0]*L+[U]*(5*L+1); M=0
+for h in range(2,6):
+    q=[0]*(6*L+1)
+    for i in range(h*L+1,6*L+1):
+        j=i-L-1
+        q[i]=q[i-1]+(p[j+1]+j-1)//j
+    if h>=4: M+=q[-1]
+    p=q
+s=F(133,333)
+B=int(U*4*c/t*sum(s**k/k for k in range(1,36,2)))
+A=up(4*c*M)
+assert (B,T,M,A,B-T-A)==(428649459921,232934021656,75722492380,42593901964,153121536301)
+~~~
+
+At a null the full signed higher-rank mass must therefore exceed .15312 even before charging \(U_2+U_3\). An exclusion would need an independent correlated restriction under the null on \(H-U_2-U_3\); the floor alone does not supply one.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
