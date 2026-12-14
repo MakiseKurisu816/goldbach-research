@@ -277,6 +277,34 @@ All these costs are $o(X/(LZ^5))$ for fixed $\theta<1$. Keep the same number $T\
 
 This is an obstruction on the actual row geometry, with a Boolean label on both arms and a growing arithmetic roughness condition. It is not a counterexample for genuine primes, does not match arbitrary weighted divisor observables, and does not eliminate the possibility that a truly joint arithmetic constraint suffices.
 
+### Eleventh checkpoint: two quantitative sufficient sign tests
+
+These tests concern different carriers. Neither inequality needed for positivity has yet been proved.
+
+**Centered energy on the true two-arm rough support.** Let $f$ be a nonzero, nonnegative smooth symmetric function supported on $(.26,.74)$, $L=\log N$, $m=N-n$, $p_n=1_{n\ {\rm prime}}$, $r_n=1_{P^-(n)>N^{1/8}}$, and $w_n=f(n/N)^2$. Normalize by $B=\mathfrak S(N)N\int f^2/L^2$. Let $A=\sum w_n p_n r_m$, $T=\sum w_n r_n r_m$, $\alpha=A/T$ and $g=\sum w_n p_n p_m$. The centered coefficients
+$$
+d_n=f(n/N)r_m(p_n-\alpha r_n)
+$$
+satisfy the exact relations $\sum d_n^2=A(1-\alpha)$ and $\sum d_nd_m=g-\alpha A$. Both use the same actual integers; the latter uses symmetry of $f$.
+
+The lower linear sieve at level approaching $N^{1/2}$ (after taking the $N$-limit) has $s\to4$, and yields $A\ge(4\log 3-o(1))B$ by the [linear sieve functions](https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/weighted-sieves-with-switching/986429394BA969687D48224E177E2F1C) and prime Bombieri–Vinogradov. The two-root Selberg upper sieve at divisor cutoff $D=\sqrt N/L^{10}$ gives $T\le(80e^{-2\gamma}+o(1))B$. For the latter constant, normalize the full Selberg reciprocal-product weights to the associated independent Bernoulli law; $\log d/\log(N^{1/8})$ has mean at most $2+o(1)$ and variance at most $1+o(1)$. Cantelli leaves at least $4/5-o(1)$ of the reciprocal mass below $D$, costing at most a factor $5/4$ in the upper sieve. The CRT error is $O(D^2L^2)=o(B)$.
+
+Take the **complete** reduced numerator frame $P<q\le2P$ at $P=N/\sqrt L$, with weights $\zeta(2)/(Pq)$. For $Z_{qa}=e(-Na/(2q))\sum_n d_ne(an/q)$, let $E$ and $Y$ be the weighted sums of $|Z_{qa}|^2$ and $(\Im Z_{qa})^2$. Then
+$$
+ E=A(1-\alpha)+o(B),\qquad E-2Y=g-\alpha A+o(B)
+$$
+unconditionally. In the [finite delta identity](notes/direct-finite-prime-band.md), invert the sharp denominator window and trim the inverse weight below $\delta=L^{-1/3}$, with a logarithmic-mean correction on $[\delta/2,\delta)$. The unwanted small denominators cost $O_f(B\delta\log L)$ by the additive large sieve. The complementary term has moduli $O(\sqrt L/\delta)$, kernel $O((\log L)^2)$ and contribution $O_f(L^{4/3}(\log L)^2\|d\|_1^2/N)=o(B)$, using the same two-root upper sieve to get $\|d\|_1=O_f(B)$. This step does not require distribution estimates on $d$ itself.
+
+Thus $Y\le .60 E$ for this particular weight would imply $g>.039 B$ for sufficiently large even $N$. Conversely, if $g=0$, then $\alpha\le 1/2$ and $Y/E\ge .60551156-o(1)$. This is a fixed-margin sign problem, not a proof that the upper bound on $Y$ holds. It should not be transferred to the plain prime coefficients or to exactly primitive character sums.
+
+**A spectral counting threshold.** For the [Li–Liu operator and Fredholm function](https://hexagonmath.org/2612.01076v1), use the primitive Dirichlet GRH input, which is covered by the [independent check of the OpenAI Lean release](https://www.math.uwaterloo.ca/~mrubinst/openai_erh/) and the [independent check of Alpöge–Claude](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/). With $\delta=(\mathfrak S/N)^{1/2}L^{3/2}$ and $M=\sqrt{\mathfrak S/\delta}$, a sufficient condition is that the total multiplicity of real zeros of $X_N$ in $(1/2,1)$ be at most $(\sqrt{2\pi}/e-\epsilon)M$ for some fixed $\epsilon>0$ and all sufficiently large even $N$. This is only a sufficient threshold; the upper bound is not established.
+
+Here is the central compression giving the constant. Fix $0<a<1/2$ and use a symmetric real test $\phi$ supported on $[a,1-a]$, vanishing at the endpoints and at $1/2$. Use $f_+(u)=\sqrt{(1-u)/u}\,\phi(u)$ and additionally $f_-(u)=\operatorname{sgn}(1/2-u) f_+(u)$. The products $f_\pm(u) f_\pm(1-u)$ are respectively $+\phi^2$ and $-\phi^2$. The calculation of Li–Liu (7.12) extends to these real, possibly asymmetric $H^1$ tests by smooth approximation: the continuous difference kernel vanishes at integers $k\ge1$, the sum kernel vanishes at integers $k\ge2$, and their combined Mellin pole cancels irrespective of symmetry of $f$. The latter only needs $2\int C=\int J=(\int f)^2$ in the notation of their continuous calculation. Thus for the two choices, the respective forms of $T_N$ and $-T_N$ on the corresponding test spaces are $\mathfrak S\int\phi^2$ minus the same nonnegative weighted Goldbach count. Conjugation $h(s)\mapsto\overline{h(\bar s)}$ commutes with the operator, and fixes the Riesz vector of a real $f$, so the real test spaces complexify with the same positive dimensions for min–max.
+
+Formula (7.15), uniformly on the fixed window, gives a Hardy norm with derivative coefficient $c_0u(1-u)$ and a bounded zeroth-order term, where $c_0=e^2/(2\pi)$, up to relative $O_a(1/L)$. On the half-window the Liouville change of variable has length $\ell_a=\arcsin(1-2a)$. The first Dirichlet sine modes have frequencies $j\pi/\ell_a$. Consequently absence of true prime pairs forces at least $(C_a-o(1))M$ eigenvalues past $\delta$ on **each** sign, where $C_a=\ell_a/(\pi\sqrt{c_0})$; weighted proper prime powers are negligible in these trial spaces. A fixed deficit in either sign gives a fixed positive weighted pair mass: intersect the first $(C_a-\epsilon')M$ sine modes with the orthogonal complement of the large spectral directions, apply the form inequality on that intersection, and use the pointwise Bessel bound $O_a(M)$ for its $L^2$-orthonormal basis. This yields $\gg_\epsilon N\mathfrak S(N)/L^2$ actual prime pairs. In the full operator the two signs together correspond to the real zero count by Li–Liu Proposition 6.3. Choosing $a$ small but fixed makes $2C_a$ approach $\sqrt{2\pi}/e$.
+
+A local compression estimate cannot be substituted for the missing full count. The repository's present upper bound is larger than the sufficient scale by a factor of order $L^{3/2}/\sqrt{\mathfrak S(N)}$. Nor does adopting the external GRH result establish Hypothesis S.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
