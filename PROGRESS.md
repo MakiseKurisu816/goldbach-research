@@ -2654,6 +2654,56 @@ j\ {\rm squarefree},\ P^-(j)>N^\zeta}}
 $$
 eventually at a null. The remaining weight is bounded since fixed-rough squarefree slopes have at most \(1/\zeta\) prime factors. Their total model mass is \(O_\zeta(M_1)\). Removing \(|\Delta_j|\le c M_j\) with a sufficiently small fixed \(c>0\) leaves at least \(.10M_1\) of the signed sum. One of the two common signs of \(\Delta_j\) supplies at least half of this; by the fixed-slope upper bound and bounded weight it carries \(\gg M_1\) of model mass. Since \(M_j\le N^{1/6+o(1)}\) there, its cardinality is at least \(N^{5/6-\epsilon'}\) for every fixed \(\epsilon'>0\). The remaining arithmetic task is to estimate the signed residual on these genuinely balanced rows.
 
+### Seventy-first checkpoint: an exact divisor-approximation obstruction on the true weighted rows
+
+Use the short **linear** taper \(R(k)\) of §67 with transition width \(b=b_1-b_0>0\), support exponent \(b_1\), and \(2b_1+1/6<1/2\). Let \(\mathcal H=[N^{5/6},N^T)\), \(5/6<T<1\), and put
+$$
+ B(n)=1_{(n,N)=1}\!\!\sum_{\substack{kq=n,\ k\in\mathcal H\\q\ {\rm prime}}}
+     R(k)^2\lambda(k)\log q,\qquad D(n)=|B(n)|,
+$$
+for \(0<n<N\). Thus \(D\) is exactly the same sum with \(\lambda(k)\) omitted, since all labels at a fixed \(n\) have \(\lambda(k)=-\lambda(n)\). Write \(\vartheta(m)=1_{m\ {\rm prime}}\log m\) and use \(m=N-n\), \(w=w(m/N)\). The target signed count is \(Z=\sum_n B(n)w\vartheta(m)\).
+
+**A dual orthogonality on true rows.** For any fixed \(\kappa>0\), any single divisor polynomial \(U(m)=\sum_{d\mid m,\ d\le N^{1-\kappa}}a_d\) with \(|a_d|\le(\log N)^C\tau(d)^C\) satisfies
+$$
+\sum_{n}D(n) w\,\lambda(m) U(m)=O_A(N(\log N)^{-A})
+$$
+for every fixed \(A>0\), uniformly even if the coefficients depend on the target. Here the Liouville sign is on the **reflected \(m\)-arm**, not the \(n\)-arm of \(B\).
+
+To prove this, expand the two divisors in \(R(k)^2\) in \(D(n)\). For each prime \(q\) and lcm \(l\le N^{2b_1}\) the opposite progression is \(m\equiv N\bmod ql\), with shift \(N\) a unit because \(D(n)\) has the unit mask. The condition \(n/q\in\mathcal H\) is a single interval for \(m\) at that \(q\). The modulus is at most \(N^{1/6+2b_1}\); its combined multiplicity, including the logarithm, is divisor-bounded times a log power. On \(m=dr\) the signed polynomial coefficients are \(a_d\lambda(d)\lambda(r)\). Both \(d,r\) are units at \(N\), and at any contributing residue modulus; the new \(r\)-slot has polynomial length since \(m\) is central and \(d\le N^{1-\kappa}\).
+
+For \(d\) above a sufficiently large log power, apply the primitive character large-sieve estimate of §62 to \(d\) and \(r\) on dyads, with the exact imprimitive masks in each slot. The terms \(1/\sqrt d\) and \(1/\sqrt r\) are then negligible to the required log order. Small and principal conductors cost an arbitrary log saving by unit Liouville Siegel–Walfisz on \(r\). This version with \((r,h)=1\), \(h\) polynomial in \(N\), follows from the square convolution of \(\lambda\), the ordinary Möbius Siegel–Walfisz estimate, and the same finite Euler corrections as §67. In particular it handles imprimitive masks rather than replacing them by primitive ones.
+
+For \(d\) below that log power, fix \(d\) and use ordinary level-\(1/2\) Liouville distribution on \(r\), in arbitrary unit residue classes. One can derive exactly the needed version by \(\lambda(r)=\sum_{s^2\mid r}\mu(r/s^2)\), truncating \(s\) at a sufficiently large log power by divisor moments. On the remaining polynomial-length Möbius sum use
+$$
+\mu=2\mu_{\le V}-\mu_{\le V}*\mu_{\le V}*1+\mu_{>V}*\mu_{>V}*1,\qquad V=N^{.05}.
+$$
+The first term is absent, the Type I remainder from the exact unit principal terms costs \(O(\tau(Nql))\) per pair and modulus and is power-small, and the last term is a two-long-factor large-sieve sum with Möbius Siegel–Walfisz on the first factor. The actual moduli have fixed exponent slack below \(1/2\). Uniformly taking the interval endpoints can be done by a log-fine grid and paying the endpoint cells by positive divisor-moment bounds. Extra fixed divisor powers in moduli or dyadic coefficients are absorbed by the same high-divisor-tail and Cauchy estimates as §62. The harmonic principal terms have arbitrary log savings; summing over the expansion of \(D\) preserves the savings. This proves the stated orthogonality with the original weights and unit conditions.
+
+**Sharp consequence for absolute-error replacement.** Since \(\lambda(m)\vartheta(m)=-\vartheta(m)\), the genuine weighted error satisfies
+$$
+ \sum_n D(n)w\,|\vartheta(m)-U(m)|
+ \ \ge\ \sum_n D(n)w\,\vartheta(m)-O_A(N(\log N)^{-A}).
+$$
+Taking \(U=0\) attains the lower bound to that error. Furthermore the right-hand mass, by the two moving-endpoint calibrations of §42, is \(((T-5/6)/b+o(1))M_1\). In particular approximating the prime arm by a single such divisor polynomial and paying its absolute \(D\)-weighted error cannot even save a fixed fraction of the unsigned mass. This is an obstruction on the actual weighted reflected rows, not on a synthetic two-parity array. It does not forbid cancellation in a *signed* replacement, or a test that uses an almost-complete factorization or additional genuine prime information.
+
+**Complementary exact signed leakage identity.** On the same \(B\)-rows, polynomials in the opposite argument with \(a_1=1\), squarefree divisors and much shorter cutoff \(\eta<1/2-b_1\) also satisfy
+$$
+\sum_n B(n) w\log(m) U(m)=O_A(N(\log N)^{-A}).
+$$
+For this direction expand \(R^2\) at a squarefree lcm \(l\), and for each squarefree opposite modulus \(d\) put \(h=(d,l)\), \(j=(d/h,N)\), \(e=d/(hj)\). Terms require \(h\mid N\). Excluding the polynomially large primes \(q\mid N\), which have power-small weight here, write \(k=ljv\). Then
+$$
+ qv\equiv (N/(hj))(l/h)^{-1}\pmod e,\quad
+ X=N/(lj),\qquad e\le N^\eta/(hj)\le\sqrt{X}\,N^{-(1/2-b_1-\eta)}.
+$$
+The residue is a unit, and \(\lambda(k)=\lambda(lj)\lambda(v)\) exactly, including repetitions in \(v\). The high slope interval is kept exactly on \(v\) after dividing by \(lj\); the actual \(q\) band has polynomial lower exponent as \(T<1\). On dyads \(QV\asymp X\) separate \(w(1-qv/X)\log(N(1-qv/X))\) by Mellin inversion and apply the same product large sieve to the prime slot and the Liouville slot. Its small-conductor and principal contributions vanish by Liouville Siegel–Walfisz, and the fixed slack on \(e/\sqrt X\) pays the largest conductors. Summation over \(l,h,j\) costs only log powers against \(X=N/(lj)\), including all expansion coefficients. This proves the identity without inserting a proxy for actual primes. On genuine central prime \(m\), \(U(m)=1\), so
+$$
+ Z=-\sum_{\substack{n\\m=N-n\ {\rm composite}}}
+             B(n)w\log m\,U(m)+o(M_1).
+$$
+For instance take \(\eta=1/3\) and \(U(m)=\sum_{d\mid m,\ d\le N^{1/3}}\mu(d)\). Then any composite with a nonempty product of all its distinct factors \(\le N^{1/3}\) individually, whose product also fits below \(N^{1/3}\), vanishes from the leakage by exact Möbius cancellation. In particular this removes the two-distinct-prime window \(m=p_1p_2\) with \(p_1\le N^{1/3}<p_2\). A nonnegative alternative is \((\sum_{d\mid m,\ d\le N^{1/6}}\mu(d))^2\). The residual *signed* composite leakage is still unbounded at the strength needed to control \(Z\).
+
+There is also an exact large-factor exclusion: a composite \(m\) with \(P^+(m)\ge N^{1-\eta}\) has \(m=P a\), \(1<a<N^\eta<P\), so \(H_\eta(m)=\sum_{d\mid m,d\le N^\eta}\mu(d)=0\). For any fixed \(\eta+\kappa_0<1/2-b_1\), put \(z=N^{\kappa_0/(\log\log N)^2}\) and append to \(H_\eta\) the truncated small-prime inclusion-exclusion through \(J=\lfloor(\log\log N)^2\rfloor\) distinct factors below \(z\). The resulting divisor polynomial has level at most \(N^{\eta+\kappa_0}\) and fixed divisor-power coefficients. It equals \(H_\eta\,1_{P^-(m)\ge z}\) except when there are more than \(J\) small prime factors. The exceptional integer count is \(O_A(N(\log N)^{-A})\) for every \(A\) by the factorial bound \(N(\sum_{p<z}1/p)^J/J!\); Cauchy and shifted divisor moments absorb the weights in the present sum. Thus one may restrict this exact signed composite leakage to \(z\le P^-(m)\le P^+(m)<N^{1-\eta}\), retaining the multiplier \(H_\eta(m)\).
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
