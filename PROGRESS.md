@@ -404,6 +404,22 @@ $$
 $$
 This is a true improvement of the old floor near $7.94914$, not an addition of the overlapping ninth-checkpoint witness. It still does not reach $8$.
 
+### Fifteenth checkpoint: sieve the true composites before centering
+
+This is a coupled improvement for the centered energy in the eleventh and thirteenth checkpoints, not an increment to the separate $8B$ floor.
+
+Write $c_n=r_n-p_n$ on the supported rows. This is the indicator of a genuine rough composite. Symmetry gives $\sum w_n c_n c_{N-n}=T-2A+g$ exactly. On a row with both endpoints clean of the small primes in the thirteenth checkpoint, use the same linear sieve brackets $l_i\le r_i\le u_i$ and subtract the actual prime flag from each bracket. The upper brackets $u_i-p_i$ remain nonnegative. The two-arm product brackets apply to $c_n c_m$; on expansion both introduce $+p_np_m$ exactly once. Subtract $g$ before estimating. This gives
+$
+ \sum_{\rm clean}w_n(l_nu_m+u_nl_m-u_nu_m-p_nl_m-l_np_m)
+ \ \le\ T-2A\ \le\
+ \sum_{\rm clean}w_n(u_nu_m-p_nu_m-u_np_m).
+$
+The integer two-arm terms use the same separated-divisor CRT transfer as in the thirteenth checkpoint. The one-prime terms use the corresponding one-arm Bombieri–Vinogradov transfer, with the small-prime cutoff implemented there and a fixed power of $N$ as margin below the level $N^{1/2}$. Any prime dividing the target but outside the small-prime cutoff contributes a negligible excluded local-density error. No prime-pair estimate is used. With $a=4\log3$ and $b$ as in the thirteenth checkpoint this proves
+$
+ 2ab-b^2-2a-o(1)\ \le\ (T-2A)/B\ \le\ b^2-2b+o(1).
+$
+The endpoints are approximately $10.48448066$ and $11.88007909$. Since $A/B\in[a-o(1),b+o(1)]$, the coupled bounds imply $.21261086-o(1)\le\alpha\le.23338548+o(1)$. In the same complete reduced-numerator frame, $g\ge0$ now implies $Y/E\le.65221828+o(1)$. If $g=0$ then $Y/E\ge.63501003-o(1)$. In particular, a uniform upper bound $Y\le.634E$ on that frame would give $g>(.00698-o(1))B$ for sufficiently large even targets. The needed improvement in the upper bound remains open.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
