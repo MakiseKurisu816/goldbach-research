@@ -420,6 +420,37 @@ $
 $
 The endpoints are approximately $10.48448066$ and $11.88007909$. Since $A/B\in[a-o(1),b+o(1)]$, the coupled bounds imply $.21261086-o(1)\le\alpha\le.23338548+o(1)$. In the same complete reduced-numerator frame, $g\ge0$ now implies $Y/E\le.65221828+o(1)$. If $g=0$ then $Y/E\ge.63501003-o(1)$. In particular, a uniform upper bound $Y\le.634E$ on that frame would give $g>(.00698-o(1))B$ for sufficiently large even targets. The needed improvement in the upper bound remains open.
 
+### Sixteenth checkpoint: a cutoff for the full Hardy spectrum
+
+Under Li–Liu's Dirichlet GRH input this cuts off both extreme physical tails with an error smaller than the spectral threshold $\delta_N$. Unlike the earlier count on a prescribed central compression, the conclusion compares counts for the **full** operator and a growing compression. It provides no bound yet on the counts inside that compression.
+
+Use the physical variable $t=Nu$, $x=\log t$, and write a physical test as $t^{-1/2}\varphi(\log t)$. Let $L=\log N$, $\alpha=1/L$, and $\beta=1/8$. In [Li–Liu, §§6.5 and 7.2](https://hexagonmath.org/pdf/2612.01076v1), the squared Hardy norm of the test vector is
+$
+ 2\pi Q_\alpha(\varphi)=\int_{\mathbb R}w_\alpha(x)|\varphi(x)-\varphi'(x)|^2dx,\qquad
+ w_\alpha(x)=(e^{-2\alpha x}+e^{-2\beta x})^{-1}.
+$
+On compact smooth tests this is equally the integral of $w_\alpha|\varphi'|^2+(w_\alpha+w_\alpha')|\varphi|^2$. The completion gives all Hardy test vectors: under the strip Fourier isometry the functional is represented by $\varphi-\varphi'$, and $(1-\partial_x)^{-1}r=\int_0^\infty e^{-v}r(x+v)\,dv$ is bounded in $L^2(w_\alpha dx)$ by monotonicity of the weight. Its output and derivative lie in the weighted first Sobolev space, where compact smooth functions are dense by cutoff and mollification. These identities apply to complex tests by polarization.
+
+Write $B_N$ for the residual form. For compact smooth tests its physical expression is independent of the strip's left boundary: evaluate both strips on the same permitted Mellin contour, as in Li–Liu's §7. For the mixed form with the first test supported on $x\ge R>L$, choose the left boundary $\alpha'=1/R$. On the whole line $w_{\alpha'}\le2w_\alpha$, and on $x\ge R$ the stronger ratio is $2e^{-2(\alpha-\alpha')R}$. Proposition 6.5 and §6.5 bound the norm on the new strip by $O(L^2+R^2)$. Consequently the mixed form against an arbitrary second test has norm $O(R^2e^{-R/L})$ in the original Hardy norm.
+
+For the mixed form with the first physical test supported on $0<t<1$, both discrete terms vanish. The polarized continuous model of (7.12) reduces, up to the normalization of the mixed form, to
+$
+ \sum_{k\ge1}\mathfrak S(kN)\int_0^1 f(t)\big(\overline{g(kN+t)}-\overline{g(kN-t)}\big)\,dt.
+$
+The sum/difference cancellation matters. For $g(y)=y^{-1/2}\psi(\log y)$ the difference is bounded by $O(\sqrt t/(kN))$ times the $L^2$ norm of $\psi'-\psi/2$ on the logarithmic image of $[kN-1,kN+1]$. These intervals are disjoint. Since $\sum_{k\ge1}\mathfrak S(kN)^2/k^2\ll\mathfrak S(N)^2$, and $\int_0^1\sqrt t\,|f(t)|\,dt\ll Q_\alpha(f)^{1/2}$ in physical notation, this mixed tail has norm $O(\mathfrak S(N)/N)$.
+
+Choose a smooth multiplier $A$ equal to one for $0\le x\le R$ and zero outside $[-W,R+W]$, with transitions of width $W=\log L$ and derivative $O(1/W)$. Its Hardy norm is at most $1+O(1/W)$ by the integrated Sobolev identity. Expanding $B_N(f,g)-B_N(Af,Ag)$ as two mixed tails bounds its norm by
+$
+ \epsilon_N\ll \mathfrak S(N)/N+R^2e^{-R/L}.
+$
+For any fixed $\rho>0$, $R=(1/2+\rho)L^2$ makes this $o(\delta_N)$. Let $n^\pm_{\mathrm{band}}$ be the signed counts for the closed test subspace supported in the resulting physical band $[e^{-W},e^{R+W}]$. Min–max gives, for a constant $C$ independent of $N$,
+$
+ n^\pm_{\mathrm{band}}(\delta_N)
+ \ \le\ n^\pm_{\mathrm{full}}(\delta_N)
+ \ \le\ n^\pm_{\mathrm{band}}\!\left(\frac{\delta_N-\epsilon_N}{(1+C/W)^2}\right).
+$
+For the weaker objective of operator norm $o(\mathfrak S(N))$, the same proof allows $R=(2+\rho)L\log L$. Both upper endpoints still grow faster than any fixed power of $N$. Neither the fixed-band estimates nor this cutoff give the needed uniform control on the intervening scales or prove Hypothesis S.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
