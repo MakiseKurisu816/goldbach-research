@@ -3980,6 +3980,43 @@ Bin the real parts in steps \(1/\log N\). From \(1/2\) to \(7/8\) the weighted c
 **Actual signed pairing.** Restrict to the disjoint assigned domains before pairing with \(V\). Parseval bounds \(\int_{\mathcal U}|V|^2\ll N(\log N)^2\); hence the total error after pairing is \(O_\eta(N^{1-\eta/4}\log N)=o(N)\). The assigned principal term at \(|s|>(\log N)^B\) is also negligible: even counting overlaps its square is bounded by
 \(N\sum_{q\le P_*}1/\varphi(q)\int_{|s|>(\log N)^B}|W_s(1)|^2\,ds\), and \(W_s(1)\) decays rapidly. All logarithmic cores are intact under assignment, since reduced centers are separated by at least \(P_*^{-2}\gg(\log N)^B/N\). In that core the available denominators at fixed \(s\) satisfy \(q\le P_*/\max(1,|s|^{3/5})\). The absolute product-BV error estimates from §92 work with this variable truncation, and the singular-series tail above the truncated cutoff is still smaller than any log power. The same smooth radial convolution with the genuine tagged continuum measure therefore gives \(M_1T_{\rm mod}\). No duplicated main term is taken on overlapping arcs.
 
+### Ninety-fourth checkpoint: remove the pointwise amplitude cap for short pair-color trades
+
+This strengthens the **model exclusion** of §90, not an arithmetic exclusion of a Goldbach exception. Suppose \(B(x,y)\) is a symmetric measurable nonnegative pair weight, supported on \(x+y\le1/2\). Put
+\[
+ g=2\sum_{i<j}B(x_i,x_j),\qquad f=1+\lambda(1-g),\quad \lambda=(-1)^\Omega.
+\]
+Require only that \(\sum_{i<j}B(x_i,x_j)\le1\) almost everywhere on each even-rank reciprocal simplex, so the model density is nonnegative. No pointwise cap \(A\le1\) on intensity relative to size-biased sampling is assumed. If this model matches the genuine signed probes below, its support is in fact \(x+y\le.410\) up to null sets and its settlement obeys \(d(fW)<1.97101\). Thus it cannot reach 2 within this class. Long pair weights, signed pair weights, and genuine nulls without such an angular representation are not covered.
+
+**Admissibility supplies an envelope.** For any integers \(n,m\ge1\) and \(nx+my<1\), fill an even simplex with \(n\) labels near \(x\), \(m\) near \(y\), and one or two filler labels. Integrate over small product boxes and use nonnegativity of all pair weights. Lebesgue differentiation gives \(nmB(x,y)\le1\) at almost every \((x,y)\); the countable family of integer constraints can be imposed simultaneously. For \(x\ge y\) and \(u=x+y\le.5\), choose \(n\) nearest \((1-y)/(2x)\) and \(m\) largest strictly below \((1-nx)/y\). These integers are positive and \(n m xy\ge ((1-y)^2-x^2)/4\ge(1-u)/4\). Hence
+\[
+ B(x,y)/(xy)\le4/(1-u)\le8 .
+\]
+This supplies domination for all tested angular integrals, including the tiny-tag terms. Relative to the pointwise kernel of §90 with \(A=1\), namely \(xy((1-x)^{-1}+(1-y)^{-1})\), the envelope ratio is at most \((2-u)/(1-u)\).
+
+**A deeper chart of actual short-prime marks.** For each \(R_0\in(.410,.50004)\) put
+\[
+ \alpha_i=(1-R_0)/550+(i-275.5)10^{-7},\qquad i=1,\ldots,550.
+\]
+Choose 550 distinct prime labels in disjoint exponent bands centered there: half-width \(10^{-12}\) for \(i<550\) and \(10^{-8}\) for the last tag \(z\). These bands lie in \((.00088,.00111)\). For a smooth \(\chi\) within \(10^{-9}\) of \(R_0\), mark \(D=(\prod_i p_i)d\) with tiny labels in \(d\) all above \(N^h\), total at most \(b\le10^{-9}\), and take the signed actual weight \(\mu(D)z\chi(R)/b\), \(R=1-\log_N D\). The last band is automatic from the other labels and \(R\). Sieve the remaining cofactor to \(N^h\) at level \(N^{.00005}\). At each fixed \(h,b\) the number of labels and multiplicities are bounded before \(N\to\infty\).
+
+To verify the grouped arithmetic input, attach the tiny label and sieve products to the third group. Fill a second group \(B_2\) from fixed bands until its exponent first reaches .150 if \(1-R_0\le.54\) and .190 otherwise. Allowing box slack gives \(B_2\in(.14999,.15112)\) or \((.18999,.19112)\). The remaining fixed bands total more than .3488. For a Heath–Brown Siegel–Walfisz exponent \(v\in[.0001,.33344]\), take the longest available prefix of exponent \(A_1\le v-.00002\), with empty prefix allowed; then \(.000019<v-A_1<.00114\). Put the rest in the third group \(C_3\). For \(t=A_1+B_2+C_3\), the two chart ranges give \(t\le.5401\) or \(t\le.5901\), respectively. The [Lichtman Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20) inequalities are strict:
+\[
+ 2t-B_2+2(v-A_1)<.993,\qquad
+ 7/32+2t+3B_2+(v-A_1)<1.974,\qquad
+ v+C_3-B_2<.243.
+\]
+The one- or two-unrestricted-long-factor fallback of §69 applies when there is no such SW slot: apart from a total of \(O(.0012)\) in small slots there are at most two long slots, with ample slack at level .5901 in the corresponding one- or two-factor estimate. For fixed refined boxes, the separated prime labels and the uniquely split tiny-product and sieve coefficients are admissible; shrink boxes and discard boundaries as in §§75 and 78. Each sign of \(\mu(d)\) is paired with the correct upper/lower cofactor sieve. The \(z\) weight cancels its reciprocal denominator. As in §90 the principal value is proportional to
+\(\rho_D(b/h)b^{-1}\int\chi(R)\omega(R/h)dR/h\), hence vanishes superpolynomially as \(h\downarrow0\) at fixed \(b\).
+
+**Propagating the support restriction.** Suppose the model is known to have pair support \(x+y\le c\), initially \(c=.5\). Use charts on the connected interval \((\max(.410,c-.0004),.50004)\). A pair of a fixed chart label and a free label has the free exponent \(y\le c-.00088\), separated from every such \(R\) by at least .00048. Its residual signed convolution has no unit atom and has only a factorial-small Dickman tail. This argument includes the moving last tag and does not differentiate \(B\). Fully marked terms have the same negligible property. A free label paired with a \(d\)-label of exponent \(v\) has kernel bounded by \(8v\) after cancelling the free reciprocal factor; the §90 distributional test divided by \(h\) therefore prices the sum by \(O_\chi(b)\), and \(b\downarrow0\) removes it. The two-free contribution has limiting kernel
+\[
+ F(s)=\int_0^s B(x,s-x)/(x(s-x))\,dx .
+\]
+As in §90, \(\mu(D)\lambda(m)=\lambda(m/D)\) and the signed residual convolution divided by \(h\) differentiates this bounded kernel distributionally. Matching the true probe implies \(F'=0\) throughout the connected interval by local charts. It is zero above \(c\) by support, so positivity and Fubini give \(B=0\) almost everywhere above \(c-.0004\), down to .410. Iterating 225 times proves the support claim without any uniform large-rank or \(h\)-dependent box interchange.
+
+Finally the ratio bound above is at most \(159/59\) for \(u\le.410\). The nonnegative rank-four gain formula of §90 is monotone in the pair kernel, so its gain is bounded by \((159/59) I(.410)\). The same exact rational replay with \(V=41/59\) gives \(I(.410)<.056763\). Therefore \(2d(W)+(159/59)I(.410)<1.97101\). This margin depends on genuine signed probes through the beyond-half chart, not on semiprime marginals alone.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
