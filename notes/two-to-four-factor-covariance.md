@@ -144,3 +144,14 @@ $$
           \ge .009432351799127-o(1).
 $$
 Here a directed interval for $`f_0`$ is $`[.033142093548846,.033176081253847]`$. The positive cross term may now be subtracted in the previous upper calculation; it was previously dropped. Thus $`[B,B]-g\le 12.180347446+o(1)`$, or a relative upper coefficient below .95139. The actual lower bound on $`[B,B]`$ from the preceding section is unchanged. This is a small improvement in the sufficient threshold, not an exclusion of the null.
+
+
+### A limitation of reversing the two-label bound
+
+A nonnegative angular cover on the $`F`$ arm, charged label by label while keeping $`B`$ as the source, cannot cheaply upper-bound the mixed pairing in the reverse direction. This is a limitation of that pricing method, not a lower bound on the real $`[B,F]`$.
+
+For a necessary test of any such cover, restrict to the rank-five simplex $`x_i\ge t,\ \sum_i x_i=1`$ and give it uniform probability measure. Let $`h=1-5t>.391`$. For each unordered set of $`j`$ labels, $`j=0,\ldots,4`$, allow any nonnegative weight depending on those labels, with total weight at least one at every point. Its marginal uniform density is bounded by $`(4)_j/h^j`$, with falling factorials. An idealized individual angular upper price at level $`\ell\le.555`$ is $`2/(j!\,(\ell-\sum_i x_i)\prod_i x_i)`$ against its weight, on the usable region $`\sum_i x_i<\ell`$. By AM–GM the ratio of the uniform coverage integral to this price integral is at most
+$$
+\frac{(5)_j(4)_j}{2h^j}\left(\frac{.555}{j+1}\right)^{j+1}<5
+$$
+for each $`j=0,\ldots,4`$. The factor $`(5)_j`$ accounts for the possible choices and the unordered price. Upon summing, any such cover must cost at least $`0.2`$ per unit source mass. On the whole $`B`$ source this is over $`0.7156`$, already much worse than the existing $`[Z,F]`$ proxy for $`[B,F]`$. The comparison does not limit signed weights or a genuinely joint constraint on both arms.
