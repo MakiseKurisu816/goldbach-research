@@ -1434,6 +1434,42 @@ $$
 $$
 For $k>N^\beta$, each summand is at most $N^{1-\beta+o(1)}$ in absolute value, by the trivial progression bound and $\tau(k)=N^{o(1)}$. This forces at least $N^{\beta-o(1)}$ positive terms. With $F$ in place of $F^2$, the same reasoning controls the sum in absolute value for $\beta+\delta<1/2$. In the unsquared version the contribution of all $k$ with $|\Delta_k|\le N^{-\varepsilon}N/k$ is $o(N)$ since $|F(k)|\le N^{o(1)}$ and the harmonic sum is logarithmic. This gives the two exponents above. The remaining issue is to estimate the discrepancies on these lines sufficiently strongly to forbid the transfer; a pointwise estimate or a useful upper moment in the **$k$ variable at the same $N$** is not supplied by (42.1).
 
+
+**Relative-surplus refinement (unconditional).** There is also a version that forces a fixed size of discrepancy. Use the moving cutoff $q>(1-p/N)N^\delta$. This is exactly the restriction $k<N^{1-\delta}$; on that range $C_k$ is now the full weighted count and $M_k=\mathfrak S(N)NI_wH(k)/k$. Equation (42.1) still holds. In the arithmetic proof the moving small-power condition is $p\le N-q^a N^{1-\delta}$, an endpoint admissible for maximal Bombieri–Vinogradov. In its main term it replaces $\log D$ by $\log((1-u)N^\delta)$, canceling $\log(1-u)$ in the total. Use $K=N^{1-\delta}$ on the comparison side.
+
+Take $\delta=.10$, $b_0=.10$, $b_1=.19$, $L=\log N$, and $b=b_1-b_0=.09$. On unit $d$, set
+$$
+\lambda_d=\frac{\mu(d)}{bL}
+  \left(\log(N^{b_1}/d)_+-\log(N^{b_0}/d)_+\right),\qquad
+F(k)=\sum_{d\mid k}\lambda_d ,
+$$
+where $x_+=\max(x,0)$ and the positive part is taken after the logarithm. Thus $F(1)=1$ and $F(k)=0$ for $1<k\le N^{b_0}$. The square is admissible in (42.1) because $2b_1+\delta=.48<1/2$.
+
+Write $E=\sum_{a,d}\lambda_a\lambda_d/\varphi([a,d])$. For a prime $r\nmid N$ let $E_r$ be the same form restricted to $r\nmid ad$. This is a product-probability square: select each prime $\ell\nmid N$ with probability $1/(\ell-1)$ and take the second moment of the sum of $\lambda_d$ over $d$ all of whose prime factors are selected. Conditioning on $r$ absent shows $0\le E_r\le E/(1-1/(r-1))$. Expanding the terms $-\log[a,d]+c_{N,[a,d]}$ in the model gives
+$$
+\frac{\sum_k F(k)^2M_k}{NI_w}
+ =((1-\delta)L+c_{N,1})E+
+ \sum_{r\le N^{b_1},\,r\nmid N}
+ \left(\log r-\frac{\log r}{(r-1)^2}\right)(E_r-E)+o(1).
+$$
+By the ordinary Mertens estimate this is at most $(1-\delta+b_1+o(1))LE+o(1)$.
+
+For completeness, $E=(1+o(1))\mathfrak S(N)/(bL)$ uniformly. For unit squarefree $r$ put $h_r=\prod_{\ell\mid r}(\ell-2)^{-1}$ and $z_r=\sum_{r\mid d}\lambda_d/\varphi(d)$. The exact gcd expansion gives $E=\sum_r z_r^2/h_r$. The smoothed Möbius sum
+$$
+T_V(x)=\sum_{n\le x,\,(n,V)=1}\frac{\mu(n)}{\varphi(n)}\log(x/n)
+$$
+is $O(\mathfrak S(V))$ everywhere and equals $\mathfrak S(V)+O_B(L^{-B})$ for $x\ge\exp(\sqrt L)$ and even $V\le N^2$. To see this, convolve the coefficients of $1/\zeta(1+s)$ with those of
+$\prod_{\ell\mid V}(1-\ell^{-1-s})^{-1}\prod_{\ell\nmid V}(1-\ell^{-s}/(\ell-1))/(1-\ell^{-1-s})$.
+The latter series has value $\mathfrak S(V)$ at zero, absolute mass $O(\mathfrak S(V))$, and absolute mass tilted by $n^{1/\log L}$ at most $(\log L)^{O(1)}$ by splitting primes at $L$. Split the convolution at $\sqrt x$ and use the PNT estimate for $\sum_{n\le y}\mu(n)\log(y/n)/n=1+O_B((\log y)^{-B})$. Now
+$$
+z_r=\frac{\mu(r)}{\varphi(r)bL}
+ \left(T_{Nr}(N^{b_1}/r)-T_{Nr}(N^{b_0}/r)\right).
+$$
+Away from multiplicative $\exp(\sqrt L)$ boundary strips, the main term is $\mu(r)\mathfrak S(N)h_r/(bL)$ on $N^{b_0}<r\le N^{b_1}$ and zero outside. In the strips the bound is $O(\mathfrak S(N)h_r/L)$. The Euler-product harmonic estimate $\sum_{r\le X,\,(r,N)=1}\mu^2(r)h_r=(\log X)/\mathfrak S(N)+O((\log L)^{O(1)})$ follows by the same convolution argument, now with $\zeta(1+s)$; the error has only polylogarithmic size in $L$ since the factors at primes dividing $N$ are supported on divisors of $N$ and the remaining factors converge absolutely to the left of zero. Thus the strips cost $o(L/\mathfrak S(N))$ in harmonic mass and the stated energy follows.
+
+Removing the $k=1$ model term yields $\sum_{k>1}F(k)^2M_k\le(100/9+o(1))M_1$. If $C_1=0$, (42.1) gives $\sum_{k>1}F(k)^2\Delta_k=M_1+o(N)$. The slopes with $\Delta_k\le .08 M_k$ contribute at most $(8/9+o(1))M_1$. Every remaining positive summand is at most $N^{.90+o(1)}$ since $k>N^{.10}$. Consequently a null forces **at least $N^{.10-o(1)}$ distinct $N^{.10}<k<N^{.90}$, $(k,N)=1$, with $C_k>1.08M_k$**. The comparison is with the explicit singular-series model; this still does not bound the frequency of such excesses from above.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
