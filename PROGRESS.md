@@ -576,19 +576,17 @@ $
 $
 before the factor $1/\varphi(k)$. This uses $1/\varphi(ck)\le1/(\varphi(c)\varphi(k))$. Small conductors use Siegel–Walfisz on the $r$ sum; removing prime divisors of $kN$ changes only $O(1)$ terms there. Divide conductors at a sufficiently large power of $\log N$, and sum the boxes, conductor dyads and $\sum_{k\le N^\theta}1/\varphi(k)\ll\log N$. The remainder has arbitrary fixed logarithmic savings.
 
-Apply the [upper linear sieve](https://doi.org/10.1017/S0305004100063568) to this sequence at level $N^\theta$ and prime cutoff $N^{\theta/2}$; positive prime complements below the cutoff cost $o(H_N)$. The local density is $1/(\ell-1)$ for $\ell\nmid N$ and zero otherwise. The Mertens product is $(2C_Ne^{-\gamma}+o(C_N))/\log(N^{\theta/2})$ and the upper sieve function at $2$ is $e^\gamma$. The resulting upper limit for the lost count divided by $H_N$ is at most $(4/\theta)\log(b_0/b_1)$ for each fixed $\theta<1/2$, hence at most $8\log(b_0/b_1)$. With $b_1=.6999972$ this is less than $0.000009142894$ by $\log(1+x)\le x$. Subtraction leaves more than $9\cdot10^{-7}H_N$ eventually. No explicit threshold is asserted for this improved exponent.
+Apply the [upper linear sieve](https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/weighted-sieves-with-switching/986429394BA969687D48224E177E2F1C) to this sequence at level $N^\theta$ and prime cutoff $N^{\theta/2}$; positive prime complements below the cutoff cost $o(H_N)$. The local density is $1/(\ell-1)$ for $\ell\nmid N$ and zero otherwise. The Mertens product is $(2C_Ne^{-\gamma}+o(C_N))/\log(N^{\theta/2})$ and the upper sieve function at $2$ is $e^\gamma$. The resulting upper limit for the lost count divided by $H_N$ is at most $(4/\theta)\log(b_0/b_1)$ for each fixed $\theta<1/2$, hence at most $8\log(b_0/b_1)$. With $b_1=.6999972$ this is less than $0.000009142894$ by $\log(1+x)\le x$. Subtraction leaves more than $9\cdot10^{-7}H_N$ eventually. No explicit threshold is asserted for this improved exponent.
 
-**All-even refinement.** Set $M=E_7(14000)$ with the paper's tower convention, and let $\eta=1/(2500M^{2500})$. The two cited theorems imply
-$
- D_{\,0.9996-\eta}(N)>0\quad\text{for every even }N\ge4.
-$
-For $N\ge M$ use their stronger large-$N$ exponent. For $N<M$, take a representation from Theorem 4.1. In the prime case $r=1$ nothing changes. Otherwise $r^{2500}\le q^{2499}$, with equality impossible for primes by unique factorization. Thus
-$
- 2499\log q-2500\log r
- \ \ge\ (q^{2499}-r^{2500})/q^{2499}
- \ \ge\ M^{-2499}.
-$
-Divide by $2500\log q\le2500M$. This strict global improvement is explicit but numerically minute.
+**All-even refinement.** The finite inequalities of §§4.1–4.2 also give
+$$
+ D_{.99959955}(N)>0\qquad\text{for every even }N\ge4.
+$$
+This comparison uses the existing 1904 verified cells at $.9996$; it does not claim to have recomputed their analytic lower certificates. Put $b_*=.99959955$, $b_0'= .9996$, $d=1/b_*-1/b_0'<4.504\cdot10^{-7}$, and $F=(1/b_*-1)/(1/b_0'-1)=1+2499d<1.001126$. In §4.1 the lower weights and cell cutoffs are independent of $b$. In (20), the linear length term increases by $F$. The $J$ term uses $K=\exp((1/b-1)c/2)$, so $K_*/K_0\le e^{490d}<1.000221$. The linear candidate for $J$ increases by at most this factor, and the quadratic candidate by at most $1+\tfrac52(e^{490d}-1)<1.000553$, since $K_0\ge1$; the fixed cap preserves the comparison. The published bounds for the partial summations still apply: at the two relevant minima of $a b_*/(1+b_*)-\log 100$ the bounds on the relative prime-sum error are $.0026$ and $.00004$. In the $J$ calculation the displayed linear and quadratic partial-summation errors remain below $.011$ and $.0065$ at $K\le e^{490(1/b_*-1)}<1.217$: for $g(t)=Kt^2$ or $4(Kt^2-t^4)$, use $\int_0^1t|g'|$ in the error term. The last exponential in (20) increases by at most $e^{.245\cdot980d}<1.000109$; the other term is unchanged.
+
+In the two exceptional two-column cells, the angular factor in the displayed upper bound is at most $F$ times the old one. The small-$r$ cost is multiplied by at most $e^{.94\cdot320d}<1.000136$; the other error bounds are unchanged. Enlarging the column endpoint by decreasing $b$ does not shrink its width, and the bound $U/R<2$ remains valid since $c\le320$. Thus every upper-to-lower ratio increases by at most $1.001126$. Multiplication by the cited uniform maximum $.998870632$ gives a result still strictly below one. In §4.2 substitute $b_*$ in the two explicit exclusions; at $L=980$ and $L=4600$ they remain below $.007$ and $.016$, respectively, against lower bounds $.0108495622$ and $.0420627$. The exponential terms decrease in the respective ranges. Below $L=42.83$ the finite binary Goldbach verification cited by the authors gives $r=1$.
+
+As a separate elementary check that some strict global improvement follows from the published theorems alone, set $M=E_7(14000)$ and $\eta=1/(2500M^{2500})$. For $N<M$ their representation at $.9996=2499/2500$ has either $r=1$ or $r^{2500}<q^{2499}$ by unique factorization. Taking logs of the integer gap shows $.9996-\log r/\log q\ge M^{-2499}/(2500\log q)\ge\eta$. For $N\ge M$ their stronger large-$N$ exponent applies. This elementary improvement is much smaller than $.99959955$ above.
 
 Both statements improve particular bounds in the cited paper and are weaker than binary Goldbach. No claim of an asymptotic record is made: a [December report](https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm) describes a further Our Proof result at “$1+1.69$”; this checkpoint does not rely on or independently verify that reported result.
 
