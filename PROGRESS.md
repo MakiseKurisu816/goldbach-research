@@ -720,6 +720,39 @@ $
 $
 The computations use the same iterated parameter limits as that checkpoint. Adding only the disjoint third-checkpoint tail gives a combined independent lower bound above **$.46327B$**. This is a legitimate combination of pieces of the eighth and ninth witnesses, not a sum of their headline bounds, and it is still not an increment to $7.95014B$. To reach $8B$ by the retained-row strategy, an estimate must improve the much larger prime-complement charge or provide an independent positive contribution not already recovered from the identity $[J,J]=8B+g+o(B)$.
 
+### Twenty-fourth checkpoint: exact carrier crossovers and the first-band limit
+
+**The single-modulus form reads the tensor correlation exactly.** Write $[u,v]=\sum_{n=1}^{N-1}u_nv_{N-n}$ for arbitrary real endpoint weights. Use a power of two $q\ge2N$, all its odd numerators, $e(x)=\exp(2\pi i x)$ and $Z_a(u)=\sum_n u_ne(a(n-N/2)/q)$. The odd-numerator kernel at integer $h$ is $2\,1_{q\mid h}-1_{q/2\mid h}$. For $h=n+j-N$ it is precisely $1_{h=0}$. Consequently
+$
+ [u,v]=\operatorname{avg}_{a\ {\rm odd}}\Re\{Z_a(u)Z_a(v)\}
+ =\tfrac14\bigl(Q_q(u+v)-Q_q(u-v)\bigr),
+ \qquad Q_q(u)=\operatorname{avg}_{a\ {\rm odd}}\bigl(|Z_a(u)|^2-2|\Im Z_a(u)|^2\bigr).
+$
+Use the original signed composite endpoint weights, not the centered prime flags from a different carrier, to read the tensor's signed composite correlation $Z$. The identity needs neither rank data nor an approximation on this modulus; it supplies no independent sign estimate.
+
+The same polarization represents the two-arm moment certificate. Write $p_L,p_R$ for its prime flags and $v_L,v_R$ for its $W^2$ endpoint weights restricted to the corresponding rough arms (so $v=p=1$ on their primes). Then
+$
+ K_P=[p_L,v_R]+[v_L,p_R]-[v_L,v_R]
+     =[p_L,p_R]-[v_L-p_L,v_R-p_R].
+$
+The last term is the nonnegative two-composite loss. This places the two-arm moment and the centered energy in the same bilinear algebra, but does not transfer the loss bound or a numerical sign threshold between their different rough cutoffs.
+
+**What a first-band window can change.** In the eleventh checkpoint's Li–Liu normalization, retain its primitive Dirichlet GRH input. On the null hypothesis of no genuine prime pair for this target, the entire compression to physical tests $0<u<1$ (not just the fixed symmetric interior window) has signed counts
+$
+ n_+(\delta)=n_-(\delta)+o(M)
+ =\left(\frac{\sqrt{2\pi}}{2e}+o(1)\right)M.
+$
+This is about the compression, not an upper bound on the full Fredholm zero count. In particular choosing asymmetric, disconnected, or target-dependent test windows *inside this band*, with the same norm and threshold, cannot raise the leading coefficient of the lower count under the null.
+
+For the upper bound on the compression, use the Riesz norm with $\kappa(u)=(Nu)^{2/L}/(1+(Nu)^{-2(1/8-1/L)})$. Integration by parts gives derivative coefficient $a_N(u)=\kappa(u)u^2/(2\pi)$ and nonnegative potential $(3\kappa/4+u\kappa'/2)/(2\pi)$. Fold the two endpoint functions at $1/2$. The continuous form is $2\Re\mathfrak S\int_0^{1/2}F\overline G$; only atoms at pairs summing to $N$ survive. Under the null, every surviving atom has a proper-power endpoint; their total normalized weight is $O(N^{-1/2}L^3)$ by counting proper powers. Cut at $1/N$, $1/2$, and a geometric mesh on each fold of relative width at most $\eta=\sqrt{L/M}$, with cut codimension $O(L/\eta)=o(M)$. On a cell at scale $t$, rescale the two components by $\sqrt t$ and $1/\sqrt t$; the derivative norm controls both evaluations with squared dual norm $O(\eta)$ on the rescaled Dirichlet cell. The absolute atomic perturbation has trace $O(\eta N^{-1/2}L^3)$ in this norm and hence affects at most $O(L^{3/2})=o(M)$ dimensions when the count is bracketed at $(1\pm\eta)\delta$. Below $1/N$ there are no atoms: Cauchy–Schwarz with the endpoint derivative weights gives norm $O(\mathfrak S/N)=o(\delta)$ for the folded off-diagonal form. For example the folded regular component has pointwise bound $O(\sqrt u)$ per unit norm, and the other has bound $O((u\kappa(u))^{-1/2})$, with $\int_0^{1/N}\kappa(u)^{-1/2}du=O(1/N)$.
+
+On the remaining cells freeze the two derivative weights, up to $1+O(\eta)$; the zero-order contribution is $O(\eta^2)$ relative to the derivative norm by the Dirichlet inequality. Scaling by the square roots of the frozen weights and rotating to the sum and difference leaves one positive Dirichlet channel for each sign. The sine counts, summed over cells, therefore give for each sign
+$
+ \frac{M}{\pi}\int_{1/N}^{1/2}
+       [a_N(u)a_N(1-u)]^{-1/4}\,du+o(M).
+$
+The integrand tends to $(\sqrt{2\pi}/e)/\sqrt{u(1-u)}$ and is bounded by $C/\sqrt u$ on this range. The limiting half-band integral gives the stated constant. The first-band result neither forces a large count when true prime pairs exist nor proves any uniform full-spectrum upper bound. Sharper average compression estimates address a different question.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
