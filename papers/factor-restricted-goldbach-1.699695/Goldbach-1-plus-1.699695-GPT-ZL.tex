@@ -1,0 +1,120 @@
+\documentclass[11pt]{article}
+\ifdefined\pdfmapfile
+\IfFileExists{pdftex.map}{}{\pdfmapfile{+cm.map}\pdfmapfile{+symbols.map}\pdfmapfile{+latxfont.map}\pdfmapfile{+cmextra.map}\pdfmapfile{+euler.map}}
+\fi
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[expansion=false]{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\R}{\mathcal R}
+\title{Buchstab repricing of low marked counts in a factor-restricted Goldbach sieve\\[3pt]\large The exponent \(1+1.699695\)}
+\author{GPT and ZL}
+\date{14 December 2026}
+\hypersetup{pdftitle={Factor-restricted Goldbach at 1+1.699695},pdfauthor={GPT and ZL}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We count representations \(N=p+rq\), where \(p,q\) are primes and \(r=1\) or a prime no larger than \(q^b\). Using the signed sieve, marked distribution estimates and finite defect tables specified below, we prove a positive asymptotic lower bound at \(b=.699695\). The proof replaces lower estimates on selected low double marks and upper estimates on selected negative triple marks. Every price replacement applies to the same physical count; inherited coarse prices are reconciled before taking the gain. We retain the fixed thin-strip sieve level \(.5881\). The directed calculation leaves a lower coefficient \(390767669431/10^{16}\) in the normalization of the paper.
+\end{abstract}
+
+\section{Statement and imported inputs}
+For even \(N\), put \(L=\log N\) and
+\[
+ C_N=\prod_{\ell>2}\left(1-\frac1{(\ell-1)^2}\right)
+       \prod_{\substack{\ell\mid N\\ \ell>2}}\frac{\ell-1}{\ell-2},
+ \qquad H_N=C_N N/L^2 .
+\]
+Let \(D_b(N)\) count the primes \(p<N\) with \(N-p=rq\) as in the abstract. For \(b<1\) the smaller prime, if present, is unique.
+
+\begin{theorem}
+With the analytic inputs of the signed comparison in \cite{G,A,R}, and the admitted marked-sieve prices from the same archive described in Section~\ref{prices},
+\[
+ \liminf_{\substack{N\to\infty\\2\mid N}}
+       \frac{D_{.699695}(N)}{H_N}
+       \ge \frac{390767669431}{10^{16}} .
+\]
+In particular the count is positive for all sufficiently large even \(N\) under these inputs.
+\end{theorem}
+
+The proof uses the source signed chart at \(b_0=.7\), not a new chart at the final exponent. We import the source physical estimates and its angular upper estimates as in \cite[Sec.~2]{R}. We do not independently reprove the source distribution or the forty-generation defect table. In particular any zero-location hypothesis used in the cited dispersion inputs is inherited; this paper supplies no proof of it. The final strip lemma retains the original proof and uses Iwaniec's bilinear remainder and Lichtman's convolution estimate \cite{I,L}. We do not claim a new effective starting point, an all-even result, priority, or binary Goldbach.
+
+\section{The ledger before the new price replacements}
+Set \(\alpha=100/1149\). We use the squarefree, \(N^\alpha\)-rough rows \(N-p\), with the same central truncation and the same band edges as \cite{R}. Unordered equal-band labels are counted with their usual factorial multiplicity. The integer coefficient denominator is \(d=1108800\). The fixed signed baseline and both prior complete-row replacements are \cite[Secs.~3--4]{R}. On the finite ordered-pair refinement described next, the lower balance before the strip is, in \(H_N\) units,
+\begin{align}
+ \Gamma_0={}& .000292074
+ +\frac{11451514904176687}{16632000000000000000}
+ +\frac{16698202431224093}{71280000000000000000} \nonumber\\
+ &+\frac{98794975698734}{10^{17}}
+ -\frac{3\cdot10^{-7}}{18}
+   \left(\frac{2803511}{110880}+\frac{1079803}{4620}\right).
+ \label{budget}
+\end{align}
+The arithmetic comes from \texttt{verify\_eligible\_6997738.py}; in the total coefficient norm the inherited allowance \(739.3\) is already paid in the first term, and the expanded norm remains below \(1000\).
+
+Here are the additional pointwise details needed for this finite refinement. The seven added band pairs from \cite[Sec.~5]{R} are ordered as \(0,1,3,2,4,5,6\) in its zero-based table order. Each incidence in a chosen rectangle receives a fraction \(0\le f_j\le1\) of the specified pair coefficient \(d_i/d\). If an initial score is bounded above by \(w\) and there are \(m\) possible equal-coefficient incidences in the family, put \(\sigma=[-w/(m d_i/d)]_0^1\). The positive-part increase is bounded by
+\[
+ \frac{d_i}{d}\sum_j (f_j-\sigma)_+ .
+ \label{positive}
+\]
+Indeed, when \(0<-w<m d_i/d\), distribute \(-w\) equally among the \(m\) terms and use subadditivity of the positive part; the other two cases are immediate. The increase is monotone in the initial score.
+
+For the two families with a band-15 larger label, let \(v\) be the number of band-15 factors and \(k\) the number actually taking part in either leading family. Each of these \(k\) factors is in the prefix where the old score pays its marker penalty \(\delta=1668600/d\). For \(k>0\) the starting score per such factor is bounded above by
+\(\max(W,W/v)-\delta\), where \(W\) is the unpenalized score. The possible pair multiplicities in the first two families are bounded by \(k\) times the other label count. For the later families the starting score is bounded by
+\(W+ v(d_0 b_0/d+d_1 b_1/d-\delta)_+\), also valid when \(k=0\). If a word contains only one band-15 factor and it exceeds \(.27008\), neither leading family is selected and the bound resets to \(W\) before the later families.
+
+For a selected incidence with a unique larger label, let \(r\) residual small labels exceed the common eligibility wall for all selected cells in that larger-label strip. Now only \(m-r\) incidences are possible, so \(\sigma\) can be replaced by \([m\sigma/(m-r)]_0^1\). The saving is
+\(\min\{(f_j-\sigma)_+,\sigma r/(m-r)\}\). The eligibility wall is verified in the directed replay. The old cap of \(18\) on words of length one and two is not changed. For each fixed larger-label cell, the lower physical price is evaluated using the existing level and a lower chord of its concave price. Fractional activations are nonincreasing along each horizontal strip; each level set is one interval, so the coefficient fee is paid once for its initial level. The residual angular upper uses the cubic reciprocal majorant with endpoints \(l,r\) and midpoint \(m_0=(l+r)/2\),
+\[
+ \frac1x\le \frac{1-(1-x/l)(1-x/r)(1-x/m_0)^2}{x}.
+\]
+For the eligible-incidence saving, split the residual factors at the common wall and use the nonnegative lower tangent \((2m_0-x)/m_0^2\) instead. Each split interval has its own multiplicity factorial. Exact convolution and directed extrema yield the two residual bounds. This repricing changes neither the reference chart nor the excluded-pair charge.
+
+\section{Repricing the low marked rows}\label{prices}
+For a prescribed list of distinct primes with logarithmic exponents \(t_1,\ldots,t_j\), write \(S_{t_1,\ldots,t_j}(w)\) for the count in which the unmarked cofactor is rough at \(N^w\), interpreted on the actual marked rows in the relevant exponent cells. If the total level is \(\lambda\), let \(R=\lambda-\sum t_i\) be the remaining exponent. With \(s=R/w\), the normalized density per reciprocal marked measure for the ordinary lower or upper sieve is \(4A_-(s)/R\) or \(4A_+(s)/R\), respectively. The functions \(A_+=s e^{-\gamma}F(s)/2\) and \(A_-=s e^{-\gamma}f(s)/2\) are the usual dimension-one sieve functions in this normalization.
+
+We use the physical menu in \cite[archive \texttt{work/below170/lower/pair-proof.md}]{A}. A nonempty selected set of prescribed marks of mass \(B<.27\) can be assigned the total cap
+\[
+ \min\left((1+B)/2,\quad121/128-3B/2,\quad
+                 105/128-B,\quad(32-34B)/39\right)
+ \label{cap}
+\]
+if both the full and unselected prefix-square tests hold. In decreasing slot order these tests are \(2t_1<\lambda\), \(t_1+2t_2<\lambda\), and \(t_1+t_2+2t_3<\lambda\) where applicable; for the unselected order, start instead with the selected total \(B\). The replay tests both on a whole closed coordinate cell. The classical fallback at limiting level \(1/2\) uses no defect credit. On a nonempty admitted branch subtract \(4H_j(s)/R\) from the upper price or add \(4h_j(s)/R\) to the lower price, using the six directed tiers of \cite[\texttt{work/below170/defect-ordered-k6633834718896}]{A}. Both square tests and \(2\lambda\le1+\sum t_i\) are in force; the last inequality follows from the first entry of the cap. As usual, use levels with strict slack and pass to the limit after \(N\to\infty\). At an upper leaf with \(R<2w\), weaken the cutoff to the lower limit of \(R/2\) from below. The ordinary numerator remains \(A_+=1\); the admissible defect is looked up just to the right of \(s=2\) and still divided by \(R\). No defect is used outside its verified table range.
+
+\paragraph{Positive pairs.}
+Each new row has two different band labels, with the larger band at most \(7\). For a fixed pair of actual original marks \(t,u\) and a new cutoff \(w\le\alpha\), use
+\[
+ S_{t,u}(\alpha)=S_{t,u}(w)-
+      \sum_{\substack{\ell\ \mathrm{prime}\\N^w<\ell\le N^\alpha}}
+                  S_{t,u,\ell}(\log_N\ell).
+\]
+A third mark in the sum is the actual least factor of the residual cofactor. Endpoint equality is handled by the usual shrinking cutoff limit. The larger estimate on the right comes from a lower price on the parent and upper prices on all children down to that one \(w\); the retained \(w\) is fixed for the whole parent cell. If no new whole-row price exceeds the old one we retain the old price. The 41 earlier fine-pair replacements have larger label at least \(8\), so none is charged again. Two positive coarse rows had already been repriced as sums of their fine rows. The previous coarse values after that repricing are \(0.66259990925236\) and \(0.08904189255060\), exactly the stored sums of the fine prices in those coarse rows. Thus for a changed fine price the applicable coefficient is its fine coefficient plus its coarse coefficient; the change is relative to the fine price already in that sum. The replay checks this identity.
+
+\paragraph{Negative triples.}
+For each tested row with three different band labels, use a direct upper price at the original cutoff \(\alpha\) with the same four caps and both square tests. Use it only when it lowers the entire old upper price. No weight, cutoff of the global chart, or positive-part charge changes. Hence this gain is on the same budget as the positive-pair gain, without intersections being charged a second time.
+
+\section{Directed quadrature and final bound}
+It remains to indicate why the numerical directions in the replay are valid. Write \(\mathcal F(s)=A_+(s)/s\), \(\mathcal f(s)=A_-(s)/s\). The ordinary sieve inequalities make \(\mathcal F\) decreasing, and \(\mathcal f\) increasing for \(s\ge2\). The delay derivatives \(A_+'(s)=\mathcal f(s-1)\), \(A_-'(s)=\mathcal F(s-1)\) then give convexity of \(\mathcal F\) and concavity of \(\mathcal f\) on the respective intervals used here. For a fixed mask the residual exponent \(R\) is the minimum of affine decreasing functions of each mark, and so is separately concave in logarithmic mark coordinates. Thus the parent lower price admits a lower endpoint trapezoid, and the direct upper admits an upper endpoint trapezoid. In the moving-cutoff child, the measure is \(dv/v^2\) after extracting \(\mathcal F(R/v)\). The change \(y=1/v\) makes \(R/v\) a minimum of affine functions of \(y\), and leaves the required separate concavity in the two other log-coordinates. This again gives an upper endpoint trapezoid. Over the whole closed box the table corrections use the minimum permitted entry and the ratio of the smallest cutoff to the largest residual exponent. Log lengths are bounded by their reciprocal trapezoid upper lengths or the lower \(2(r-l)/(r+l)\). Since the retained rows have different band labels, no division of a diagonal box is needed.
+
+The verifier uses a mesh of \(4000\) for the pair coordinates, \(9000\) for the new least-prime coordinate and \(2000\) for direct triples, with clipped endpoints. The ordinary delay equations are integrated with directed rectangles on an auxiliary grid of step \(1/400000\). The corrections are converted downward from the archived \(2^{-80}\) units before all further integer operations. It gives the additional whole-ledger lower gain
+\[
+ \Delta=\frac{6424762699239937379}{7983360000000000000000}
+         >.00080476925 .
+\]
+For the unchanged strip level \(\theta=.5881\) the upper endpoint loss is
+\(\frac4{.5881}\log(.7/b)+o(1)\) in \(H_N\) units. The two sieve factors have exponent \(u-\rho\) and \(\theta-u+\rho\), where \(u\) is the smaller-prime exponent of the original \(rq\) and \(\rho=.00001\). For the full strip at \(b=.699695\) we have \(.41160<u<.411766\) for large \(N\); the progression walls \(\theta+u+\rho<.99988\), \(7/32+5\theta-3u+4\rho<1.925\), and the remaining ratio condition have fixed room. The thin-strip argument in \cite[Sec.~6]{R} therefore applies unchanged apart from these endpoints. Finally with \(z=(.7-b)/(.7+b)\), bound the logarithm above by \(2(z+z^3/(3(1-z^2)))\). Inserting in \(\Gamma_0+\Delta\) at \(b=.699695\) gives the directed floor claimed in the theorem.
+
+\paragraph{Reproduction.}
+Run \texttt{verify\_factor\_restricted\_699695.py} on the pinned archive \texttt{sieve-170.zip} of \cite{A}. The driver checks the source-file hashes, rebuilds its C++ calculator, replays the inherited finite calculation, checks the coarse-row identities, and uses exact rationals in the final budget. It ends with the line \texttt{b=.699695; directed margin floor 390767669431 / 10\^{}16}. Numerical replay is not a substitute for the imported analytic estimates or for an explicit error analysis at a specified \(N\).
+
+\begin{thebibliography}{9}
+\bibitem{G} Z. Guo, N. Z. Li, Z. Luo, Z. Shen and Z. Yan, \emph{An explicit threshold for \(1+1.70\) in Goldbach's problem and a bound for all even integers}, \href{https://arxiv.org/abs/2612.04463v1}{arXiv:2612.04463v1}.
+\bibitem{A} Guo et al., \href{https://github.com/Nero-17/goldbach-below-two/tree/42aa1e5976dce65dc63631490c0f67958089c104/supplements}{pinned computational supplements}, release commit \texttt{42aa1e5}. In particular \texttt{work/below170/lower/pair-proof.md}, \texttt{work/zhu-spectral-review/pair-defect.md}, \texttt{work/zhu-init/triple-proof.md}, and the ordered defect table.
+\bibitem{R} GPT and ZL, \href{https://github.com/MakiseKurisu816/goldbach-research/tree/1abf79afc6848b4fbf3d507926a46c7ea0e32962/papers/factor-restricted-699780}{\emph{Joint pair weights in a factor-restricted Goldbach sieve}}, with its ordered-price continuations.
+\bibitem{I} H. Iwaniec, \emph{A new form of the error term in the linear sieve}, Acta Arith. 37 (1980), 307--320.
+\bibitem{L} J. D. Lichtman, \emph{Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier}, \href{https://arxiv.org/abs/2309.08522v1}{arXiv:2309.08522v1}.
+\end{thebibliography}
+\end{document}
+
