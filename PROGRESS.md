@@ -2945,6 +2945,41 @@ In the contributing sets, the \(j=|D|\) labels and the \(l=r-1-j\) other labels 
 \]
 The true bound follows by the same all-omission calibration of the angular masks and §62, with the \(N\)-limit taken first at each fixed \(\eta\). The extra \(O(1/\log N)\) endpoint errors vanish there since all label exponents exceed the fixed \(\beta\). Ranks one and two are treated as above. Thus the absolute mass up to \(K=\lfloor \tfrac12\log(1/\eta)\rfloor\) is at most \(\eta^{-(\log 2)/2+o(1)}\); this is smaller than the exponent .383 from the actual lower bound. Both signs separately still have the larger-order mass above \(K\): the low-rank absolute cost is negligible compared to the new total variation, and the full signed sum remains small by §73. The conclusion uses the indicated iterated limit, not a uniform rank cutoff growing with \(N\) at fixed \(\eta\).
 
+### Seventy-sixth checkpoint: true Liouville sign mixing on named adjacent-rank sectors
+
+Use the genuine §71 weighted support \(kq=N-m\), \(k\in\mathcal H=[N^{5/6},N^T)\), \(q\) prime, \((kq,N)=1\), with weight \(w(m/N)\log m\log q\,R(k)^2\) on the central \(m\)-window. Let \(A=(T-5/6)M_1/b\), where \(b\) is the width of the short linear taper \(R\). Choose either one small prime label with exponent in \([.002,.008]\), or two distinct ordered-by-size labels with exponents in \([.002,.004]\). Call their product \(P\) and their angular reciprocal mass \(H=\log4\) or \(H=(\log2)^2/2\), respectively. Require \(m=P r\) with \(r\) either prime or a product of two primes each at least \(N^{.10}\). Thus the genuine integer \(m\) has rank 2 or 3 in the first case, or rank 3 or 4 in the second; the label set \(P\) is unique. If \(W_+\) and \(W_-\) are the respective weights with \(\lambda(k)=+1,-1\) on either of these unions, then
+$$
+\min(W_+,W_-)\ \ge\ (.066+o(1))\,H A .
+$$
+In particular the absolute signed imbalance there is at least \((.132+o(1))HA\) smaller than the total unsigned weight. This applies to genuine integer support of both signs, but does not separate either singleton rank and does not give a sign on \(m\)-primes.
+
+**Unsigned mass on the union.** Expanding \(R^2\) on lcms \(l\le N^{2b_1}\) yields the true progression \(m\equiv N\bmod ql\) at level \(1/6+2b_1<1/2\). Apply the product dispersion of §62 on \(m=P r\) or \(m=Puv\), using a polynomial-length prime factor of \(r\) as the Siegel–Walfisz slot and log-fine boxes for the other independent labels. The weight \(w\) and moving slope endpoints are kept by partial summation and separation. Prime-factor coincidences with unit masks or repeated large factors cost a power saving in the total. In the principal term the taper density is \(\sum_{(l,N)=1}b_l/\varphi(l)=(1+o(1))\mathfrak S(N)/(b\log N)\) for the coefficients of \(R^2\), by the §42 comparison; \(q\mid l\) only changes the denominator by \(1+O(1/q)\). For \(X=1-\sum_{p\mid P}t_p\), the normalized angular density of a prime \(r\) is \(1/X\) (the weight is \(\log m\), not \(\log r\)). For a two-prime \(r\) the density is
+\[
+ \int_{.10}^{X/2}\frac{dv}{v(X-v)}
+       =\frac{\log((X-.10)/.10)}{X}.
+\]
+Consequently the unsigned main term is
+\[
+ A\int \frac{1+\log((X-.10)/.10)}{X}\prod_{p\mid P}\frac{dt_p}{t_p}
+      +o(M_1)\ \ge\ (1+\log 9+o(1))HA.
+\]
+The lower follows since the displayed function of \(X\) decreases over the present interval \(1-.008\le X\le1\).
+
+**Upper bound for either sign.** For each \(P\) use a nonnegative upper linear-sieve polynomial \(J\) on \(r=m/P\), sifting to \(N^{.10}\) at level \(N^{.324}\), omitting primes dividing \(PN\). It majorizes either allowed type of \(r\). Expand \(1_{P\mid m}J(r)\). Since the sieve primes avoid \(P\), this is a squarefree divisor test of level at most \(.324+.008=.332<1/2-b_1\) with divisor-bounded coefficients after summing the marked configurations. By the short-divisor signed orthogonality in §71, the signed half of \(1_{\lambda(k)=\pm}=(1\pm\lambda(k))/2\) contributes \(o(M_1)\) to that expanded test. The unsigned half can be priced by exact CRT as in §72, with total floor exponent \(1/6+2b_1+.332<1\).
+
+For the upper main use independent flags of mean \(g_\ell=1/(\ell-1)\) for \(\ell\nmid N\) and zero for \(\ell\mid N\). At an unexceptional prime the true joint law on the permitted \(00,10,01\) flags is the independent law multiplied by \((\ell-1)^2/(\ell(\ell-2))\); multiply these local factors with the \(1-1/\ell\) unit losses at \(\ell\mid N\) and the \(1+O(1/q)\) cost at \(q\). This gives a total domination factor \((1+o(1))/\mathfrak S(N)\). The first independent square costs \((1+o(1))\mathfrak S(N)/(b\log N)\) as above. The opposite independent flag expression costs at most
+\[
+ \frac1{\varphi(P)}(F_{\rm lin}(3.24)+o(1))\,
+       \frac{e^{-\gamma}\mathfrak S(N)}{.10\log N}
+\]
+by the ordinary upper linear sieve, since all marked tags are polynomially large and excluded from the remaining sieve. Sum over \(q\), the tag sets, and divide by two for the sign. The standard linear-sieve equation yields
+\[
+ \frac{e^{-\gamma}F_{\rm lin}(3.24)}{.20}
+ =\frac{1+\int_2^{2.24}\log(v-1)\,dv/v}{.324}
+ \le \frac{1+.24^2/4}{.324}<3.131.
+\]
+Here \(\log(v-1)\le v-2\) and \(1/v\le1/2\) on the integration interval. Thus either \(W_\pm\le(3.131+o(1))HA\), and subtracting from the unsigned lower gives the result. This is a union-of-ranks bound: in particular it does not exclude a parity correlation assigning the opposite two ranks different preferred signs.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
