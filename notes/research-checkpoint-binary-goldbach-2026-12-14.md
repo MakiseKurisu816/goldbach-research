@@ -62,6 +62,9 @@ The [Liouville criterion and directed replay](quarter-rough-liouville-binary-cri
 
 - **Positive net core.** On a [symmetric subset of the finite square](symmetric-signed-core.md), the actual net signed contribution is above 1.3518 at rank 25. The complementary signed contribution remains unbounded from below at the needed strength.
 
+- **Second disjoint signed core.** The [three-tag subset](three-tag-symmetric-core.md) contributes more than 0.44045 net, after deducting all higher-rank overcount. Together with the first subset the positive contribution exceeds 1.79225; the disjoint complement remains open.
+- **Coarse local marginals.** [Localized rough-pair estimates](rough-pair-cells-and-marginal-obstruction.md) separate actual cell inequalities from a reweighted countermodel for specified coarse invariants. The comparison is constructed for one good modulus at a time, not as a counterexample to the equal-weight count.
+
 ## Checked secondary result: factor-restricted exponent 0.699691
 
 The [1+1.699695 preprint](../papers/factor-restricted-goldbach-1.699695/README.md) extends to 1+1.699691 with the same analytic inputs, signed chart at 0.7, and fixed thin-strip level 0.5881. This concerns sufficiently large even targets, without a new effective starting point.
