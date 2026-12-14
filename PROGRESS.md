@@ -3760,6 +3760,57 @@ The combined prime debit is \([P,-B_0/2+U_0/4]\); charge it with just \(7/24\) o
 \]
 Here \(\ell(v)=153/256-3v/8\) on \([0,1/4]\) and \(1-v\) on \([5/12,1/2]\); the positive part vanishes on the intermediate interval. The negative rank-two part is kept as a nonnegative actual receipt. Combining \(7(4.815612)/24\) with the directed integral and the constant gives the claimed .4843075. Both nonnegative prime prices transfer to logarithmic normalization by the central-window comparison, with vanishing errors.
 
+### Eighty-ninth checkpoint: a measured enrichment required to suppress a genuine same-slope crossing
+
+Use the fixed even target, central smooth nonnegative window \(w\), and full binary singular series of §§42, 62 and 76. Write \(M_1=N I_w\mathfrak S(N)\), \(\nu=\log_N\). Fix \(5/6<T\le.84\), and use unit slopes \(N^{5/6}\le k<N^T\) with model \(M_k=M_1 H_N(k)/k\), \(H_N(k)=\prod_{\ell\mid k}(\ell-1)/(\ell-2)\). For \(0\le b_0<b_1<1/6\), \(b=b_1-b_0\), put
+\[
+ R(k)=\sum_{d\mid k}\mu(d)\min(1,(b_1-\nu d)_+/b),\qquad
+ A=(T-5/6)M_1/b.
+\]
+For \(m=N-kq\) with \(q\) a unit prime, use weight \(w(m/N)\log m\log q\). Let \(C_{2,k}\) count \(m=pr\), \(\nu p\in[.002,.008]\) and \(r\) prime; let \(C_{3,k}\) count \(m=p r_1 r_2\) with the same tag and distinct unordered primes \(r_i\ge N^{.10}\). The tag is unique. Set
+\[
+ H=\log4,\quad h=\log(3/2),\quad J_2=\int_{.002}^{.008}\frac{dt}{t(1-t)},\qquad
+ X_{23}=\frac1{AH^2}\sum_k R(k)^2\frac{C_{2,k}C_{3,k}}{M_k}.
+\]
+These are two **actual** counts on the same \(k\). The prime variables in their product are automatically distinct. By the taper and tuple calibrations of §§67 and 76, \(\sum R^2M_k\sim A\) and \(\sum R^2C_{2,k}\sim J_2 A\).
+
+For a squarefree second row \(m'=N-kq'\) with tag \(p'\), \(\nu p'\in[.002,.003]\), set \(a=\log_{m'}p'\), \(s=m'/p'\), and
+\[
+ G_{p'}(m')=\sum_{d\mid s}\mu(d)(1-2a-2\log_{m'}d)_+ .
+\]
+Let \(G_r(c;\beta)\) be its signed total on \(\Omega(m')=r\), \(P^-(m')>N^\beta\), with coefficients \(c_k\) and the same row weights, summing each eligible tag once. Compare the **measured** weights \(c^0_k=R(k)^2\) and \(c^*_k=R(k)^2 C_{2,k}/M_k\). Define \(T_K(c)=G_2(c)+\sum_{r=5}^K G_r(c)\), omitting exactly ranks three and four. In the order \(N\to\infty\), \(\beta\downarrow0\) at fixed \(K\), and then \(K\to\infty\), for any fixed \(1<\tau<3/(2\sqrt2)\),
+\[
+ \frac{T_K(c^0)}{hA}\le .620+O_\tau(\tau^{-K})+o(1),\qquad
+ X_{23}\ge \frac{hJ_2}{H^2}\left(\gamma-\frac{T_K(c^*)}{hJ_2 A}\right)
+                   -O_\tau(\tau^{-K})-o(1).
+\]
+Here \(\gamma=.962\) with ordinary product BV, and \(\gamma=1.026\) with the additional §69 grouped input. A sequence with \(X_{23}=o(1)\) therefore requires a signed enrichment of at least .342, or .406 with the grouped input, from measured unselected to measured selected slopes. This is not a comparison with an independence model, and it does not preclude the enrichment.
+
+**Calibration.** Uniformly \(C_{2,k}/M_k\le60H\): at fixed tag \(p\) write \(q=q_0+pj\) in the unique unit class for \(p\mid N-kq\), and sieve the two prime forms \(q,r\) to \(N^{.075}\). Their local root counts are one at primes dividing \(Nkp\) and two elsewhere. The two-form Selberg main coefficient is \(2\mathfrak S(Nkp)/(.075\log N)^2\), with each tag progression error \(O(N^{.15}(\log N)^C)\) versus length at least \(N^{.152}\). Logarithmic row weights are at most \((\log N)^2/6\); summing \(1/p\) gives \(H+o(1)\) and \(2/(6\cdot.075^2)<60\). This cap transfers nonnegative fixed-rough angular errors from \(c^0\) to \(c^*\).
+
+Open the genuine marked divisor \(p'd\) below the half boundary with the §80 strip cut at \(1/2-\eta\), \(\beta=\eta^2\), keeping the residual sieve level below \(1/2-\eta/2\) in total. The product BV in §62 applies with arbitrary divisor-bounded \(k\) coefficients and prime \(q'\) as the SW variable. Unit local densities are \(1/(\ell-1)\) off \(Nk\) and zero on it. In the principal Dickman integral the ramp derivative at the origin is \(-2\); hence its normalized coefficient tends to \(2\sum_{p'}1/(p'-1)\to2h\). To remove the strip and take the rank tail, put \(T'=1-a\). In residual ranks at least two subtract the affine interpolant \((1-2a)(1-t/T')\); the difference is \(-t(T'-t)\) times the continuous one-corner kernel \(1/[T'(T'-t)]\) for \(t\le .5-a\), and \((1-2a)/(T't)\) afterwards. The two anchors of §80 give Fourier dyadic cost \(O(F^{-3/2+\tau\sqrt2})\), uniformly in the tag, and the analogous vanishing strip error. Fixed-rank axes cost \(O_r(\beta(1+\log(1/\beta))^{r-3})\) by toggling the smallest residual label, anchoring the prime tag and one remaining factor in the actual §76 upper bound; large repeated factors are negligible. Thus the full signed calibration of \(G\) is \(2h\sum c_kM_k\), with the displayed rank-tail error.
+
+On rank three \(G=\min(2u,1-2a)\), \(u\) the smaller residual exponent. On the unselected rows its angular integral at tag \(a\) is
+\[
+ 2\log(2(1-a))+\frac{1-2a}{1-a}\log\frac1{1-2a}>1.38 .
+\]
+On rank four \(G=-\Phi/2\ge0\) by complementary divisors. These actual contributions yield the .620 bound. On rank five \(G\le0\) for all such squarefree tagged rows: for residual \(x\le y\le z\le d\) the three-factor finite difference \(F_t=2\sum_{I\subseteq\{x,y,z\}}(-1)^{|I|}(t-\sum I)_+\) is nonnegative for \(t\le(x+y+z)/2\); if \(z\ge t\) this follows from convexity, otherwise only the empty set and the singletons enter. Complementation gives \(G=-F_{.5-d}-F_{.5-a-d}\).
+
+**Selected debit.** On the selected rows, rank three with both residual primes at least \(N^{.10}\) costs at most \(AH^2 X_{23}\), since \(G\le1\). The small residual prime \(t<.10\) is marked together with \(p'\), and a level-\(\ell\) upper sieve on the remaining prime, with parameter 3, costs at most \(4\log((\ell-.003)/(\ell-.103))\) in units \(hJ_2A\). This is below .900647 for \(\ell=.499\), and below .836368 for \(\ell=.533\). The former is ordinary product BV. For the latter, insert the combined tag of exponent at most .103 as a single slot into the upper Rosser boxes of §18, keeping the prefix-plus-twice-current bound at total level .533. The §69 split for the SW exponent \(\nu q'\in[.16,1/6]+o(1)\) applies, since \(.533<153/256-3\nu q'/8\) with margin; the separated group inequalities of Lichtman's Proposition 5.2 remain strict. If a small-label truncation of \(k\) is used in this split, first fix the residual rough cutoff and discard the taper's small-label portion by the fixed-\(k\) two-form bound, removing that extra truncation before the residual rough cutoff.
+
+For rank four, write the three residual exponents as \(x\le y\le d\), \(T'=1-a\). Here \(G\le2\min(a,x)1_{d<.5}\). On \(x<.08\) the unselected angular upper for each tag is \(<.001258\). A directed grid of width \(10^{-4}\), cells \(i=0,\ldots,799\), gives this by summing
+\[
+ \frac{120}{\max(30,i)(9969-i)}
+   \left(r_i+\frac{r_i^3}{3}+\frac{r_i^5}{5(1-r_i^2)}\right),\qquad
+ r_i=\max\left(0,1-\frac{2\max(i,4969-i)}{9980-i}\right).
+\]
+Rounding each cell up at \(10^{-13}\) gives 12576248196 units. The selector cap then charges \(<.07548\) in units \(hJ_2A\). On \(x\ge.08\) mark \(p'x\) and upper-sieve the other factors to \(x\) by ordinary total level .499. Cap \(G\) by .006, use multiplier \(2/(3x)\) up to \(x=.124\) and \(2/(.496-x)\) thereafter, and integrate \(dx/x\) up to \(1/3\). This costs at most
+\[
+ .004(1/.08-1/.124)+\frac{.012}{.496}
+       \log\frac{(1/3)(.496-.124)}{.124(.496-1/3)}<.061679 .
+\]
+Subtract the two rank-four charges and the small-residual rank-three charge from the common calibration 2. This gives the two stated constants and retains the signed rank-five and higher sum in \(T_K\).
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
