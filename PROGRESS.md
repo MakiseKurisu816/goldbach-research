@@ -2555,6 +2555,71 @@ Z+=sum(d[:100])*(718*S//1000+tail-b)
 assert (b,tail,Z)==(258988451432109,459804738181297,930666068412932097582950840)
 ~~~
 
+### Sixty-ninth checkpoint: a genuine signed tag projection beyond ordinary BV, and a high-slope variance cap
+
+Use the moving-cutoff fixed-target counts \(C_k\), harmonic model \(M_k\) and \(\Delta_k=C_k-M_k\) of §42. These estimates concern actual fixed-\(N\) prime arithmetic. They remove one tagged component of the high signed test and improve an upper variance estimate. They do not bound the full signed test by \(o(M_1)\), and do not exclude a Goldbach null.
+
+**A two-tag component of the §66 price is calibrated.** Take the high band \(.904<t_k<.905\), and take the two prime tags \(r,s\) in disjoint exponent bands \(.190<t_r<.191\), \(.218<t_s<.219\) (here \(t_m=\log_Nm\)). Use the smooth divisor taper \(F\) of §66 with \(b_1<10^{-4}\), and take the moving upper cutoff beyond the high band. With the same price as in \(J\),
+$$
+\sum_{.904<t_k<.905}F(k)^2\Delta_k
+ \sum_{\substack{r,s\mid k\\r,s\ {\rm prime}\\ .190<t_r<.191\\ .218<t_s<.219}}
+ \frac1{1-t_r-t_s}=o(M_1).
+$$
+The band belongs to the positive \(\mu(rs)=1\) part of \(J\) with \(\alpha=1/6\) and small \(\eta\). Its actual averaging moduli exceed \(N^{.503+o(1)}\), so this block does not follow by treating those moduli as an ordinary Bombieri–Vinogradov range.
+
+Replace the slope band in the actual sum by \(N^{.095}<q<N^{.096}\). Their mismatch is confined to fixed-ratio endpoint bands because \(t_q=1-t_k+\log_N(1-p/N)\); these cost \(o(M_1)\) by the smooth \(F^2\) short-slab estimate in §65 and the selectable cap §62 (the two special tag counts per slope are bounded). Expand \(F^2\) on lcms \(c\le N^{.0002}\) with coefficients \(\beta_c=\sum_{[d,e]=c}\mu(d)\mu(e)f(t_d)f(t_e)\). The actual new progressions are \(p\equiv N\bmod q r s c\). The three prime labels are in disjoint polynomial bands and exceed the length of \(c\). Unit exclusions can be made separately in each variable.
+
+For distribution at these moduli use [Lichtman, Proposition 5.2 and the proof of Theorem 1.7](https://arxiv.org/pdf/2309.08522#page=20). Write the rough Heath–Brown identity with at most three Möbius factors of length at most \(N^{1/3}\). If a factor has exponent \(\sigma\) in the following ranges, use it as the Siegel–Walfisz variable and group the modulus as indicated:
+$$
+\begin{array}{c|ccc}
+\sigma&Q_1&Q_2&Q_3\\\hline
+[.0005,.100]&1&s&qrc\\
+[.100,.195]&q&s&rc\\
+[.195,.290]&r&s&qc\\
+[.290,.33334]&qr&s&c
+\end{array}
+$$
+For upper exponents \(a,b,d\) of the three modulus groups, one has \(2\sigma+b+2d\le.9934\), \(7/32+\sigma+a+5b+2d\le1.98815\), \(\sigma+d-b<.5\), and \(\sigma-a\ge.0005\), uniformly with narrow boxes and strict slack. The last inequality of Proposition 5.2 thus follows from the preceding one. Separation into log-fine intervals pays arbitrary log savings, including the smooth central weight and the tag price. Products in an individual group are unambiguously labeled, and divisor-bounded coefficients can be truncated at log powers as in the proof of Proposition 3.1. If no short polynomial Heath–Brown factor occurs, one or two unrestricted factors have total exponent at least .997. For one factor use the rough progression count (Lemma 3.4); for two use Proposition 3.2, since the modulus exponent is below .507 and the two factors have product length at least \(N^{.997}\).
+
+Here the rough restriction is \(P^->z_0=N^{1/(\log\log N)^3}\) on the factored prime argument, which does not affect actual primes of central size. Rough versions of the \(\mu\) and unrestricted single-variable coefficients satisfy the required Siegel–Walfisz condition: expand them using \(\mu\,1_{P^->z_0}=\mu*1_{P^+\le z_0}\) or \(1_{P^->z_0}=1*(\mu1_{P^+\le z_0})\). Split the smooth convolution index at the square root of the polynomial variable length; below it apply the original Siegel–Walfisz estimate with the external coprimality retained, and above it use Rankin at \(1/\log z_0\), which beats all log powers. Partial summation handles the possible log factor. The prime powers in the prime argument are negligible even with the permitted divisor-weighted modulus multiplicity.
+
+After dividing by \(NI_w\) the principal term is
+$$
+\left(\sum_q\frac{\log q}{\varphi(q)}\right)
+\left(\sum_{r,s}\frac1{(1-t_r-t_s)\varphi(r)\varphi(s)}\right)
+\sum_c\frac{\beta_c}{\varphi(c)}
+$$
+with unit restrictions, and with \(q,r,s\) in their indicated bands. The \(q\)-factor is \(.001\log N+O_A((\log N)^{-A})\) by PNT. The harmonic model on multiples of \(rsc\) gives the *same* principal term after differencing the two slope endpoints, using the Euler factor calculation in §42. No factor-prime independence on the genuine reflected rows is assumed. To restrict this projection to the squarefree \(N^\rho\)-rough support of §66, the test is bounded by \(40F^2\); use §65 to remove weighted model mass \(O_f(\rho^2)M_1+o(M_1)\) and §62 for the corresponding actual mass. Thus the replacement cost for that literal component of the exchanged test is \(O_f(\rho^2)M_1+o(M_1)\), not zero at fixed \(\rho\). It is a cancellation, not a new positive lower bound. 
+
+**A genuine upper cap on selected high-slope mass.** On squarefree \(N^\zeta\)-rough slopes with \(N^{5/6}\le k<N^{1-\delta}\) and \(u=1-t_k\),
+$$
+\Lambda_*(u)=153/256-3u/8,\qquad C/M\ \text{has selected upper price }2/\Lambda_*(u)
+$$
+in the sense of §62, on compact exponent subintervals and up to arbitrarily small fixed slack. This applies to any nonnegative slope selection, including selections of signs of the true discrepancy. In particular the uniform price is \(512/137<3.738\), in place of 4.
+
+Here the Siegel–Walfisz arm in [the same grouped proposition](https://arxiv.org/pdf/2309.08522#page=20) is the short prime \(q\), and the other is the actual arbitrary selected slope coefficient, not a factorization of that coefficient. Mellin separation treats the central weight \(w(1-kq/N)\); the logarithmically small Mellin twists preserve prime Siegel–Walfisz by partial summation. Apply the independent upper-sieve boxes of §18 at \(\ell=\Lambda_*(u)-\sigma\), with fixed \(0<\sigma\ll\delta\), and sieve \(p=N-kq\) to the \(s=3\) cutoff. For each box, let \(X\) be the sum of its exponent slots and \(h=\ell-X\). Choose \(a\) the greatest subset sum at most \(u-\sigma\), so \(a\ge u-\sigma-h\); the complementary gaps are at most \(h+a\) by the same prefix bound as §18. Set \(y=X+u-a\), \(b_{\min}=2y-1\), \(b_{\max}=(2-7/32-u-2X+a)/3\). Then \(3(b_{\max}-b_{\min}-h-a)\ge4\sigma+h\). If the whole complement fits below \(b_{\max}-\sigma/3\), take \(b=X-a,c=0\). Otherwise take its largest subset sum \(b\le b_{\max}-\sigma/3\), giving \(b\ge b_{\min}+\sigma\), and put \(c=X-a-b\). Thus \(a<u\), \(2u+b+2c<1\), \(7/32+u+a+5b+2c<2\) and \(u+c-b<1/2\), with strict slack, including when the whole complement fits. These are exactly the needed packing conditions. Loss from dropping unit intersections when evaluating the main term is power-small on polynomially rough slopes, since every such intersection demands a polynomially large prime factor of \(kq\). The main sieve density is the usual one of §62. Use \(k<N^{1-\delta}\) itself: it is the moving cutoff \(q>(1-p/N)N^\delta\), not a fixed cutoff on \(q\).
+
+**Signed consequence.** Write \(D_k=\Delta_k/M_k\) and let \(dm=R(k)^2M_k\) on the high band for a short real taper \(R\) as in §66. The true first moment \(\int D_k\,dm=o(M_1)\) holds separately on every fixed high subinterval by §42. Away from sets of negligible weighted mass, the bound above confines \(D_k\) to \([-1,2/\Lambda_*(u)-1]\). Cut off slopes with a prime factor below \(N^\zeta\) using the \(O_R(\zeta^2)M_1\) Fourier–Euler bound and the fixed-\(\delta\) pointwise sieve cap, then send \(\zeta\) to zero. The secant inequality for the square and absolute value, and first-moment calibration on subintervals, give
+$$
+\int D_k^2\,dm\ \le\ \int(2/\Lambda_*(u)-1)\,dm+o(M_1),
+\qquad
+\int |D_k|\,dm\ \le\ \int(2-\Lambda_*(u))\,dm+o(M_1).
+$$
+The model \(dm\) is uniform in exponent to leading order on fixed high subintervals by the lcm expansion and harmonic comparison in §42. For example at fixed \(0<\delta\le .001\) the mean-square coefficient relative to the full high model mass is \(<2.536\) (the cap 4 alone gives 3). This improves the control of genuine signed discrepancy, but the synthetic \(C_k/M_k\in\{0,2\}\) example still obeys the new cap and these scalar variance constraints.
+
+**A localized true parity estimate.** On any fixed high exponent subinterval let \(T_I(k)\) count the distinct prime factors of \(k\) in the band \(I=[a,b]\) with \(0<a<b\), above the divisor support exponent \(r_0\) of \(R\). If \(2r_0+mb+1/6<1/2\), expansion of the \(h\) distinct prime tags gives
+$$
+\int \binom{T_I(k)}h D_k\,dm=o(M_1)\quad(0\le h\le m),
+\qquad
+\int \binom{T_I(k)}h\,dm
+=\left(\frac{\mu_I^h}{h!}+o(1)\right)\int dm,\quad \mu_I=\log(b/a).
+$$
+The first relation uses (42.1) at the two moving endpoints. For the second the tagged primes exceed the taper support, their harmonic local factors are \(1/(p-1)\), and the repeated-label terms are negligible in the distinct-prime expansion. The two positive measures \(R^2 C\) and \(R^2 M\) consequently share these factorial moments. Bonferroni confines their no-tag discrepancy by \((\mu_I^m/m!)\int dm+o(M_1)\). To treat parity expand \((1-x)^T\) at zero through degree \(m-1\) and evaluate at \(x=2\). At \(x=2\) the remainder has absolute bound \(2^m\binom{T}{m}\) and fixed sign \((-1)^m\): pair \(t\) and \(2-t\) in its integral remainder, using \((2-t)^{m-1}\ge t^{m-1}\) on \(0\le t\le1\). Hence the two positive measures have remainders on the same side of zero, so either restricted parity class has net discrepancy bounded in absolute value by
+$$
+\frac{(2\mu_I)^m}{2m!}\int dm+o(M_1).
+$$
+For \(a=.02,b=.04,m=8,r_0<1/150\) this is less than \(0.00017\) of the taper model mass, for either parity class, and the no-tag bound is less than \(1.33\cdot10^{-6}\) of that mass. This is a signed arithmetic bound for parity **inside one stated prime-exponent band**. It does not control the full Liouville sign, which includes every factor outside that band.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
