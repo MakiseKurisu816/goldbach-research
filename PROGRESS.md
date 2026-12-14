@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### Three composite ranks now suffice for the original prime comparison
+
+The independently checked [cubic antichain estimate](notes/cubic-antichain.md) works on the actual fixed-target reflected line with the original divisor cutoff. The cubic weight vanishes at odd ranks above three and is nonpositive at rank six. A Selberg upper sieve and a rational antichain certificate bound the entire positive higher-rank tail by `0.727H`. It is therefore sufficient to bound the weighted contribution of composite integers with two, three, or four distinct prime factors opposite an actual prime by `5.27H`, in the order of limits stated in the note. That upper bound is not proved. The reference-density calculation is not an estimate on the true line. No positive net prime-pair contribution has been established.
+
 ### Actual labels resolved into small residue classes
 
 The [two-window profile](notes/single-giant-label-two-windows.md) and [polylogarithmic bin estimate](notes/single-giant-polylog-bins.md) hold on the original integer labels, with the actual centering term. The [arithmetic profile](notes/single-giant-arithmetic-profile.md) refines those bins by the stated residue classes using the [twisted](notes/single-giant-twisted-switch.md) and [nonunit-aware](notes/single-giant-twisted-nonunit.md) switches. The [maximal divisor-residue estimate](notes/maximal-divisor-residues.md) attaches the phase to the actual divisor, retains the unit atom and keeps the permitted ranges of moduli and windows. These are signed divisor statistics, not bounds on prime-pair counts, and they do not give two-sided absolute control at individual primes.
