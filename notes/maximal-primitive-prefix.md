@@ -259,7 +259,7 @@ RD (1)–(4) now imply, for the same ordered Goldbach count as there,
 \]
 The product is bilinear, not Hermitian. The payment (12) allows **all** integer labels, but in (13) the mixed term of RD (3) still has one pooled overflow. There is no assertion that the product on the right of (13) is small, or even that it has a lower bound strictly above \(-2H\).
 
-**A check of the sign still needed.** Within the actual sums in (2), replacing B by \(\sqrt m\) costs \(o_\eta(1)\) in summed absolute error at that fixed endpoint B. In fact \(B<\sqrt m\) on J. Count \(m=dj,\ B<d\le\sqrt N\), with d squarefree and \(P^-d>Y\). For \((m,N)=1\) the two-root upper bound HC (7) costs \(O(H/(\sigma d))\); the exceptions have the negligible bound in §3. The dyadic one-root upper sieve gives
+**A check of the sign still needed.** Within the actual sums in (2), replacing B by \(\sqrt m\) costs \(o_\eta(1)\) in summed absolute error at that fixed endpoint B. In fact \(B<\sqrt m\) on J. Count \(m=dj,\ B<d\le\sqrt N\), with d squarefree and \(P^-d>Y\). For \((m,N)=1\) the two-root upper bound in the proof of HC (7) costs \(O(H/(\sigma d))\); the exceptions have the negligible bound in §3. The dyadic one-root upper sieve gives
 \(\sum_{B<d\le\sqrt N,\ P^-d>Y}1/d\ll A\log L/(\sigma L)=o_\eta(1)\).
 Each m has just one label. This argument also works for arbitrary endpoints in \([B,\sqrt N]\), but not for arbitrary endpoints below B depending on the row.
 
@@ -272,3 +272,52 @@ In particular use \(s=1\), so \(P^-m>Z\). For squarefree \(m>1\) the sum up to \
    +O_{\rm ls}(\eta^{.043}).                                        \tag{14}
 \]
 The possible midpoint is absorbed in the error. Formula (14) is a signed comparison, not an inequality in favor of the triple term. The estimates above do not establish a strict positive lower bound for its difference.
+
+
+## 7. A genuinely different cutoff: the quotient after fixing the whole label
+
+Write \(u=m/s\) **only on the rows of label s**. There \(m=su\) is squarefree and \(P^-u>Z\), so \((s,u)=1\). Define
+\[
+ C^{\rm quo}_s(X)=
+  \frac1H\sum_{\substack{m+n=N\\s(m)=s}}G(n)R_Y(m)
+                             \sum_{\substack{d\mid u\\d\le X}}\mu(d).
+\]
+Under exactly the hypotheses of §1,
+\[
+ \boxed{\displaystyle
+ \sum_s\tau(s)\sup_{1\le X\le B}
+   \left|C^{\rm quo}_s(X)-\frac{2e^{-\gamma_E}b_G}{\rho s}
+                                     \varrho(\log_Z X)\right|
+                         \ll_{\rm ls}\eta^{.043}.}                    \tag{15}
+\]
+This does not follow by formal deconvolution of (1) with bounded inverse norm. Instead, repeat (5) with the last sum in x replaced by \(1_{d\le X_s}\). Indeed \(d\mid u\) is precisely the part of a divisor required to be supported strictly above Z. The f inversion on s is unchanged. The extra phase multiplier \(\tau(s)\) now uses exactly the price formerly allowed for the x divisors. Thus all absolute error estimates in §3, including the \(f>N^{\rho R}\) tail and the \(\Theta\)-projection, use the very same bounds. In (6) remove x and put \(v\le X_s/b\); in (7) replace \(A_s(\log_Z(X_s/b))\) by \(\varrho(\log_Z(X_s/b))\). The extra multiplier \(\tau(s)\) is allowed by (8), including in the unit term (9). This proves (15) directly from (4).
+
+Here is a capacity identity on actual integer rows. For squarefree \(u>1\) set
+\[
+                 M^*(u)=\sum_{d\mid u,\ d\le\sqrt u}\mu(d).
+\]
+For each \(s>1\), within the rows counted by \(G(n)R_Y(m)1_{s(m)=s}\), form the following three **unnormalized** sums:
+* \(P_s\) counts rows where u is prime;
+* \(D_s^+\) and \(D_s^-\) sum \((M^*(u))_+\) and \((-M^*(u))_+\), respectively, on rows with \(\omega(u)\ge3\) odd and \(P^+u<\sqrt u\).
+
+The two sides of the comparison use the same s, and the same G:
+\[
+ \boxed{\displaystyle
+       \frac1H\sum_{s>1}\tau(s)|P_s+D_s^+-D_s^-|
+                               \ll_{\rm ls}\eta^{.043}.}              \tag{16}
+\]
+To prove this, labels \(s>N^{\rho R}\) have rapid absolute contribution, even with \(\tau(s)\tau(u)\), by the overloading argument of §3: use the complete small-part crossing and \(\tau(s)\tau(u)=\tau(m)\) on the actual rough squarefree support. This also covers \(u=1\). For the other labels take \(X_s=\sqrt{N/s}\); for \(s>1\) it lies in \([N^{.1},B]\) eventually because \(s>Y\) and \(N^{\sigma/2}>L^A\). The main term in (15) costs a rapid error in this weighted total by the factorial bound.
+
+Replace this endpoint by \(\sqrt{m/s}\) on each actual row. The intervening divisors lie in
+\[
+        \sqrt{N/s}/L^4\le d\le\sqrt{N/s},\qquad P^-d>Z.
+\]
+Here \(sd\le\sqrt{Ns}\le N^{.51}\), with \(P^-(sd)>Y\). After the common nonunit exception from §3, the fixed-divisor positive bound in the proof of HC (7) applies to \(sd\) with cost \(O(H/(\sigma sd))\). The one-root dyadic upper estimate in §6 now gives a summed error after normalization of
+\[
+             \ll \frac{\log L}{\sigma\rho L}\!
+                     \sum_s\frac{\tau(s)}s
+             \ll \frac{\log L}{\sigma\rho L}
+                            \left(\frac{\rho}{\sigma}\right)^2
+             =o_\eta(1).
+\]
+The complement argument in §6 applied to u gives exactly (16). A central triple of u contributes two units to \(D_s^-\); higher odd ranks may contribute on either side. For each label these integer capacities can be paired up to their smaller total, with the indicated absolute discrepancy left. This alone gives **no** lower bound on the extent of the matching: in particular it does not prove that the prime rows in \(P_s\) exist for any prescribed s when the other column G is also primality. There is no inference of a sign in (13) or (14).
