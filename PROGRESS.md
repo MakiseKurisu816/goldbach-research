@@ -3249,6 +3249,87 @@ It is Schur-concave. For two labels with fixed sum, let \(y=x_j-x_i\ge0\). Diffe
 \]
 where the equality on the left uses \(\Phi_1=0\), the inequality is weighted reverse Chebyshev with weights \(x_i\), and the last equality uses homogeneity. On a balanced rank-five row \(\sum_i x_i^2\le1/2\). Thus \(Z=3D_5-12A\ge3(1-2\sum_i x_i^2)D_5\ge0\). If a giant factor is present, the other four labels are below the cutoff in every subset and the degree-at-most-three divisor polynomial has zero Boolean difference there, so \(D_5=A=0\). It follows that \(Z-W/4\) is nonnegative on **both** ranks four and five on the actual rows. This improves the joint sign classification, but it does not upper-bound their combined positive replacement mass.
 
+### Eighty-second checkpoint: a genuine two-arm half-ramp identity and an oriented crossed deficit
+
+Here both arms are actual reflected integers, not angular-independent copies. Work on the same central unit window as §80, and define the normalized reflected bracket
+$$
+ {\cal B}(X,Y)=M_1^{-1}\sum_{\substack{m+n=N\\(m,N)=1}}
+ w(m/N)\log m\,\log n\,X(m)Y(n).
+$$
+Its orientation is retained; \(w\) need not be symmetric. Put \(P=1_{\rm prime}\) on the central support, take the squarefree half-ramp \(\Phi\) of §80, and put \(V=\Phi-P\). Write \(W=2v\,1_{\Omega=2}-2D\,1_{\Omega=4}\) on squarefree rows, \(D=\min(a,(1/2-d)_+)\) for their ordered extremal exponents \(a,d\), and \(H=V-W\). Thus \(H\) contains precisely the signed even ranks at least six. Let \(g={\cal B}(P,P)\) and \(d(W)\) denote the one-arm angular integral of \(W\). Then
+$$
+ {\cal B}(\Phi,\Phi)=4+o(1),\qquad {\cal B}(V,V)=g+o(1),\qquad
+ {\cal B}(\Phi,W)={\cal B}(W,\Phi)=2d(W)+o(1).
+$$
+Consequently the **oriented** polarization gives
+$$
+2\min\{{\cal B}(P,W),{\cal B}(W,P)\}
+=4d(W)+{\cal B}(H,H)-{\cal B}(W,W)-g
+ -|{\cal B}(H,W)-{\cal B}(W,H)|+o(1).
+$$
+This keeps the actual signed quadratic difference of cores and tails; it does not pay independent absolute prices on their two cross terms. The nonnegative orientation debit disappears only for a symmetric window, not by assuming orientation symmetry.
+
+**Exact two-arm square.** On a squarefree integer \(m\), use
+\[
+ \log m\,\Phi(m)=2\mu^2(m)\sum_d\mu(d)\log(\sqrt m/d)_+ .
+\]
+Partition the central interval by smooth cells of relative width \(L^{-12}\), \(L=\log N\). Freezing the two square-root cutoffs inside each cell by Lipschitz costs \(O(NL^{-8})\) in the unnormalized sum, using the shifted divisor moments. Expand the two squarefree masks with tags \(h,h'\) and the common unit mask with \(c\mid N\); truncating each at \(N^{.001}\) costs a power by the divisor bounds. The two congruence moduli are \(A=c[d,h^2]\le N^{.503}\), \(D=[e,h'^2]\le N^{.502}\) with separated divisor-bounded coefficients. The \(d h e h'\)-terms may be taken coprime to \(N\) before opening the unit mask, so incompatible common factors of \(A,D\) contribute zero.
+
+For small products use the direct CRT floor estimate. At dyadic products \(AD=N^{1+v}\), with \(v\le.005+o(1)\), smooth Poisson summation reduces the nonzero frequencies to height \(N^{v+o(1)}\) (or use a small fixed slack). Apply the trilinear bound of [Bettin–Chandee, Theorem 1](https://arxiv.org/pdf/1502.00769#page=2) with the entire frequency block as in §48. The normalized exponents are bounded above by \(-.025+.95v+.003/4+o(1)\) and \(-.0625+v+.003/8+o(1)\); powers are strictly negative even with a small fixed slack. The smooth-cell derivatives cost only log powers. Thus all oscillating remainder is negligible, without any assumption about true low-rank primality on both arms.
+
+In the principal term restore the square-tag tails by \(\sum_{h>Y}\sum_{d\le\sqrt N}1/[d,h^2]\ll L\,Y^{-1+o(1)}\), and restore the unit tail by the same elementary divisor estimate. Its two-variable Euler factors, in the logarithmic Perron variables \(s,t\), are \(1-1/p\) for \(p\mid N\) and
+\[
+ 1-2/p^2-(p-1)(p^{-s}+p^{-t})/p^2
+\]
+otherwise. The latter comes from the independent single-side \(d,h\) or \(e,h'\) choices with the two arms unable to hit the same prime. Extract \(\zeta(1+s)^{-1}\zeta(1+t)^{-1}\). The correction at zero is \(\mathfrak S(N)\), its absolute coefficient norm at zero is at most a fixed log power, and the corresponding norm tilted by \((uv)^{1/4}\) is \(N^{o(1)}\). Splitting its two indices at \(N^{.1}\), the two harmonic Möbius-PNT logarithmic sums at cutoffs \(\asymp\sqrt N\) give 1 on each arm with arbitrary log savings and a power-small tilted tail. The two factors 2 in the original ramp give the principal \(4\mathfrak S(N)N I_w\). This proves the first identity. The two orientations of §80 give \({\cal B}(P,\Phi)={\cal B}(\Phi,P)=2+o(1)\), so the second follows by expansion.
+
+**One truncated-rank arm against the actual full ramp.** Fix \(\epsilon>0\) and first set \(W_\epsilon=W1_{P^->N^\epsilon}\). This side is a compact rank-two or rank-four prime product with a polynomial SW slot. Product BV of §62 applies up to \(\sqrt N/L^B\) for large fixed \(B\), keeping the \(R/\sqrt N\) term in its large-sieve estimate. On the opposite arm open the squarefree mask, restrict its square tag to a large log power, and smooth the endpoint of the log-ramp at a log-power distance below \(\sqrt n\) so the modulus stays within that BV level. In the principal factor, any prime in the compact product has size \(>N^\epsilon\) and intersecting it with the modulus costs power-small reciprocal mass. The local factor at \(p\nmid N\) on the ramp side is \(1-1/(p(p-1))-p^{-1-s}\), and at \(p\mid N\) is one; after extracting \(\zeta(1+s)^{-1}\) its normalized value is \(\mathfrak S(N)\) at zero. The harmonic logarithmic Möbius sum thus gives \(2\mathfrak S(N)\) in this arm. The cut-off strip on the actual opposite compact weight is negligible by the absolute strip estimate of §63: that weight is bounded and \(N^\epsilon\)-rough. One may use width \(b=(\log L)^3\) there; its compact Lipschitz profile has Fourier decay \(O((1+|t|)^{-2})\), and the same small-prime Euler estimate with Hölder exponent \(\sqrt2\) gives the factor \(L^{-3/2+\sqrt2+o(1)}\). This proves \({\cal B}(\Phi,W_\epsilon)=2d(W_\epsilon)+o(1)\) and the reversed formula.
+
+The passage \(W_\epsilon\to W\) also holds against the true full \(|\Phi|\), uniformly in its rank. In the two-anchor proof of the §80 addendum, let the larger anchor range at length \(Y=N/(pR_0)\) and put \(z=Y^{.01}\). For the opposite rank-two or rank-four integer, let \(b_0\) be the product of all its primes \(\le z\). There are at most three, so \(b_0\le Y^{.03}\). Sieve the larger anchor and the opposite quotient after extracting \(b_0\), in its single unit residue; the same two-form sieve bound has an extra \(1/b_0\) in the main term. The altered local factors for primes dividing \(b_0\) cost only a fixed constant, and the shorter interval \(Y/b_0\ge Y^{.97}\) still absorbs the square-sieve floor errors. If \(b_0=1\), the discarded \(|W|\) is \(O(\epsilon)\); otherwise it is at most a constant times \(\log P^-(b_0)/L\), since the rank-two and rank-four weights both vanish linearly with the smallest exponent. Summing the extra \(1/b_0\) over its at most three labels, by marking the least, costs
+\[
+ O\!\left(\sum_{p\le\min(z,N^\epsilon)}
+   \frac{\log p}{pL}(1+\log(\log z/\log p))^2\right)
+ =O\!\left(\epsilon(1+\log(1/\epsilon))^2\right).
+\]
+This simply multiplies the actual anchored estimate of §80; the rank-one opposite arm is treated with the same sieve without an anchor product. Hence the passage has this error in both orientations, and \(d(W_\epsilon)\to d(W)\) by the one-arm angular integral. This completes the third identity and the algebraic polarization.
+
+At an actual null, to make both oriented low-rank sums at least \(2-o(1)\), the crossed signed gap must therefore pay
+\[
+ {\cal B}(H,H)-{\cal B}(W,W)
+     -|{\cal B}(H,W)-{\cal B}(W,H)|
+ \ \ge\ 4(1-d(W))-o(1).
+\]
+This is a new fixed-target condition on how the low even ranks could replace the missing prime term, not an established upper bound for that gap. The reflection bracket is bilinear and generally indefinite; no positive Gram inequality is being used for it.
+
+**Exact low-rank angular constant.** For \(F=\Phi/2\), regularize each reciprocal label by \(x_i^{h-1}\,dx_i\) and let \(h\downarrow0\) at fixed rank \(r\); toggling the least label gives the integrable majorant \(O_r(\min x_i)\) against the reciprocal simplex measure. Define
+\[
+ G(u,v)=\frac1{\Gamma(u)\Gamma(v)}\int_0^{1/2}
+            (1/2-t)t^{u-1}(1-t)^{v-1}\,dt .
+\]
+It extends analytically near the origin after separating the \(1/(2u)\) pole in the integral. Dirichlet simplex integration by subset size gives
+\(d_{r,h}(F)=\Gamma(h)^r/r!\sum_{j=0}^r(-1)^j\binom rj G(jh,(r-j)h)\).
+The limit is \([z^r]G(-z,z)\). Substituting \(y=t/(1-t)\) first where the integral converges and then continuing gives
+\[
+ G(-z,z)=\frac{\sin(\pi z)}{2\pi}+
+          \frac{z\sin(\pi z)}{\pi}\int_0^1\frac{y^{-z}}{1+y}\,dy.
+\]
+The integral has constant coefficient \(\log 2\) and \(z^2\) coefficient \(3\zeta(3)/4\). Consequently
+\[
+ d(W)=2\!\left(\log 2+3\zeta(3)/4-\pi^2\log 2/6\right)
+      =.9090168945\ldots,\qquad 4(1-d(W))=.3639324217\ldots.
+\]
+
+**A real localized cap on the required signed square difference.** Restrict only the contribution to \({\cal B}(H,H)-{\cal B}(W,W)\) from the union of rows on which either arm has rank four with least exponent at least .20, or rank six with least exponent at least .15. The combined oriented upper is \(<.175+o(1)\). Thus if the just-described two-sided low settlement occurred at a null, over \(.188\) of this square difference would have to come from the complementary rows, even before paying the orientation debit.
+
+For rank four put \(U_4=(-\Phi)1_{\mathrm{rank}\,4,\min x_i\ge.20}\). Then \(d(U_4)\le .2^3\cdot64/36<.014223\): in ordered coordinates the numerator is at most \(4a\) and \(bcd\ge1/64\), while the simplex volume after the minimum cutoff has width .2. A positive contribution of these rows to the difference requires the other arm to have rank two. For any compact nonnegative labelled prime-product source \(U\), ordinary product BV and upper linear sieve give
+$$
+ {\cal B}(U,2v1_{\mathrm{rank}\,2})
+  \le (4+4\log(5/3))d(U)+o(1)
+$$
+and the reversed bound. For \(v\ge.20\), use roughness .20 at level \(1/2\) with slack and weight at most one. For \(v<.20\), mark the least prime and upper-sieve the prime quotient at remaining level \(1/2-v\), giving the additional price \(4\int_0^{.20}dv/(1/2-v)\). Thus both rank-four orientations cost at most .171899.
+
+For rank six all labels \(\ge.15\) force \(\Phi\in[1,2]\): every pair sum is below \(1/2\) and every triple sum is in \([.45,.55]\), and complementary triples contribute at most ten terms of size .1. Put \(U_6=\Phi1_{\mathrm{rank}\,6,\min x_i\ge.15}\); then \(d(U_6)\le 2(.1)^5/(6!\,5!\,.15^6)<.0000204\). On its opposite arm \({\cal B}(U_6,H)\le2d(U_6)+{\cal B}(U_6,(-\Phi)1_{\mathrm{rank}\,4})+o(1)\) by the calibrated full ramp and positivity of primes and semiprimes. To bound the last term, mark all \(j=0,1,2,3\) labels in the rank-four arm below exponent .099 and sieve the remainder to .099 at level .198; total level \(<.495\). The \(j=0\) term costs \(1/.099\); for each \(j\ge1\) the angular weight is bounded by \(\frac1{j!}\int_{(0,.099)^j}4\min t_i\prod dt_i/t_i=4(.099)\), by fixing the minimum. Thus the bound is \((1+12(.099))/.099<22.2\) per unit \(d(U_6)\). The same price works in the opposite orientation. The simultaneous rank-four and rank-six row contributes zero, the double rank-four part is nonpositive (which may be dropped for an upper), and the double rank-six part is nonnegative and can be overcounted. The oriented caps sum to less than .173, hence the conservative .175 stated above. This does not control the complementary signed rows with smaller least factors.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
