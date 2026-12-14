@@ -96,6 +96,24 @@ Indeed each sampled rational $a/q$ is at distance at least $1/(2Q)$, modulo $1$,
 
 Taken together, these facts distinguish *identifiability* from *stability*: even formally injective overlapping-marginal data need not determine a signed input stably at polynomial precision. The bump is not a prime indicator, an integer-valued perturbation, or a joint arithmetic coupling. This does not rule out stable recovery using actual multiplicative structure, positivity, or a genuinely joint source of information.
 
+### Sixth checkpoint: binary rough columns on the same integer reflection
+
+This is a strengthening of the preceding instability diagnostic in a different model. It uses binary labels on the **actual** reflection line, not signed perturbations of the input sequence. The labels are artificial and are not the genuine prime indicators.
+
+Let $N$ be even, use the central symmetric interval $I=(.26N,.74N)\cap\mathbb Z$ with the midpoint omitted, and put $y=\exp(\sqrt{\log N})$. There exist two binary columns $b_-,b_+$ on $I$ with the following properties:
+
+- Both vanish unless the argument has no prime factor at most $y$.
+- For every $q\le Q$ and residue $r$, the two one-arm counts differ by at most $O(\sqrt{(N/q+1)\log N})$, simultaneously for $Q\le N$. In particular the sum over $q\le Q$ of the maximal discrepancies is $O(\sqrt{NQ\log N})$, smaller than $N/\log^A N$ for each fixed $A$ if $Q\le N^{1-\varepsilon}$.
+- On the same integer pairs $m+n=N$, $b_-$ has zero pairs of simultaneous labels, whereas $b_+$ has $\gg N/\log^2 N$ such ordered pairs.
+
+**Construction.** Work on each true unordered orbit $\{m,N-m\}$ independently. An eligible endpoint has marginal label probability $p=\log y/\log N$, and an ineligible endpoint has probability zero. For $b_+$ sample the two endpoint labels independently. For $b_-$ use a single uniform $U$ on that orbit: mark the first endpoint when $U<p_m$, the second when $U>1-p_{N-m}$. The endpoint marginals agree, but the two events in the negative coupling are disjoint. Both are actual, single binary columns; there is no separate resampling depending on which endpoint is queried.
+
+Each residue count is a sum of independent orbit contributions in $[0,2]$, of which $O(N/q+1)$ can be nonzero. Concentration and a union bound over at most $O(N^2)$ residue queries give the stated simultaneous estimate. The same argument permits a fixed polynomial-size family of deterministic, uniformly bounded one-arm tests (including weights depending on the arithmetic data of its true complementary endpoint), with the corresponding bound in terms of the orbit count of each test. It does not preserve tests that involve **both** artificial labels.
+
+There are $\gg N/\log^2 y$ true central ordered rows with both endpoints $y$-rough. For an elementary verification, sieve one root at $p\mid N$ and two at $p\nmid N$. The local product is $\gg1/\log^2 y$ uniformly in even $N$. Truncate inclusion–exclusion above and below at adjacent orders of size $20\log\log N$. The tail of the exponential series for the sum of local rates (which is at most $2\log\log y+O(1)$) is $o(1/\log^2 y)$. CRT rounding contributes at most $(2y)^{O(\log\log N)}=N^{o(1)}$. The positive coupling therefore has expected ordered count $\gg p^2N/\log^2 y\asymp N/\log^2 N$; a Chernoff bound over the independent eligible orbits ensures such a count together with the residue estimates.
+
+This shows that same-line pairing, binarity, a growing roughness gate and super-logarithmically accurate comparison of the two columns' one-arm residue data can coexist with completely different joint counts. It does **not** say that either column matches the actual prime marginals, that all higher-order tests are preserved, or that true Goldbach pairs can vanish. A proof must use arithmetic information that distinguishes the genuine primes from these couplings; matching one-arm tests between arbitrary rough binary columns is insufficient.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
