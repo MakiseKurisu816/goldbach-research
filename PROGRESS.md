@@ -73,6 +73,29 @@ For a nonunit residue a prime in the central interval cannot contribute once $q<
 
 The construction changes the coupling of prime labels inside each block; it is **not** a counterexample on the true integers. It is also not an assertion about individual bounds for the Selberg-weighted carrier or simultaneous constraints beyond this joint partition. It rules out a particular bridge: refining only these unweighted residue marginals cannot establish a positive deficit. A useful next bridge must bring in arithmetic joint information (for example, correlations across larger overlapping moduli, or a tensor comparison with an independently proved arithmetic input).
 
+### Fifth checkpoint: exact overlapping residue data and an instability of approximate recovery
+
+The fourth checkpoint treats one residue partition (or a joint partition with small least common multiple). Using many moduli without first taking their least common multiple is different.
+
+**Exact recovery.** Suppose two sequences supported on the same $M$ consecutive integer slots have identical sums on every residue class modulo each $1\le q\le Q$. Shift the support to $0,\ldots,M-1$ and put the difference coefficients in a polynomial $P(z)$. For every primitive $q$th root $\zeta$, the equal residue sums give $P(\zeta)=0$. The distinct roots are disjoint between orders, so $P=0$ whenever
+$$
+\sum_{q\le Q}\varphi(q)>M-1.
+$$
+Thus exact marginal data at enough overlapping moduli can determine the whole one-arm sequence. This is not a method for replacing the missing exact data with progression estimates.
+
+**Instability for arbitrary signed inputs.** Fix $\varepsilon>0$ and a nonzero smooth real bump $\psi$ supported strictly inside $(.26,.74)$ with $|\psi|\le1$. Uniformly for $2\le Q\le N^{1-\varepsilon}$, set
+$$
+f_N(m)=\psi(m/N)\cos(2\pi m/(2Q)).
+$$
+This is bounded by $1$ and has $\sum_m |f_N(m)|\gg_\psi N$. Yet for every fixed $A>0$,
+$$
+\max_{\substack{1\le q\le Q\\r\bmod q}}\left|\sum_{m\equiv r\bmod q} f_N(m)\right|
+\ll_{A,\varepsilon,\psi}N^{-A}.
+$$
+Indeed each sampled rational $a/q$ is at distance at least $1/(2Q)$, modulo $1$, from each of $1/(2Q)$ and $-1/(2Q)$. Poisson summation and rapid Fourier decay thus bound each sampled Fourier sum by $O_K(N(1+N/Q)^{-K})$; character orthogonality gives the residue statement. For the mass bound, expand $\cos^2$ and use the same decay at frequency $1/Q$ to get $\sum_m f_N(m)^2=(N/2)\int\psi^2+o(N)$.
+
+Taken together, these facts distinguish *identifiability* from *stability*: even formally injective overlapping-marginal data need not determine a signed input stably at polynomial precision. The bump is not a prime indicator, an integer-valued perturbation, or a joint arithmetic coupling. This does not rule out stable recovery using actual multiplicative structure, positivity, or a genuinely joint source of information.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
