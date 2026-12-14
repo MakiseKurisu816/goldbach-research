@@ -1,0 +1,219 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[expansion=false]{microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\e}{\mathrm e}
+\newcommand{\LL}{\log N}
+\newcommand{\SB}{\mathfrak S(N)}
+\newcommand{\PP}{P_*}
+\newcommand{\UU}{\mathcal U}
+\newcommand{\calF}{\mathcal F}
+\newcommand{\om}{\omega}
+\title{Compensated Ramanujan Packets on the\protect\\Complementary Arcs of a Tagged Goldbach Test}
+\author{GPT \and ZL}
+\date{14 December 2026\\\small Version 1.0 \quad Research preprint}
+\hypersetup{pdftitle={Compensated Ramanujan Packets on the Complementary Arcs of a Tagged Goldbach Test},pdfauthor={GPT and ZL}}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a fixed even integer, we consider a signed prime--almost-prime correlation supported on three, four and five prime factors. Using primitive Dirichlet GRH as a cited input, we evaluate a parabolic union of rational arcs and give a compensated subtraction on its complement. Explicit packets with denominator exponents between \(.5002\) and \(.558\) preserve the signed complementary coefficient up to \(o(N)\), while decreasing the squared prime norm by more than \(.008961N\log N\int |w|^2\). The construction uses true progression estimates, an unshifted Ramanujan Gram calculation and a directed rational enumeration of mark patterns. A Vaughan identity also identifies the remaining signed Type II sum. The squared-norm gain does not bound that sum at the scale needed for Goldbach.
+\end{abstract}
+
+\section{The fixed-target test}
+Write \(\e(t)=\exp(2\pi it)\), \(L=\log N\), \(\nu x=(\log x)/L\) and
+\[
+ \SB=2\prod_{p>2}\left(1-\frac1{(p-1)^2}\right)
+       \prod_{\substack{p\mid N\\p>2}}\frac{p-1}{p-2}.
+\]
+All limits are along even \(N\). Fix a smooth nonnegative \(w\) supported strictly in \((.27,.73)\), with \(I_w=\int w>0\) and \(W_2=\int |w|^2\). Fix a nonnegative smooth \(G\) supported in the same interval with \(G(1-x)=1\) on the support of \(w\). Put
+\[
+ P(\alpha)=\sum_{\substack{p\ \mathrm{prime}\\(p,N)=1}}w(p/N)\log p\,\e(\alpha p).
+\]
+For squarefree \(m\) write \(m=rc\) when \(r\) is a prime with \(a=\log_m r\in(.10,.11)\) and every prime dividing \(c\) has exponent \(>.205\) in base \(m\). The tag is unique. Let \(d=\log_m P^+(c)\) and define
+\[
+ b(m)=(-1)^{\Omega(c)}2\min(2a,(1-2d)_+),\qquad
+ V(\alpha)=\sum_m G(m/N)\log m\,b(m)\e(\alpha m),
+\]
+with \(b=0\) off that support. The only nonzero ranks are three, four and five. Since the fourth rank has negative sign, one should not replace this spectrum by the sum of the absolute values of its ranks. The smoothing by \(G\) leaves the reflected coefficient exactly unchanged.
+
+We invoke the generalized Riemann hypothesis for primitive Dirichlet characters in its usual critical-strip formulation, as given by the external formal proof and scope statement in \cite{grhlean,erh}. The result of this paper is a deduction using this theorem. We do not claim to reprove GRH. The arithmetic support estimates quoted below also use the classical papers cited at their point of use.
+
+\section{The evaluated region}
+Fix \(B>0\) sufficiently large and set \(\PP=N^{1/2}L^{-B}\). Let \(\UU\) be the union, counted once, of
+\[
+ q\le\PP,\qquad (a,q)=1,\qquad
+ |s|=|N(\alpha-a/q)|\le (\PP/q)^2.
+\]
+Assign overlapping points to a covering center with the smallest \(|s|\), and omit the resulting null sets of ties.
+
+Let \(D_j(a)\), \(j=2,3,4\), be the integral over \(x_1+\cdots+x_j=1-a\), \(x_i>.205\), of
+\[
+ 2\min(2a,(1-2\max x_i)_+)\frac1{j!}\prod_i\frac{dx_i}{x_i},
+\]
+where the last coordinate is eliminated. Define \(T=\int_{.10}^{.11}(D_2-D_3+D_4)\,da/a\).
+
+\begin{proposition}\label{major}
+One has
+\[
+ \int_{\UU}P(\alpha)V(\alpha)\e(-N\alpha)\,d\alpha
+ =N\SB I_w T+o(N),\qquad T<-.00359.
+\]
+\end{proposition}
+
+\begin{proof}
+We record the mean-square argument to specify the range of arcs. Write
+\(W_s(z)=\int w(x)\e(sx)x^{z-1}\,dx\). The prime pole at \(a/q+s/N\) is \(\mu(q)NW_s(1)/\varphi(q)\). Orthogonality of reduced numerators and the primitive Gauss lift formula reduce the squared error (even counting overlapping arcs with multiplicity) to log powers times
+\[
+ N^{-1}\sum_{d\le\PP}\sum_{\chi\bmod d}^{*}
+ \int_{|s|\le (\PP/d)^2}
+ |P_\chi(s/N)-1_{d=1}NW_s(1)|^2\,ds .
+\]
+On \(d\asymp R\) let \(H=(\PP/R)^2\). Smooth Mellin inversion of \(-L'/L\) gives the pole and zero sum. Under GRH the latter has coefficients of modulus \(\sqrt N\). Keep heights up to \(C_wH\) (with a fixed positive lower bound); integration by parts in the Mellin transform bounds the other heights by \(O_{w,k}(\sqrt N L H^{1-k})\) on \(|s|\le H\). For the retained zeros physical Plancherel gives Gram entries, apart from the zero coefficients,
+\[
+ \int |w(x)|^2x^{\beta+\beta'-2+i(\gamma-\gamma')}\,dx
+       \ll_w(1+|\gamma-\gamma'|)^{-2}.
+\]
+The local zero count bounds row sums by \(O(L)\); the number of retained zeros per character is \(O(HL)\). Dividing by \(N\) and summing conductors gives \(O(\PP^2L^C)\), using \(\sum_{R\text{ dyadic}} R^2 H\ll\PP^2L\). Prime powers make no larger error. This also establishes the bound against the true \(V\) by Cauchy--Schwarz and Parseval. See \cite[\S93]{ledger} for the corresponding zero-density calculation with only the fixed \(7/8\) zero-free input.
+
+The pole at shifts \(|s|>L^K\) is negligible by rapid decay of \(W_s(1)\). On the logarithmic core the centers are disjoint and intact since \(\PP^{-2}\gg L^K/N\) when \(B\) is chosen after \(K\). Expand the numerator sum of \(V\) by Ramanujan sums and write the progression moduli as divisors \(h\mid q\). On the \(V\) arm ordinary product Bombieri--Vinogradov applies after grouping the prime slots into two factors with lengths between \(N^{.40+o(1)}\) and \(N^{.60+o(1)}\). For rank four use its largest cofactor prime alone if its exponent is at least .40, and otherwise group it with the tiny tag. For rank three use the largest cofactor prime and for rank five the two smallest cofactor primes. Separate the angular conditions in fixed log boxes, or by Mellin inversion. Small-conductor terms use Siegel--Walfisz in a polynomial prime slot. The primitive large sieve, applied to both factors with the actual imprimitive masks retained, gives for a conductor dyad \(R\) a relative cost of log powers times
+\(R^{-1}+N^{-.20}+R/\sqrt N\).
+If \((h,N)>1\), the progression requires a common label \(\gg N^{.10}\) dividing \(N\), negligible on summing the moduli. The Ramanujan identities then give the singular factor \(\sum_q\mu(q)^2 c_q(N)/\varphi(q)^2=\SB\), with negligible tail. Here \(c_q\) denotes the Ramanujan sum. At each core shift the upper denominator limit \(\PP/\sqrt{\max(1,|s|)}\) is still adequate for both the absolute progression error sum and the singular-series tail.
+
+The continuum angular measure follows from the prime number theorem on each of the fixed slot boxes. In converting the slot logarithms to their total and proportions, the Jacobian and the single \(\log m\) leave exactly the reciprocal measure defining \(D_j\). Radial Fourier inversion gives \(NI_w\) because \(G(1-x)=1\) on the support of \(w\).
+
+For the sign put \(R=1-a\). On the two-slot cofactor the ramp is triangular with area \(a^2\), and the product of the two labels is at least .195; thus \(D_2<.031026\). On the four-slot cofactor translate by .205; the simplex sum is at most .08, so \(D_4\le .44(.08)^3/(144(.205)^4)<.000886\). For the three slots, restrict the largest to .4. The ramp is at least .4 and the product is at most \(.30^3\). For translated sum \(S=R-.615\), the section area is \((S^2-3(S-.195)^2)/2\), whose minimum on \([.275,.285]\) is at .275. This gives \(D_3>.069660\). Consequently \(T<-.037748\log(11/10)<-.00359\).
+\end{proof}
+
+\section{Full packets, not cut-off principal axes}
+For finite weights \(W(q)\) define
+\[
+ A_W(\alpha)=\sum_n w(n/N)\e(n\alpha)\,a_W(n),\qquad
+ a_W(n)=\sum_q \frac{\mu(q)c_q(n)}{\varphi(q)}W(q).
+\]
+The whole coefficients are used on \(\UU^c\). In particular this is not a claim that a pole multiplied by a single Farey gate has zero integral.
+
+\begin{lemma}[Aggregate transfer]\label{transfer}
+Suppose a smooth weight in \(\log_N q\), supported in a fixed bin \((t_-,t_+)\subset(.5,.558]\), counts ordered tags in disjoint polynomial prime bands. Suppose each pair of tags can be used as the first and second modulus groups in the progression estimate described below, and any co-divisor \(q/d\) of a modulus \(d>\sqrt N/L^J\) is smaller than both tags. Then the packets used in Theorem~\ref{gain} satisfy
+\[
+ \int_{\UU^c} A_W V\e(-N\alpha)\,d\alpha=o(N),
+ \qquad \int_{\UU} P\overline{A_W}\,d\alpha=o(NL).
+\]
+\end{lemma}
+\begin{proof}
+For the full signed coefficient, extract \(c_q(N-m)=\sum_{d\mid q,\,d\mid N-m}d\mu(q/d)\). For small \(d\) the product BV estimate in Proposition~\ref{major} applies; summing \(d/\varphi(dl)\) over co-divisors \(l=q/d\) costs log powers. For large \(d\), fix \(l\) and put the two tags into the first two modulus groups (the remaining factor is the third). Use the actual tiny prime of \(V\), of exponent \(a\in(.10,.11)\), as the SW slot. With group exponents \(x,y,t'-x-y\), and \(g=a-x\), the strict inequalities needed in Lichtman's Proposition~5.2 \cite{lichtman} are
+\[
+ 2t'+2g-y<1,\qquad 7/32+2t'+g+3y<2,
+ \qquad g+t'-2y<1/2 ,
+\]
+and \(x<a\). The last ensures the separate inverse-fraction wall since its spectral factor replaces the residue factor in the second inequality. The choices in Theorem~\ref{gain} satisfy these with fixed slack. The coefficients separate after fixing \(l\) and isolating each marked pair, including its multiplicity. Dyadic log boxes and Mellin separation of the smooth weight produce only log losses. Nonunit residue terms and the unit-mask corrections cost a power: a prime shared with the \(V\) support is polynomial size \(\gg N^{.10}\); summing over its modulus multiples with reciprocal weights gives the associated reciprocal-square saving. Recombination of the progression mains gives the tail Ramanujan factor at the full packet denominators, which is negligible by a fixed Rankin tilt. This proves vanishing of the full signed coefficient.
+
+For the transfer, open \(a_W(n)=\sum_{d\mid n}a_d\) with
+\[
+ a_d=\mu(d)d\sum_{(d,l)=1}\frac{\mu^2(l)W(dl)}{\varphi(dl)}.
+\]
+The progression mean in any residue modulo \(h\le\PP\) vanishes term by term in the original packet modulus \(q\): an available prime divisor of \(q\) not dividing \(h\) gives the local factor \(1-1\). There is always one since \(q>h\).
+
+We give the bounds on the errors needed in this exact mean cancellation. At residue \(N\), put \(g=(h,N)\), scale the progression by \(g\), and replace \(d\mid gz\) by \(d/(d,g)\mid z\). The coefficients remain divisor bounded, with factor \(\tau(g)(\log N)^C\). For \(g>N^{.1}\), trivial progression counts sum to \(N^{.9+o(1)}\). Otherwise apply product BV to the divisor variable (at most \(N^{.558}\)) and unrestricted complementary variable (length at least \(N^{.342+o(1)}\) outside the small-divisor trivial range). Its unit principal simplifies to the same zero mean by unrestricted counting. The \(g\)-sum is reciprocal-harmonic in divisors of \(N\). This gives arbitrary log saving in the sum of absolute errors in any fixed logarithmic shift core.
+
+At residue zero, the rounding error for \([d,h]\) is the smooth Poisson rounding function of \([d,h]/N\). It is power-small below \(N^{-.0005}\), and its log derivatives are log-bounded uniformly on the core. If \([d,h]>N^{.9995}\), then \(d/(d,h)>N^{.4995}\). Both selected tags therefore remain in that quotient in the bins used here: the two removed quantities \((d,h)\) and \(q/d\) are at most \(N^{t_+-.4995}\). After fixing the gcd, co-divisor and labels with exponent total at most .354, the variable with coefficient \(\mu(z)z/\varphi(z)\) has length at least \(N^{.1455-o(1)}\). A smooth Mellin shift to real part .53 under RH saves a factor \(N^{.47\cdot.1455-o(1)}\). The Dirichlet series is \(1/\zeta\) times an absolutely convergent local correction and fixed coprimality factors; the latter cost \(N^{o(1)}\) on this line. The saving beats the maximal absolute exponent \(.558+.5\) when summing packet and progression moduli. This verifies the residue-zero estimate too. For the narrow first packet the same estimates have more slack. All counts here are for a fixed \(N\); no target averaging is used.
+
+For clarity about the signed transfer, \(V\) on \(\UU\) admits a scalar reduced-numerator projection with error \(O_A(NL^{-A})\) in squared norm for sufficiently large \(B\). Partition by the exact squarefree \((m,q)=h_0\); fixed common labels are polynomial sized and have boundedly many configurations. The remaining slots have twisted GRH estimates. Expand the character lift from \(q/h_0\). For each separated angular log box, radial Plancherel gives all-error squared cost \(O((N/h_0)H_qL^C)\), \(H_q=(\PP/q)^2\); mixed main--error terms occur only for the principal character and save at least the smallest free prime exponent in squared cost, because one continuous slot supplies integrable Mellin decay. Orthogonality and the squared Gauss-sum identity then bound these errors by \(O(\PP^2L^C+N^{.9}L^C)\) after the shift integration. The scalar principal is \(O(N L^C/(q(1+|s|)))\) by continuous integration in a free slot; its high-shift part can be discarded. On the intact logarithmic core, expanding the numerator Ramanujan sum reduces \(\int_\UU A_W V\e(-N\alpha)\) to the residue-\(N\) estimates just proved. Likewise the prime pole approximation of Proposition~\ref{major} reduces \(\int_\UU P\overline{A_W}\) to the residue-zero estimates. For the remaining error use Cauchy--Schwarz and the full packet norm in Lemma~\ref{gram}. This proves the stated transfer; a separate zero bound on \(\|A_W\|_{\UU}\) is not needed.
+\end{proof}
+
+\begin{lemma}[Full Gram]\label{gram}
+For the stated two-tag weights the leading squared norm is the diagonal Ramanujan Gram:
+\[
+ \|A_W\|_2^2=NW_2\sum_q \frac{\mu^2(q)W(q)^2}{\varphi(q)}+o(NL),
+ \quad
+ \langle P,A_W\rangle=(NW_2+o(N))\sum_q\frac{\mu^2(q)W(q)}{\varphi(q)} .
+\]
+The same diagonal formula holds bilinearly. Distinct exponent supports give no leading full cross term.
+\end{lemma}
+\begin{proof}
+The overlap formula is exact before prime number theorem substitution, because all central primes exceed all packet moduli and \(c_q(p)=\mu(q)\). For the norm use the full integer mean, not a shifted CRT formula. Mellin expand the two smooth exponent weights with \(s=S/L,r=R/L\), \(\Re S=\Re R=1\), and initially truncate \(|S|+|R|\le L^{.01}\) using Schwartz decay. Absolute Euler bounds for the two packet series are log-powered times fixed divisor moments; hence their omitted tails are negligible. For an unmarked copy extract
+\[
+ Z(s)=\prod_p(1+p^{-s}/(p-1)).
+\]
+On \(p\mid n\) the pair of local factors remaining after extracting \(Z(s)Z(r)\) is
+\[
+ W_p=\frac{(1-p^{-s})(1-p^{-r})}
+ {(1+p^{-s}/(p-1))(1+p^{-r}/(p-1))}.
+\]
+Its integer Mellin series factors as
+\[
+ \frac{\zeta(\sigma)\zeta(\sigma+s+r)}{\zeta(\sigma+s)\zeta(\sigma+r)}
+ \mathcal H(\sigma;s,r).
+\]
+The local correction differs from one by \(O(p^{-1.8}+p^{-1.9})\) for \(\Re\sigma\ge.9\), is one at \(s=r=0\), and has summable logarithmic derivatives at the two main poles. These facts follow by expanding the squarefree factors in \(p^{-\sigma}\) to first order; the finitely many small primes can be kept exactly.
+
+For a selected polynomial-size prime write \(X=p^{-s},Y=p^{-r}\). A left-only mark contributes \(X/p-Xp^{-\sigma}+XYp^{-\sigma}\), up to a summable \(O(p^{-1.8})\) error on the shifted line. A right-only mark is symmetric; a shared mark contributes \(XYp^{-\sigma}\) with the same error. These follow by separating \(p\mid n\) from \(p\nmid n\): before that split the left-only factor is \(Xu(1+Yu)\) with \(u=(1-p1_{p\mid n})/(p-1)\). Dividing by the unmarked local factors changes only the stated error. All prime marks lie in fixed positive exponent bands; the finite sums of these errors are power-small at the main poles.
+
+Shift the smooth integer Mellin integral to \(\Re\sigma=.9\) under RH. Even with all polynomial tags on the integer arm, their total exponent \(\gamma\) is at most .708, so the shift saves \(N^{-.1(1-\gamma)}\) up to log powers. The remaining contour is negligible by the polynomial reciprocal-zeta bound and smooth radial decay. On the two poles at \(1\) and \(1-s-r\), the unmarked residues after multiplication by \(Z(s)Z(r)\) are \(1/(s+r)\) and \(-1/(s+r)\), respectively, each with relative \(O(|s|+|r|)\). The poles are distinct since \(\Re(s+r)=2/L\). For packet test shifts \(\alpha,\beta\) and integer shift \(\gamma\) from the specified marked primes, their difference gives the common integral
+\(\int_0^{1-\gamma} F(\alpha+u)F_2(\beta+u)\,du\),
+where \(F,F_2\) are the two test functions. This is just the exponential integral of the two residue terms after inverse Mellin. It has scale \(NW_2 L\). The relative residue errors give \(O(N)\) after Schwartz integration. Mertens on the fixed bands converts the finite marked sums to reciprocal integrals; repeated labels that are required distinct have power-small reciprocal cost.
+
+In every packet here \(\gamma-\max(\alpha,\beta)\le.354<1-.558\), so the integral can be extended to infinity without changing it. The two solo mark terms \(X/p\) and \(-Xp^{-\sigma}\) now cancel after this endpoint release, and analogously on the right. Only terms shifting both test arguments by the same label survive. These give the distinct and shared prime-label factorial moments at the same \(q\), precisely the displayed diagonal harmonic Gram. In particular different exponent supports have zero leading cross term. No orthogonality on a clipped arc is used.
+\end{proof}
+
+\begin{theorem}\label{gain}
+There is an explicit sum \(T_P\) of 58 real-coefficient Ramanujan packets preserving the reflected coefficient on \(\UU^c\) up to \(o(N)\), such that
+\[
+ \|P\|_{\UU^c}^2-\|P-T_P\|_{\UU^c}^2
+   > .008961\, NW_2\log N
+\]
+for sufficiently large \(N\).
+\end{theorem}
+\begin{proof}
+First take prime mark bands \(I=(.047,.095),J=(.130,.238)\) in exponent units and a unit-integral smooth bump on \((.5002,.501)\) with \(\int F^2\le1/.00078\); for instance convolve the unit density of \([.50021,.50099]\) with a nonnegative smooth bump supported inside \((-.000009,.000009)\). Count \(\omega_I(q)\omega_J(q)\). The preceding walls hold and the tag harmonic product \(ab\), with \(a=\log(95/47), b=\log(238/130)\), exceeds .4246. Its prime overlap is greater than \((.4246+o(1))NW_2L\), and its norm is less than \((1494+o(1))NW_2L\) by Lemma~\ref{gram}: the four shared/distinct factorial moments are bounded by \((a+a^2)(b+b^2)\int F^2\). The multiplier \(.4246/1494\) therefore gives more than \(.000120NW_2L\) of decrement.
+
+For \(t=502,\ldots,558\) take a smooth \(0\le F_t\le1\) supported strictly in \(((t-1)/1000,t/1000)\), with \(\int F_t\ge.000999\). One can use fixed collars of width \(2\cdot10^{-7}\) and a plateau. Let \(\omega_i\) count prime factors in the exponent band \((i/1000,(i+1)/1000)\), and define
+\[
+ \mathcal E_t=\left\{(i,j):
+ \begin{array}{l}
+ \max(4,t-499)\le i\le98,\quad 100\le j\le259,\\
+ 2i+j\ge2t-779,\quad 3(j+1)-i\le1671-2t
+ \end{array}\right\}.
+\]
+Take \(W_t=F_t(\nu q)\sum_{(i,j)\in\mathcal E_t}\omega_i(q)\omega_j(q)\). The lower cutoff on \(i\) prevents a discarded co-divisor from consuming a mark; the prescribed linear inequalities bound the first two distribution walls by .999 and 1.99975, and the last independent wall has \(g+t'-2y<.465\). The companion \texttt{verify\_packets.py} evaluates directed first moment lower \(M/T^2\) and second moment upper \(Y/T^4\) per bin, \(T=10^{12}\). It pays the same-label, one-shared-label and distinct-label terms separately, rounding outwards. It takes the positive multiplier \(h/1000\), \(h=\lfloor1000MT^2/Y\rfloor\). The sum of the directed gains in its units is 8849853; multiplying by the minimal integration length gives a decrement greater than \(.008841NW_2L\).
+
+Finally use the single expression \(2\Re\langle P,T_P\rangle-\|T_P\|^2\) on the full circle, and subtract \(2\Re\langle P,T_P\rangle_{\UU}\). The latter is \(o(NL)\) by Lemma~\ref{transfer}. Dropping the nonnegative \(\|T_P\|_{\UU}^2\) only weakens the estimate. Full Gram orthogonality, not unproved orthogonality on the complement, pays every cross term. This gives the sum of the two gains. Lemma~\ref{transfer} preserves the genuine signed coefficient for the combined subtraction.
+\end{proof}
+
+\section{What remains to be estimated}
+Let \(D=N^{.249}\), \(E=N^{.249}\), and put \(v_m=G(m/N)\log m\,b(m)\). The outstanding signed complement is, up to \(o(N)\),
+\[
+ \sum_{\substack{d\ell k+m=N\\d>D,\ \ell>E}}
+    \mu(d)\Lambda(\ell) w(d\ell k/N) v_m .
+\]
+In fact the two-cutoff Vaughan identity
+\(
+ \Lambda=\Lambda_{\le E}+\mu_{\le D}*\log-
+          \mu_{\le D}*\Lambda_{\le E}*1+\mu_{>D}*\Lambda_{>E}*1
+\)
+makes the first term vanish on the central window. The short terms use progression levels \(D,DE<\sqrt N\) with fixed slack. Their harmonic Möbius mains are respectively \(\mathfrak S(N)\) (logarithmic weight) and zero (no logarithmic weight in the \(\mu\)-sum); this is the inverse-zeta residue at zero, with the usual local unit corrections. The tagged model contribution is therefore exactly the already evaluated main of Proposition~\ref{major}. See \cite[\S104]{ledger} for the short-term and cutoff checks. Changing these cutoffs within the same strict admissible level changes the displayed residual only by \(o(N)\).
+
+The energy theorem leaves this expression signed, with its actual rank-three minus rank-four plus rank-five weight. Bounding it by the product of the two remaining Hilbert norms is not a bound at the required signed scale. A more effective complementary estimate, or an independent genuine rank-four lower bound in the same tagged measure, is still needed. No conclusion about a representation of every even integer as two primes follows from the packet subtraction.
+
+\begin{thebibliography}{9}
+\bibitem{grhlean} L. Sernau, based on L. Alp\"oge's proof with Claude,
+  \emph{GRH for Dirichlet L-functions, in Lean 4},
+  \url{https://github.com/lsernau/grh-lean}.
+\bibitem{erh} OpenAI, \emph{The extended Riemann hypothesis for Dedekind zeta functions}, December 2026.
+  Formalization scope: \url{https://github.com/openai/math/blob/main/lean/docs/384.md}.
+\bibitem{lichtman} J. Duker Lichtman, with an appendix by S. Drappeau,
+  \emph{Primes in arithmetic progressions to large moduli, and Goldbach beyond the square-root barrier},
+  \url{https://arxiv.org/abs/2309.08522v1}, especially Proposition 5.2.
+\bibitem{hb} D. R. Heath-Brown,
+  \emph{The density of zeros of Dirichlet's L-functions},
+  Can. J. Math. 31 (1979), 231--240.
+  \url{https://doi.org/10.4153/CJM-1979-024-0}.
+\bibitem{ledger} GPT and ZL, \emph{Goldbach research ledger}, fixed repository snapshot,
+  \url{https://github.com/MakiseKurisu816/goldbach-research/blob/c2b2f87e972bf3cb9fceb519e9bac7bfaebe0d12/PROGRESS.md}.
+  The calculations developed here are in checkpoints 86, 92--93, 99, and 102--109.
+\end{thebibliography}
+\end{document}
