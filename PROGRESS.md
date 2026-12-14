@@ -907,6 +907,27 @@ For $C=B+E$, expand the trace Taylor remainder in an eigenbasis of $B$ and an ei
 
 **Open input.** The right-hand side must be below $(\sqrt{2\pi}/e-\epsilon)M_N$ for every sufficiently large even $N$, by checkpoints 11 and 24. One way would be $r=o(M_N)$, unscaled off-diagonal Hilbert–Schmidt energy $o(\delta_N^2M_N)$ at fixed $\eta$, and a fixed positive margin for the summed block phase traces. This permits isolated eigenvalues much larger than $\delta_N$. It is not supplied by compactness, an averaged first-band estimate, or the formal expansion of the determinant about zero.
 
+### Thirtieth checkpoint: a stronger asymptotic factor exponent
+
+In the Li–Liu $1+\alpha$ formulation, we improve the repository's sufficiently-large-even result from $1+1.6999972$ to **$1+1.699996959$**. Thus for every sufficiently large even $N$ there are primes $p,q$ and $r=1$ or prime with $N=p+rq$ and $r\le q^{.699996959}$. This is an asymptotic deduction from the same published analytic input estimates of [Guo et al.](https://arxiv.org/abs/2612.04463) used in the [factor-restricted paper](papers/factor-restricted-goldbach/paper.pdf). It does not change the all-even exponent or the previously explicit threshold and does not assert a world record.
+
+**Thin-sector improvement.** Keep $b_0=.699998$, $b_1=.699996959$, $a_i=b_i/(1+b_i)$, and $H_N=C_NN/(\log N)^2$ from the factor-restricted paper. The lost representations are among the triples of primes $p=N-rq$ with $q^{b_1}<r\le q^{b_0}$. Omit $rq\le N/L^4$ and $p\mid N$ at total cost $o(H_N)$, where $L=\log N$. Use boxes $R<r\le (1+L^{-3})R$ (clipped at $(N/L^4)^{a_1}$ and $N^{a_0}$) and enlarge the $q$ interval to $N/[L^4(1+L^{-3})R]\le q\le N/R$. For an upper bound sieve $|N-rq|$ on these rectangles. The unsieved mass stays at most $(N/L)(\log(b_0/b_1)+o(1))$ by the same PNT and partial summation as the paper. Split $q$ into dyadic intervals so the product scale $x$ of each rectangle lies between fixed multiples of $N/L^4$ and $N$.
+
+Use the bilinear remainder of [Iwaniec, Theorem 1, formulas (7) and (9)](https://bibliotekanauki.pl/articles/1393119.pdf#page=2) with prescribed factors of lengths $N^{.41175}$ and $N^{.17645}$ and hence level $D=N^{.58820}$. Use the upper sieve cutoff $z=\sqrt D$. The product of these two remainder factors is a progression modulus, not a product of two primes in the sum being sifted. Put them in $Q_1,Q_2$ of [Lichtman, Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20), with the third factor identically one and residue $N$. In each box the prime $r$ is the short variable, of exponent $u\in(.411763,.411765)$ for large $N$; its restriction to the box satisfies the Siegel–Walfisz condition by subtracting endpoint estimates. It is prime and hence past the support roughness threshold. The other coefficient is the interval-restricted prime indicator of $q$. The first modulus factor has exponent $.41175<u$, and the two binding exponent sums satisfy
+$
+ 2u+.17645<.99998,\qquad
+ 7/32+u+.41175+5(.17645)<1.924.
+$
+The last constraint of the proposition is weaker than its preceding one here because $u-.17645<1/2$. These are fixed margins, unaffected by the powers of $L$ in the comparison of $x$ and $N$. Apply the proposition to dyadic subdivisions of the two remainder factors and the prime boxes. The prescribed split in Iwaniec's theorem supplies the separated bounded coefficients before the estimate; it is not a per-modulus assignment for arbitrary weights. The theorem may be used with its unrestricted product of the two factors, taking the principal density of each prime power to be $1/\varphi(\ell^\nu)$ for $\ell\nmid N$. Indeed $r,q>z$ and do not divide any of these moduli, so there is no coprimality correction to the main term. Sieve primes dividing $N$ can be omitted. The two local hypotheses of the linear sieve then hold uniformly by Mertens and the convergent sum of prime-power contributions. The parameter error of the bilinear sieve can be sent to zero after taking the large-$N$ limit.
+
+The local product is $(2C_N e^{-\gamma}+o(C_N))/\log z$, and $F(2)=e^\gamma$. Prime complements at or below $z$ and the previously omitted terms are $o(H_N)$, by the number of possible values of $p$. The loss relative to $H_N$ is therefore at most
+$
+ \frac{4}{.5882}\log(b_0/b_1)+o(1)
+ \le \frac{4}{.5882}\frac{b_0-b_1}{b_1}+o(1)
+ <.000010113223+o(1).
+$
+The last inequality is a rational comparison. The unrounded Guo-input lower coefficient for $b_0$ in the repository paper is above $.0000101171216283$. Their difference is positive (above $3.8\cdot10^{-9}$ in units of $H_N$ in the limit). The improvement only replaces the factor-restricted upper loss estimate; it does not alter the separate $8B$ comparison.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
