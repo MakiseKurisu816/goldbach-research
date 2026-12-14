@@ -158,7 +158,7 @@ A title indexes the source. It does not certify a binary proof, independent reva
 - **P011** [Eleventh checkpoint: two quantitative sufficient sign tests](https://github.com/MakiseKurisu816/goldbach-research/blob/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2/PROGRESS.md#L280)
 - **P012** [Twelfth checkpoint: a width that the Li–Liu zero-free region cannot have](https://github.com/MakiseKurisu816/goldbach-research/blob/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2/PROGRESS.md#L308)
 - **P013** [Thirteenth checkpoint: tighter centered energy bounds and almost-all local spectral counts](https://github.com/MakiseKurisu816/goldbach-research/blob/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2/PROGRESS.md#L341)
-- **P014** [Fourteenth checkpoint: a net improvement to the same $8B$ floor](https://github.com/MakiseKurisu816/goldbach-research/blob/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2/PROGRESS.md#L376)
+- **P014** [Fourteenth checkpoint: a net improvement to the same $`8B`$ floor](https://github.com/MakiseKurisu816/goldbach-research/blob/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2/PROGRESS.md#L376)
 - **P015** [Fifteenth checkpoint: sieve the true composites before centering](https://github.com/MakiseKurisu816/goldbach-research/blob/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2/PROGRESS.md#L407)
 - **P016** [Sixteenth checkpoint: a cutoff for the full Hardy spectrum](https://github.com/MakiseKurisu816/goldbach-research/blob/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2/PROGRESS.md#L423)
 - **P017** [Seventeenth checkpoint: Buchstab iteration narrows the energy gap](https://github.com/MakiseKurisu816/goldbach-research/blob/2e1c092bc4b073f596ed5de858e0ff7d768ab9f2/PROGRESS.md#L460)

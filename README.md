@@ -1,5 +1,7 @@
 # Goldbach Research
 
+[Read the progress log in short math-friendly pages](progress-pages/README.md).
+
 A public research log on the strong Goldbach conjecture, with checked intermediate results, open questions, and references. No proof is claimed.
 
 See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is maintained in English.

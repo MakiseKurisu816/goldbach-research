@@ -5,11 +5,11 @@
 [Read the paper](paper.pdf) · [LaTeX source](paper.tex) · [Run the finite check](check.py)
 
 Using the signed sieve and angular estimates specified in Section 2, the paper derives
-$D_{.699780}(N)>2.18947\cdot10^{-6} H_N$ for all sufficiently large even $N$. Here $D_b$ counts primes $p$ with $N=p+rq$, where $q$ is prime and $r=1$ or a prime at most $q^b$.
+$`D_{.699780}(N)>2.18947\cdot10^{-6} H_N`$ for all sufficiently large even $`N`$. Here $`D_b`$ counts primes $`p`$ with $`N=p+rq`$, where $`q`$ is prime and $`r=1`$ or a prime at most $`q^b`$.
 
-The joint positive-part inequality charges multiple marked pairs on the same factorization without reusing an earlier penalty. The signed computation stays at $b=.7$; a separate upper sieve pays for the lost prime triples. This is **not** a proof of binary Goldbach, an explicit new starting point, or an all-even bound at the new exponent. The [earlier paper](../factor-restricted-goldbach/) is unchanged.
+The joint positive-part inequality charges multiple marked pairs on the same factorization without reusing an earlier penalty. The signed computation stays at $`b=.7`$; a separate upper sieve pays for the lost prime triples. This is **not** a proof of binary Goldbach, an explicit new starting point, or an all-even bound at the new exponent. The [earlier paper](../factor-restricted-goldbach/) is unchanged.
 
-**Follow-up:** [ordered pair pricing at \(b=.699775\)](ordered-699775/) gives a smaller certified exponent under the same analytic inputs. The original PDF and checker below remain unchanged.
+**Follow-up:** [ordered pair pricing at $`b=.699775`$](ordered-699775/) gives a smaller certified exponent under the same analytic inputs. The original PDF and checker below remain unchanged.
 
 ## Reproduction
 

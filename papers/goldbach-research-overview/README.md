@@ -8,7 +8,7 @@ Comprehensive research preprint, covering the public repository at [2e1c092](htt
 This is the comprehensive companion to the [earlier factor-restricted paper](../factor-restricted-goldbach/README.md), not a replacement for it. The main text connects:
 
 - arithmetic tensor and moment comparisons;
-- actual Selberg composite squares, tail accounting, and the $8B$ threshold;
+- actual Selberg composite squares, tail accounting, and the $`8B`$ threshold;
 - signed small-factor profile erasure and the terminal remainder;
 - direct, primitive-band, and single-modulus prime-pair energies;
 - finite transport, CRT, Boolean, and continuous-model obstructions;
