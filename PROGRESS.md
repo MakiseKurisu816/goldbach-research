@@ -6,13 +6,17 @@
 
 ## 2026-12-14
 
+### The two-large-prime conductor shape is fully controlled
+
+The [outer estimate](notes/primitive-two-large-outer.md), together with the earlier centre, covers the full \((2,0)\) shape in the designated signed primitive-conductor band. It uses the [ramified trilinear estimate](notes/trilinear-ramified-pair.md) on genuine composite slots and pays the thin walls on actual rows. Within the preceding classification this leaves only \((1,0)\) and \((1,1)\). The sign on these remaining one-large-prime shapes is not estimated.
+
 ### The full right terminal three-prime mixed strip
 
 The [lower-terminal completion](notes/lower-terminal-completion.md), using the [maximal short-marker bound](notes/maximal-short-marker.md) for actual cofactor endpoints, covers the right terminal three-prime mixed strip throughout \(\gamma>.1-\eta^{.6}\). In the lower interval it retains the original cofactor cutoff even on the two-high part; above \(25/224\) it uses the regular and overshoot bounds. At each fixed \(\eta\) the argument has finitely many original angular bins, and the total normalized binwise cost is \(O_{\rm ls}(\eta^{.064})\). The moving and fixed tests outside this strip, the remaining product of the original columns and the full fixed-\(N\) lower bound remain unresolved.
 
 ### A true-integer endpoint error bound
 
-The [arithmetic seam estimate](notes/selberg-arithmetic-seam.md) replaces the weighted two-prime and three-prime comparisons against the designated opposite columns by tests with \(de\le m^{1-h}\), at actual absolute cost \(O(h^2\log(2/h)B)\). The bound includes the last half-scale bin and does not use the continuous coupling hypothesis. The remaining mixed terms on the true fixed-\(N\) line are not evaluated.
+The [arithmetic seam estimate](notes/selberg-arithmetic-seam.md) replaces the weighted two-prime and three-prime comparisons against the designated opposite columns by tests with \(de\le m^{1-h}\), at actual absolute cost \(O(h^2\log(2/h)B)\). The bound includes the last half-scale bin and does not use the continuous coupling hypothesis. The remaining mixed terms on the true fixed-\(N\) line are not evaluated. A separate [simultaneous two-arm estimate](notes/selberg-same-cut.md) allows the same truncation on both original arms at normalized limiting cost (O(h^2+(h')^2)), without assigning a product main term.
 
 ### A continuous-model obstruction, not an integer counterexample
 
