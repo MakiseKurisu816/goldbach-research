@@ -164,3 +164,50 @@ Finally Mertens gives
 Thus for all sufficiently small fixed \(\eta\) and all sufficiently large even N there are more than \(.0029H\) matched units on the chosen half. There are at least \(.00145H\) different negative rows used, and at least \(.0029 H\,2^{-2-1/t}\) different positive rows used, since each positive quotient has at most \(2+1/t\) prime factors. No claim of an optimal distinct-row bound is made.
 
 The dichotomy between i=0 and i=1 is essential. In particular a match in i=1 is an odd rank **after** removing \(p_0\); m itself then has even rank. This conclusion cannot be inserted as a net positive increment for the unpeeled prefix. It proves neither a prime-source lower bound nor a sign for the complete Goldbach remainder.
+
+## 6. Two comparisons without changing the physical integer
+
+The following are alternative uses of the same rows, not additive credits. In both the complete label in (1) and the prime measurement are unchanged.
+
+### A fixed lower cutoff
+
+Restrict \(h=.5-\nu r\) in (3) to \((.51,.58]t\) and use \(X=N^{.5-.26t}\) on **m**, not \(m/p_0\). The window change in (5) is just a restriction of its two fixed endpoints. The leading coefficient in (7) becomes \(.14e^{-\gamma_E}(1+\log .61)/.61>.065\). Thus the analogous supply \(U'_s\) satisfies
+\[
+                 \sum_s(.065/s-U'_s/H)_+\ll_{\rm ls}t^{.99}.       \tag{9}
+\]
+Write \(W=m/r\). Among divisors containing r only r lies below X, since \(h-.26t\) is positive but smaller than \(\nu p_0\). In W the divisors above X are exactly \(W,W/p_0\): the exponent of \(W/X\) lies in \([.77,.84]t+O(\log L/L)\), strictly between \(\nu p_0\) and \(\nu p\). The two omitted Möbius values cancel. Hence
+\[
+                        \sum_{d\mid m,\ d\le X}\mu(d)=-1
+\]
+on every one of these rows, independently of the parity of v. MPP (2) applies directly. Within each s, the negative units so supplied can therefore be assigned to positive units of this **single** prefix, with at most \(O_{\rm ls}(\eta^{.043})\) unused after division by H. In particular there are more than \(.001H\) matches. This cutoff is strictly smaller than the original B.
+
+### The actual midpoint and the even-rank ramp
+
+Here use all of (3). The half-ramp normalization below is the one in *An inverse-least-exponent tilt and a genuine even-rank payment*. We include the short deduction needed here. For all the rows of label s put
+\[
+ \Phi(m)=\sum_{d\mid m}\mu(d)(1-2\log_m d)_+,\qquad
+ W_s(m)= M^*(m)+\frac{\Phi(m)}{2\log_m p_0}.
+\]
+The sum of the absolute values of the **sums in each s** of \(W_s(m)\), divided by H, is \(O_{\rm ls}(\eta^{.043})\). Indeed (8) already gives the first term. Pairing d and \(p_0d\) gives exactly
+\[
+       \frac{\Phi(m)}{2\log_m p_0}
+         =\int_0^1\sum_{\substack{d\mid m/p_0\\ d\le\sqrt m/p_0^a}}\mu(d)\,da .
+\]
+Replace the endpoint by \(\min(B,\sqrt N/p_0^a)\) in this integral. Each divisor moves the integration length by at most \(O_A(\log L/\log p_0)\); at fixed t there are \(O_t(1)\) divisors per row and \(O_t(H)\) rows by the elementary two-root upper sieve (both endpoints are rough through \(N^{.6t}\) on these labels). Thus the normalized error is \(o_t(1)\). Apply the same partial version of MPP (2) used in §5, with the cutoff chosen separately for each s; it always exceeds \(N^{.1}\). This avoids multiplying any signed error by \(1/t\).
+
+On the source rows write \(W=m/r\) again. In the half-prefix of m all divisors of W except W occur, plus r. The sum of the uncut affine weight over divisors of W vanishes since \(\omega(W)\ge2\). With \(c=\log_m(\sqrt m/r)\), removing W and adding r give
+\[
+                   \Phi(m)=2c\,(\mu(W)-1).
+\]
+Consequently on (3)
+\[
+ W_s(m)=
+ \begin{cases}
+  -2 & \omega(m)\text{ odd},\\
+  -2c/\log_m p_0 & \omega(m)\text{ even},
+ \end{cases}
+                 \qquad W_s(m)<-1.31                                  \tag{10}
+\]
+for sufficiently large N, since \(2\cdot .50/.76>1.31\).
+
+For clarity, odd m-ranks at least three have zero ramp: pair \(d,m/d\) and use the vanishing of the uncut affine sum over all divisors of m. Positive ramp on these labels can occur only at even ranks at least six. Rank two is impossible here, and at rank four with sorted exponents \(a\le b'\le c'\le D\) in base m the normalized ramp is \(-2\min(1,(1/2-D)_+/a)\), by inserting the three smaller pair sums \(a+b',a+c',\min(a+D,b'+c')\) when \(D<1/2\) and the full complementary cube otherwise. A prime above the square root gives zero in either account at ranks at least three. Thus every positive row for (10) is an actual central composite of rank at least five. The positive and negative capacities for this score are now real-valued. Using (7) and the same capacity argument, the matched amount from (3) to positive rows is at least \(.0019H\), for sufficiently small fixed \(\eta\) followed by sufficiently large even N. No particular parity of the positive rows is guaranteed. This does not give a lower bound for the odd-only score in isolation.
