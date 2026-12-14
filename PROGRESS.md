@@ -2248,6 +2248,29 @@ For the full positive raw strip use symmetry d↔n/d and keep only the lower hal
 
 The same short-window dispersion removes the GRH assumption from the physical relations (46.1): it estimates the mixed T_b-minus and prime moments because the shorter divisor cutoff is below Q even after the squarefree correction. For their principal terms and for both pure T-products use ordinary harmonic Möbius PNT in place of RH by splitting the residual indices at the square root of the cutoff; the absolute tilted Euler tail handles the other half. Thus same-scale physical cancellation is unconditional. This does not make the higher-character threshold from checkpoint 40 a positive Goldbach estimate, or determine the sign of the upper-half strip contribution on the remaining moduli.
 
+### Sixty-second checkpoint: a selective weighted cap for the actual oblique slopes
+
+This is an unconditional fixed-target statement on the real counts C_k of checkpoint 42, with model M_k. It improves the joint variance upper, though it still does not exclude a single Goldbach exception.
+
+For any fixed polynomial slab K≤k<2K, with K and Y=N/K bounded below by fixed positive powers of N, let a_k be arbitrary nonnegative coefficients bounded by a fixed power of the divisor function, supported on unit k. For each fixed delta>0, selecting only those k for which C_k>(4+delta)M_k gives both actual and model mass O_A(N(log N)^(-A)) for any fixed A. This is a weighted statement about the selected subset, not a pointwise cap on each slope. It includes the taper weights F(k)^2 and arbitrary further selection from the actual counts.
+
+**Aggregate prime distribution, uniform in the k weights.** With smooth central weight w and logarithmic prime q weight, for (d,N)=1 compare d|(N−kq) to 1_(k,d)=1·NI/(k phi(d)), where I is the integral of w. For every D≤N^(.5−epsilon), the sum over d≤D of the absolute weighted discrepancy (the sum over k with a_k inside each modulus) is O_A(N L^(−A)), L=log N. Separate w(1−kq/N) by Mellin, with k and q in their polynomial dyadic ranges. The Mellin coefficient is rapidly decreasing; the norm bounds for the resulting k and q sequences are unaffected by their unimodular twists. Principal PNT is uniform on these smooth weights, using a polylogarithmic height truncation. The q primes dividing d cost O(log d) before the division by phi(d); the resulting summed principal error is negligible since K is bounded away from N by a fixed power.
+
+For a nonprincipal character of conductor r, write d=r m and retain the exact imprimitive masks in both sequences: multiply a_k by 1_(k,m)=1, and the logarithmic prime-q sequence by 1_(q,m)=1. These sequences are fixed for a given m and independent of r, so the primitive large sieve still applies. The factor N in the target residue is unimodular at (d,N)=1. By 1/phi(rm)≤1/(phi(r)phi(m)), the sum over m costs only log powers. At dyadic conductor scale R≥L^B, Cauchy and the two primitive large sieves yield, relative to KY=N,
+
+    (log N)^C · R^(-1) sqrt[(1+R²/K)(1+R²/Y)]
+    ≪ (log N)^C (1/R + 1/sqrt(K) + 1/sqrt(Y) + R/sqrt(N)).
+
+Choose B large, and use R≤N^(.5−epsilon). For smaller conductors use Siegel–Walfisz on the prime-q arm; the extra mask removes at most log m in logarithmic prime weight. Partial summation at polylog Mellin height, the divisor moments for a, and the finite dyadic losses preserve arbitrary log savings. Keeping the imprimitive masks here is what permits D to exceed Y.
+
+**Sieve and selection.** On N−kq use common upper linear-sieve weights at level D=N^(.5−epsilon), cutoff z=D^(.5). For each k the local density is zero at primes dividing kN and 1/(p−1) otherwise. The same ordinary upper Rosser weights apply upon restricting the allowed sieve primes: the support rules depend on the prime sizes and level, and the dimension-one upper product condition is uniform by Mertens. Their principal upper factor is F(2)=exp(Euler gamma). The product of local densities is asymptotic uniformly to exp(−Euler gamma) times the singular factor of M_k divided by log z; large primes dividing kN above z have reciprocal mass o(1). The true prime N−kq survives, and its log weight is at most L. Apply the uniform aggregate discrepancy bound to the signed sieve rows. Thus
+
+    sum a_k C_k ≤ (4/(1−2epsilon)+o(1)) sum a_k M_k + O_A(N L^(−A)).
+
+The relative o(1) is uniform in the selected weights. With epsilon sufficiently small compared with delta, use the weights only on the set C_k>(4+delta)M_k. Rearranging proves both negligible mass statements. The fixed polynomial slabs needed for either taper from checkpoint 55 are covered by dyadic intervals, with errors still smaller than any log power. On the omitted set a trivial uniform bound C_k/M_k≪L² suffices to remove its variance contribution as well.
+
+**Variance consequence.** For 0≤x≤4, (x−1)_+²≤(9/4)x. Apply this with x=C_k/M_k outside the negligible selected mass, first allowing a fixed delta and then letting it tend to zero. Using the true first-moment calibration of checkpoint 42, the original taper now has V_plus/M1≤21.125+o(1), instead of 191.898. The tuned taper of checkpoint 55 has V_plus/M1≤(9/4)(278/61)+o(1)=10.254099+o(1), instead of 95.356. Its necessary lower bound at a null is still only 61/217; the remaining ratio is about 36.48, not a contradiction. A null would need model mass at least (1/3−o(1))M1 on genuinely surplus slopes, as each non-negligible slope supplies at most three times its own model mass above its model. The residues and the slope selection in this argument are at the same fixed target, not an average over even targets.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
