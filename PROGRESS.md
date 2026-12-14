@@ -4570,6 +4570,28 @@ The two rough cutoffs contribute their respective Mertens factors \(e^{-\gamma_E
 
 **What this leaves.** The entire physical score \([P-S_\theta,V]\) is bounded independently of \(\theta\) in the iterated limit by the actual positive-component sieve caps and its calibrated short main. The isolated negative shell grows like a fixed negative multiple of \(1/\theta\). Its outside portion therefore has a compensating positive term of the same order. One cannot sum the negative shells for different \(\theta\): their underlying short scores change. This reduces a piece of the complement to an actual, strong signed cancellation but leaves a specific outside remainder for the **same** short score, rather than providing the desired total upper.
 
+**Consecutive shells of the same score, not of different scores.** Keep \(\theta=.03\) fixed. For \(s\ge1\) put \(y=\theta/s\) and
+\[
+ c_s=e^{-\gamma_E}\left(\frac{s}{\theta}\rho_D(s)+
+                       \int_0^{s-1}\rho_D(v)\,dv\right).
+\]
+The signed \(S_\theta\) subtotal on \(P^-(n)>N^y\) is \(c_s T_{\rm mod}\), with the two-sieve discrepancy bounded in limsup by
+\[
+ \frac{4e^{-\gamma_E}s^2}
+      {\theta\,u\,\lfloor u-1\rfloor!}\,(D_2+D_3+D_4),
+ \qquad u=.46s/\theta ,
+\]
+and a vanishing fixed-\(s\) error. To see this, open the same short divisor \(d\le N^\theta\), taking only labels \(>N^y\), and sieve the remaining factor at level .46; total level at most .49. Sign-split the \(\mu(d)\) coefficients. The positive absolute harmonic total of the short divisors is bounded by the Euler product over \(N^y<p\le N^\theta\), tending to \(s\), which multiplies the linear-sieve discrepancy. The signed short harmonic integral is \(\rho_D(s)\), by the reciprocal-label inclusion–exclusion formula for Dickman. Inserting \(\log_N d\) marks one selected prime with a minus sign, giving \(-\int_y^\theta\rho_D((\theta-u')/y)\,du'\). The logarithm \(\log(n/d)\) therefore yields the two parts of \(c_s\).
+
+On each consecutive composite shell \(N^{\theta/(2s)}<P^-\le N^{\theta/s}\) this **same** \(P-S_\theta\) score contributes \((c_s-c_{2s})T_{\rm mod}\) with the directed errors just specified. The resulting intervals are \(12.043<c_2<12.051\), \(1.3549<c_4<1.3561\), and \(.99977<c_8<1.00020\); the last two full shells beyond the first pay at most \(-.0733+o(1)\) and \(-.00243+o(1)\), respectively. An exact Dickman grid uses \(n=4096,T=10^{15}\), \(\ell_i=h_i=T\) for \(i\le n\), then
+\[
+ \ell_i=\left\lfloor\frac{\sum_{j=i-n+1}^{i-1}\ell_j}{i-1}\right\rfloor,\qquad
+ h_i=\left\lceil\frac{\sum_{j=i-n}^{i-1}h_j}{i}\right\rceil .
+\]
+This follows by lower and upper rectangles on \(t\rho_D(t)=\int_{t-1}^t\rho_D\), retaining the implicit current endpoint in the lower sum. At \(s=2,4,8\) the respective \((\ell_{sn},h_{sn})\) are \((306791780558514,306913850871015)\), \((4906476587662,4915377049442)\) and \((32227395,32414224)\). Bracket the integral in \(c_s\) by right/left rectangles of these same grids and use \(.5614<e^{-\gamma_E}<.5615\) (e.g. harmonic-number bounds for \(\gamma_E\)). The linear-sieve errors here are below \(10^{-9}\). For \(s\to\infty\), \(c_s\to1\) since \(s\rho_D(s)\to0\) and \(\int_0^\infty\rho_D=e^{\gamma_E}\). In particular the remaining \(P^-\le N^{.00375}\) tail of the signed score has absolute value less than .000002 in these units, using \(-.00694<T_{\rm mod}<-.00686\) (the lower bound follows from the §106 midpoint sums and \(D_4>.000035\), obtained by \(H>.4\) on the translated rank-five simplex and product bound \(.225^4\)).
+
+The unsolved positive compensation is therefore localized to the single sector \(P^->N^{.03}\), not spread arbitrarily across the small shells. On it \(S_\theta=\log n\); hence its true value is \(A_3+A_5-A_4-c_1T_{\rm mod}+o(1)\) up to the directed sieve discrepancy. Since \(A_4\le(896/249)D_3<.03445\) by the tiny-tag upper price and the same angular audit, this sector necessarily contributes more than **.093**. It is this remaining rough sector that must be controlled jointly with the measured negative contributions; no upper small enough to determine the total sign is established.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
