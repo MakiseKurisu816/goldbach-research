@@ -4592,6 +4592,46 @@ This follows by lower and upper rectangles on \(t\rho_D(t)=\int_{t-1}^t\rho_D\),
 
 The unsolved positive compensation is therefore localized to the single sector \(P^->N^{.03}\), not spread arbitrarily across the small shells. On it \(S_\theta=\log n\); hence its true value is \(A_3+A_5-A_4-c_1T_{\rm mod}+o(1)\) up to the directed sieve discrepancy. Since \(A_4\le(896/249)D_3<.03445\) by the tiny-tag upper price and the same angular audit, this sector necessarily contributes more than **.093**. It is this remaining rough sector that must be controlled jointly with the measured negative contributions; no upper small enough to determine the total sign is established.
 
+### One-hundred-eighth checkpoint: a genuine compensation on the tagged side as well
+
+Keep full Dirichlet GRH, the exact \(\mathcal U^c\) of §93, and the actual tagged rank-three minus rank-four plus rank-five arm \(V\). Choose its smooth radial guard \(0\le G\le1\) supported strictly inside \((.27,.73)\), equal to one on \(1-\operatorname{supp}w\) and on \([.35,.65]\). This does not change the original reflected coefficient. A centered packet on the **\(V\) arm**, not on \(P\), can be added without changing the signed complementary integral, while decreasing its actual squared-energy budget. The directed gain here is small; it shows the construction works on both arms, not that the signed Type II target in §104 has been passed.
+
+**A centered tagged packet.** Mark primes with exponents
+\[
+ r\in(.101,.109),\qquad p\in(.069,.074),\qquad v\in(.186,.192)
+\]
+(the notation denotes logarithmic exponent bands). Write \(q=pv h\), squarefree and coprime to \(r\), and restrict \(D=rq\) to \(N^{.503}<D<N^{.506}\). Count each marked \(p,v\) choice. Set
+\[
+ B_m=G(m/N)\sum_{r,p,v,h}
+      \frac{\mu(q)c_q(m)}{\varphi(q)}(1_{r\mid m}-1/r),
+ \qquad B(\alpha)=\sum_m B_m e(m\alpha).
+\]
+Since \(r\nmid q\), \((1_{r\mid m}-1/r)c_q(m)=c_D(m)/r\). Thus every packet uses exactly the reduced denominator \(D\), with the lower-frequency \(q\) component removed. Its reciprocal mass
+\[
+ S=\sum_{r,p,v,h}\frac1{r\varphi(q)}
+ \sim .003\log(109/101)\log(74/69)\log(192/186)\log N
+ >5.07\cdot10^{-7}\log N
+\]
+follows from the squarefree reciprocal totient sum on the polynomial-length \(h\) interval and Mertens. For each \(q\) its multiplicity is at most three, since only the \(p\)-band may be repeated in \(h\).
+
+**True overlap with \(V\) and norm.** On a true \(V\) row let \(r'\) be its unique tiny label. Every prime in \(q\) is below \(N^{.205}\), so its only possible common label with \(m\) is \(r'\) in \(h\), and the centered multiplier equals
+\[
+ 1_{r'=r}-1/r+(r'/r)1_{r'\mid h}.
+\]
+Use actual slot PNT fixing \(r'\). The conditional signed cofactor coefficient is \(<-.037748\) uniformly in the tiny tag, by the directed rank estimates in §92 before integration in \(a\). With \(r'\) fixed at an endpoint its radial interval may be clipped; the sign still holds. For \(r'=r\) the entire radial support is available by the inner tag band. Hence the last term is nonpositive up to negligible error; the middle term costs at most \(.0141\int G^2\) per unit \(NS\), since the absolute negative angular main is at most \(.44\cdot.285^2\log(1.1)/(12\cdot.205^2\cdot.48)<.0141\) by the ordered rank-four simplex. Therefore
+\[
+ \Re\langle V,B\rangle<-.00575\,NS+o(NS),
+\]
+using \(\int G^2\ge.25\). The product of the two radial weights here is \(G^2\).
+
+For the uncentered part, fix \(r\) and write \(m=rj\), so \(c_q(m)=c_q(j)\). The additive large sieve gives at most \(3(1+o)(N/r)\sum_q1/\varphi(q)\) per fixed \(r\): the multiplicity is at most three and \(q^2=o(N/r)\). At most nine of the polynomial-size \(r\)'s divide a given \(m\), so the total squared bound is \(27(1+o)NS\). The subtracted part has norm at most \(.23(1+o)NS\) **squared**, by Cauchy with weights \(1/r\) and the same large sieve at length \(N\). By the triangle inequality \(\|B\|_2^2<33 NS+o(NS)\). Thus \(V\mapsto V+\beta B\), \(\beta=.00017\), has a genuine norm decrease of more than \(5\cdot10^{-13}N\log N\), once the overlap transfer below is used.
+
+**True signed transfer against \(P\).** Open the centered \(c_D\) into divisors \(d\mid D\) in the full \(P,B\) pairing. Small \(d\le\sqrt N/(\log N)^J\) use ordinary BV. For larger \(d\), write \(l=D/d\le N^{.006+o(1)}\); \(p,r,v\) survive, as does an \(h'\) of exponent between \(.122-o(1)\) and .150. In the rough Heath–Brown charts of [Lichtman, §§3 and 5](https://arxiv.org/pdf/2309.08522#page=20), take \(Q_2=v\) and \(Q_1\) the largest permitted subset of \(p,r,h'\) below the short slot by fixed slack. Consecutive subset gaps up to the SW range .334 are bounded by .07401 (order the eight subsets using \(p<r<h'<p+r\) and \(h'+p<r+h'\)); if \(g_0\) is the remaining gap and \(T=\log_Nd\), the two walls have slack \(2g_0+2T-1-\log_N v<-.025\), \(7/32+g_0+2T+3\log_N v<1.882\), and the separate fourth wall has slack as well. The one/two-long fallbacks are as before. Nonunit modulus cases either vanish on central genuine primes or give the same negligible correction. The full principal Ramanujan term is a power-small tail, so \(\int P B e(-N\alpha)=o(N)\).
+
+On \(\mathcal U\), use the actual GRH prime pole of §93. Its error costs \(o(N)\) against the true packet norm. The logarithmic core pole pairing opens two divisor moduli \(d\le N^{.506}\), \(e\le N^{.5}\) with nonzero shift \(N\). The §82 Poisson/Bettin–Chandee estimate applies to the product exponent at most 1.006; after fixing \(g=(d,e)\mid N\) the lengths and shift scale by \(g\), with a power-saving margin (large \(g\) can use the direct floor bound). Its CRT principal is zero because all full reduced \(D\)'s exceed all major-arc denominators. Pole tails are negligible by radial smoothness. Thus \(\int_{\mathcal U^c}P B e(-N\alpha)=o(N)\).
+
+**Hilbert overlap transfer on \(\mathcal U\).** The GRH \(V\)-pole approximation from §103 leaves only its actual scalar numerator coefficient \(T_k^{(V)}(s)\ll N L^C/k\) on the logarithmic core. For the packet put \(T_k(s)=\sum_m B_m c_k(m)e(sm/N)\). We have \(\sum_{k\le P_*}|T_k(s)|/k\ll_A NL^{-A}\) uniformly at polylogarithmic shifts. Indeed open both Ramanujan sums into \(d\mid D,e\mid k\); the integer sum at modulus \([d,e]\) has expected term \(N\int G(x)e(sx)\,dx/[d,e]\), whose recombination is exactly zero since \(D>k\). If \([d,e]\le N/L^J\), rapid Poisson decay gives arbitrary log saving on the residual. Otherwise put \(l=D/d\), \(t=(d,e)\), so \(lt\le N^{.006}L^J\). Both are coprime factors of \(h\); write \(h=lt h'\), \(d=rpvt h'\) and \([d,e]=rpve h'\). Then \(h'\ge N^{.12-o(1)}\) and the dependence on \(h'\) is a Möbius weight \(\mu(h')h'/\varphi(h')\), with fixed polynomial coprimality restrictions, times a smooth Poisson rounding function. Ordinary Möbius PNT with the absolutely convergent local correction and a small positive tilt is uniform at these lengths. Partial summation saves arbitrary logs against the absolute benchmark \(NL^C\): the benchmark follows from \(de/[d,e]=(d,e)\) and the convergent-in-log-powers gcd expansion of \(\sum_{D,k}\tau(D)^C\tau(k)^C(D,k)/(Dk)\). Reversed radial signs or conjugation do not change the bound. Thus \(\langle V,B\rangle_\mathcal U=o(N)\), and the full directed interaction above also applies on \(\mathcal U^c\). No estimate of the unknown signed \(P,V\) remainder is inferred from this norm decrement.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
