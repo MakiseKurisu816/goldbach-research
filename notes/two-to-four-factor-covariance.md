@@ -79,3 +79,32 @@ $$
  \ge .88874\,d_4^2+g-o(1).
 $$
 The first displayed decimal is rounded downward. Comparing with the $`96.677\%`$ sufficient target leaves about $`0.999`$ in absolute normalized units, or about 7.8 percentage points of $`d_4^2`$, even after dropping the unknown nonnegative $`g`$ from this actual lower bound.
+
+
+## Grouped level .555 improves both ends
+
+Keep $`y=8.213`$, $`B=A_{\le4}`$, $`F=A-B`$, $`b=D(B)`$, and $`d=D(A)`$. Put $`c=\log(14/11)`$, the angular mass of the balanced semiprimes in $`B`$ whose smaller exponent exceeds .44. All other factor patterns in $`B`$ and all patterns in $`F`$ have a true prime slot with exponent $`x\in[1/y,.44]`$. They admit grouped sieve level .555. The primes paired with $`Z`$ still use level .5. Writing $`u_j=2F_*(jy)/j`$, $`l_j=2f_*(jy)/j`$, we obtain
+$$
+\begin{aligned}
+[B,B]-g&\ge l_{.555}(b-c)+l_{.5}c-u_{.5}-u_{.555}(d-b)-o(1),\\
+[B,B]-g&\le u_{.555}(b-c)+u_{.5}c-l_{.5}+(2/.555)(d-b)+o(1).
+\end{aligned}
+$$
+The lower bound uses $`[B,F]\le[Z,F]`$; the upper bound discards $`-[B,F]`$. In the latter, $`[P,F]`$ is priced by majorizing the reflected prime with an upper sieve at cutoff .185, giving $`s=3`$ at level .555 and upper price $`2/.555`$. This cutoff is used only to bound the prime arm, not to modify $`F`$ or $`Z`$.
+
+Here are the group checks. Use [Iwaniec Theorem 4](https://matwbn.icm.edu.pl/ksiazki/aa/aa37/aa37127.pdf#page=5) with no pair exclusions, at level $`\ell=.555`$ and sieve primes at most $`N^{.185}`$. On independent remainder boxes, descending prime slots satisfy $`\mathrm{prefix}+2t_i\le\ell`$. Align the true prime slot $`x`$ with the Siegel–Walfisz sequence in [Lichtman Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20). If the total of the modulus slots is below .111, use only the first modulus group. Otherwise choose the first prefix with sum $`v\ge.111`$; then $`v<.222`$, since the first slot is at most .185, and, if it did not reach .111, every subsequent slot is less than .111. Give that prefix to the second modulus group. Put $`a=x-.0001`$. For $`c'= \ell-a-v\ge0`$, pack the remaining slots into capacities $`a,c'`$. If a slot fit in neither, the remaining capacity would be less than twice its exponent, contrary to the prefix-square condition. Then $`2x+v+2c'\le.9992`$, $`7/32+x+a+5v+2c'<1.99485`$, and $`x+c'-v<1/2`$. If $`c'<0`$, reset the capacities to $`a,\ell-a,0`$ and use the same packing on the entire box; the wall $`2x+(\ell-a)\le.9951`$ replaces the first bound, and the second wall is still strict since $`\ell-a<v<.222`$. Fixed slack absorbs the box widths and small auxiliary modulus. These estimates use only genuine prime-product slots and no identity replacing primes by a formal prime model.
+
+For the directed replay use the preceding recurrences on the grid $`K=200000`$, $`H=1642600`$, at sieve arguments $`821300/K`$ and $`911643/K`$. The upper and lower endpoint recurrences for each nondecreasing integrand bracket it; use $`0.241162056816922`$ for the upper endpoint of $`c`$, from the positive atanh sum through degree 69 plus its tail. For a conservative reproduction, the following integers at scale $`10^{15}`$ are lower endpoints for $`b,l_{.5},l_{.555}`$ and upper endpoints for $`b,d,u_{.5},u_{.555},2/.555,c`$, as assigned here:
+~~~python
+T = 10**15
+b0,b1,d1 = 3578099378708385,3578115922782352,3611275459962232
+u0,l0,u1,l1 = 4689237761490804,4534104104029316,4637020609698271,4585871051290450
+c1,p1 = 241162056816922,3603603603603604
+LOW=l1*(b0-c1)+l0*c1-u0*T-u1*(d1-b0)
+HIGH=u1*(b1-c1)+u0*c1-l0*T+p1*(d1-b1)
+assert LOW//T==11553142201968582
+assert -(-HIGH//T)==12189779797204650
+assert LOW*100000>=90238*b1*b1
+assert HIGH*100000<=95212*b0*b0
+~~~
+Thus the actual lower bound is at least $`90.238\%`$ of $`b^2`$ even dropping $`g`$, and $`95.212\%`$ is an upper coefficient under a binary Goldbach null. An independent lower bound at $`95.213\%`$, for example, would exclude that null. The gap is now about five percentage points; it has not been closed.
