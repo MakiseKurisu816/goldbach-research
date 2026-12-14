@@ -4,6 +4,8 @@ The main target is two primes for every even integer greater than 2. No binary G
 
 ## Binary Goldbach: fixed-target estimates
 
+**New:** The [finite composite self-correlation](finite-composite-self-correlation.md) approximates normalized prime-pair mass to error at most 0.000000466 at rank 25, using unconditional standard distribution estimates. Positivity of this signed correlation is still open.
+
 - The [cellwise tagged note](cellwise-tagged-rough-sieve.md) bounds the signed coefficient by $`.00915969719950-A_4+o(1)`$. Two further least-prime Buchstab subdivisions give working savings of 0.00004198409182 and 0.00002376373134, for a working upper bound $`.00909394937634-A_4+o(1)`$. The standalone derivation for these two subdivisions is pending. A uniform lower bound on $`A_4`$ above the new threshold would determine the sign of this coefficient; a separate link to the Goldbach conclusion is still needed.
 - The [pure-composite probe](signed-shell-pure-composite-test.md) gives $`[Y_i,H]\ge .9267-g-o(1)`$, where $`g`$ is the normalized prime-pair mass. An independent uniform upper strictly below 0.9267 would exclude $`g=0`$ for sufficiently large even targets. No such upper is proved here.
 
@@ -44,7 +46,7 @@ The [Liouville criterion and directed replay](quarter-rough-liouville-binary-cri
 
 ### Additional fixed-target parity and covariance checks
 
-- The [two- to four-factor criterion](two-to-four-factor-covariance.md#two-true-labels-bound-the-high-rank-self-pairing) now gives an actual lower bound of 90.238% of the angular product. A uniform independent lower bound of 95.139% would exclude a null.
+- The [two- to four-factor criterion](two-to-four-factor-covariance.md#two-true-labels-bound-the-high-rank-self-pairing) now gives an actual lower bound of 90.238% of the angular product. A uniform independent lower bound of 95.122% would exclude a null.
 
 - The [rough-composite covariance criterion](rough-composite-covariance-binary-goldbach.md) uses only an indicator of rough composites with two to six factors; the directed deficit under a null is greater than 0.04581757. An independent lower bound is missing.
 - The [near-half-wall parity criterion](half-wall-signed-parity-reduction.md) localizes the required signed discrepancy to small-factor rows and balanced odd-rank composites.
