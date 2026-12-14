@@ -4,6 +4,10 @@
 
 ## 2026-12-14
 
+### The restored gate for the longer regular cofactor
+
+The [outer-gate reduction](notes/regular-outer-gate.md) replaces the full regular single-high contribution by a signed discrepancy on \(B/Y^a<rf\le B\), with the original cofactor test and entire small-prime sieve sum retained, at cost \(O_{\rm ls}(\eta^{.59})\). The bound \(\nu f\le .168\) is used only on the reduced discrepancy, not to redefine its original range. It leaves open the estimate of that discrepancy.
+
 ### Smaller support for the signed primitive-conductor remainder
 
 The [middle-divisor estimate](notes/primitive-middle-divisor.md) controls the conductors with a divisor in the closed exponent window \([.1+20000\kappa,1/6-20000\kappa]\), including arbitrary phases of the original integer label, not arbitrary conductor phases. Its separate geometric classification describes the conductors outside that window. The [two-intermediate-prime estimate](notes/primitive-two-intermediates.md) then controls the residual shapes \((j,m)=(1,2),(1,3)\) with cancellation inside each label. These deletions leave other shapes and do not determine the sign on the remaining support.
