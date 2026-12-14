@@ -883,6 +883,30 @@ $
 $
 Indeed the derivative magnitude of $e^{-\gamma}F(x)$ on this range is $e^{-\gamma}(F(x)-f(x-1))/x$, nonnegative and decreasing. Its lower evaluation at $r/m$ bounds the upper-sieve difference divided by the level gap and multiplied by $t^2$. The cell denominator $vt^3$ is at most $(j+1-k)(k+1)^3/H^4$. The integer total is $25606553070851640$, which divided by $S_0$ exceeds $.00000256$. Adding this to the directed balance of checkpoint 23, $8-.05877856-.000183606+.008976+.00012661$, gives the stated rounded lower bound.
 
+### Twenty-ninth checkpoint: determinant phase and a block trace criterion
+
+Let $S=T_N/\delta_N$, $A=S^2$, and $D(z)=\det(I-zA)$. In [Li–Liu, Propositions 5.3 and 6.1](https://hexagonmath.org/pdf/2612.01076v1#page=35), $S$ is self-adjoint Hilbert–Schmidt, $A$ is trace class, and $X_N(q)=D(4q(1-q))$. The argument principle on $|z|=\rho$ followed by $\rho\uparrow1$ counts the eigenvalues $|\mu_j(N)|>\delta_N$; the inward limit excludes boundary zeros.
+
+For $\eta>0$ the branch of $\log D(1+i\eta)$ reached along the straight segment from zero gives
+$
+ \#\{j:|\mu_j(N)|>\delta_N\}
+ \le -\frac{2}{\pi}\operatorname{Im}\log D(1+i\eta)
+ =\operatorname{Tr}f_\eta(S),
+ \qquad f_\eta(x)=-\frac2\pi\arg(1-(1+i\eta)x^2).
+$
+The argument lies in $(-\pi,0]$; each factor with $x^2>1$ contributes at least $\pi/2$ to the negative argument, and each has cost at most two in the trace no matter how large $|x|$ is. Twice $\operatorname{Tr} A(I+A)^{-1}$ is another upper bound for the same count. Neither inequality alone estimates the count arithmetically.
+
+**Block trace comparison.** Suppose $S=B+E+K$, with $B$ block diagonal in an orthogonal decomposition, $E$ self-adjoint Hilbert–Schmidt with zero diagonal blocks, and $K=K^*$ of rank at most $r$. For $0<\eta\le1$,
+$
+ \#\{j:|\mu_j(N)|>\delta_N\}
+ \le r+\operatorname{Tr}f_\eta(B)+8\eta^{-2}\|E\|_{\rm HS}^2.
+$
+A rank-$r$ perturbation changes the unsigned singular-value count by at most $r$ by min–max restricted to its kernel. Also $f_\eta(0)=f'_\eta(0)=0$ and $\|f_\eta''\|_\infty\le16\eta^{-2}$. Indeed the second derivative is $(4/\pi)\operatorname{Im}\{(1+i\eta)(1+(1+i\eta)x^2)/(1-(1+i\eta)x^2)^2\}$. Bound its denominator below by $\eta^2/(1+\eta^2)$ for $x^2\le2$ and by $(x^2-1)^2$ otherwise.
+
+For $C=B+E$, expand the trace Taylor remainder in an eigenbasis of $B$ and an eigenbasis of $C$. Each scalar remainder is weighted by the squared overlap of the two eigenvectors. The sum of those overlap weights times the squared eigenvalue differences is exactly $\|E\|_{\rm HS}^2$, giving remainder at most $\tfrac12\|f_\eta''\|_\infty\|E\|_{\rm HS}^2$. The first-order term $\operatorname{Tr}(f_\eta'(B)E)$ is zero because $f_\eta'(B)$ is block diagonal. Including eigenvectors in the kernels is harmless, and the sums converge by $f_\eta(x)=O_\eta(x^2)$ and $f_\eta'(x)=O_\eta(|x|)$. This comparison does not use a Neumann series or a small operator norm.
+
+**Open input.** The right-hand side must be below $(\sqrt{2\pi}/e-\epsilon)M_N$ for every sufficiently large even $N$, by checkpoints 11 and 24. One way would be $r=o(M_N)$, unscaled off-diagonal Hilbert–Schmidt energy $o(\delta_N^2M_N)$ at fixed $\eta$, and a fixed positive margin for the summed block phase traces. This permits isolated eigenvalues much larger than $\delta_N$. It is not supplied by compactness, an averaged first-band estimate, or the formal expansion of the determinant about zero.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
