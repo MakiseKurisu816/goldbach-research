@@ -4,6 +4,10 @@
 
 ## 2026-12-14
 
+### The complete short single-high discrepancy
+
+The original fixed-cutoff [short single-high discrepancy](notes/complete-short-single-high.md) is \(O_{\rm ls}(\eta^{.918})\) throughout its prescribed range \(f\le Y^{\log^2(1/\eta)}\). The two narrow angular walls are paid on the true prime column before any opening; all later estimates are applied to their common complement. The remaining geometries are covered with no divisor slot above exponent \(.277\), or with such a slot and one of the three disjoint complementary ranges. This controls a whole short discrepancy of the terminal test, not the long single-high range or the uniform sign bound for the full fixed-\(N\) remainder.
+
 ### Fixed-cutoff terminal test: short branch with a thin prime marker
 
 The [prime marker](notes/short-prime-marker.md) and the [inverse-congruence estimate](notes/inverse-rough-labels.md) together control the original short single-high configurations with $t_1+t_2>.5+100\kappa$ and $t_2+t_3\le .5+100\kappa$. The normalized cost is $O_{\rm ls}(\eta^{.919})$. The large divisor is retained as a true prime, and the full small-prime sieve sum is combined before absolute values. Together with the [under-half case](notes/under-half-slot-deletion.md), this leaves the short case $t_2+t_3>.5+100\kappa$ for further work. The long branch and the uniform sign bound on the full fixed-$N$ remainder are still open.
