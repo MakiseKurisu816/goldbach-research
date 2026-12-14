@@ -1324,6 +1324,46 @@ $
 $
 The discarded parts are nonnegative. A grid of step $1/24000$ gives directed lower bounds $.14714366$, $.50363607$, and $.11829124$. On each cell evaluate the logarithm at the right endpoint. In the first term evaluate the reciprocal multiplier at the right, in the second the multiplier at the left, and in the third the numerator at the left and denominator at the right. Bound $\log u$ below by its first seventeen positive atanh terms, with argument $(u-1)/(u+1)$. These directed bounds sum to more than $.76907097$, whose square is greater than $.59147$. A fixed fine angular minorant and a small fixed trimming of the endpoints preserve the advertised $.5914$. This estimates the same supported rows, not a separate certificate to add to checkpoint 31.
 
+### Fortieth checkpoint: a fixed residual threshold for the spectral route
+
+Assume primitive Dirichlet GRH. There is an explicit positive piece in the central spectral covariance which can be evaluated on **every** target. Removing it and a matched opposite-arm sieve reduces the condition on the remaining normalized correlation to a constant threshold, $-1/3+\epsilon$. The lower bound at that threshold is not proved.
+
+Write $L=\log N$, take $H=\lfloor N/(10D_*)\rfloor$ with $D_*=\exp(C(\log L)^2/\log\log L)$ and $C$ sufficiently large, and fix a nonnegative smooth squared weight $w$ supported in $(1/3,2/3)$ with integral 1. For $m=N/2-x$, $n=N/2+x$, use the inner product $H^{-1}\sum_{x\in\mathbb Z,(m,N)=1}w(x/H)a(x)\overline{b(x)}$. Put
+$
+ F=\frac{N}{\varphi(N)},\quad R=\left\lfloor N^{1/4}(H/N)^2/(\tau(N)L^6)\right\rfloor,\quad
+ W(v)=F\sum_{\substack{q\le R\\(q,N)=1}}\frac{\mu(q)c_q(v)}{\varphi(q)},\quad
+ A=F\sum_{\substack{q\le R\\(q,N)=1}}\frac{\mu(q)^2}{\varphi(q)}.
+$
+Here $c_q$ is the Ramanujan sum, and $W(p)=A$ on the large primes of either arm. Define
+$
+ X=\Lambda(m)W(n)/A,\quad Y=\Lambda(n)W(m)/A,\quad
+ Z=W(m)W(n)/A,\quad E=X-Z,\quad E'=Y-Z.
+$
+The opposite-arm multipliers leave the weight of every true prime pair unchanged. Prime powers in these intervals contribute $o(1)$ after normalization: there are $N^{1/2+o(1)}$ such terms and the divisor expansion gives $|W(v)|\le N^{o(1)}$ uniformly for $v\asymp N$.
+
+**All-target Gram calculation.** In this normalization,
+$
+ \|X\|^2=\|Y\|^2=(4+o(1))\mathfrak S(N),\qquad
+ \langle X,Z\rangle=\langle Y,Z\rangle=\|Z\|^2=(1+o(1))\mathfrak S(N).
+$
+Use $c_q(v)=\sum_{d\mid(q,v)} d\,\mu(q/d)$. The absolute sum of the resulting divisor coefficients of $W$ is at most $F\sum_{q\le R}\mu(q)^2\sigma(q)/\varphi(q)\ll FR$; expand $\sigma(q)/\varphi(q)=\prod_{p\mid q}(1+2/(p-1))$ to see the bound. Prime–polynomial progression errors with at most two $W$ factors are $O_w((FR)^2\sqrt N L^2/H)=o(1)$ by the GRH progression estimate (all divisor moduli are coprime to $N$). Pure polynomial errors with at most four factors are $O_w(\tau(N)(FR)^4/H)=o(1)$ by CRT and opening the common unit condition. Larger or smaller conclusions below used only these finite factor products.
+
+Put $\ell=\log R$. One-variable Euler summation gives $A=\ell+O(F^2\log L)$, hence $A=(1/4+o(1))L$. For $B_2=\langle\Lambda(m),W(n)^2\rangle$ and $B_4=\langle W(m)^2,W(n)^2\rangle$, the principal terms are
+$
+ B_2=\mathfrak S\ell+O(F^3\log L)+o(1),\qquad
+ B_4=\mathfrak S\ell^2+O(LF^5\log L)+o(1).
+$
+Here is the local calculation. Let $T_p(v)=-c_p(v)/(p-1)$ for $p\nmid N$. For $B_2/F^2$, average the two local factors $1+T_p(n)p^{-s_i}$ over $m$ a unit modulo $p$; for $B_4/F^3$, average the four local factors for $m,m,n,n$ over all $m\bmod p$. In the first case the only first-order Euler singularity is the paired coefficient $1/p+O(1/p^2)$; in the second there are two within-arm pairs of this size and the rest are $O(1/p^2)$ (two endpoints cannot both be divisible by $p$). Remove one or two factors $\zeta(1+s_i+s_j)$ accordingly. Each nonspecial prime then contributes at zero exactly $1-1/(p-1)^2$ to the residual product (the pre-removal factors are $(p-2)(p/(p-1))^2/(p-1)$ and $(p-2)(p/(p-1))^4/p$). Primes dividing $N$ contribute $(1-1/p)$ for each removed pair. The remaining coefficients have absolute first logarithmic moment $O(F^j\log L)$ for $j=1,2$ pairs: the local residual excess is $O(p^{-2})$ away from $N$, and $\sum_{p\mid N}\log p/p\ll\log L$. Summing each paired factor with both cutoffs at $R$ gives $\ell+O(1+\sum_i\log v_i)$ at each residual index $v$. The product error is $O(L^{j-1}F^j\log L)$; this yields the stated formulas with the outside $F$ factors. Finally apply $\Lambda^2=(L+O(1))\Lambda$ on large primes and $W=A$ there: the five entries are $(L+O(1))B_2/A^2$ twice, $B_2/A$ twice, and $B_4/A^2$, up to $o(1)$ errors.
+
+**Missing sign in spectral terms.** The true smoothed pair count in this band is
+$
+ \mathfrak S(N)+\langle E,E'\rangle+o(\mathfrak S(N)),\qquad
+ \|E\|^2=\|E'\|^2=(3+o(1))\mathfrak S(N).
+$
+Thus $\Re\langle E,E'\rangle/(\|E\|\,\|E'\|)\ge-1/3+\epsilon$ uniformly would force a genuine pair. Cauchy–Schwarz gives only $-1$. The five computed entries by themselves allow a correlation of $-1/3$: take a vector of norm $\sqrt{\mathfrak S}$ for $Z$, and two vectors of norm $\sqrt{3\mathfrak S}$ orthogonal to it with inner product $-\mathfrak S$. This is a limitation of the Gram data, not an arithmetic construction.
+
+The same signed covariance can be measured with odd characters of the maximal conductor $Q=N$ if $4\mid N$, and $Q=N/2$ otherwise. To see why restricting to primitive characters costs only $o(\mathfrak S)$ at this window width, give odd characters energy weights proportional to $|\sum_x f_x\chi(N/2-x)|^2$ on unit offsets. For every squarefree $d\mid Q$, $d\le D_*$, exact odd orthogonality at $Q/d>2H$ gives mass $\varphi(Q/d)/\varphi(Q)$ for the event that the character factors through $Q/d$. Apply the fundamental lemma to these exact local moments, with prime cutoff a sufficiently large fixed power of $L$. The remaining primes dividing $Q$ cost $O(\sum_{p>z,p\mid Q}(1/p+H/Q))$ by the elementary row-sum bound on odd congruence aliases modulo $Q/p$. Increasing $C$ makes the resulting normalized primitive Gram $I+O(L^{-5})$ in operator norm, uniformly on the allowed offsets. Reflection multiplies the odd character on the opposite arm by its exact minus sign. Apply this frame to the weighted $E,E'$ and use their bounded energies on the $\mathfrak S$ scale. It transfers the covariance, but does not estimate its sign.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
