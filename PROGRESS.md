@@ -806,6 +806,28 @@ $
 $
 Each summand is $O(H\mathfrak S(N))$ by the upper sieve, so a positive $\eta$-dependent proportion of the $O(X/H)$ global grid cells are witnesses, each with discrepancy $\gg_\eta H\mathfrak S(N)$. In any target interval of length at most $H$, the per-cell mean square allows $O_\eta(X^{1/2+o(1)})$ witnesses per fixed cell. Count the witness incidences in both orders to cancel the number of grid cells. Splitting longer intervals into pieces of length at most $H$ proves the claimed short-target estimate.
 
+### Twenty-seventh checkpoint: an lcm-budget obstruction for the prime-complement charge
+
+The largest current upper charge is $2[H_s,P_0]$, $s=.03$. A natural reversal anchors the opposite prime $m$, puts $x=N-m=pr$, and tests primality of $r$ by a square divisor weight. The following obstruction rules out improving the charge **by choosing irregular square supports of bounded pairwise lcm**, even with a generous assumed distribution budget. It is not a lower bound on the actual prime-complement mass.
+
+Fix an exponent $u>0$, with $p=N^{u+o(1)}$ and $p\nmid N$, and use squarefree sieve divisors coprime to $pN$. In this range $r$ is larger than the original Selberg cutoff, so the short-semiprime weight is $A_D(pr)^2=A_D(p)^2=(16+o(1))u^2$. If each expanded prime-progression modulus $p[e,f]$ in a square is required to be at most $N^t$, put $T=t-u$. Its divisor closure $\mathcal F$ has pairwise lcms at most $N^{T+o(1)}$ also. Let $g_q=1/(q-1)$ and $h_q=g_q/(1-g_q)=1/(q-2)$ for allowed sieve primes, extending multiplicatively on squarefree numbers. Write $G_{\mathcal F}=\sum_{d\in\mathcal F}h_d$.
+
+In the product model for the principal progression terms, the orthogonal basis is the product of the centered Bernoulli flags of means $g_q$. Evaluation of the linear divisor form at all flags zero has squared dual norm at most $G_{\mathcal F}$: the contribution of a normalized centered flag at zero has square $h_q$. Thus a square majorant with prime value at least $A_D(p)^2$ has principal mean at least $A_D(p)^2/G_{\mathcal F}$. This also holds for a sum of nonnegative squares, applying the bound to each square with its own support and summing its squared prime value.
+
+**No gain from irregular supports under this budget.** Write $E=\max\mathcal F=N^v$. If $v\le T/2+o(1)$, use $G_{\mathcal F}\le G_{pN}(N^{T/2+o(1)})$. Otherwise every $f\in\mathcal F$ is $ab$ with $a\mid E$, $(b,E)=1$, and $b\le N^{T-v+o(1)}$ from $[E,f]=Eb$. Therefore
+$
+ G_{\mathcal F}\le\prod_{q\mid E}(1+h_q)\,G_{pNE}(N^{T-v+o(1)})
+ \le \frac{(T-v+o(1))\log N}{\mathfrak S(pN)}
+       +(\log\log N)^{O(1)}.
+$
+Here use [the harmonic Selberg sum](notes/composite-tail-gain.md), Eq. (3), for the excluded prime set of $pNE$; the same proof is uniform for an excluded integer of size at most a fixed power of $N$. The singular series acquires exactly the factor $\prod_{q\mid E}(1+h_q)$, cancelling the factor in front. Hence $G_{\mathcal F}\le (T/2+o(1))\log N/\mathfrak S(pN)$ in both cases. A full interval $e\le N^{T/2}$ meets the budget and attains this model optimum asymptotically.
+
+**Numerical comparison.** After the prime progression modulo $p$, summing its density $1/(p-1)$ by the prime number theorem over a fixed exponent range $a<u<b$ gives model charge, including the two symmetric arms, at least
+$
+ 64B\int_a^b\frac{u}{t-u}\,du-o(B).
+$
+On $[.001,.03]$, ordinary level $t=1/2$ gives $.05994883B$. Even granting an arbitrary-square prime distribution estimate up to $t=153/256$ gives $.04981045B$, already larger than the current $.04967994B$ upper charge on the full range. The numbers use the primitive $64(-t\log(t-u)-u)$ evaluated at the two endpoints. The larger hypothetical distribution budget is not claimed, or provided by the existing factorized linear-sieve transfer. This benchmark does not rule out signed least-factor subtractions, estimates that exploit cancellation among larger moduli, or a different primality certificate.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
