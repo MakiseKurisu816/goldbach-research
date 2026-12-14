@@ -3330,6 +3330,98 @@ and the reversed bound. For \(v\ge.20\), use roughness .20 at level \(1/2\) with
 
 For rank six all labels \(\ge.15\) force \(\Phi\in[1,2]\): every pair sum is below \(1/2\) and every triple sum is in \([.45,.55]\), and complementary triples contribute at most ten terms of size .1. Put \(U_6=\Phi1_{\mathrm{rank}\,6,\min x_i\ge.15}\); then \(d(U_6)\le 2(.1)^5/(6!\,5!\,.15^6)<.0000204\). On its opposite arm \({\cal B}(U_6,H)\le2d(U_6)+{\cal B}(U_6,(-\Phi)1_{\mathrm{rank}\,4})+o(1)\) by the calibrated full ramp and positivity of primes and semiprimes. To bound the last term, mark all \(j=0,1,2,3\) labels in the rank-four arm below exponent .099 and sieve the remainder to .099 at level .198; total level \(<.495\). The \(j=0\) term costs \(1/.099\); for each \(j\ge1\) the angular weight is bounded by \(\frac1{j!}\int_{(0,.099)^j}4\min t_i\prod dt_i/t_i=4(.099)\), by fixing the minimum. Thus the bound is \((1+12(.099))/.099<22.2\) per unit \(d(U_6)\). The same price works in the opposite orientation. The simultaneous rank-four and rank-six row contributes zero, the double rank-four part is nonpositive (which may be dropped for an upper), and the double rank-six part is nonnegative and can be overcounted. The oriented caps sum to less than .173, hence the conservative .175 stated above. This does not control the complementary signed rows with smaller least factors.
 
+### Eighty-third checkpoint: a genuine joint upper saving on semiprimes minus rank four
+
+On the same actual primitive reflected rows and normalization \(B\) as §47, write \(T_2(m)=2v\,1_{\Omega(m)=2}\) for the semiprime weight and \(D_4(m)=4\min(a,(1/2-d)_+)\,1_{\Omega(m)=4}\) for the magnitude of the negative rank-four half-ramp. Squarefree support is implicit. If \(P\) denotes the prime flag and \(g=[P,P]\), then
+$$
+ \frac{[P,T_2-D_4]}{B}+.649636\,\frac gB
+        \le3.444708+o(1).
+$$
+This saves more than \(.04320B\) from the same §47 square, without implicitly counting a second independent witness. The bound is still above the target \(2B\), even before adding the remaining higher even-rank contribution. The logarithmically weighted normalization in §80 has the same conversion on this central window.
+
+Use the **factored** square \(S\) of §47, \(z=.806\), and its rank-two defect \(\Delta_2=(2v-f(v)^2)_+\). Here \(f(u)\) denotes the §47 polynomial response evaluated at \(x=\min(4u,1)\), so it is \(z\) for \(u\ge.25\). The exact nonnegative slack on every actual row is
+\[
+ S^2+\Delta_2-T_2+D_4-z^2P .
+\]
+Its mass plus the desired score has the known upper \(3.487910B+o(B)\). We extract a single additional lower charge from this slack.
+
+**Actual tagged lower charge.** For every prime factor of exponent \(u\in[.21,.32]\) whose cofactor is rough beyond \(N^{r(u)}\), \(r(u)=(.5-u)/2.8\), give the row a credit \(\alpha(u)\). Use the constant \(\alpha_i\) on each cell \([a,b]\) of width \(1/20000\), with
+\[
+ \alpha_i=\max\{0,\min(.12,\,f(a)^2-2b,\, (8/3)(a-.2))\}.
+\]
+The total credit is the **sum** over active tags, not a union estimate. Ordinary BV and the lower linear sieve on the genuine reflected prime line give its normalized lower at least
+\[
+ \int_{.21}^{.32}\frac{2\log(1.8)\alpha(u)}{u(.5-u)}\,du-o(1)
+       \ \ge .140798678656-o(1).
+\]
+Indeed with the tag marked the quotient distribution level is \(.5-u\) with arbitrarily small slack; its sieve parameter at \(r(u)\) tends to \(2.8\). Freeze the exponent bands in physical \(\log_N\)-coordinates, use compact boxes and then remove fixed slack; \(\log_m\)-coordinates and boundary tags differ negligibly for this fixed-roughness family.
+
+**Pointwise slack and exact payments for failures.** Rank two has at most one active tag, and its available slack is at least \(f(u)^2-2u\). Rank three with one active tag \(u\) has another label \(y\ge r(u)>.06\) and largest label \(>.25\); the only divisor slots of the square weight there are singletons, so \(S=f(u)+f(y)-z+o(1)\). The interval check below gives \(S^2\ge\alpha_i-o(1)\). Two active tags give \(S\ge2f(.21)-z+o(1)\), whose square exceeds .24; three active tags are impossible.
+
+In rank four write its least/largest exponents \(x,d\). Two or more active tags fit the available \(D_4\) alone: \(4x\) is at least .24 for two tags; three tags have combined credit at most \(3z^2-2(1-x)\le2x\) if the inactive label is least, and otherwise \(x\ge.21\); four tags have \(4x\ge.84\). If the largest label is a tag then \(4(.5-d)\ge.72\); for three tags and inactive largest, \(d\le.37\). For just two tags \(u\le v\) and inactive largest, \(.5-d\ge u+v+(.5-v)/3-.5\), since the remaining smaller label is at least \(r(v)\ge(.5-v)/3\). Combined with \(\alpha(t)\le(8/3)(t-.2)\) this also covers their total credit by \(4(.5-d)\).
+
+For a single active rank-four tag \(u\), let \(s\) be the sum of the two smaller unmarked labels. Shortage can occur only near the large-label strip and is at most \((\alpha-4(s-(.5-u))_+)_+\). Its model upper, per \(du/u\), is
+\[
+ \int_{2r}^{.5-u+\alpha/4}
+ \frac{(\alpha-4(s-(.5-u))_+)_+\log(s/r-1)}
+      {s(1-u-s)}\,ds
+ \ \le\ \alpha\left(.213+\frac{.6\alpha}{8r}\right),\qquad r=r(u).
+\]
+For the first range \(s\le.5-u\), substitute \(t=s/r\) and use \(1-u-s\ge1/2\) and \(2\int_2^{2.8}\log(t-1)dt/t\le.8-\log1.8<.213\). For the extension, \(1-u-s\ge.47\) and \(\log(t-1)/t<.28\); integrate the linear shortage. The integral has already incorporated the \(1/2!\) for the smaller unmarked pair. Use the true compact-profile upper price 4 for this wall shortage. For rank at least five, charge the entire active-tag sum: its angular integral is
+\[
+ \int_{.21}^{.32}\alpha(u)\sum_{h\ge4}
+ \frac{M_h((1-u)/r(u))}{1-u}\frac{du}{u},
+\]
+where the sum starts at four **remaining** labels and \(M_h\) is the §45 harmonic recurrence for all residual coordinates at least one. Use the actual factorized upper price \(896/249<3.6\) of §45 on these ranks. Both prices apply to the actual reflected prime counts with the same summed tag multiplicity. This not only prices simultaneous occurrences, but avoids paying any of their credit twice.
+
+**Directed replay.** The lower credit, upper higher-rank debit, and upper rank-four wall debit, in units \(10^{-12}\), are \(140798678656,\ 64673158018,\ 32923350427\). Here is a rational replay; the derivative Bernstein test verifies the monotone profile used on the cells.
+~~~python
+from fractions import Fraction as F
+from math import comb
+z=F(806,1000); P=[F(0)]*7
+for i,j in enumerate([0,449,236,474,737,-240]):
+    for a in range(i,6):
+        P[a]+=F(j,1000)*comb(5,i)*comb(5-i,a-i)*(-1)**(a-i)
+W=[F(0),z]+[F(0)]*5
+for n in range(1,6):
+    W[n]+=P[n]; W[n+1]-=P[n]; W[1]+=P[n]/(n*(n+1))
+    for j in range(1,n+2):
+        W[j]+=P[n]*comb(n+1,j)*(-1)**j/(n*(n+1))
+def f(u):
+    x=min(4*u,F(1))
+    return sum(w*x**i for i,w in enumerate(W))
+for i in range(6):
+    for k in range(10):
+        T=sum(n*W[n]*comb(n-1,j)*F(k**(n-1-j),10**(n-1))
+              *F(comb(i,j),comb(5,j))
+              for n in range(1,7) for j in range(min(i,n-1)+1))
+        assert T>0
+assert f(F(21,100))>F(651,1000) and f(F(6,100))>F(346,1000)
+L,Z,H=2000,10**12,11; K=H*L
+M=[0]*(K+1); p=[0]*L+[Z]*(K+1-L)
+for h in range(2,H+1):
+    q=[0]*(K+1)
+    for i in range(h*L+1,K+1):
+        j=i-L-1
+        q[i]=q[i-1]+(p[j+1]+j-1)//j
+        if h>=4: M[i]+=q[i]
+    p=q
+def up(x): return -(-x.numerator//x.denominator)
+m=20000; credit=tail=wall=0
+for i in range(4200,6400):
+    a,b=F(i,m),F(i+1,m); r=(F(1,2)-b)/F(14,5)
+    A=max(F(0),min(F(3,25),f(a)**2-2*b,F(8,3)*(a-F(1,5))))
+    assert f(a)+f(r)-z>0 and (f(a)+f(r)-z)**2>=A
+    j=up(L*(1-b)/r); B=F(M[j],Z)/(1-b)
+    E=F(213,1000)+F(3,5)*A/(8*r)
+    G=F(11755,10000)/(F(1,2)-a)
+    credit+=int(Z*A*G/(b*m))
+    tail+=up(Z*A*F(18,5)*B/(a*m))
+    wall+=up(Z*A*4*E/(a*m))
+assert (credit,tail,wall)==(140798678656,64673158018,32923350427)
+~~~
+All integral factors in the upper sums use the larger cell value (with \(\alpha_i\) held fixed), and the lower sum uses the smaller cell value. The net lower charge on the common slack is therefore \(.043202170211B-o(B)\). Subtracting it once from §47 proves the stated joint upper; it cannot be added to a different lower estimate that already spends this slack.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
