@@ -2932,6 +2932,19 @@ as a power of \(1/\eta\). The construction itself uses ranks at least \(m+4\); t
 
 **Both signs after any fixed rank cutoff.** The uncentered total genuine \(Q_\theta\)-score is \(o_\eta(1)+o_N(1)\) by the direct sieve and model identity of §73. Fixed ranks have uniformly bounded absolute mass as \(\eta\downarrow0\): in any fixed rank \(r\ge2\), pair subsets by toggling the least exponent \(v\). If \(v\) is small and \(Q_\theta\ne0\), some remaining subset lies in a window of width \(v\) adjacent to \(\theta\). Each side of this near-half partition has a label bounded below in terms of \(r\). Use them to impose that window and the simplex constraint; the remaining bounded number of exponent integrals cost a fixed power of \(1+\log(1/v)\). The factor \(v\) cancels the least-label reciprocal \(dv/v\), so the integral converges at zero uniformly in \(\beta=\eta^2\). For \(v\) bounded away from zero the simplex density is bounded; the model upper transfers by §62, with the rank-one prime-pair mass separately bounded by its ordinary sieve upper bound. Subtracting any fixed low ranks therefore leaves signed total \(O_r(1)\) and the same divergent absolute mass. Since \(2Q_\theta^\pm=|Q_\theta|\pm Q_\theta\), both genuine sign masses diverge there. This rules out paying such a wall by uniform absolute mass on the real rows. It gives no upper bound on the cancellation error between its two signs.
 
+
+**Both signs actually survive above a growing rank cutoff.** The least-label bound can be made uniform for ranks \(r\ge3\). If the least exponent is \(v\), pairing subsets by this label shows that
+\[
+ |Q_\theta|\le\sum_{D\subseteq\{\text{other labels}\}}
+                  1_{\theta-v<t_D\le\theta}.
+\]
+In the contributing sets, the \(j=|D|\) labels and the \(l=r-1-j\) other labels each have total exponent at least .14, since \(v\le1/r+o(1)\), and \(j,l\ge1\). The density of the sum of \(j\) unrestricted labels \(\ge v\) at a total exponent \(t\ge.14\) is at most \((j^2/.14)\log(1/v)^{j-1}\): choose a label \(\ge t/j\), solve for it, and sum the other reciprocal measures. Apply the analogous bound to the \(l\) labels. The window of width \(v\) cancels the reciprocal measure \(dv/v\); then \(\int_0^1\log(1/v)^{r-3}dv=(r-3)!\). Summing the designated subset factorials, the model absolute cost in rank \(r\) is therefore bounded by
+\[
+ (.14)^{-2}(r-3)!\sum_{\substack{j+l=r-1\\j,l\ge1}}\frac{j^2l^2}{j!\,l!}
+ \ll r^2 2^r.
+\]
+The true bound follows by the same all-omission calibration of the angular masks and §62, with the \(N\)-limit taken first at each fixed \(\eta\). The extra \(O(1/\log N)\) endpoint errors vanish there since all label exponents exceed the fixed \(\beta\). Ranks one and two are treated as above. Thus the absolute mass up to \(K=\lfloor \tfrac12\log(1/\eta)\rfloor\) is at most \(\eta^{-(\log 2)/2+o(1)}\); this is smaller than the exponent .383 from the actual lower bound. Both signs separately still have the larger-order mass above \(K\): the low-rank absolute cost is negligible compared to the new total variation, and the full signed sum remains small by §73. The conclusion uses the indicated iterated limit, not a uniform rank cutoff growing with \(N\) at fixed \(\eta\).
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
