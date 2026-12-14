@@ -11,6 +11,8 @@ The joint positive-part inequality charges multiple marked pairs on the same fac
 
 **Follow-up:** [ordered pair pricing at $`b=.699775`$](ordered-699775/) gives a smaller certified exponent under the same analytic inputs. The original PDF and checker below remain unchanged.
 
+**Latest follow-up:** [ordered pair pricing at b = .69977481](ordered-69977481/) tightens the exponent further at the same fixed strip level.
+
 ## Reproduction
 
 Use Python 3.10 or newer with assertions enabled. Download [the original sieve-170.zip](https://github.com/Nero-17/goldbach-below-two/blob/42aa1e5976dce65dc63631490c0f67958089c104/supplements/sieve-170.zip) without unzipping or repacking it.
