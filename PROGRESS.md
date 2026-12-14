@@ -14,6 +14,10 @@ The unconditional [rank-capacity estimate](notes/moving-prime-rank-capacity.md) 
 
 The independently checked [fixed-target dilation](notes/dilated-target-transfer.md) uses Dirichlet GRH and the stated operator inputs from two public preprints. It balances both parities among genuine composites of growing factor count opposite an actual prime. The [giant-window matching](notes/giant-window-parity.md) produces distinct rows of exact opposite cutoff weights, paired separately for each complete small-factor label and each group rank vector. These conditional matches are below the scale needed by the original comparison and fail its fixed-power roughness gate. They give neither a new bound for the low-rank observable nor a prime pair.
 
+### A positive combined mass at composite ranks three and four
+
+The independently checked [quartic comparison](notes/quartic-middle-payment.md) retains the original fixed-target reflection and roughness. It gives `2 C_(3,3) + 4 C_(3,4) >= 0.006` up to the stated iterated-limit errors. Thus the sum of the cubic-weighted three- and four-factor terms has a lower bound of `0.0015`, without any prescribed tag prime. This neither signs either component separately nor improves the upper bound on the whole low-rank observable. The rows responsible for this lower bound are composite, not prime pairs.
+
 ### A sharper separate upper bound for the four-factor term
 
 The [rank-four price](notes/cubic-rank-four-price.md) uses the original reflected prime and compares cubic and quartic divisor weights. The normalized four-factor contribution is at most `2.263` in the prescribed iterated limits, improving the direct angular upper price of about `2.602`. This is a bound on one component, not a debit to subtract from the previously proved upper bound for all three components.
