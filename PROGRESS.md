@@ -14,6 +14,10 @@ The unconditional [rank-capacity estimate](notes/moving-prime-rank-capacity.md) 
 
 The independently checked [fixed-target dilation](notes/dilated-target-transfer.md) uses Dirichlet GRH and the stated operator inputs from two public preprints. It balances both parities among genuine composites of growing factor count opposite an actual prime. The [giant-window matching](notes/giant-window-parity.md) produces distinct rows of exact opposite cutoff weights, paired separately for each complete small-factor label and each group rank vector. These conditional matches are below the scale needed by the original comparison and fail its fixed-power roughness gate. They give neither a new bound for the low-rank observable nor a prime pair.
 
+### A sharper separate upper bound for the four-factor term
+
+The [rank-four price](notes/cubic-rank-four-price.md) uses the original reflected prime and compares cubic and quartic divisor weights. The normalized four-factor contribution is at most `2.263` in the prescribed iterated limits, improving the direct angular upper price of about `2.602`. This is a bound on one component, not a debit to subtract from the previously proved upper bound for all three components.
+
 ### Sharper unconditional bounds on the actual cubic observable
 
 The audited [Fourier price estimate](notes/cubic-fourier-price.md) applies to the same fixed-target integer quantity and divisor cutoff as the next entry. The positive higher-rank tail is below `0.044H` and the negative magnitude below `0.199H`. In the prescribed iterated limits this puts the normalized sum of the low-rank observable and the net prime payment between `5.956` and `6.199`, and in particular gives an actual upper bound of `6.199` for the normalized low-rank observable. A uniform upper strictly below `5.956` with fixed slack would suffice; it is still missing. The width of these bounds measures the gap between available estimates, not distance to a proof.
