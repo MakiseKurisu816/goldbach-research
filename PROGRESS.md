@@ -1401,39 +1401,38 @@ Finally discard actual extra prime triples between $b_0=.700000$ and $b_1=.69990
 This is an **unconditional restriction on actual prime counts at a fixed target**, not an average over even targets. It does not rule out a Goldbach null.
 
 Fix a nonnegative smooth weight $w$ supported strictly inside $(.27,.73)$, with $I_w=\int w>0$. Let $D=N^\delta$, $0<\delta<1/2$, and use the full binary singular series $\mathfrak S(N)=2\prod_{\ell>2}(1-(\ell-1)^{-2})\prod_{\ell\mid N,\ell>2}(\ell-1)/(\ell-2)$. For $(k,N)=1$, define actual and comparison masses
-$
+$$
 C_k=\sum_{\substack{p+kq=N,\ p,q\ {\rm prime}\\q>D,\ (p,N)=1}}w(p/N)\log p\log q,\qquad
 M_k=\mathfrak S(N)\frac{NH(k)}{k}
        \int w(u){\bf1}_{1-u> kD/N}\,du,\quad
 H(k)=\prod_{\ell\mid k}\frac{\ell-1}{\ell-2}.
-$
+$$
 Here and below the products indexed by $\ell$ are over primes. Put $\Delta_k=C_k-M_k$ on unit $k$ and zero otherwise. For any fixed $A\ge0$ and $\eta>0$ with $\eta+\delta<1/2$,
-$
+$$
 \sum_{\substack{d\le N^\eta\\(d,N)=1}}\tau(d)^A
         \left|\sum_{d\mid k}\Delta_k\right|=o(N).
 \tag{42.1}
-$
+$$
 In particular, if $C_1=0$, then for every fixed $\varepsilon>0$ and all sufficiently large such targets (with $\delta$ chosen sufficiently small), there are at least $N^{1/4-\varepsilon}$ distinct $k>1$ with $C_k>M_k$, and, possibly on a larger set, at least $N^{1/2-\varepsilon}$ distinct $k>1$ with $C_k\ne M_k$. More quantitatively, the latter count can be required to satisfy $\lvert C_k-M_k\rvert>N^{-\varepsilon}N/k$ (choose the parameters with slack). The former count concerns excess over a model for **oblique lines** $p+kq=N$, not other Goldbach targets.
 
 **Arithmetic side.** For each unit $d$, start with
 $\sum_{p\equiv N\bmod d,\ (p,N)=1}w(p/N)\log p\log((N-p)/d)$ and expand $\log r=\sum_{q^a\mid r}\log q$ over prime powers. Subtract the terms $q^a\le D$ by the ordinary Bombieri–Vinogradov theorem, applied at moduli $dq^a$ with $q\nmid N$. Coprime residues are precisely the ones needed; the exceptional original primes dividing $N$ give only logarithmic error per modulus. The multiplicity when grouping $(d,q^a)$ by $dq^a$ is at most $\tau(dq^a)$. Arbitrary fixed divisor weights are absorbed using Cauchy–Schwarz between the logarithmic savings in Bombieri–Vinogradov and the individual trivial bound $O(N(\log N)^C/m)$, followed by the ordinary divisor moment bounds. Partial summation handles the smooth weights. The omitted high powers with $a\ge2$, $q^a>D$ cost $O((N/d)(\log N)^C D^{-1/2})$ at each $d$, using $\sum_{q^a>D,\ a\ge2}q^{-a}\ll D^{-1/2}\log D$ and counting progressions trivially. What remains is exactly $\sum_{d\mid k}C_k$. Its resulting main term is
-$
+$$
 \frac N{\varphi(d)}\int w(u)\left(\log\frac{N(1-u)}{dD}+c_{N,d}\right)du,\qquad
 c_{N,d}=\gamma+\sum_{\ell\mid N}\frac{\log\ell}{\ell-1}
                     -\sum_{\ell\nmid Nd}\frac{\log\ell}{(\ell-1)^2}.
-$
+$$
 Indeed, the removed prime-power sum in the main term is $\log D-c_{N,d}$ up to arbitrary log-power error: start from $\sum_{n\le D}\Lambda(n)/n=\log D-\gamma+O_B((\log N)^{-B})$. At $q\mid d$ the ratio $\varphi(d)/\varphi(dq^a)$ is $q^{-a}$; at $q\nmid Nd$ the added local sum is $\log q/(q-1)^2$; at $q\mid N$ the entire local sum is removed.
 
 **Comparison side.** Set $A_{N,d}(s)=\prod_{\ell\mid N}(1-\ell^{-s})\prod_{\ell\nmid Nd}(1+\ell^{-s}/(\ell-2))$. The harmonic sum $\sum_{k<K,\ d\mid k,\ (k,N)=1}H(k)/k$ is $H(d)/d$ times the truncated harmonic sum of the Dirichlet coefficients of $\zeta(s)A_{N,d}(s)$ up to $K/d$. Expansion by convolution with the ordinary harmonic sum gives $A_{N,d}(1)(\log(K/d)+\gamma)+A'_{N,d}(1)$, with a power-small error before the factor $H(d)/d$. This is uniform: the absolute coefficient Dirichlet series at $1-\rho$ is $N^{o(1)}$ for any fixed $0<\rho<1/2$, and $K=N(1-u)/D$ has $K/d\gg N^{1-\eta-\delta}$. Euler factors give $\mathfrak S(N)H(d)A_{N,d}(1)/d=1/\varphi(d)$ and $\gamma+A'_{N,d}(1)/A_{N,d}(1)=c_{N,d}$. This matches the arithmetic main term, proving (42.1).
 
 **Transfer from a null.** Put $F(k)=\sum_{d\mid k,\ d\le N^\beta}\mu(d)$. Then $F(1)=1$ and $F(k)=0$ on $1<k\le N^\beta$. By (42.1), $\sum F(k)^2\Delta_k=o(N)$ for $2\beta+\delta<1/2$; the square expands on lcm's with divisor-bounded coefficients. Hence
-$
+$$
 \sum_{k>N^\beta}F(k)^2\Delta_k
    =\mathfrak S(N)NI_w+o(N)
    \quad\text{when }C_1=0.
-$
+$$
 For $k>N^\beta$, each summand is at most $N^{1-\beta+o(1)}$ in absolute value, by the trivial progression bound and $\tau(k)=N^{o(1)}$. This forces at least $N^{\beta-o(1)}$ positive terms. With $F$ in place of $F^2$, the same reasoning controls the sum in absolute value for $\beta+\delta<1/2$. In the unsquared version the contribution of all $k$ with $|\Delta_k|\le N^{-\varepsilon}N/k$ is $o(N)$ since $|F(k)|\le N^{o(1)}$ and the harmonic sum is logarithmic. This gives the two exponents above. The remaining issue is to estimate the discrepancies on these lines sufficiently strongly to forbid the transfer; a pointwise estimate or a useful upper moment in the **$k$ variable at the same $N$** is not supplied by (42.1).
-
 
 ## 2026-12-13
 
