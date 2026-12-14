@@ -32,6 +32,24 @@
 
 These estimates do not prove a positive fixed-target lower bound for the Goldbach count.
 
+### Third checkpoint: extending the independently estimated composite tail
+
+This uses the **same** smooth ordered line and the **same** composite weight $J=W-P_0$ as [the composite-tail calculation](notes/composite-tail-gain.md). For $t\le .08$, let $H_t$ be $W$ restricted to semiprimes $rp$ with $0<\log_N r<t$. First fix a lower cutoff $\alpha>0$, take the limit in $N$, and only then let $\alpha\downarrow0$. Put
+$$
+\lambda(u)=\frac{153}{256}-\frac78u,\qquad
+Y(t)=32\int_0^t\frac{u}{1-u}\left(4-\frac{2}{\lambda(u)}\right)du
+-1024\iint_{0<u<v<t}\frac{uv}{(1-u)(\lambda(u)-v)}\,du\,dv.
+$$
+The mass of true composite rows with at least one endpoint in $H_t$, divided by $B$, has lower limit at least $Y(t)$. The lower bound counts a union, not a sum that counts both endpoints independently.
+
+For an exponent slice $u=\log_N r$, the one-arm upper bound for prime complements follows from [Iwaniec's linear sieve, Theorem 1](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/37/0/102638/a-new-form-of-the-error-term-in-the-linear-sieve) and [Lichtman's Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20). Use level $\ell=\lambda(u)-\epsilon_0$ with splits $j=2u+2\ell-1+\epsilon_0$ and $k=\ell-j$. The first two exponent inequalities are strict because $2u+j+2k=1-\epsilon_0$ and $7/32+u+5j+2k=2-5\epsilon_0$. The third has fixed room since $u+k-j<.209$ on this range. The upper sieve at $z=N^{\ell/2.5}$ thus gives the main factor $2/\ell$.
+
+For overlap, take the smaller tag exponent $u$ as the short convolution variable; absorb the other tag, of exponent $v$, in the $j$ factor of the modulus. Apply the same bilinear remainder with splits $j-v,k$ and level $\ell-v$. The aggregated coefficients remain bounded at fixed $\alpha$, since a modulus of bounded exponent has only boundedly many distinct prime divisors above $N^\alpha$. Removing nonunit exceptions in the main term costs a power saving at fixed $\alpha$; if the absorbed tag also divides the sieve modulus, its density changes by relative $O(1/r)$ for that tag $r$. The main factors are then obtained by prime summation and the original one-arm coefficient $A_D(r)^2=(16+o(1))u^2$. Adjacent slices can be bounded by the same upper sieve; their contribution vanishes as the mesh tends to zero. Only after the arithmetic limit take the mesh, strict slack and lower cutoff to zero. The portion below $\alpha$ has mass $O(\alpha^2)B$, by the proof of [row encoding, equation (6)](notes/composite-witness-row-encoding.md).
+
+One obtains $Y(.08)=.0284070929\ldots$. Directly applying the same union estimate to rows with **neither** endpoint in $H_{.03}$ but at least one endpoint in $H_{.08}$ gives an independent lower bound $.0204839945\ldots B-o(B)$. This value is calculated by restricting the integrals, not by subtracting two lower bounds. It cannot be added to the earlier $7.94914B$ floor, whose retained rows already include this region.
+
+A sufficient next estimate is a separate lower bound on $[J-H_{.08},J-H_{.08}]/B$ strictly above $7.97159291$ with a fixed positive margin. No such bound, and no proof of strong Goldbach, is asserted here.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
