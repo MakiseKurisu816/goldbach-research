@@ -2110,6 +2110,20 @@ Indeed H is the sum of large coordinates u>.4, so a distinguished mark cancels i
 
 Consequently [F2,V4]/B in the comparison model is at least −2d3·.00973−2·1.18·.0016 > −.025721, and M cannot exceed 25.046958 there. This survives even with g identically zero and falls short of the mixed-envelope threshold 25.047830. The scope is only the listed main-term/divisor information; it does not claim an obstruction to an actual arithmetic mixed estimate on the reflected line.
 
+### Fifty-eighth checkpoint: the factor exponent improves to .699876
+
+Under the same imported analytic inputs and asymptotic conventions as checkpoint 41, the factor-restricted result is now **1+1.699876** for sufficiently large even N. The coefficient vector, actual pointwise weights, angular choices, marker payments and excluded-sector tariff are unchanged. Only two complete positive counts are priced more accurately, by an exact decomposition into their existing fine counts. There is no new explicit starting point, and this is neither 1+1.699 nor a result about prime pairs.
+
+In the archive’s coarse index the labels 100 and 101 are, respectively, the disjoint fine bands {0,1,2} and {3,4}. Thus the complete coarse pair-count (100,101) is exactly the sum of the six complete counts (i,j) with i in {0,1,2}, j in {3,4}; the complete count (101,101) is the sum of the three ordered-label counts 3≤i≤j≤4. These are identities of the label-count polynomials before integration. No changed pair in checkpoint 41 overlaps them (the larger of its two fine labels is at least eight). The weights of the coarse rows are positive, so one may use the sum of the directed fine lower prices in place of the older coarse lower price. The original direct prices were .66163932397034 and .08877389422637, while the corresponding fine sums are .66259990925236 and .08904189255060. In the coefficient vector of checkpoint 37 the two multipliers are 3161902 and 6112800 divided by 1108800; the final normalization divides by 18. The resulting exact gain is
+
+    16698202431224093/71280000000000000000 = .00023426209920348…
+
+per H_N. This replaces two price inequalities after the original weighted comparison; it does not increase the applicability budget for the earlier analytic transfer or change any marker receipt. To be conservative, still pay the full extra fine-row fee of 3·10^−7 per absolute coefficient unit, divided by 18, for the extra 2803511/110880 units introduced when writing the two price inequalities in fine rows. This costs about 4.21404·10^−7 per H_N.
+
+From checkpoint 41 the directed b=.700000 starting coefficient is at least .0002920740 + 11451514904176687/16632000000000000000. Add the new net credit, then use its existing thin-strip charge (4/.5881) log(.700000/b). For b=.699876 the directed margin remains greater than **9.48·10^−6 H_N** before the final o(H_N); for b=.699875 this particular paid comparison does not certify positivity. The [exact replay](papers/factor-restricted-goldbach/verify_coarse_refinement_699876.py) checks the archive hash, coefficient-vector hash, the membership of every fine row, both extra fees and both directed log comparisons. The logarithm is bounded above using 2(z+z^3/(3(1−z^2))) with z=(.7−b)/(.7+b). It uses the same pinned archive and the neighboring checkpoint-37 verifier, with no optimizer.
+
+This is a sharper factor restriction with the same qualification on the imported inputs, not an improved retained 8B lower bound. No literature-priority claim is made.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
