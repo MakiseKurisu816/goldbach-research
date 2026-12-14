@@ -3422,6 +3422,52 @@ assert (credit,tail,wall)==(140798678656,64673158018,32923350427)
 ~~~
 All integral factors in the upper sums use the larger cell value (with \(\alpha_i\) held fixed), and the lower sum uses the smaller cell value. The net lower charge on the common slack is therefore \(.043202170211B-o(B)\). Subtracting it once from §47 proves the stated joint upper; it cannot be added to a different lower estimate that already spends this slack.
 
+
+**A tighter rank-four wall payment with the same square.** The endpoint bound improves to \(3.435585+o(1)\) with the same prime coefficient .649636. On the single-active-tag rank-four shortage strip, the largest label exceeds .47. Denote the two smaller unmarked exponents by \(x,y\). The active tag \(u\) satisfies \(u+r(u)>.25\), so its products with \(x,y\) are outside the square's support. Its full square response is
+\[
+ S=f(u)+V(x,y)-2z+o(1),\qquad V=f(x)+f(y)+\lambda_{xy}.
+\]
+Write \(X=4x,Y=4y\) and \(F_0\) for the scaled response polynomial, \(f(u)=F_0(\min(4u,1))\). Then on \(X+Y\le1\),
+\[
+ V=F_0(X)+F_0(Y)+z-F_0(X+Y)
+       +(1-X-Y)\big(b(X+Y)-b(X)-b(Y)\big).
+\]
+This follows exactly from the §47 conditional \(\pi\)-average for the pair of selected primes: compare the conditional additive profile to a single label of exponent \(X+Y\), so the adjustment is the indicated difference in \(b\), multiplied by the asymptotic relative mass \(1-X-Y\). For \(X+Y\ge1\) the pair coefficient vanishes. Monotonicity of \(f\) then lets one minimize on the boundary \(X+Y=1\) with the same lower bounds on \(X,Y\).
+
+For the main \(u\)-cell \([a,b]\) put \(t=\lfloor1000r(b)\rfloor/1000\). Use \(V_{\min}(t)\), the smallest Bernstein coefficient of the displayed degree-six polynomial on \(X,Y\ge4t,\ X+Y\le1\). The square itself pays \((f(a)+V_{\min}(t)-2z)_+^2\) of the previous shortfall, so in the wall payment replace \(\alpha\) by \(R=(\alpha-(f(a)+V_{\min}(t)-2z)_+^2)_+\), both in the outside factor and in the linear-extension term. This uses the previously unspent square response on exactly the same single-tag wall and no second square.
+
+For a rational replay insert this block after the polynomial definitions in the preceding checker:
+~~~python
+TV={}
+def add(i,j,v): TV[i,j]=TV.get((i,j),0)+v
+add(0,0,z)
+for n in range(1,7):
+    add(0,n,W[n]); add(n,0,W[n])
+    for i in range(n+1):
+        add(i,n-i,-comb(n,i)*W[n])
+        if not i or i==n: continue
+        c=comb(n,i)*P[n]
+        add(i,n-i,c); add(i+1,n-i,-c); add(i,n-i+1,-c)
+def Bmin(t):
+    u=4*t; l=1-2*u; A={}
+    for (i,j),h in TV.items():
+        if not h: continue
+        for p in range(i+1):
+            for q in range(j+1):
+                A[p,q]=A.get((p,q),0)+h*comb(i,p)*comb(j,q)*u**(i+j-p-q)*l**(p+q)
+    return min(sum(v*F(comb(i,p)*comb(j,q),comb(6,p+q)*comb(p+q,p))
+                   for (p,q),v in A.items())
+               for i in range(7) for j in range(7-i))
+V=[Bmin(F(n,1000)) for n in range(125)]
+~~~
+In the final loop replace the wall lines by
+~~~python
+    R=max(F(0),A-max(F(0),f(a)+V[int(1000*r)]-2*z)**2)
+    E=F(213,1000)+F(3,5)*R/(8*r)
+    wall+=up(Z*R*4*E/(a*m))
+~~~
+leaving the credit and tail unchanged. The integer results are \(140798678656,\ 64673158018,\ 23799722606\), hence credit \(.052325798032B\) from the original §47 bound. This is a further refinement of the same joint upper, not an additional payment to add to the previous wall saving.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
