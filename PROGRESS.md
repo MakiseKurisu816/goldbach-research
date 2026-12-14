@@ -248,6 +248,35 @@ $$
 $$
 The last value uses the same order of limits, with $x\uparrow5/19$ and $\epsilon\downarrow0$ after the arithmetic limit. Adding only the disjoint tail estimate gives an independent combined floor of about $.46045801 B$. This neither exceeds $8B$ nor adds a term to the old retained-row floor.
 
+### Tenth checkpoint: exact separate marginals beyond the square-root product barrier
+
+The fourth checkpoint used a single residue partition whose joint modulus was below $N^{1-\epsilon}$. There is a different obstruction even when the joint residue classes are fine enough to determine individual rows.
+
+**Claim.** Let $0<\theta<1$ be fixed, $z=\exp((\log N)^\theta)$, and $I=\{m:.26N<m<.74N,\ (m,N)=1\}$. For any distinct primes $q,r\in[N^{.55},2N^{.55}]$ and sufficiently large even $N$, one can alter the prime indicator on $I$ to a single Boolean label $P'$ with the following properties:
+
+1. The changes take place only on true rows with $P^-(m(N-m))>z$, and $P'(m)P'(N-m)=0$ on every row of $I$.
+2. In every residue class modulo $q$ and separately in every residue class modulo $r$, the label count is exactly unchanged. The reflected arm therefore preserves the same separate marginals. The first moment $\sum_{m\in I}mP'(m)$ is also unchanged.
+3. There are only $O(\mathfrak S(N)N/(\log N)^2)$ changes. The joint $(q,r)$-class counts are **not** claimed to be preserved: since $qr>N$, those would identify the rows.
+
+**Four-point exchange.** Choose the smaller end $m$ of each genuine prime pair. Find a genuine prime $b\in[.47N,.53N]$ not already in a genuine reflected prime pair, and integers $u,v$ with $.06N\le qu\le .12N$ and
+$$
+b=m+qu+rv,\qquad c=m+qu,\qquad d=m+rv=b-qu.
+$$
+Replace the labels at $m,b$ by labels at $c,d$. The pairs $(m,c),(b,d)$ agree modulo $q$; $(m,d),(b,c)$ agree modulo $r$; and $m+b=c+d$. Require $c,d$ and their reflections to be composite and require $N-b,c,N-c,d,N-d$ all to be $z$-rough. The points and their reflections lie inside the central interval. They lie in $I$ if they avoid common prime factors with $N$, as imposed below. Points $c$ and $d$ cannot coincide, since $0<u<r$ and $q,r$ are distinct primes. They cannot reflect to one another, since that would imply $b=N-m$, contrary to the choice of $b$.
+
+**Supply for a fixed $m$.** Put $X=N^2/(qr)$, $L=\log N$, $Z=\log z$. The number of eligible $(u,b)$ is $\gg X/(LZ^5)$. Here is the distribution check. Before the large-prime exclusions, impose the five small-prime tests above. At each prime $\ell\le z$, conditional on the residue of $b$ being nonzero, there are $p(p-1)$ possibilities for the pair of parameters modulo $p=\ell$. At least one survives, since the local choice $u=v=0$ makes all points equal to $m$ or $N-m$, both genuine primes larger than $z$. For large $p$ the excluded fraction is at most $5/p+O(p^{-2})$ by the five linear conditions. The product of allowed densities is therefore $\gg Z^{-5}$ uniformly in $m,N$.
+
+Use inclusion–exclusion truncated above and below at adjacent orders of size $(\log\log N)^2$. The sum of local rates is $O(\log\log N)$, so the error from the omitted terms is smaller than any fixed power of $1/L$. The product $l$ of selected small primes is $N^{o(1)}$. For fixed $(u,v)$ classes modulo $l$, the progression for $b$ modulo $l$ is fixed; on the separate modulus $r$, the condition $(b-m)q^{-1}\bmod r$ in the interval of $u$ with the specified $l$-class has Fourier coefficient absolute sum $O(\log r)$. The zero $r$-frequency yields the local product and the prime integral in the interval for $b$ by Bombieri–Vinogradov. The nonzero frequencies have reduced denominators $r l'$ with $l'\mid l$; Vaughan's prime exponential-sum estimate, for example [Harper §1.2](https://arxiv.org/pdf/1408.1662#page=5), makes the sum of their errors $N^{.8+o(1)}$. This is smaller than $X/(LZ^5)$ since $X\asymp N^{.9}$.
+
+**Avoid bad exchanges and choose them simultaneously.** Uniform two-variable upper sieves suffice for the exclusions and resource usage. In a rectangle of side lengths $O(N^{.45})$ in $(u,v)$, the six forms $b,c,d$ and their reflections have three distinct directions. Away from the primes dividing $Nqr$ and finitely many small primes, each further forbidden line has relative density $1/p$, and intersections between different directions cost $O(p^{-2})$. For a product of small primes $l\le N^{.02}$, at most $6^{\omega(l)}l$ classes occur in the expanded upper sieve. Rounding contributes $N^{.47+o(1)}$ in total. Such a sieve can be formed by grouping primes into bands of halved logarithmic length and using increasing even Bonferroni orders; the factorial tail in each band is summable. Mertens' estimates then give the following bounds up to powers of $\log\log N$:
+- The invalid choices where an additional endpoint that should be composite is prime use six tests through $z$ and two prime tests through $N^{.001}$, giving $O(X/(L^2Z^4))$.
+- The maximum number of choices using a fixed $b$-resource is bounded in the same way by testing $m,N-m$ for primality. For a fixed $c$ or $d$ resource, test $m,N-m,b$, giving $O(X/(L^3 Z^3))$.
+- Any additional common-prime factor of a candidate point and $N$ exceeds $z$; counting the corresponding linear congruence in $u$ or $v$ costs $O(XL/z+N^{.45}L)$.
+
+All these costs are $o(X/(LZ^5))$ for fixed $\theta<1$. Keep the same number $T\gg X/(LZ^5)$ of choices for each $m$. Choose independently one option per $m$. An event that two specified options from different $m$ use a common reflection orbit has probability $T^{-2}$ and is dependent on at most $o(T^2)$ other events, by the uniform resource bounds. The symmetric [Lovász local lemma](https://arxiv.org/pdf/1306.0819#page=5) permits choices with no such collisions. The removed endpoints are genuine matched primes; no added or auxiliary orbit is a genuine matched-prime orbit. The simultaneous switches therefore leave no reflected pair of labels and preserve the exact separate marginal counts.
+
+This is an obstruction on the actual row geometry, with a Boolean label on both arms and a growing arithmetic roughness condition. It is not a counterexample for genuine primes, does not match arbitrary weighted divisor observables, and does not eliminate the possibility that a truly joint arithmetic constraint suffices.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
