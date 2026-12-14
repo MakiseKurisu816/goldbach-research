@@ -373,6 +373,37 @@ For the spectral step, let $k\asymp M$ and use the central Liouville coordinate 
 
 **Reference clarification.** The Euler-factor phase alignment in the twelfth checkpoint is adapted from [Granville–Soundararajan, *An uncertainty principle for arithmetic sequences*, §3](https://annals.math.princeton.edu/wp-content/uploads/annals-v165-n2-p06.pdf#page=20); the new application there uses the zero-integral opposite-shift kernel and Fu's transfer. No priority claim is made.
 
+### Fourteenth checkpoint: a net improvement to the same $8B$ floor
+
+This refinement concerns the **original** true composite square and its retained-row floor. Unlike another witness inside an already counted region, it saves part of the actual tail error in that floor.
+
+Retain the third checkpoint's small-semiprime tail $H_t$ and put $t=.03$ for the retained-row application. Write $\lambda(u)=153/256-7u/8$ for the available sieve level at short prime exponent $u$. As in [the original tail argument](notes/composite-tail-gain.md), an upper linear sieve bounds the one-arm prime term. Instead of treating every surviving rough integer as an unknown prime, subtract a certified subfamily of composites: on the opposite arm write $n=s k$ with $s$ its unique least prime factor, $v=\log_N s$, and sieve $k$ to the upper endpoint of the $v$-slice. Use fixed fine slices, strict exponent slack, and take $N\to\infty$ before refining the slices.
+
+Define
+$$
+ w(v)=\min\{(1-v)/2,\ (2-7/32-5v)/2\},\qquad
+ F_-(w,v)=\frac{2}{w}\log(w/v-1)
+$$
+when $w>2v$, and set $F_-=0$ otherwise. To transfer the lower sieve on $k$, use [Iwaniec's bilinear-remainder sieve](https://matwbn.icm.edu.pl/ksiazki/aa/aa37/aa37127.pdf#page=2) and [Lichtman Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20). Put the unique tag $s$ in $q_2$; the two sieve factors go in $q_1$ and $q_3$, of exponents just below $u$ and $w-u$. The first two constraints become $v+2w<1$ and $7/32+5v+2w<2$ after slack, and the remaining constraint has room in the indicated range. This gives the improved lower factor $F_-(w(v),v)$ for $.12\le v<19/96$. The previously available factor $F_-(\lambda(u)-v,v)$ comes from the original splitting, absorbing the tag in the larger factor of the modulus.
+
+Lower the upper sieve's cutoff to exponent $.12$. This has a cost, and must not be counted as free. By $(sF(s))'=f(s-1)$, the increase in its upper constant, relative to the earlier cutoff $\lambda(u)/3$, is exactly the integral of $F_-(\lambda(u)-v,v)\,dv/v$ over the added prime slices. For each $v$ the lower bound for the unique-minimum subfamily may use the better factorization. Thus there is a **net** saving on the two-arm prime subtraction, at least
+$$
+32\int_0^t\int_{.12}^{19/96}
+\frac{u}{(1-u)v}\,
+\bigl[F_-(w(v),v)-F_-(\lambda(u)-v,v)\bigr]_+\,dv\,du .
+$$
+Uniqueness of the least prime gives disjoint subfamilies; any still-added slices above $19/96$ use the old factor, cancelling their upper-sieve cost. Throughout this integral $w/v$ and $(\lambda(u)-v)/v$ stay at most four where the factor is nonzero, so the elementary expression for the lower sieve applies.
+
+At $t=.03$, the integral is strictly greater than $.00055$. For example, use the $1000\times1000$ uniform rectangle grid: on $[u_0,u_1]\times[v_0,v_1]$ take the coefficient $32u_0/((1-u_0)v_1)$, the improved factor at $v_1$, and the old factor at $(u_0,v_0)$. The resulting lower sum exceeds $.00055330$. This can be checked with rational enclosures of the logarithm, using the series for $2\operatorname{atanh} x$ with $0\le x\le3/5$ and bounding its tail geometrically.
+
+There is also a smaller net savings in the two-tail overlap: for $u>v$ place the short prime tag of exponent $v$ in the $q_1$ slot when using the prime of exponent $u$ as the short convolution variable. The remaining two sieve factors can use level just below $\lambda(u)-v/8$. On the triangle $u/2<v<u<t$, its denominator $(1-u)(\lambda(u)-v/8)$ is larger than the older denominator $(1-v)(\lambda(v)-u)$. Integrating the difference of their reciprocal bounds on that subtriangle gives a saving exceeding $.00000296$ at $t=.03$; use the earlier orientation elsewhere. Diagonals and interval boundaries are taken by fixed-margin slice limits.
+
+Combining these savings with the third checkpoint's $Y(.03)$ and the original retained-row bound gives
+$$
+ [J,J]/B\ \ge\ 7.94969749-o(1).
+$$
+This is a true improvement of the old floor near $7.94914$, not an addition of the overlapping ninth-checkpoint witness. It still does not reach $8$.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
