@@ -6,6 +6,16 @@
 
 ## 2026-12-14
 
+### The nonempty labels and the full moving-prefix estimate
+
+The [profile consolidation](notes/primitive-profile-consolidation.md) completes the original nonempty integer labels on the two prime half-columns and the restricted triple. Its last shapes use the [two-wall bound](notes/primitive-giant-two-walls.md), [the primitive-band fold](notes/primitive-giant-fold.md), and the [small](notes/full-label-small-giant.md) and [larger](notes/primitive-giant-outer-completion.md) cofactor estimates. The [genuine giant-prime fold](notes/giant-prime-fold.md) supplies its own separate signed estimate and does not turn an outer coefficient phase into an arbitrary opposite-integer phase. In the original product-minus-strips expression the consolidation leaves the exact prime payment and the product on the empty complete profiles.
+
+The [moving-prefix estimate](notes/maximal-primitive-prefix.md) permits each true label its own cutoff \(1\le X_s\le B\), with the explicit Dickman main term at small cutoffs. Its applications control the full specified one-scale prime payment and the original two-small cross against primes. The [left-cell signed budget](notes/left-cell-signed-budget.md) separately records the sign obstruction on unions of original left cells and keeps the clipped product distinct from the unpurified residual. None of these estimates gives a strict lower bound on the remaining full comparison.
+
+### A positive net on complete rows of the composite remainder
+
+The [complete-row estimate](notes/selberg-positive-rows.md) gives a strict positive lower bound on one genuine six-prime sector, with no restriction on the other endpoint. It retains the same joint mask and removes the negative double-hit overlap exactly. This is a local contribution; the sign and magnitude on the complement remain open.
+
 ### The last fixed-bin right-triple mixed term
 
 The [last fixed-triple estimate](notes/last-fixed-triple.md) controls the original right-triple mixed term on \(5/64<\gamma\le .098\), with normalized binwise bound \(O_{\rm ls}(\eta^{.064})\). It retains the full original cofactor tests and pays its measured-side walls before splitting modulus factors. Along with the fixed-gap, moving, and terminal estimates this fills the last right-triple mixed strip in this comparison. It does not estimate the product of the original columns or imply the uniform Goldbach lower bound.
