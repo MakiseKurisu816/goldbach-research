@@ -67,6 +67,9 @@ The [Liouville criterion and directed replay](quarter-rough-liouville-binary-cri
 
 - **Expanded disjoint cores.** The [four verified symmetric subsets](disjoint-signed-cores-expanded.md) contribute more than 2.27380 net. The adverse part can be expressed using smaller positive rows of rank two or three only; a null would force that signed statistic to reach 1.9334. The unconditional uniform upper is false by the mean-value argument; a null-conditioned or joint bound is open.
 
+- **What the model tests rule out.** A [real triple-label square](semiprimes_parity_gate.md) excludes one explicit bounded-profile model. The [uniform low-rank obstruction](semiprimes_rank4_gate.md) extends the exclusion to the stated class of bounded rank-four kernels. The [all-rank parity calculation](semiprimes_parity_layers.md) shows why the specified one-cofactor sieve brackets still cannot distinguish the full parity comparison. None of these statements gives a real prime-pair lower bound.
+- **Smaller actual test.** The [total-rank-six criterion](total-rank-six-composite-pair.md) needs a separate lower bound at 98.607% of its angular reference. The [short-square method bound](short-square-complement-bound.md) and [mean-value obstruction](disjoint-signed-cores-expanded.md#the-unconditional-pointwise-upper-is-false) explain why a direct independent adverse-term estimate is insufficient.
+
 ## Checked secondary result: factor-restricted exponent 0.699691
 
 The [1+1.699695 preprint](../papers/factor-restricted-goldbach-1.699695/README.md) extends to 1+1.699691 with the same analytic inputs, signed chart at 0.7, and fixed thin-strip level 0.5881. This concerns sufficiently large even targets, without a new effective starting point.
