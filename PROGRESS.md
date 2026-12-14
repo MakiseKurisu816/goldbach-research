@@ -1074,6 +1074,45 @@ The cited theorem with the linear phases gives $\|\widehat{D_I}\|_\infty\ll H/\l
 
 The model term itself has the stated main term on **every** target. In the ordered rough-prime products fix all but one prime, of product $b$, and sieve the residue of $N-br$ at the remaining prime $r\gg X^z$ by the primes below $Y_K$. The moduli in a fundamental-lemma filter of level $X^{.02}$ are within ordinary prime Bombieri–Vinogradov at this $r$ scale, uniformly in the unit residue determined by $N,b$. All factors of $b$ are larger than the filter primes. The remainder sums by the bounded prime reciprocal sums in the product boxes, and the local factors after multiplication by the model normalizer give $\mathfrak S(N)(1+O_C(\log^{-C}X))$. Excluding model primes dividing $N$ accounts for the singular factor at those primes; the tail beyond $Y_K$ is negligible uniformly. PNT with the same continuous signed density above evaluates the model correlation. Thus, at every target, the signed statistic equals the explicit negative model term plus the actual prime-minus-model correlation and a negligible error. The correlation is small for almost all targets in these short intervals; this decomposition alone puts no bound on it at a specified exceptional target.
 
+### Thirty-fourth checkpoint: the true parity matrix on the original carrier
+
+Write $\lambda(m)=(-1)^{\Omega(m)}$, $L_0(m)=\lambda(m)W(m)$, and keep $P_0,J=W-P_0,[\,\cdot,\cdot\,],B$ and the original Selberg cutoff of the retained-row calculation. Here $g=[P_0,P_0]$. On the real reflected rows,
+$
+ [L_0,W]=o(B)
+$
+uniformly as even $N$ tends to infinity. Further, for every $A>0$ outside $O_A(X/(\log X)^A)$ even targets in $[X,2X]$, the true parity components $J_\pm=J(1\pm\lambda)/2$ satisfy
+$
+ \frac1B
+ \begin{pmatrix}
+ [J_+,J_+]&[J_+,J_-]\\
+ [J_-,J_+]&[J_-,J_-]
+ \end{pmatrix}
+ =
+ \begin{pmatrix}4&2\\2&g/B\end{pmatrix}+o(1).
+$
+In particular an opposite-parity-only coupling predicts the wrong even–even block for almost all actual targets, irrespective of $g$. Removing the two short semiprime tails still leaves at least $(4-.058779-o(1))B$ in the even–even block there, by the known bound on $2[H_{.03},W]$. The odd–odd entry does not give a new lower bound on $g$, and the exceptional targets remain open.
+
+**Pointwise mixed parity.** Expand each squared Selberg weight as $\sum_{d\mid m,d\le D^2}a_d$, with $|a_d|\le\tau_3(d)$ and $(d,N)=1$. Open the common unit indicator once by Möbius inversion on $t\mid N$, scaling $m,n$ by $t$. Terms with $t>\exp(L/\sqrt{\log L})$ are negligible by Cauchy–Schwarz and divisor moments. For remaining $t$, put $X'=N/t$; the modulus range $Q=D^2$ stays below $\sqrt{X'}$ by more than every fixed log power. The signed progression sum to bound is that of $a_d\lambda(d)\lambda(v)$ at $dv\equiv X'\pmod e$, with $e\le Q$, $(e,N)=1$ and the smooth weight $w(dv/X')$. Here $(d,e)=1$ follows inside the congruence.
+
+For $d$ below a sufficiently large log power, use [Bombieri–Vinogradov for Liouville](https://arxiv.org/pdf/1607.01814#page=1) at length $X'/d$, with partial summation. For any other dyadic $d\asymp H$, $v\asymp V$, $HV\asymp X'$, separate the smooth product weight by Mellin inversion. In the expansion modulo $e=rs$ by primitive conductor $r$, the coprimality filters with $s$ remain in the separate variables. For small $r$ use Liouville Siegel–Walfisz on $v$ (opening the filter with $s$, and bounding the large removed divisors trivially). For $r\asymp R$ above a sufficiently large log power, the multiplicative large sieve and Cauchy–Schwarz bound the sum at fixed $s$ by a log-power times
+$
+ \frac{X'}{\varphi(s)}
+       (R^{-1}+H^{-1/2}+V^{-1/2}+R/\sqrt{X'}).
+$
+This yields arbitrary log savings on summing conductors and dyads. Reinsert the divisor-bounded $a_e$ with Cauchy–Schwarz; the trivial individual progression bound is $O((X'/e)\log^C N)$ and $\sum |a_e|^2/e\ll\log^C N$. The principal conductor is included in the small-conductor signed estimate. Summing $t$ proves $[L_0,W]=o(B)$.
+
+**Remaining signed averages.** In fact for arbitrary fixed $A$,
+$
+ \sum_{\substack{X\le N\le 2X\\ N\text{ even}}}
+ \bigl(|[L_0,L_0]|^2+|[L_0,P_0]|^2\bigr)
+ \ll_A X^3(\log X)^{-A}.
+$
+To handle the dependence on $N$ before applying Parseval, write the original linear form as $G_N(D)A_D(m)=\sum_{d\mid m,\,dt\le D,\,(d,t)=1}c_d h_t1_{(t,N)=1}$ on unit rows, with $c_d=\mu(d)h_d/g_d$ in the repository's local notation. Open the $t,N$ coprimality by divisors $b\mid N$. For a fixed $b$, the sum of the remaining harmonic Euler weights is bounded by $h_b(\log X)^C$, with $\sum_{b\le2X}h_b\ll(\log X)^C$. The cutoff $dt\le D$ and the smooth row weight $w(m/N)$ have finite Fourier expansions on the integer range up to $2X$, whose coefficient suprema summed over frequencies cost only log powers (step cutoff and bounded variation). The outside factors $1_{b\mid N}$ and $1/G_N(D)$ are bounded by one. Open the common unit indicator by $a\mid m,n$ just once. After these expansions the additive sequences are independent of the target, for each fixed choice of indices and Fourier frequencies.
+
+For a signed arm with two divisor indices $d,e$, use $\lambda(kv)=\lambda(k)\lambda(v)$ for $k=[a,d,e]$ and the uniform [Davenport estimate](https://doi.org/10.1093/qmath/os-8.1.313) (also for $\lambda$ by $\lambda=\mu*1_{\rm squares}$). For $a\le X^{1/4}$, $k\ll X^{3/4}$, and $\sum_{d,e}\tau(d)\tau(e)/[a,d,e]\ll\tau(a)^C(\log X)^C/a$ by Euler factors. Thus the signed Fourier supremum is $(X/a)\tau(a)^C$ times an arbitrary log saving after the normalizers. The other arm has $\ell^2$ norm $(X/a)^{1/2}\tau(a)^C$ times log powers by divisor moments. Parseval and then the triangle inequality give the required mean square. For $a>X^{1/4}$ use the trivial Fourier bound and sum the tail $\sum_{a>X^{1/4}}\tau(a)^C/a^{3/2}\ll X^{-1/8+o(1)}$. This supplies the same conclusion without any exceptional assumption on the divisor count of $N$.
+
+Finally $\lambda P_0=-P_0$, so $\lambda J=L_0+P_0$. Thus $[\lambda J,J]=4B-g+o(B)$ and $[\lambda J,\lambda J]=g+o(B)$ on the nonexceptional targets. Polarize with $[J,J]=8B+g+o(B)$ to get the displayed matrix.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
