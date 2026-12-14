@@ -1,0 +1,88 @@
+# Four disjoint signed contributions on the finite composite square
+
+The [rank-25 finite composite square](finite-composite-self-correlation.md) approximates the actual prime-pair mass with absolute error at most $`4.66\times 10^{-7}+o(1)`$. The following lower bounds concern selected actual symmetric subsets of that square. Select all subsets by the **smaller summand**. Pairings with both signs on the other arm are retained, so these are net contributions, not positive-product counts.
+
+| Smaller-summand subset | Directed net lower bound (up to $`o(1)`$) |
+|---|---:|
+| Expanded two-tag gate, **replacing** the original two-tag gate ([proof](expanded-two-tag-signed-core.tex), [replay](verify_expanded_two_tag.py)) | 1.75211 |
+| [Three-tag gate](three-tag-symmetric-core.md) | 0.44045 |
+| Four-tag gate below ([replay](verify_four_tag_signed_core.py)) | 0.01852 |
+| [Higher second factor gate](larger-second-tag-signed-core.md) | 0.0627227 |
+
+Their combined net contribution exceeds **2.27380**, up to $`o(1)`$. The union uses disjoint sets; the older two-tag bound 1.3518 is not an additional contribution.
+
+## Disjointness
+
+In the expanded two-tag gate $`x<y`$, $`T=x+y`$, $`D=1/2-T`$, and the third exponent must exceed $`\max(y,D/3)`$, while $`y<D/2`$. The three-tag gate forces the third exponent $`z<D/3`$. For the four-tag gate, write $`z,w`$ for the third and fourth angles and $`Y_4=1-x-y-z-w`$. Then $`13w<2Y_4`$ implies $`17z\le15w+2z<2(1-T)`$, whereas the expanded two-tag gate requires $`z>\max(T/2,D/3)\ge(1-T)/8`$. The three-tag and four-tag gates are disjoint since $`13w<2Y_4`$ implies $`15w<2(Y_4+w)`$, contrary to the residual lower wall in the three-tag gate. Finally, the higher-second-factor term requires $`T+2y>.5`$. That contradicts the $`y<D/2`$ wall in the expanded two-tag gate, the $`T+3z<.5`$ wall in the three-tag gate, and the total four-tag cap $`5/18`$ in the four-tag gate.
+
+The complement could still contribute enough negative mass to cancel this union. In particular failure to pass the rank-25 sufficient threshold forces a complementary contribution at most $`0.000000466-2.27380+o(1)`$. No lower bound excluding that case is obtained here.
+
+## Four-tag band
+
+Retain exactly the normalization, notation, and unconditional inputs of
+the three-tag calculation. For the ordered four least tags $`x<y<z<w`$
+in base $`N`$, now put $`U=x+y+z+w`$, $`Y=1-U`$,
+$`D=1/2-U`$, $`a=2Y/13`$, $`b=D/2`$. Select squarefree integers
+of rank 5 through 7 with
+$
+ x>\delta,\qquad U<5/18,\qquad w<a,\qquad P^-(R)>N^a,
+$
+where $`R`$ is the remaining quotient. Call this set $`\mathcal S_4`$.
+The three-tag test fails since $`13w<2Y`$ implies
+$`w<2(Y+w)/15`$. The two-tag test fails since $`5z<5w<Y`$,
+giving $`6z<1-x-y`$. This gives an additional disjoint contribution
+$`>.01852+o(1)`$ on the **smaller** summand.
+
+For $`a\le v\le b`$ require survival to $`N^v`$. The three pointwise
+bounds for $`-Q/(xyzw)`$, up to $`o(1)`$, have common minimum
+$
+ c(U,v)=\min\left\{
+ 32(360Y^2-36),\ 46080v(Y-v),\
+ \frac{92160v^2(Y-2v)}{\sqrt{U^2+2v^2+(Y-2v)^2}}
+ \right\}.
+$
+Indeed at rank five delete the first four uniforms in the three-tag
+argument: the remaining uniform has absolute moment $`Y/2`$ and
+density $`1/(2Y)`$ at zero. The ranks six and seven follow from the
+same product minimum and square-sum maximum as before. All entries
+are positive and nondecreasing in $`v`$ since $`v\le Y/4`$.
+
+The ordered section of four tags at sum $`U`$, each in $`[e,a]`$,
+is
+$
+ A_e(U,a)=\frac1{144}\sum_{i=0}^4(-1)^i\binom4i
+       (U-ia-(4-i)e)_+^3 .
+$
+The same layer argument with all ranks present and the lower sieve
+$`2\le D/v\le13/4`$ gives
+$
+ \int_0^{5/18} A_\delta(U,a)\int_a^b
+           \frac{4c(U,v)}{v(D-v)}\,dv\,dU\ \ge\ .0399566113242
+$
+as the gross lower bound for twice the smaller-side prime pairing,
+up to $`o(1)`$. The four tags are unique since the quotient is
+rougher than the fourth. Their combined modulus with the sieve
+divisor is still below $`N^{1/2-\epsilon}`$.
+
+The quotient has at most six factors. Subtract all the charged
+weight from the unwanted quotient ranks $`j=4,5,6`$ using the
+same switched $`8d`$ upper price on the opposite prime. For
+$`v_j=\min(b,Y/j)`$, these costs total at most
+$
+ \sum_{j=4}^6 8\int_0^{5/18} A_0(U,a)c(U,v_j)
+ \frac{13(13-2j)^{j-1}}{2^{j-1}(15-2j)(j-1)!\,j!\,Y}\,dU
+ \ \le\ .0214356576992 .
+$
+This is the residual translated-simplex estimate, not a sign
+assumption on ranks eight through ten. The symmetric signed
+contribution on $`\min(n,m)\in\mathcal S_4`$ is therefore at least
+$`.018520953625-14000\cdot44\cdot10^{-12}+o(1)>.01852+o(1)`$
+by the same compact zero-slope transfer and tail bound. This adds to the other disjoint contributions in the table above; it is not a lower bound on the entire square.
+
+The [four-tag verifier](verify_four_tag_signed_core.py) uses 384 cells on each of
+$`18U/5`$ and $`(v-a)/(b-a)`$, and directed roundings at
+$`10^{13}`$. The area is symmetric unimodal in $`U`$ for a fixed wall;
+for the upper area use the larger wall and the closest point to its
+center $`2a`$, for the lower use the smaller wall and the lesser endpoint
+value with $`e=10^{-6}`$. The root and numerator bounds follow the
+same directions as in the three-tag calculation.
