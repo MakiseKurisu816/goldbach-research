@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### A fixed-shift trilinear extension and a narrower two-large range
+
+The [merged trilinear estimate](notes/trilinear-fixed-merge.md) extends the available fixed-shift progression cover to, for example, slot exponents \((.28,.27)\), under its stated unit and Siegel–Walfisz hypotheses. It does not cover the equal pair \((.28,.28)\). Independently, the [central two-large-prime estimate](notes/primitive-two-large-centre.md) removes the \((2,0)\) conductor shape only through largest prime exponent \(.2769\). The larger-prime portion and the sign on the remaining conductor shapes are open.
+
 ### A stricter prime-column bound and a checked negative cross block
 
 On the [single-large-prime scalar branch](notes/primitive-single-giant.md), the [0.58 dispersion estimate](notes/single-giant-level-058.md), the [Fricke transfer to level 0.599](notes/fricke-single-giant-level-0599.md), and a [direct subtraction of actual composite rows](notes/single-giant-wall-subtraction.md) lower the normalized prime-column upper limit from 6.56 to below 5.829. These bounds do not apply to the restricted triple or to a labelwise absolute sum. Separately, the [four-prime label calculation](notes/weighted-single-giant-cross.md) finds a strictly negative cross block for two actual windows and a strict saving against its stated triangle-inequality budget. It does not infer the sign of the entire matrix or residual.
