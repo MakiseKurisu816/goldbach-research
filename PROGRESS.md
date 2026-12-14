@@ -3169,6 +3169,32 @@ Direct integration on the three intervals split at .372 and .45 gives the respec
 
 **The analogous true identity for the original central prime arm.** The same anchored argument also applies to \(\sum_{p\ {\rm prime}}w(p/N)\log p\log(N-p)\,\Phi(N-p)\), with the usual unit restriction. Here \(S_E\) is replaced by \(M_1\) and the prime term by the original central pair count in logarithmic weights. Ordinary BV on \(p\) gives the signed truncated principal term. For the angular upper on composite \(m=N-p\), sum over its prime omissions \(q\) using \(\sum_{q\mid m}\log q=\log m\) on squarefree rows, then use §62 on the true slopes; its comparison constant is at most \(4+o(1)\) instead of \(5(U-\delta)\). The same fixed-rank small-factor sieve applies since the opposite actual \(p=N-m\) is prime. Thus the true central prime-pair mass plus the \(2v\)-weighted semiprime mass and the even ranks through fixed \(K\) equals \(2M_1+O_\tau(\tau^{-K}M_1)+o_K(M_1)\). This complements the discontinuous rank-three versus high-rank score of §73; it is not the same signed test, and its total must not be added to that score as if it were a new positive term.
 
+
+**Uniform physical exponential tail, without fixing the rank beforehand.** The tail bound for squarefree \(m\) also holds uniformly on actual integers before taking \(N\to\infty\), for every fixed \(1<\tau<3/(2\sqrt2)\). More precisely the actual total weighted \(\tau^{\Omega(m)}|\Phi(m)|\) is \(O_{\tau,A,\delta,w}(M_1)\), both on the selected slopes above and on the central prime arm. This improves the order of limits for the *absolute tail bound*; the signed calibration itself still uses the fixed-cutoff limits.
+
+It suffices to sum over \(m\asymp N\), \((m,N)=1\), with \(P^-(N-m)>N^c\) for fixed \(c>0\), using weight \(L^2\tau^{\Omega(m)}|\Phi(m)|\), \(L=\log N\). The selected slopes have this condition with any \(c<\min(\delta,.44)\) for sufficiently large \(N\), and summing their genuine prime labels costs at most \(\sum_{q\mid N-m}\log q\le L\). Labels \(q\mid N\) are power-small by the polynomial lower cutoff. On the original prime arm the rough condition holds automatically. The prime \(m\) case is bounded separately by the elementary prime-pair upper sieve.
+
+In the two-anchor expansion, call the primes \(p<r\) of the two anchors and write \(m=p r R_0\), with \(R_0\) squarefree. Put \(s=1-t_{R_0}\), \(t=\log m/L\), \(x_p=\log p/L\) and \({\cal F}_{R_0,t}(x)=\sum_{d\mid R_0}\mu(d)\psi((x+t_d)/t)\), \(\psi=1/\max(t,1-t)\) on the unit argument interval and compactly continued elsewhere. Switching the two anchors gives equal absolute values by complementing the surviving subsets. The anchor restriction gives \(x_p\le s/2\), and the other anchor is \(r\asymp Y=N/(pR_0)\). A fixed short two-form upper sieve on \(r\) and \(N-pR_0r\) bounds its count by
+\[
+ O_c\!\left(\mathfrak S(N)\frac{pR_0}{\varphi(pR_0)}
+                \frac{Y}{(1+\log Y)^2}\right).
+\]
+Take the sifting cutoff below \(Y^{\min(c,1/20)/2}\) and charge endpoint errors as in an ordinary Selberg square; bounded \(Y\) costs only the trivial count. As \(\log Y\ge sL/2\), the anchor factors and \(L^2\) reduce the desired normalized bound to
+\[
+ \ll \sum_{R_0}\frac{\tau^{\Omega(R_0)}}{\varphi(R_0)}
+          \frac1s\sum_{x_p\le s/2}\frac{x_p}{p-1}
+                  \sup_{t=1+O(1/L)}|{\cal F}_{R_0,t}(x_p)|.
+\]
+
+Here is the discrete Fourier bound for this last sum. The prime measure \(\nu=\sum_p x_p(p-1)^{-1}\delta_{x_p}\) satisfies \(\nu(I)\ll |I|+1/L\). For a frequency-restricted \(g\) in a band of height \(H\), subdividing at mesh \(1/L\) and integrating the derivative of \(|g|^2\) gives \(\|g\|_{L^2(\nu)}^2\ll(1+H/L)\|g\|_2^2\). To take the \(t\)-supremum use the fundamental theorem of calculus on its interval of length \(O(1/L)\), and Cauchy on \(2|g|\,|\partial_t g|\); the Fourier coefficients \(t\widehat\psi(t\xi)\) and their \(t\)-derivatives are respectively \(O(H^{-2})\) and \(O(H^{-1})\). Thus the contribution of a band \(H\ge1\) to the inner \(s^{-1}\) sum is bounded by
+\[
+ O\!\left(s^{-1/2}(1+H/L)H^{-2}
+    \left[\int_{|\xi|\asymp H}\prod_{l\mid R_0}(2-2\cos(\xi t_l))\,d\xi\right]^{1/2}\right).
+\]
+The low-frequency piece is the same with \(H=1\).
+
+On a shell \(s\asymp h\gtrsim1/L\), apply Cauchy over \(R_0\) with local first weights \(\tau a(x)/(l-1)\) and second weights \(\tau(2-2\cos(\xi x))/(a(x)(l-1))\), \(a(x)=\sqrt2\min(1,H x)\). Each shell Euler sum is bounded by \(O(h)\) times its unrestricted Euler bound: for small \(h\) insert \(\sum_{l\mid R_0} t_l\gg1\), remove that label, and use \(\nu(I)\ll h\) on its forced interval. For \(h\asymp1\) use the unrestricted bound directly. The geometric mean of the Euler factors is \(O(H^{\tau\sqrt2})\) for \(H\le\sqrt L\), by Mertens and the prime cosine integral as in §63. For \(\sqrt L<H\le L^{10}\) it is \(O((\log L)^C\min(H,L)^{\tau\sqrt2})\), splitting the primes at \(\exp((\log L)^4)\) and applying partial summation and the ordinary PNT above that point; for \(H>L^{10}\) the trivial bound \(O(L^{3\tau/\sqrt2})\) suffices. After the factor \((1+H/L)H^{-3/2}\) and the summable shell weight \(h^{1/2}\), these dyads sum to a bounded quantity, since \(\tau\sqrt2<3/2\). This proves the asserted true uniform exponential rank bound. It does not estimate the signs of the finitely many low even ranks.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
