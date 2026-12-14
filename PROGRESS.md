@@ -4,6 +4,10 @@
 
 ## 2026-12-14
 
+### An independent lower bound on the full rough–small cross
+
+The [rough–small Selberg cross](notes/selberg-full-rough-small-cross.md) gives \(\liminf 2[J_r,J_s]/B>.92514\) from actual fixed-\(N\) rows, via an ordinary factorable upper linear sieve and a disjoint priority rule. This replaces earlier lower estimates on the same region; it is not additive with them or with a retained-region estimate that includes those rows. The diagonal blocks \([J_s,J_s]+[J_r,J_r]\) still need an independent lower bound above \(8-C_{rs}\) with a fixed margin.
+
 ### The complete short single-high discrepancy
 
 The original fixed-cutoff [short single-high discrepancy](notes/complete-short-single-high.md) is \(O_{\rm ls}(\eta^{.918})\) throughout its prescribed range \(f\le Y^{\log^2(1/\eta)}\). The two narrow angular walls are paid on the true prime column before any opening; all later estimates are applied to their common complement. The remaining geometries are covered with no divisor slot above exponent \(.277\), or with such a slot and one of the three disjoint complementary ranges. This controls a whole short discrepancy of the terminal test, not the long single-high range or the uniform sign bound for the full fixed-\(N\) remainder.
