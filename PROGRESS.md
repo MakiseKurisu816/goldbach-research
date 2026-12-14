@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### A stricter prime-column bound and a checked negative cross block
+
+On the [single-large-prime scalar branch](notes/primitive-single-giant.md), the [0.58 dispersion estimate](notes/single-giant-level-058.md), the [Fricke transfer to level 0.599](notes/fricke-single-giant-level-0599.md), and a [direct subtraction of actual composite rows](notes/single-giant-wall-subtraction.md) lower the normalized prime-column upper limit from 6.56 to below 5.829. These bounds do not apply to the restricted triple or to a labelwise absolute sum. Separately, the [four-prime label calculation](notes/weighted-single-giant-cross.md) finds a strictly negative cross block for two actual windows and a strict saving against its stated triangle-inequality budget. It does not infer the sign of the entire matrix or residual.
+
 ### The two-small region in the original unpurified residual
 
 The [original-residual reduction](notes/raw-double-small.md) controls its internal paired error in the full integer-label norm and separates the cross term against the original column. The remaining real-prime payment is an explicit signed sum on \(B<q\le BN^{2\chi}\), with a unique split into the prime ranges through \(Y\), between \(Y\) and \(Z\), and above \(Z\). It is not bounded by this reduction. The [separated-scale calculation](notes/one-scale-dickman-gap.md) cancels only the difference of the already bounded pieces at two selected scales; the conductors with an intermediate prime and the final residual inequality remain.
