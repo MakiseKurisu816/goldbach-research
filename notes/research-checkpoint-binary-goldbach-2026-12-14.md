@@ -42,6 +42,12 @@ The [new composite probe](signed-shell-bounded-composite-probe.md) gives a real 
 
 The [Liouville criterion and directed replay](quarter-rough-liouville-binary-criterion.md) give an alternative direct sufficient condition. Under the cited distribution inputs, a uniform upper bound of 0.013 in the uncorrected version, or 0.131 with the forty-generation correction, on the specified normalized Liouville correlation would suffice. The correlation bound itself is open. The remaining input for the [composite-probe approach](signed-shell-bounded-composite-probe.md#two-nonnegative-composite-probes) can also be written using two nonnegative composite-supported probes.
 
+### Additional fixed-target parity and covariance checks
+
+- The [rough-composite covariance criterion](rough-composite-covariance-binary-goldbach.md) uses only an indicator of rough composites with two to six factors; the directed deficit under a null is greater than 0.04581757. An independent lower bound is missing.
+- The [near-half-wall parity criterion](half-wall-signed-parity-reduction.md) localizes the required signed discrepancy to small-factor rows and balanced odd-rank composites.
+- The [second-shell two-tag contrast](signed-shell-two-tag-contrast.md) preserves the old negative shell and gives a working signed inequality. Its two terms cannot be treated as independent gains.
+
 ## Checked secondary result: factor-restricted exponent 0.699691
 
 The [1+1.699695 preprint](../papers/factor-restricted-goldbach-1.699695/README.md) extends to 1+1.699691 with the same analytic inputs, signed chart at 0.7, and fixed thin-strip level 0.5881. This concerns sufficiently large even targets, without a new effective starting point.
