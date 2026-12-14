@@ -54,3 +54,12 @@ for h0,expect in ((9,40589135770672),(11,2955117060408),(13,322120902600)):
 ~~~
 
 The two-step analytic majorant ratio from rank 31 on is less than one half: the one-step ratio is bounded by $`e/(r\sqrt{2\operatorname{sinc}(\pi r/(h+1))})`$. Thus twice the rank-31 upper term covers the unevaluated odd-rank tail.
+
+
+## Signs at the retained ranks
+
+Write $`g_0(z)=3z_+^4-2z_+^6`$ to distinguish the taper polynomial from Goldbach mass $`g`$. With $`x_i=\log_n p_i`$ the exact even-rank formulas are $`Q_f=1-g_0(1-2\min x_i)\ge0`$ at rank two, $`Q_f=192\prod x_i(3-10\sum x_i^2)`$ at rank four, and $`Q_f=-46080\prod x_i`$ at rank six, by pairing complementary subsets. A giant factor $`x_i\ge.5`$ leaves a polynomial difference in the other variables, so all giant odd ranks at least nine vanish.
+
+At balanced rank three, $`Q_f=1-\sum_i g_0(1-2x_i)\ge0`$. Indeed the nonnegative arguments sum to one, and the two least may be combined using that $`g_0(t)/t`$ increases up to $`2/3`$; finally $`1-g_0(t)-g_0(1-t)=4t^2(1-t)^2(t^2-t+3)`$. At giant rank three the sign can vary. For rank seven, the quartic contribution is nonpositive: five central differences give 24 times a symmetric unimodal convolution, and the other two compare its values at the sum and the absolute difference of the two shifts. The sextic contribution is nonnegative by its seventh distributional derivative, so their combination is nonpositive.
+
+At rank five, let $`\psi`$ be the density of $`U`$, the sum of independent uniforms on $`[-x_i,x_i]`$. Taking five derivatives gives $`Q_6/Q_4=15\,\mathbb E|U|/\psi(0)`$. A density bounded by $`\psi(0)`$ has $`\mathbb E|U|\ge1/(4\psi(0))`$. Averaging two radii with fixed sum increases the central density after convolution with the other three: the two-uniform densities before and after averaging cross once on the positive half-line, and the convolving density is symmetric unimodal. Iterating gives $`\psi(0)\le575/384<3/2`$, by the elementary equal-radii convolution. Thus $`Q_6/Q_4>5/3`$ and $`Q_f<0`$. None of these signs specifies the sign of the mixed factor $`\Phi(m)Q_f(n)`$ on actual additive rows.
