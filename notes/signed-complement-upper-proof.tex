@@ -1,0 +1,265 @@
+\section*{A short divisor square for the adverse part of the finite composite correlation}
+
+\paragraph{Statement.}
+Use the notation and estimates of \texttt{finite-composite-square-proof.tex}
+and \texttt{symmetric-signed-core-proof.tex}. Thus $N\to\infty$ runs over
+individual even integers, $L=\log N$,
+\[
+ C_N=\prod_{p>2}(1-(p-1)^{-2})\prod_{p\mid N,\,p>2}\frac{p-1}{p-2},
+ \qquad H_N=C_NN/L^2,
+ \qquad [F,J]=H_N^{-1}\!\!\sum_{\substack{n+m=N,\ (n,N)=1\\n,m>N/L^4}}
+ F(n)J(m).
+\]
+Put $g(t)=3t_+^4-2t_+^6$,
+$Q(n)=\sum_{d\mid n}\mu(d)g(1-2\log_n d)$,
+$Q_*=\mu^2 Q\,1_{P^->L^{10}}$,
+$W=W_{25}=\mu^2 Q\,1_{P^->N^\delta,\,2\le\Omega\le25}$ with
+$\delta=10^{-30}$, and $C=Q_*-P-W$, where $P$ is the prime indicator.
+Write $F_<=F1_{n<N/2}$, and let $A=W_+$ and $V=W_-$ be nonnegative
+so that $W=A-V$.
+
+Let $\mathcal S$ be any fixed union of admissible negative-weight
+angular selections, for instance the least-tag selections of the
+symmetric-core calculation: require $W\le0$ there, and require the
+masked weights to be admissible compact sources in the zero-slope
+transfer. The selections are tested on the \emph{smaller} summand.
+Set $V^\circ=V1_{n\notin\mathcal S}$. We prove
+\begin{align}
+ 2[A_<,P]&\le \frac{431}{48}+8(.005074)+o(1), \tag{1}\\
+ 2[A_<-V^\circ_<,W]&\ge 2[V^\circ_<,P]-9.019760+o(1). \tag{2}
+\end{align}
+The left side of (2) is precisely the net signed contribution on the
+complement. In particular, any disjoint lower bound for the selected
+part can be used once, with no second charge on the same smaller end.
+A separate, coarser estimate on the absolute adverse mass is
+\[
+ 2[A,V]\le 99.088238+o(1). \tag{3}
+\]
+This counts all mixed-sign products on the full ordered line, hence
+also bounds their total on the complement. It is not an additional
+debit in (2). These bounds do not prove positivity of the full square.
+
+\paragraph{Inputs from the finite-square proof.}
+For a nonnegative compact source $X$, let $d(X)$ be its angular mass:
+on rank $h$ the measure is $(h!)^{-1}\prod_i x_i^{-1}
+\,dx_1\cdots dx_{h-1}$ on $\sum_i x_i=1$ with symmetric weights,
+and $d(P)=1$. The source may have a fixed finite collection of
+ordinary angular cuts and piecewise Lipschitz weights with all
+prime coordinates bounded below by a positive constant. We use
+the product Bombieri--Vinogradov estimate for these sources,
+the zero-slope transfer $[X,Q_*]=o(1)$ (also with a radial half
+restriction), and the bounds
+\[
+ [X,P]\le8d(X)+o(1),\qquad 2[X_<,P]\le8d(X)+o(1).
+\]
+In the second inequality the compact variable occupies half the
+radial range at leading order. From the absolute estimates in (4)
+and the final summation of the finite-square proof we use, for
+$B=(W)_+1_{\Omega\ge9}$,
+\[
+ d(B)\le\eta_7=.005074,\qquad [B,B]\le e_7+o(1),\qquad
+ [|W|,|C|]\le e_{25}+o(1)
+\]
+with $e_7=.120522$, $e_{25}=.000000466$. In particular the first
+two estimates use the angular and absolute double-tail bounds, not
+a subtraction of signed upper bounds. Positive parts retain the
+piecewise Lipschitz property.
+
+\paragraph{The pointwise majorant.}
+Define on $t\ge0$
+\[
+ f(t)=(1-4t)_+(1-3t+5t^2),\qquad
+ R(n)=\left(\sum_{d\mid n}\mu(d)f(\log_n d)\right)^2,\qquad
+ U=A1_{2\le\Omega\le4}.
+\]
+We show $A=U+B$ and $U\le R$. Work on the support of $W$ with
+ordered angles $x_i=\log_n p_i$, summing to one.
+
+At rank five, for $Z$ the sum of five independent centered uniforms
+of radii $x_i$ and $\psi$ its density, the symmetric-core formula gives
+\[
+ -Q=32\prod_i x_i\,\big(720\,\mathbb E|Z|-72\psi(0)\big).
+\]
+Equalizing two radii at fixed sum decreases the absolute moment and
+increases the central density: the two associated trapezoidal densities
+cross once on the positive axis, and convolution with the other
+symmetric unimodal sum preserves the comparison on centered intervals.
+Iterate equalization to the five equal radii $1/5$ by continuity.
+Writing $S_j=\sum_{i=0}^2(-1)^i\binom5i(1-2i/5)^j$, the equal case has
+\[
+ \psi(0)=\frac{S_4}{24(2/5)^5}=\frac{575}{384},\qquad
+ \mathbb E|Z|=\frac{2S_6}{720(2/5)^5}=\frac{1199}{5760}.
+\]
+Thus $10\mathbb E|Z|-\psi(0)\ge673/1152>0$. At ranks six and seven
+the sign is nonpositive by the centered-difference identities in
+the symmetric-core proof (at rank seven $Q_4\le0$ and $Q_6\ge0$).
+Even ranks at least eight vanish. This proves $A=U+B$.
+
+At rank two let $x$ be the least angle. For $x\le1/4$,
+\[
+ (R-Q)/x^2=(1-7x)^2+x^2(88-296x+272x^2)>0.
+\]
+For $x\ge1/4$ one has $R=1\ge Q$.
+
+At rank three with at most one angle below $1/4$, the same rank-two
+inequality applies: $Q\le1-g(1-2x)$ since the only possible positive
+pair term is at most a singleton term other than that for $x$, by
+monotonicity of $g$ on $[0,1]$. If $x,y<1/4$ are the two least angles
+and $x+y\le1/4$, the rank-three formula of the symmetric-core proof
+gives $Q<0$. Otherwise put $x=r/4$, $y=(1-r+rs)/4$ with
+$0\le r,s\le1$. The difference $R-Q$ is
+\[
+ (1-f(x)-f(y))^2-1+g(1-2x)+g(1-2y)-g(1-2x-2y).
+\]
+This polynomial has bidegree at most $(6,6)$. For monomial
+coefficients $c_{ij}$ its Bernstein coefficients are
+\[
+ b_{uv}=\sum_{i\le u,\,j\le v}
+ c_{ij}\frac{\binom ui\binom vj}{\binom6i\binom6j}.
+\]
+The seven row minima of $921600b_{uv}$ are
+$0,86400,115440,113472,108112,86400,0$, as reproduced by
+\texttt{verify\_signed\_complement.py}. The Bernstein basis is
+nonnegative on the unit square.
+
+At rank four suppose $a=3-10\sum_i x_i^2>0$, since otherwise
+$Q\le0$. Then $Q=192a\prod_i x_i\le3a/4$. Every pair has sum
+above $1/4$, for otherwise $\sum_i x_i^2\ge5/16$. Let $k$ angles
+be below $1/4$, with sum $T$ and square sum $S$. If $k=0$ then
+$R=1\ge Q$ since $a\le1/2$. For $1\le k\le3$ the inner divisor sum is
+\[
+ 1-k+7T-12S-5\sum_{x_i<1/4}x_i^2(1-4x_i)
+ \ \ge\ 1-k+7T-3.6+\frac{12(1-T)^2}{4-k}+1.2a-\frac{5k}{108}.
+\]
+Here $\max_{0\le t\le1/4}t^2(1-4t)=1/108$. Completing the square,
+the terms through $12(1-T)^2/(4-k)$ are at least $27/80$.
+Thus $R\ge(.198+1.2a)^2\ge3a/4$. The proof of $U\le R$ is complete.
+
+\paragraph{Realizing the majorant by sieve squares.}
+For either $M$ the whole central range or its lower half put
+$c_M=1$ or $1/2$ respectively. For nonnegative compact $X$ we claim
+\[
+ [1_M U,X]\le 2c_M d_0d(X)+o(1),\qquad
+ d(U)\le d_0,\qquad d_0=\int_0^{1/4} f'(t)^2\,dt=\frac{431}{96}.
+ \tag{4}
+\]
+No claim of a progression estimate at an unslacked endpoint is needed.
+
+For squarefree $r$ coprime to $N$ put
+$h(r)=\prod_{p\mid r}(p-2)^{-1}$ and set it to zero otherwise.
+Write $H_d(Y)=\sum_{r\le Y,(r,d)=1}h(r)$, $H=H_1$.
+For fixed $0<s<1/4$ use the Selberg coefficients
+\[
+ \lambda_s(d)=\mu(d)\prod_{p\mid d}\frac{p-1}{p-2}\,
+ \frac{H_d(N^s/d)}{H(N^s)}
+\]
+on squarefree unit $d\le N^s$, zero elsewhere. For the bilinear
+principal sum $\mathcal B(\lambda,\nu)=
+\sum_{d,e}\lambda(d)\nu(e)/\varphi([d,e])$ one has
+\[
+ \mathcal B(\lambda_s,\lambda_t)=\frac{1}{H(N^{\max(s,t)})}.
+ \tag{5}
+\]
+Indeed, putting $y_\lambda(r)=\sum_{r\mid d}\lambda(d)/\varphi(d)$,
+the sum diagonalizes to $\sum_{h(r)>0}y_\lambda(r)y_\nu(r)/h(r)$,
+by expanding $\varphi((d,e))$. Inversion gives
+$y_{\lambda_s}(r)=\mu(r)h(r)1_{r\le N^s}/H(N^s)$.
+
+Uniformly on the $U$ carrier and for $d\mid n$,
+\[
+ \lambda_s(d)=\mu(d)\big((1-\log_n d/s)_++o(1)\big).
+\]
+In fact $H(N^s)\sim sL/(2C_N)$ by the finite-square Euler product;
+monotonicity and a finite exponent grid make the corresponding
+absolute error uniform in exponents from zero to $s$, in units
+of $H(N^s)$. Removing at most four primes larger than $N^\delta$
+has relative cost $O(N^{-\delta})$. Changing the logarithm base
+costs $O_s(\log L/L)$ on the central range. There are at most
+sixteen divisors to handle.
+
+Take a fixed positive quadrature
+$f_j(t)=\sum_i a_i(1-t/s_i)_+$, all $s_i<1/4$, and put
+$R_j(n)=(\sum_i a_i\sum_{d\mid n}\lambda_{s_i}(d))^2$.
+Expanding in $[1_M R_j,X]$ uses the progression $m\equiv N\bmod [d,e]$
+for the source $m=N-n$, where $[d,e]\le N^{2\max s_i}$.
+The gap from $1/2$ is fixed. The product Bombieri--Vinogradov
+estimate, or ordinary Bombieri--Vinogradov for $P$, gives
+\[
+ [1_M R_j,X]=2c_M d(X)
+       \sum_{i,l}\frac{a_i a_l}{\max(s_i,s_l)}+o(1).
+ \tag{6}
+\]
+For clarity, the multiplicity per modulus is divisor-bounded,
+as are the Selberg coefficients. The usual Cauchy inequality
+with the trivial discrepancy and divisor moments absorbs these
+weights. The unit restriction may be restored with power saving:
+a nonunit source contains a divisor of $N$ exceeding a fixed
+$N^c$ and $R_j(n)\ll N^{o(1)}$. In the reduced-residue mean,
+for each source integer $m$ one can drop $(m,[d,e])=1$ with
+$O(L^{O(1)}N^{-c})$ harmonic error, by summing first over its
+boundedly many large prime factors and then the moduli they divide.
+The source interval for the lower-half mask on $n$ is $m>N/2$,
+not a second lower-half restriction. Its main mass is
+$c_M d(X)N/L+o(N/L)$ by prime summation. Formula (6) follows from
+(5) and the asymptotic for $H$.
+
+To pass to the desired weight, use
+\[
+ f(t)=\int (1-t/s)_+\,d\nu(s),\qquad
+ d\nu(s)=(34-120s)s\,1_{0<s<1/4}\,ds+\tfrac9{16}\,\delta_{1/4}.
+\]
+Choose finite quadratures of mass one converging uniformly and
+in the derivative $L^2$ norm. This follows by first cutting off
+near zero, since $\int s^{-1/2}\,d\nu(s)<\infty$, then moving
+the atom inwards and discretizing on a compact interval.
+The Gram sum in (6) equals $\int |f_j'|^2$ and converges to $d_0$.
+On the $U$ carrier the pointwise approximation costs
+$O(\|f-f_j\|_\infty)+o(1)$ for fixed $j$; the carrier paired with
+$X$ is $O_\delta(1)$ by the ordinary upper sieve to $N^\delta$.
+Off the carrier $R_j\ge0$. Take the large-$N$ limit first and
+then the quadrature limit. This proves the reflected part of (4).
+For the unreflected total over ordinary integers the same proof
+uses density $1/d$ in place of $1/\varphi(d)$, with all primes,
+$h(p)=1/(p-1)$, $H(N^s)\sim sL$. The counting errors for fixed
+quadrature are $O(N^{2\max s_i+o(1)})$. Dividing by $N/L$ gives
+$d(U)\le d_0$.
+
+\paragraph{Disjoint accounting.}
+By (4) and the high-rank angular estimate,
+$2[A_<,P]\le2d_0+8\eta_7+o(1)$, proving (1).
+There is no central diagonal on unit rows for $N>2$.
+The complement in (2) has, by zero-slope transfer, contribution
+\[
+ 2[A_<-V^\circ_<,W]
+ =-2[A_<,P]+2[V^\circ_<,P]+2[V^\circ_<-A_<,C]+o(1).
+\]
+The last bracket with its factor two costs at most $2e_{25}+o(1)$.
+Thus the total guaranteed debit is at most
+$2d_0+8\eta_7+2e_{25}=6764819699/750000000<9.019760$ up to $o(1)$.
+
+For (3), independently,
+\[
+ [A,A]\le2d_0(d_0+2\eta_7)+e_7+o(1),\qquad
+ [A,P]\le2d_0+8\eta_7+o(1).
+\]
+Here the two cross terms with $B$ use (4), and the high-high term
+uses the earlier absolute double-tail bound. Since $[A,Q_*]=o(1)$,
+\[
+ 2[A,V]=2[A,A]+2[A,P]+2[A,C]+o(1)
+ \le \frac{445897068569}{4500000000}+o(1)<99.088238+o(1).
+\]
+This is an ordinary signed expansion on actual reflected rows;
+it uses no positivity of the reflected bilinear form.
+
+\paragraph{A limitation of the direct square method.}
+On balanced semiprimes with both angles tending to $1/2$, any
+sum of short real divisor squares supported on $d\le N^{1/4}$
+uses only the $d=1$ coefficients. A pointwise majorant there
+therefore requires their squared sum to be at least $1-o(1)$.
+For squarefree unit coefficients the diagonalization in (5) and
+Cauchy's inequality give $\mathcal B(\lambda,\lambda)\ge
+\lambda(1)^2/H(N^{1/4})$. Thus pricing such entire squares
+at their ordinary progression main terms costs at least $8-o(1)$
+in the normalization of (1). This is a limitation of that particular
+majorization and pricing procedure, not a lower bound for the actual
+adverse contribution or an obstruction to other arithmetic arguments.
