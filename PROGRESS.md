@@ -2801,6 +2801,17 @@ $$
 $$
 so at least one of these two scores is at least \(1/2-o_\eta(1)-o_N(1)\). The first can be positive solely from a deficit of genuine rank-three triangle mass; this does **not** force a positive score of the same size on genuine higher ranks.
 
+
+**Why removing every even rank by absolute wall mass fails.** In the angular model, take even rank at least four with one label \(x\in(1/2-\eta,1/2+\eta)\) and with every other label \(>2\eta\). The only central subsets are this singleton and its complement: adjoining any other label to it crosses the upper endpoint, and removing any label from its complement crosses the lower endpoint. Both subsets have odd size. Hence \(Q_\theta=+1\) exactly on the class. The central label is unique in rank at least four. The other labels form the odd part of the \(2\eta\)-rough simplex \((R_{2\eta}-M_{2\eta})/2\). The mass of this class is
+$$
+ \int_{1/2-\eta}^{1/2+\eta}
+ \left[
+ \frac{\omega((1-x)/(2\eta))-\rho_D'((1-x)/(2\eta))}{4\eta}
+          -\frac1{1-x}\right]\frac{dx}{x}
+ \ \longrightarrow\ e^{-\gamma}.
+$$
+The subtraction removes the rank-two singleton companion, which otherwise counts two central labels. Removing any further fixed set of ranks changes the limit by zero, by the fixed-rank strip bound. This is a positive **model** mass obstruction to discarding the all-rank even wall in absolute value, not a positive lower bound on those actual integer rows.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
