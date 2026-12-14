@@ -3104,6 +3104,71 @@ $$
 $$
 For \(t_T>\eta/3\) bound \(|Q_\theta|\le2^{\Omega(n)}\) and use the Rankin factor \(\exp(t_T/\zeta-\eta/(3\zeta))\). In the angular simplex, insert \(1=\sum_i t_i\) to integrate one coordinate, then bound the remaining independent reciprocal integrals by the Euler exponential. The additional tiny-factor tilt changes its log by \(O(\int_0^1(e^x-1)\,dx/x)=O(1)\); the unsigned base with weight \(2^{\Omega}\) costs \(O(\beta^{-2})\). So the heavy absolute price is \(O(\beta^{-2}e^{-\eta/(3\zeta)})\), also for the actual count by the least-prime omission and §62. Both bounds are superpolynomially small for \(\zeta=\eta/\log^2(1/\eta)\). Taking \(a_T\) to be the actual sign of its subtotal proves the assertion. The \(T=1\) fiber requires cancellation between its own genuine ranks and includes the balanced rank-three triangle; a small total for that fiber does not give its separate rank-three mass.
 
+### Eightieth checkpoint: an actual even-rank identity on selected deficit slopes
+
+Fix \(0<\delta<U=.05\). Let \(E\) be any selection of squarefree unit slopes \(j\) with
+\(\delta\le 1-t_j\le U\) and \(P^-(j)>N^{.44}\), with weights \(0\le a_j\le A\) for fixed \(A\). The selection may depend on the actual prime counts. Write \(S_E=\sum_{j\in E}a_jM_j\), \(C_E=\sum_{j\in E}a_jC_j\), and
+$$
+ {\cal B}_E(G)=\sum_{\substack{j\in E,\ q\ {\rm prime}\\m=N-jq}}
+        a_j w(m/N)\log m\log q\,G(m).
+$$
+Use the same moving cutoff and unit conventions as §42. The complementary half-ramp
+$$
+ \Phi(m)=\sum_{d\mid m}\mu(d)(1-2\log_m d)_+
+$$
+gives a true fixed-target relation, after taking \(N\to\infty\) for fixed small \(\beta\) and then \(\beta\downarrow0\):
+$$
+ C_E+T_{E,\beta}^{2v}
+ -2{\cal B}_E\!\left(1_{\mathrm{rank}\,4,\beta}\min(2a,(1-2d)_+)\right)
+ +\sum_{\substack{r\ge6\\r\ {\rm even}}}H_{E,r,\beta}
+   =2S_E+o(M_1).
+$$
+Here \(T^{2v}\) counts genuine semiprimes on the reflected \(m\)-arm with weight \(2v\), \(v\) their smaller exponent relative to \(\log m\); \(a\le b\le c\le d\) are the four exponents on rank four; \(H_{E,r,\beta}={\cal B}_E(1_{r,\beta}\Phi)\). The rank indicators are for squarefree \(m\) with \(P^-(m)>N^\beta\). The prime term already has this roughness. For each fixed \(1<\tau<3/(2\sqrt2)\), the even tail above rank \(K\) is \(O_{\tau,A}((U-\delta)\tau^{-K}M_1)\) uniformly in \(\beta\) in this iterated limit. These bounds are on real selected slopes, not a replacement by independent angular prime counts.
+
+**Calibrating the half-ramp.** Set \(\beta=\eta^2\), \(z=\sqrt\eta\). Use \(\phi(t)=(1-2t)_+\) with the \(N\)-exponent initially. Remove the strip near \(1/2\) by setting
+\(\phi_\eta(t)=\phi(t)-\eta\psi((.5-t)/\eta)\), where \(\psi(v)=2v_+\chi(v)\) with a smooth compact cutoff equal to one for \(0\le v\le1\), zero for \(v\ge2\). Thus \(\phi_\eta\) has support at exponent at most \(1/2-\eta\). On squarefree \(\beta\)-rough \(m\), open its signed divisor weight and squeeze the remaining rough factor separately for positive and negative coefficients with the ordinary linear sieve of level \(N^{\eta/2}\). The total modulus level \(N^{1/2-\eta/2}\) is within §62 for the product of the true prime \(q\) (the Siegel–Walfisz arm) and the arbitrary selected \(j\)-coefficients. Intersections with prime factors of \(j\) cost power-small errors since those factors all exceed \(N^{.44}\). Include the exact smooth weight \(\log m=\log N+\log(m/N)\) by separation. The roughness gap costs \(O(\beta^{-2}(F_{\rm lin}-f_{\rm lin})(\eta/(2\beta)))M_1+o_N(M_1)\), by the same positive model comparison used in §73. The principal coefficient of \(S_E\) is
+$$
+ \frac{e^{-\gamma_E}}{\beta}\int\phi_\eta(t)\,d\rho_D(t/\beta)
+  =-\frac{e^{-\gamma_E}}{\beta}\int\phi_\eta'(t)\rho_D(t/\beta)\,dt
+  \ \longrightarrow\ 2.
+$$
+The atom in the Stieltjes measure is included. The last limit follows from \(\phi_\eta'=-2\) near zero, the fast Dickman tail and \(\int_0^\infty\rho_D(x)\,dx=e^{\gamma_E}\). In particular the principal term is **not zero**.
+
+To remove the strip in the actual sum, a useful reverse angular upper bound is
+\[
+ {\cal B}_E(G)\ \le\ (5+o(1))A(U-\delta)M_1\,d_\beta(G)+o(M_1)
+\]
+for any fixed nonnegative rough angular \(m\)-test \(G\), allowing fixed labelled multiplicities. Here \(d_\beta\) is the sum-one reciprocal prime simplex measure. For this upper, drop the outcome selection except \(P^-(j)>N^{.44}\), sieve \(j=(N-m)/q\) to \(N^{.2}\) at level \(N^{.4}\), and use the product distribution for labelled \(m\) in the moduli \(q e\le N^{.45+o(1)}\). One polynomial prime label is the Siegel–Walfisz arm, or ordinary BV for an unlabelled singleton prime. Angular supports are separated in fixed boxes and then refined. The sieve factor is at most \((5+o)\mathfrak S(N)/\log N\), and \(\sum\log q/\varphi(q)=(U-\delta+o(1))\log N\); this gives the displayed bound on the real weighted sum.
+
+For the cutoff defect let \(g_\eta(t)=(\phi(t)-\phi_\eta(t))/(t(1-t))\), extended by zero outside its strip. Then \(\|g_\eta\|_1=O(\eta^2)\) and its second distributional derivative has bounded total variation. The anchor argument below, now with \(g_\eta\) in place of the fixed ramp kernel, gives an absolute angular cost \(O_\tau(\eta^{3/2-\tau\sqrt2})\), uniformly in \(\beta\). Indeed its Fourier \(L^2\) norm on a band of height \(H\) is bounded by \(O(H^{1/2}\min(\eta^2,H^{-2}))\); the reciprocal-list bound in the proof below multiplies this by at most \(H^{\tau\sqrt2}\). Summation at the breakpoint \(H=1/\eta\) gives the displayed power. The rank-one defect is zero. Apply the real reverse angular upper to pay this cutoff defect. The change from \(\log N\) to \(\log m\) after restricting to \(\beta\)-rough squarefree rows is \(o_N(M_1)\) by bounded rank and the reverse angular estimate. Complementary subsets then give exact zero on every odd rank at least three. On rank two \(\Phi=2v\). On rank four with all exponents below \(1/2\), the smaller pair sums are \(a+b,a+c,\min(a+d,b+c)\); summing them gives \(\Phi=-2\min(2a,1-2d)\). A giant factor makes \(\Phi=0\) by the complementary divisor sum. This proves the asserted decomposition.
+
+**Uniform exponential angular tail.** On rank \(r\ge2\), subtract the linear function \(1-t\), which has zero Boolean finite difference. The residual satisfies
+\[
+ (1-2t)_+-(1-t)=-t(1-t)/\max(t,1-t).
+\]
+Expand \(t(1-t)\) by one selected factor \(i\) and one unselected factor \(j\). Their two exponent weights cancel their reciprocal angular denominators; eliminating the sum-one constraint removes the second anchor and the first is integrated within \([0,1]\). The remaining \(r-2\) factors form the finite difference of a smooth compact continuation of \(1/\max(t,1-t)\), with one corner. Thus \(\sum_r\tau^r d_{\beta,r}(|\Phi|)\) is bounded by the same finite-difference estimate with reciprocal-list intensity multiplied by \(\tau\), now taking \(D=1\) and an \(L^1[0,1]\) norm. Each Fourier dyad costs \(O_\tau(H^{-3/2+\tau\sqrt2})\), which is summable precisely in the stated range. The real reverse angular bound gives the tail conclusion. This is an absolute tail estimate for this **half-ramp**, not for the step-weight \(Q_\theta\) of §73.
+
+**A distinct limit on the rank-three triangle method.** In the actual least-prime description of the balanced rank-three rows, let \(v\) be the omitted least-prime exponent and \(x\ge v\) that of a prime toggle. On the beyond-root portion \(v+x>1/2\), there is no blanket application of the §74 grouped Proposition 5.2 test leaving these two prime modulus slots whole. For \(v\le.24\) take the allowed Heath–Brown shape with four slots of exponent \(1/4\). Any grouped product exponent at least \(1/2\) fails the first wall. With Siegel–Walfisz slot \(1/4\), the prime \(x>.26\) cannot be assigned to the first or third modulus group; in the second group the next wall is at least \(7/32+.25+v+5x>2.00875\). For \(v>.24\) take three slots of exponent \(1/3\). Neither marked prime fits in the third group and only one fits in the first, so that wall exceeds \(7/32+1/3+.5+4(.24)>2.01\). The one-long and two-long fallbacks also cannot treat these shapes at total modulus \(>1/2\). This is only a limitation of the specified grouped argument at these unsplit labels; it is not a lower bound for the actual triangle deficit.
+
+**Finite-rank statement without a rough cutoff.** For each fixed rank \(r\), the true weighted contribution of \(P^-(m)\le N^\beta\) to the absolute ramp sum is \(O_{\delta,r,A}(\beta(1+\log(1/\beta))^{r-2}M_1)+o(M_1)\). Indeed toggling the least prime \(p\) shows \(|\Phi|\ll_r\log p/\log m\), and the same bound holds for the semiprime weight. Sum the \(q\)-labels at each \(m\) with \(\sum_{q\mid N-m}\log q\le\log N\). The eligible \(N-m=jq\) has no factor below \(N^{\delta/2}\) off a negligible \(q\mid N\) exception. Fix the least prime and the next \(r-2\) ordered prime labels of \(m\), of product \(a'\), and sieve the last (largest) prime factor and \(N-m\) simultaneously. A fixed two-dimensional upper square of small polynomial divisor level gives \(O_{\delta,r}(\mathfrak S(N)N/(a'(\log N)^2))\) for the remaining interval: the largest factor has length at least a fixed power \(N^{1/r+o(1)}\), so a divisor cutoff below \(N^{1/(5r)}\) safely pays the floor errors; the finitely many label primes affect the local product only by a bounded factor. Summing the labels and using Mertens gives the bound, since the least label is weighted by \(\log p/\log N\). Squares of primes above \(N^\beta\) cost power-small error. Thus for each fixed \(K\) the finite retained ranks may be stated without a rough restriction: the limsup of the error in their sum, in units \(M_1\), is \(O_{\tau,A}((U-\delta)\tau^{-K})\). This does not interchange a rank cutoff growing with \(N\) and the limiting argument.
+
+**A physical prime-or-semiprime transfer on the same slopes.** Let \(Y_E\) count the genuine \(m\)-semiprimes with smaller exponent \(v>.1445\), with extra weight \(h(v)=\min(1,(v-.08)_+/.38)\) in the above \({\cal B}_E\) measure. The true selection inequality is \(C_E+Y_E\ge .260\,S_E-o(M_1)\). Use the lower linear sieve on \(m\) at exponent .578 with roughness exponent .1445; the level is available by the grouped prime-slot argument of §69 for \(u\le .05\). The Richert debit is the sum of \((1-v/.46)_+/(3-1/.46)\) over prime divisors of \(m\) of exponent \(v\ge.1445\). On a squarefree \(m\) of rank at least three the debit is at least one since the exponents sum to one. On a semiprime the remaining score is exactly \(h(v)\); powers with repeated factors above the threshold are negligible. One can take the labels with \(\log m\) normalization; changing between that and \(\log N\) costs \(o(M_1)\) on this fixed-roughness support.
+
+For a tagged prime of exponent \(v\), the quotient upper-sieve level can be taken as
+\[
+ R(v)=\max\{.5-v,\ \min(.578-v,.95-2v)\}
+\]
+with arbitrarily small fixed slack. The first term uses ordinary product BV, and for the second put the tag in group 3 of the §69 packing. If \(X\) is the residual sieve-box exponent sum and \(a\) is the largest first group below \(u\) (with slack), then \(a\ge u-(R-X)-o(1)\). For the second group use the same complementary subset-gap proof, now at total \(X+v\). When its entire complement fits the second group the first wall is bounded by \(u+R+2v\le1\); when not, use the original lower second-group bound \(2(X+v+u-a)-1\) to verify the wall, and the grouped-level budget \(.578<153/256-3(.05)/8\). The other walls are the same as §69 with the tag included in the third group. Narrow boxes and slack preserve them. Sift the quotient to the smaller of exponent .1445 and \(R(v)/2\), putting it in the upper range \(2\le s\le3\). The resulting price on the actual tag is \(2/R(v)\). In units \(S_E\) the lower minus the tag debit is
+\[
+ \frac{2\log 3}{.578}
+ -
+ \int_{.1445}^{.46}\frac{2(1-v/.46)}{(3-1/.46)\,v R(v)}\,dv
+ > .26005 .
+\]
+Direct integration on the three intervals split at .372 and .45 gives the respective debit upper sums \(3.16144,\ .36746,\ .01247\), against a lower value \(3.80142\). This proves the advertised .260 margin. For example on a truly deficit-selected group with \(C_E\le.1 S_E\), its reflected semiprime weight \(Y_E\) is at least \(.160 S_E-o(M_1)\). Also \(.92 h(v)\le2v\), so the semiprime weight in the finite-rank ramp identity is at least \(.92Y_E\). Thus a genuine prime deficit has a specific genuine semiprime alternative, with a precise even-rank weighted identity available on the same selection. The semiprime alternative and the finite even-rank contributions are not yet bounded in a way that forces a positive prime term.
+
+**The analogous true identity for the original central prime arm.** The same anchored argument also applies to \(\sum_{p\ {\rm prime}}w(p/N)\log p\log(N-p)\,\Phi(N-p)\), with the usual unit restriction. Here \(S_E\) is replaced by \(M_1\) and the prime term by the original central pair count in logarithmic weights. Ordinary BV on \(p\) gives the signed truncated principal term. For the angular upper on composite \(m=N-p\), sum over its prime omissions \(q\) using \(\sum_{q\mid m}\log q=\log m\) on squarefree rows, then use §62 on the true slopes; its comparison constant is at most \(4+o(1)\) instead of \(5(U-\delta)\). The same fixed-rank small-factor sieve applies since the opposite actual \(p=N-m\) is prime. Thus the true central prime-pair mass plus the \(2v\)-weighted semiprime mass and the even ranks through fixed \(K\) equals \(2M_1+O_\tau(\tau^{-K}M_1)+o_K(M_1)\). This complements the discontinuous rank-three versus high-rank score of §73; it is not the same signed test, and its total must not be added to that score as if it were a new positive term.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
