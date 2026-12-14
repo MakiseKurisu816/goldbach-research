@@ -26,6 +26,8 @@ On the [single-large-prime scalar branch](notes/primitive-single-giant.md), the 
 
 A separate [divisor-closed square and reverse switch](notes/single-giant-divisor-switch.md) improves the same normalized prime-column upper limit to below 5.392. It evaluates only the special sieve support constructed there, not arbitrary progression coefficients through the largest product of two support indices. It is still an upper bound on one scalar branch.
 
+The [switched Rosser upper bound](notes/single-giant-rosser-0748.md) reduces the same scalar upper limit further to below 4.961 by applying the reverse progression to one specified ordinary upper sieve at exponent .748. It does not give distribution at that level for arbitrary weights, or a bound on the absolute sum over integer labels.
+
 ### The two-small region in the original unpurified residual
 
 The [original-residual reduction](notes/raw-double-small.md) controls its internal paired error in the full integer-label norm and separates the cross term against the original column. The remaining real-prime payment is an explicit signed sum on \(B<q\le BN^{2\chi}\), with a unique split into the prime ranges through \(Y\), between \(Y\) and \(Z\), and above \(Z\). It is not bounded by this reduction. The [separated-scale calculation](notes/one-scale-dickman-gap.md) cancels only the difference of the already bounded pieces at two selected scales; the conductors with an intermediate prime and the final residual inequality remain.
