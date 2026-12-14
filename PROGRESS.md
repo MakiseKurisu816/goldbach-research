@@ -487,6 +487,45 @@ $
 $
 Keep the earlier bound $4\log 3-o(1)\le A/B\le4.58888271+o(1)$. The resulting upper bound is $Y/E\le.64875698+o(1)$; absence of a true prime pair would force $Y/E\ge.63782759-o(1)$. A uniform bound $Y\le.637E$ would imply $g\ge(.00570-o(1))B$, but that upper bound is not proved.
 
+### Eighteenth checkpoint: a higher sieve level on the same retained rows
+
+For the short-prime range $0<u<.03$, the fourteenth checkpoint's level $\lambda(u)=153/256-7u/8$ can be replaced on the one-arm term by
+$
+ \Lambda(u)=153/256-3u/8.
+$
+The two-tail overlap will still be charged at the older level. This is a new calculation of the same floor, not an increment to be added to the reported fourteenth-checkpoint bound.
+
+**Group the independent sieve boxes before applying dispersion.** Fix $u\ge\tau>0$ and a margin $0<\sigma<\min(\tau/100,.001)$ below $\Lambda(u)$. Use [Iwaniec, Theorem 4, pp. 310–311](https://bibliotekanauki.pl/articles/1393119.pdf#page=3) with $R=1$ and the permitted empty set of pairwise restrictions. Unlike taking the final two-factor statement of Theorem 1, this exposes independent prime intervals in each remainder box. Write their decreasing lower-end exponents as $t_i$. They satisfy $\sum_{j<i}t_j+2t_i\le\Lambda(u)-\sigma$ for each $i$: use the defining alternating restriction, the preceding restriction and the decreasing order for the other parity, and the square-root bound on the first slot. The small auxiliary divisor in the theorem is assigned to the last group, and its exponent and the prime-box width are chosen much smaller than $\sigma$.
+
+Put $\ell=\Lambda(u)-\sigma$, $X=\sum_i t_i$ and $h=\ell-X$. A sublist of total $Y$ has successive subset-sum gaps at most $\ell-Y$: when adding its terms in increasing order, each new term is at most the previously added sum plus $\ell-Y$, by the displayed prefix inequality. For $X\le.45$ all slots can be put in the last group of [Lichtman's Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20). Otherwise choose the first group's exponent $a$ as the largest subset sum at most $u-\sigma$; then $a\ge u-\sigma-h$. The complementary list has gaps at most $h+a$. Put
+$
+ y=X+u-a,\qquad b_{\min}=2y-1,\qquad
+ b_{\max}=(2-7/32-u-2X+a)/3 .
+$
+The difference $b_{\max}-b_{\min}-(h+a)$ is at least $(4\sigma+h)/3$. Also $.19<b_{\max}<.30<X-a$ in this range. Taking the greatest complementary subset sum $b\le b_{\max}-\sigma/3$ gives $b\ge b_{\min}+\sigma$. Set $c=X-a-b$. The three groups satisfy, with strict margin,
+$
+ a<u,\quad 2u+b+2c\le 1-\sigma,\quad
+ 7/32+u+a+5b+2c\le2-\sigma,\quad u+c-b\le1/2.
+$
+These imply the four hypotheses of Proposition 5.2, even after restoring narrow box widths and the small auxiliary divisor. The groups are fixed for the entire box, not reselected for each individual modulus. This is why their coefficients separate in the actual remainder sum. A bounded number of prime slots gives bounded multiplicities within each group. Use the short-prime weight $u_r^2$ in the convolution so Siegel–Walfisz follows by partial summation as in the original tail argument; replace it by $A_D(r)^2=(16+o_\tau(1))u_r^2$ in the resulting positive counts. First pass to $N\to\infty$ at fixed margins and then remove the margins and lower cutoff.
+
+**Pay for the least-prime subtraction at the new level.** For a distinguished least prime of exponent $v\le \ell/2$, insert its slot into the decreasing list of the lower-sieve box at level $\ell-v$. This preserves the prefix-plus-twice-next inequality at level $\ell$: the old prefixes increase by at most $v$, and the prefix just before the inserted slot was at most $\ell-2v$. Thus the same three-group argument transfers the $\Lambda(u)-v$ lower-sieve level on the quotient. When that level is not above $2v$, use a zero lower bound, with the boundary obtained from continuity of the linear-sieve function. As in the fourteenth checkpoint, one may also put the tag directly in the middle group to reach $w(v)=\min((1-v)/2,(2-7/32-5v)/2)$ and use the better of the two. Use the upper endpoint of each $v$-slice as the roughness cutoff for the quotient. This makes the counted tag the unique least prime. Nonunit rows and the change of principal density when the tag repeats a divisor in the remainder model cost a power saving at fixed positive lower cutoffs.
+
+Write $b(y,v)=2\log(y/v-1)/y$ for $y>2v$, zero otherwise. Starting the upper sieve at exponent $.12$ instead of $\Lambda(u)/3$ costs exactly $\int_{.12}^{\Lambda(u)/3}b(\Lambda(u)-v,v)\,dv/v$ in its linear-sieve factor, by $(sF(s))'=f(s-1)$. The unique-tag family cancels that cost, with the additional gain obtained by replacing $b(\Lambda(u)-v,v)$ by its maximum with $b(w(v),v)$. This only charges a recovered row once.
+
+**Same-carrier balance.** Retain the third checkpoint's overlap term $\mathcal O(t)=1024\iint_{0<u<v<t} uv/[(1-u)(\lambda(u)-v)]\,du\,dv$. With $t=.03$ the retained rows and the two tail branches are disjoint as unions, and the balance is
+$
+\begin{split}
+ [J,J]/B \ \ge\ &8-128(-t-\log(1-t))-\mathcal O(t)\\
+ &+32\int_0^t\frac{u}{1-u}\left(4-\frac{2}{\Lambda(u)}\right)\,du\\
+ &+32\int_0^t\int_{.12}^{19/96}
+   \frac{u}{(1-u)v}[b(w(v),v)-b(\Lambda(u)-v,v)]_+\,dv\,du-o(1).
+\end{split}
+$
+The tail subtraction is less than $.05877856$, the overlap is less than $.0001884$, and the two gains are greater than $.008976$ and $.0001218$. For the one-dimensional bounds use $10^5$ intervals: in the first gain take the smaller $u/(1-u)$ and the smaller $4-2/\Lambda(u)$ at their respective endpoints; for the overlap enlarge the inner interval to start at the left endpoint and use the smaller $\lambda(u)$ and the larger outer coefficient. The remaining inner integral is elementary. For the last gain a $1000$ by $1000$ lower sum uses numerator $u_0$, coefficient denominator $(1-u_0)v_1$, first $b$ at $v_1$, and second $b$ at $(u_0,v_0)$; the same logarithm enclosures as in the fourteenth checkpoint suffice.
+
+Therefore the lower bound on the original carrier is **$7.95013B-o(B)$**, replacing $7.94969749B-o(B)$. It does not reach $8B$.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
