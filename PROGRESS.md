@@ -8,6 +8,8 @@
 
 The [prime marker](notes/short-prime-marker.md) and the [inverse-congruence estimate](notes/inverse-rough-labels.md) together control the original short single-high configurations with $t_1+t_2>.5+100\kappa$ and $t_2+t_3\le .5+100\kappa$. The normalized cost is $O_{\rm ls}(\eta^{.919})$. The large divisor is retained as a true prime, and the full small-prime sieve sum is combined before absolute values. Together with the [under-half case](notes/under-half-slot-deletion.md), this leaves the short case $t_2+t_3>.5+100\kappa$ for further work. The long branch and the uniform sign bound on the full fixed-$N$ remainder are still open.
 
+- **[Additional giant-slot range](notes/middle-giant-extension.md).** In the remaining short case $t_2+t_3>.5+100\kappa$, an opened divisor slot $\nu v>.277$ with complementary exponent $\alpha>.16$ is controlled at $O_{\rm ls}(\eta^{.918})$. The argument retains the original target $N$ and uses a separate check across the one-sixth boundary. This does not cover boxes without such a slot.
+
 ### Six-route follow-up: tighter bounds and remaining sign problems
 
 **Status.** No proof of strong Goldbach is claimed. The estimates below concern different carriers and cannot be added. The input assumptions are those of the linked reductions unless specified otherwise.
