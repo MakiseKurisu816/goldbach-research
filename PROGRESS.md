@@ -780,6 +780,32 @@ Here $1.443\log2>1$. The remaining $n$ have $f>D$, $f/z<D/p$, $hz>D$, and $D/p<h
 
 **Scope.** These are actual opposite-prime rows with many composite factors and both prefix signs. Their least prime factor is below $L^{5A}$, outside the fixed-power WP carrier. The opposite prime also makes the composite–composite term identically zero on these rows. Neither sign family is a new payment for the $8B$ ledger or evidence that the genuine prime-pair term is positive.
 
+### Twenty-sixth checkpoint: localizing first-band exceptions in short target intervals
+
+Assume primitive Dirichlet GRH for all conductors, and keep the first physical band, $\delta_N$, and $M_N$ of the eleventh and twenty-fourth checkpoints. Fix $\eta>0$. In **every** subinterval of $[X,2X]$ of length $Y$, the number of even $N$ for which either signed first-band count exceeds $\eta M_N$ satisfies
+$
+ \#\{N:\max(n_+(\delta_N),n_-(\delta_N))\ge\eta M_N\}
+ \ \ll_\eta\ X^{1/2+o(1)}(1+Y/X^{3/4}).
+$
+Thus the compression has a vanishing exceptional proportion even in intervals of length $X^{1/2+\epsilon}$ for fixed $\epsilon>0$. This is an averaged statement about a **compression**; it is not a uniform bound on the full real-zero count.
+
+**Short-target arithmetic.** Set $H=\lfloor X^{3/4}\rfloor$, and fix a cell $J$ of $H$ consecutive integers. Consider targets $N$ in an interval of length at most $H$ for which both the cell and its reflected cell $N-J$ are bounded away from zero on the $X$ scale. Put $A_N(J)=\sum_{m\in J}\Lambda(m)\Lambda(N-m)$. One may choose a fixed partner interval of length at most $4H$ covering all these reflected cells with a buffer of length $H$ on each side. Then
+$
+ \sum_N |A_N(J)-H\mathfrak S(N)|^2\ll X^{o(1)}H^2\sqrt X .
+$
+
+Here is the localized circle estimate. For an interval of length $O(H)$ centered at $x_0\asymp X$, smooth its endpoints at width 1. Mellin inversion of the twist $e(\beta t)$ against $-L'/L$, shifted to $1/2+1/\log X$ using GRH, gives an error $X^{o(1)}(\sqrt X+H\sqrt{|\beta|})$ for each character in the conductor range used below. In the Mellin transform, the stationary interval has $|\operatorname{Im}s+2\pi\beta x_0|\ll 1+H|\beta|$. Cauchy–Schwarz and Mellin Plancherel there cost $\ll\sqrt{H(1+H|\beta|)}$, and outside it monotone phase integration in $\log t$ gives $\ll\sqrt X/|\operatorname{Im}s+2\pi\beta x_0|$. Two integrations by parts handle the integrable tail beyond $X^3$. The logarithmic derivative is polylogarithmically bounded up to that height on the shifted line, and the principal pole supplies $\int e(\beta t)\,dt$. Unsmoothing costs $O(\log X)$ and imprimitive Euler factors are harmless. Character expansion and orthogonality at $a/q+\beta$ give pointwise additive error $\ll X^{o(1)}\sqrt{q(X+H^2|\beta|)}$, and the same squared bound after summing squared errors over reduced $a$ at fixed $q,\beta$.
+
+Take Dirichlet order $R\asymp H/\sqrt X$ and disjoint major arcs $q\le P\asymp\sqrt R$, $|\beta|\le P/H$. Off them, a Dirichlet approximation has $q\le R$, $q|\beta|\ll 1/R$, and either $q>P$ or $|\beta|>P/H$. Both the local error and omitted main term are $\ll X^{o(1)}(H\sqrt X)^{1/2}$. The error of the partner sum obeys that same supremum bound on the major arcs. Parseval using the squared norm of the first sum therefore costs $\ll X^{o(1)}H^2\sqrt X$. For the cross term with the partner major-arc main sum, integrate the orthogonal squared errors against $\ll H^2/(q^2(1+H|\beta|)^2)$; this costs $\ll X^{o(1)}(XH+H^2)$. The major-arc product itself has coefficient $H\mathfrak S(N)+O(X^{o(1)}H/P)$. For the continuous factor, integrate first over $J$ and use the sine-integral tail at distance at least $H$ from both partner endpoints. For the singular-series factor, absolute convergence and $|c_q(N)|=\varphi((q,N))$ for squarefree $q$ bound the tail by $P^{-1+o(1)}X^{o(1)}$ (split $q$ into $(q,N)$ and its coprime complement). These produce the asserted mean square, since $YH^2/P^2\ll H^2\sqrt X$. Removing nonunit atoms costs only $O(\log^4 X)$ per target: both prime powers must be powers of the same prime dividing $N$.
+
+**Why a large compressed count forces many witness cells.** Use the fold and derivative weights of checkpoint 24. The endpoint portions $u<a$ contribute at most $O(M_N\sqrt a)+o(M_N)$ to either signed count. To see this, cut into dyadic intervals at scale $t\ge1/N$ and rescale the two folded components as there. In the rescaled coordinate the absolute signed form is dominated by a positive evaluation measure of mass $m\ll \mathfrak S t+\sum w_m$, where $w_m$ are the normalized $\Lambda(m)\Lambda(N-m)/N$ atoms on that cell. Inserting $j$ equal Dirichlet subcuts costs $O(j)$ dimensions and leaves trace $O(m/j)$ in the derivative norm; optimizing gives count $O(1+\sqrt{m/\delta_N})$. For $tN\ge\sqrt N$ the ordinary two-root upper sieve bounds the atomic mass by $O(\mathfrak S t)$ (proper powers contribute a smaller error); below it, the bound $O(L^2t)$ suffices. Summing gives the endpoint estimate, with the $u<1/N$ piece treated as in checkpoint 24. Choose fixed $a$ sufficiently small in terms of $\eta$.
+
+On the remaining folded half-band use a single global grid of length $H$ in the integer variable. The two truncated edge cells cost $O(1+M_N H/N)=o(M_N)$ by the same trace bound. On complete cells replace the atomic measure by its constant cell density. The primitive of the difference vanishes at the grid boundaries and has supremum $O(\mathfrak S H/N)$ by the two-root upper sieve. Integrating by parts and absorbing half the derivative form leaves an additional potential of mass $O(\mathfrak S(M_N H/N)^2)=o(\mathfrak S)$. Applying the same trace bound to the absolute density difference shows that a central count $\gg_\eta M_N$ forces
+$
+ \sum_{\text{complete central }J}|A_N(J)-H\mathfrak S(N)|\gg_\eta N\mathfrak S(N).
+$
+Each summand is $O(H\mathfrak S(N))$ by the upper sieve, so a positive $\eta$-dependent proportion of the $O(X/H)$ global grid cells are witnesses, each with discrepancy $\gg_\eta H\mathfrak S(N)$. In any target interval of length at most $H$, the per-cell mean square allows $O_\eta(X^{1/2+o(1)})$ witnesses per fixed cell. Count the witness incidences in both orders to cancel the number of grid cells. Splitting longer intervals into pieces of length at most $H$ proves the claimed short-target estimate.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
