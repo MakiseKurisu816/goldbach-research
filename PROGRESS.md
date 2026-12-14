@@ -305,6 +305,39 @@ Formula (7.15), uniformly on the fixed window, gives a Hardy norm with derivativ
 
 A local compression estimate cannot be substituted for the missing full count. The repository's present upper bound is larger than the sufficient scale by a factor of order $L^{3/2}/\sqrt{\mathfrak S(N)}$. Nor does adopting the external GRH result establish Hypothesis S.
 
+### Twelfth checkpoint: a width that the Li–Liu zero-free region cannot have
+
+This is a limitation of one prescribed width, **not** a refutation of the existence assertion in Hypothesis S. Use RH and the primitive Dirichlet GRH input accepted in the preceding checkpoint. In the normalization of [Li–Liu](https://hexagonmath.org/2612.01076v1), for every sufficiently large $X$ there is an even $N\in[X,2X]$ with
+$$
+ \sqrt N\,\|T_N\|\ \ge\ \exp\!\left(c\frac{\sqrt{\log N}}{\log\log N}\right)
+$$
+for some absolute $c>0$. In particular the admissible prescribed function $h(N)=\sqrt N\exp(-\sqrt{\log N}/(\log\log N)^2)$ cannot supply the width in Hypothesis S for all sufficiently large $N$. This does not rule out $h(N)=\log N$.
+
+**A Mellin replacement for the finite-layer step.** Keep the smooth functions $u,v$ and the transfer lemma of [Fu's proof concerning Hypothesis R](https://github.com/RaymondVoldemortFu/li-liu-spectral-hypotheses-lean/blob/main/paper/R/refutation-of-R.tex). In particular $u,v$ are nonnegative and nonzero with supports in $[1,4]$ and $[1,2]$ respectively. Take $D_0=1024$, $z=(\log X)/1000$, $Q=2\prod_{z<p\le2z}p$, and let $P$ vary. Fu's row is
+$$
+R(a)=\sum_m\Lambda(m)v(m/P)u\bigl(D_0(m-a)/P\bigr)
+\left(1_{(a-m,Q)=1}-1_{(a+m,Q)=1}\right).
+$$
+Summing over even $0\le a\le2P$, substituting $h=m-a$ in the first term and $n=m+a=2m-h$ in the second, and applying RH prime summation to the remaining smoothly weighted $m$ sum yields
+$$
+ \sum_{a\ {\rm even}}R(a)=P A_Q(P)+O(P^{3/2}\log^2(2P)),\qquad
+ A_Q(P)=\sum_{(n,Q)=1}K(n/P)
+$$
+where the $a$ sum has the stated range and
+$$
+ K(y)=u(D_0y)\int v(x)\,dx-\int v(x)u(D_0(2x-y))\,dx.
+$$
+The first term of $K$ is supported below 1 and the second above 1. They have equal integrals, so $\widehat K(1)=0$ and $\widehat K(1/2)>0$.
+
+Inclusion–exclusion gives $|A_Q(P)|\ll 2^{\omega(Q)}$ uniformly: after opening divisors of $Q$, the integral term of each scaled $K$ vanishes, and the sum-minus-integral remainder is bounded by its total variation. The Mellin identity, first for $\Re s>1$ by absolute convergence and then for $\Re s>0$ by analyticity and cancellation at 1, is
+$$
+ \int_0^\infty A_Q(P)P^{-s}\frac{dP}{P}
+ =\widehat K(s)\zeta(s)\prod_{p\mid Q}(1-p^{-s}).
+$$
+At $s=1/2+i\pi/\log z$, the factors from $(z,2z]$ satisfy $\log|1-p^{-s}|\gg z^{-1/2}$ uniformly. The remaining factors stay bounded away from zero. The prime number theorem therefore makes the modulus of the transform at least $\exp(c_1\sqrt z/\log z)$. At the real point $s=1/2$ the signed transform is bounded. The tail above $P=e^z$ is negligible from the uniform bound, and the integrand vanishes for sufficiently small $P$. Thus the positive part on $P\le e^z$ has weighted mass at least $\exp(c_2\sqrt z/\log z)$. The interval has logarithmic length $O(z)$, so some such $P$ has $A_Q(P)/\sqrt P\ge\exp(c_3\sqrt z/\log z)$. In particular the RH error in the row sum is negligible and some even $a$ has $R(a)\gg\sqrt P\exp(c_4\sqrt z/\log z)$.
+
+Now use Fu's progression transfer with sampling scale $8X/3$. Both $P,Q$ are at most $X^{1/64}$, so its error is smaller than the main term; the support of its broad test places the resulting even modulus in $[X,5X/3]$. The transfer has $H\asymp P$ and gives $\sqrt N\,\|T_N\|\gg R(a)/\sqrt P$. This gives the stated lower bound at a true even modulus. The allegedly zero-free width for the displayed $h$ would instead give $\sqrt N\|T_N\|\ll\mathfrak S(N)\exp(\sqrt{\log N}/(\log\log N)^2)$ by Li–Liu Theorem 6.1, a contradiction for the constructed moduli. This is a lower bound on the residual norm, not a failure of the Goldbach statement at those moduli and not a full sign estimate.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
