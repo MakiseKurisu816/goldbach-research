@@ -3018,6 +3018,41 @@ Here \(\gamma_E\) is Euler's constant, distinct from the roughness exponent \(\g
 
 For an exact common slope selector, let \(u=1-t_k\) with \(4\eta<u<5\eta\), and require \(k\) squarefree and \(N^\gamma\)-rough. Require a unique divisor \(B\mid k\) with \(\theta-u<t_B\le\theta\), with the stated three main tags, \(m\) unordered tiny tags, and \(|u+t_B-.5|<.9\eta\). Give this selector score \((-1)^{m+3}/u\). The actual omitted \(\ell\) has exponent \(u+O(1/\log N)\); the changed endpoints are fixed algebraic hyperplanes in the reciprocal exponent integrals, hence cost \(o_N(M_1)\) on both measures by angular summation and §62. Thus the exact selector compares the **same** true and model sign-pure sectors. Stirling now gives \(A_\eta/\gamma=\eta^{-.125968\ldots+o(1)}\) in normalized units. For either sign the magnitude of the modeled and of the genuine score tend to infinity at least as fast as \(\eta^{-.12}\), but their signed **difference** has limsup \(O(\eta^{.05})M_1\). This is actual fixed-target cancellation on an explicitly constructed high-rank wall sector, not just a bound on the absolute size of the wall or a cancellation inside a synthetic array. The complementary sectors of the full half-cutoff score still need to be estimated.
 
+### Seventy-eighth checkpoint: calibrate a literal summand sector of the full half-cutoff score
+
+In contrast to the sign-pure rows of §77, here we keep every competing toggle on the same row. A specified family is removed from the **additive** divisor ledger of \(Q_\theta\), not by removing all rows that support it. The family has true absolute weight of order \(M_1/\eta^2\), both signs comparably large, but its own true signed sum is \(O(\eta M_1)+o_N(M_1)\), and true-minus-model error is smaller than any fixed power of \(\eta\) in \(M_1\) units. These are iterated estimates: \(N\to\infty\) first at each fixed small \(\eta\).
+
+Set \(\beta=\eta^2\), \(\theta=1/2-\eta\), \(b=10^{-5}\). Use the least prime \(\ell=P^-(n)\) in \(v=t_\ell\in(\beta,5\eta)\) for each squarefree \(n=N-p\), and the exact toggle identity
+$$
+ Q_\theta(n)=\sum_{B\mid n/\ell}
+     \mu(B)\,1_{\theta-v<t_B\le\theta}.
+$$
+Stamp a summand if \(B=qrs\,d\) where the three distinct prime tags have exponents \(x,y,z\) in the three bands of §75, while all factors of \(d\) exceed \(\ell\) and \(t_d\le b\); include \(d=1\). There is no condition that \(B\) be the only toggle. Write \(h=n/(\ell B)\); its factors also exceed \(\ell\) because \(\ell\) is least. A stamped \(B\) decodes its own three distinct-band large tags and the residual integer \(d\) uniquely. Thus it enters the exact ledger once with sign \(-\mu(d)\), even if another \(B\) on the same physical row also enters, and all **unstamped summands** remain on the complementary ledger.
+
+**Matching true and model positive counts.** At fixed \(\ell,q,r,s,d\), apply the upper and lower linear sieves to \(h\) at threshold \(\ell\), with sieve level \(N^{.0001}\), omitting primes dividing \(N\). Sieve primes \(<\ell\) and prime factors of \(d\) \(>\ell\) are separated. Group \(\ell d\) and the sieve modulus inside \(Q_3\) on every four-chart split of §75, including both cutoffs and \(\ell\)-dependent sieve weights in the grouped coefficient. For a given joint product there are at most \(O_\eta(1)\) choices of its \((\beta,5\eta)\)-prime \(\ell\); after fixing it, factors strictly below \(\ell\) are sieve factors and those above are \(d\)-factors. Its exponent is at most \(5\eta+b+.0001<.0002\). The same fixed-target prime distribution via [Lichtman Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20) and the one-/two-long-factor fallbacks applies with strict exponent slack. Refine boxes for \(\theta-v-t_d<t_q+t_r+t_s\le\theta-t_d\); the endpoints have zero angular measure and are controlled in the actual sums by the same grouped main-term bounds. Sieve the positive unsquarefree measures first, then remove repeated factors at power-small cost, since all remaining primes exceed a fixed power at fixed \(\eta\). The sieve product is \((1+o_N(1))e^{-\gamma_E}\mathfrak S(N)/(v\log N)\), uniformly on the compact \(v\)-interval and with \(\gamma_E\) Euler's constant. Thus in each sign the true positive mass is bracketed by the angular model in which the rough \(h\) density is replaced by
+$$
+ e^{-\gamma_E} f_{\rm lin}(.0001/v)/v
+ \quad\hbox{or}\quad
+ e^{-\gamma_E} F_{\rm lin}(.0001/v)/v .
+$$
+The exact harmonic model uses \(\omega(t_h/v)/v\). The linear-sieve identities and factorial Dickman decay used in §77 make these differences smaller than any fixed \(\eta\)-power after integration, even though the individual masses diverge. This is additive signed cancellation on a true region of the full toggle statistic, not just relative approximation.
+
+**Size and signed value of the stamped sector.** In the angular model at fixed \(v\), write \(\mathcal R_v=\delta_0+v^{-1}\omega(t/v)dt\), \(\mathcal M_v=\delta_0+v^{-1}\rho_D'(t/v)dt\); these measures count the \(d\)-choices with and without Möbius signs, respectively (with the signs on \(\mathcal M_v\)). Apart from the common \(\ell\)-weight \(dv/v\), the normalized absolute count is \(\int_0^b J_v(t)\,d\mathcal R_v(t)\), and the signed count is \(-\int_0^b J_v(t)\,d\mathcal M_v(t)\), where
+$$
+ J_v(t)=
+ \int_{I_x\times I_y}\frac{dx\,dy}{xy}
+ \int_{\theta-v-x-y-t}^{\theta-x-y-t}
+      \frac1z\,\frac{\omega((1-v-x-y-z-t)/v)}v\,dz .
+$$
+Both \(z\)-endpoints stay strictly inside the original \(z\)-band for small \(\eta\) and \(0\le t\le b\). Substituting \(z=\theta-a-x-y-t\), \(0<a<v\), removes \(t\) from the Buchstab argument, so \(J_v\asymp1\) and \(|J_v'|\ll1\). The latter includes the atom \(d=1\) correctly: integration by parts in the signed measure gives
+$$
+ \int_{[0,b]} J_v(t)\,d\mathcal M_v(t)
+   =J_v(b)\rho_D(b/v)-\int_0^b J_v'(t)\rho_D(t/v)\,dt=O(v).
+$$
+The unsigned integral is order \(1/v\) with \(b\) fixed. After integration in \(dv/v\) this proves the cited absolute \(\asymp1/\eta^2\) and signed \(O(\eta)\) bounds, and transfers them to true rows by the preceding additive comparison. The test can equivalently be applied to \(k=n/\ell\), with the same stamps, \(v\) replaced by \(u=1-t_k\) and weight \(1/u\); the actual endpoints differ by \(O(1/\log N)\), harmless at fixed \(\eta\) by §62. Only the literal stamped sector is paid here. In particular this does not bound the signed sum of full \(Q_\theta\) on the rows supporting it, since those rows may have unstamped toggles.
+
+This is a positive fixed share of the order of **all** unsigned composite toggle incidences, on the true as well as the modeled support. For \(v<.1\), the selected subset and its complement after removing \(\ell\) each have exponent near \(1/2\) and rough harmonic density at most \(1/v\). The width-\(v\) toggle window then costs \(O(1/v)\) at fixed \(v\), whose integral against \(dv/v\) over \(v>\beta\) is \(O(1/\beta)\). The remaining fixed-roughness region has bounded mass. The true unsigned upper follows using §62 on the least-prime omissions (polynomial ranges at each fixed \(\eta\)); the separate prime term has bounded mass by the ordinary upper sieve. The fixed share refers to the total number of weighted incidences before cancellations, **not** to the absolute value of each row's final \(Q_\theta\), or to the centered signed discrepancy.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
