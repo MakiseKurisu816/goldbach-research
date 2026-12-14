@@ -2980,6 +2980,44 @@ by the ordinary upper linear sieve, since all marked tags are polynomially large
 \]
 Here \(\log(v-1)\le v-2\) and \(1/v\le1/2\) on the integration interval. Thus either \(W_\pm\le(3.131+o(1))HA\), and subtracting from the unsigned lower gives the result. This is a union-of-ranks bound: in particular it does not exclude a parity correlation assigning the opposite two ranks different preferred signs.
 
+### Seventy-seventh checkpoint: construct the two true signs separately on the half-cutoff wall
+
+The large positive and negative true masses in §75 can be produced separately, without using the small global signed total to infer one sign from the other. For each \(\sigma\in\{-1,1\}\), the genuine normalized mass of reflected \(n=N-p\) with \(Q_\theta(n)=\sigma\) **exactly** is at least \(\eta^{-0.38+o(1)}\) in the same iterated limit. These constructed rows have rank tending to infinity and no dominant prime, but no claim is made about their parity of rank or their centered discrepancy.
+
+Let \(\theta=1/2-\eta\), let \(m\) be either \(2\lfloor .15\log(1/\eta)\rfloor\) or its successor, and set \(\gamma=800\,2^m\eta\), \(a=10\gamma\), \(b=10^{-5}\). Use the three main prime tags \(q,r,s\) of §75 and \(m\) ordinary unordered tiny tags in \((a,b/m)\). Add a distinct single prime \(\ell\) with exponent \(v=t_\ell\in(4\eta,5\eta)\). Let \(D\) be the product of **all** tags, including \(\ell\). Insist that \(t_D\) is within \(.9\eta\) of \(1/2\) and \(n=D h\) with \(h\) rough to \(N^\gamma\). For small fixed \(\eta\), all tags other than \(\ell\) exceed \(N^{10\gamma}\), and \(\ell\) is the unique least prime on squarefree surviving rows. When \(v\) and the other fixed tags vary over their bands the required \(s\)-window lies inside the same interval of §75. The angular mass is now
+$$
+ A_\eta\ge .00184\,\eta\,\log(5/4)\,\frac{H_\eta^m}{m!},
+ \qquad H_\eta=\log(b/(ma)).
+$$
+
+**The genuine lower sieve still applies.** As in §75, use \(c\le N^{.0001}\) in the residual lower sieve, but exclude \(\ell\) from its sieving primes, since the \(\ell^2\mid n\) exception will be removed in the true count. Group the ordinary tiny product and \(\ell c\) inside \(Q_3\) in each of the four prime-distribution charts. Their combined exponent is at most \(.00011+5\eta<.0002\). At fixed \(\eta\) the \(Q_3\) coefficient is bounded: strip the primes of the ordinary tiny-tag range, and in the remaining product \(w=\ell c\) sum the admissible \(\ell\mid w\) with \(\lambda^-_{w/\ell}\) and \((\ell,w/\ell)=1\). There are at most \(1/(4\eta)\) choices. This entire coefficient is within one modulus group; no dependence on the other groups is introduced. The excluded local sieve factor changes the principal density by \(1+O(N^{-4\eta})\) uniformly. The residue shift, four grouped dispersion inequalities, and one- or two-long-factor fallback are exactly those of §75, with their strict slack. Interior boxes handle the sloping primary strip. The lower mass on actual rows is again at least \((.55+o_N(1))A_\eta/\gamma\) for all sufficiently small fixed \(\eta\). Counting true squareful rows now costs \(O_\eta((\log N)^2N^{-4\eta})=o(1)\) in normalized units.
+
+**Force a sign by toggling only the least prime.** On a squarefree such row, the exact pairing identity is
+$$
+ Q_\theta(n)=\sum_{B\mid n/\ell}\mu(B)\,1_{\theta-v<t_B\le\theta}.
+$$
+The intended \(B=D/\ell\) lies in this interval: \(t_D\) is within \(.9\eta\) of \(1/2\) and \(v>4\eta\). The cofactor \(h\) itself lies above the interval. Because each other tag and each prime of \(h\) has exponent much larger than \(v\), any other admissible \(B\) must use a nonempty proper subset of the \(m+3\) tags of \(D/\ell\) and a nonempty proper subproduct \(h_1\mid h\). No tags and a proper part of \(h\) lies below the interval; all tags with any \(h\)-prime lies above it. For a proper nonempty tag subset, omitting \(h\) is too small and including all of \(h\) is too large. Thus on removing all these alternative configurations the value is exactly
+$$
+ Q_\theta(n)=\mu(D/\ell)=(-1)^{m+3}.
+$$
+
+To pay for alternatives, omit the actual companion prime \(\ell\), and select the high slope \(k=n/\ell\). With \(u=1-t_k\), the weight converting \(\log\ell\) to \(\log N\) is \(1/u+o(1)\), and \(u=v+O(1/\log N)\). The actual selector counts the legal other tag and residual splits, and is divisor-bounded at each fixed \(\eta\). Apply §62, enlarging the primary and secondary intervals by their \(O(1/\log N)\) endpoint error. For each possible tag subset, the model has two nonempty rough residual products, whose exponent densities are at most \(1/\gamma\), and the \(h_1\) window has length at most \(5\eta+o_N(1)\). Thus with selectable price \(4.25\) the alternative mass is at most
+$$
+ (4.25+o_N(1))\,2^{m+3}\,5\eta\,A_\eta/\gamma^2
+    =(.2125+o_N(1)) A_\eta/\gamma .
+$$
+At least \(.33 A_\eta/\gamma\) genuine mass survives for sufficiently large \(N\) at each such \(\eta\). Its marking is injective: \(\ell\) is the unique smallest prime, \(D/\ell\) is the sole subset in the toggle window, and its labels are uniquely decoded by their disjoint bands with the tiny tags unordered. Choosing the parity of \(m\) produces the two desired signs separately. For either parity \(m\sim .3\log(1/\eta)\), so the same Stirling calculation as in §75 gives the stated power rate. This constructive lower bound needs no null hypothesis or inference from balancing the global signed total. It does not bound the difference of the two signed masses at the accuracy needed by the prime problem.
+
+**A divergent pair of sign-pure sectors with vanishing centered error.** Use the same construction but set \(\gamma=800\,2^m\eta^{.82}\), \(a=10\gamma\), and let \(m\) have either specified parity with \(m\sim .3\log(1/\eta)\). This time use both the upper and lower ordinary sieve on the residual \(h\), rather than just the lower. Before excluding competing toggles, the true mass is squeezed between
+$$
+ (e^{-\gamma_E} f_{\rm lin}(.0001/\gamma)+o_N(1))A_\eta/\gamma
+ \quad\hbox{and}\quad
+ (e^{-\gamma_E} F_{\rm lin}(.0001/\gamma)+o_N(1))A_\eta/\gamma.
+$$
+Here \(\gamma_E\) is Euler's constant, distinct from the roughness exponent \(\gamma\). The upper sieve may exclude \(\ell\) as well; repeated primes are removed only from the genuine final count at \(o_N(1)\) cost. The corresponding model mass is the angular integral with residual factor \(\omega((1-t_D)/\gamma)/\gamma\). It differs from \(e^{-\gamma_E} A_\eta/\gamma\) by a relative error smaller than every fixed power of \(\eta\): use \(F_{\rm lin}+f_{\rm lin}=2e^{\gamma_E}\omega\), \(F_{\rm lin}-f_{\rm lin}=2e^{\gamma_E}\rho_D(s-1)/s\), \(f_{\rm lin}\le1\le F_{\rm lin}\), and the factorial decay of \(\rho_D\). The same relative squeeze bounds the true mass. The collision cost on **each** measure is now \(O(\eta^{.18}A_\eta/\gamma)\), by the same proper-subset count, phase window and actual selectable cap.
+
+For an exact common slope selector, let \(u=1-t_k\) with \(4\eta<u<5\eta\), and require \(k\) squarefree and \(N^\gamma\)-rough. Require a unique divisor \(B\mid k\) with \(\theta-u<t_B\le\theta\), with the stated three main tags, \(m\) unordered tiny tags, and \(|u+t_B-.5|<.9\eta\). Give this selector score \((-1)^{m+3}/u\). The actual omitted \(\ell\) has exponent \(u+O(1/\log N)\); the changed endpoints are fixed algebraic hyperplanes in the reciprocal exponent integrals, hence cost \(o_N(M_1)\) on both measures by angular summation and §62. Thus the exact selector compares the **same** true and model sign-pure sectors. Stirling now gives \(A_\eta/\gamma=\eta^{-.125968\ldots+o(1)}\) in normalized units. For either sign the magnitude of the modeled and of the genuine score tend to infinity at least as fast as \(\eta^{-.12}\), but their signed **difference** has limsup \(O(\eta^{.05})M_1\). This is actual fixed-target cancellation on an explicitly constructed high-rank wall sector, not just a bound on the absolute size of the wall or a cancellation inside a synthetic array. The complementary sectors of the full half-cutoff score still need to be estimated.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
