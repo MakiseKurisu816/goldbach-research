@@ -6,6 +6,12 @@
 
 ## 2026-12-14
 
+### Actual quotient signs and a finite angular-rank reduction
+
+Three separate estimates identify real signed capacities. An [even-rank tilt](notes/even-quotient-tilt.md) gives a genuine negative capacity with the prime-or-two-prime partner. The [prime-opposite quotient estimate](notes/prime-negative-quotient.md) matches positive and negative composite-quotient capacities on a complete label with a genuine prime on the other endpoint, allowing two distinct peels. The [even-wall matching](notes/signed-even-wall.md) treats a different composite partner and matches signs in two actual integer labels. None is a prime-prime matching, and the three capacities are not additive.
+
+The [angular-tail estimate](notes/selberg-angular-tail.md) bounds the absolute contribution to the actual four-term kernel off the jointly squarefree, \(N^{h^{16}}\)-rough region of total rank at most \(\lceil23\log_2(1/h)\rceil\), after combining the divisor coefficients on each real row. The normalized tail costs \(O(h^3)+o_h(1)\). This makes the remaining angular ranks finite at fixed \(h\); it does not determine their sign.
+
 ### Nonempty quotient matching when a two-prime partner is allowed
 
 The [quotient matching](notes/chen-quotient-matching.md) proves a positive supply and a same-integer-label matching on real fixed-target rows, preserving whether the opposite endpoint is a prime or a product of two primes and its stated angular cells. It does not prove that any matched source has a prime partner, even at the unit label. It is a constrained 1+2 result, not a Goldbach lower bound.
