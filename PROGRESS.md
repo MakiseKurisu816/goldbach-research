@@ -1690,6 +1690,47 @@ In particular every rectangular second difference in the two widths is $o(1)$. T
 By the ordinary two-prime upper sieve $g_{\rm band}=O(\mathfrak S(N))$, hence the pure parity covariance is on the $\mathfrak S(N)$ scale, not the $\log N$ scale. It can also be read in the primitive odd-character frame of checkpoint 40, with reflection sign: the squared norms are $O(L)$, so the $O(L^{-5})$ frame error already makes the transfer $o(1)$. To obtain the norm bound for $T_b$, use Jensen in the cutoff superposition, drop the squarefree and unit masks for the resulting squares, and use the CRT diagonal $\sum_{r\le R}\varphi(r)(\sum_{r\mid d}a_d/d)^2$ with $a_d=\mu(d)\log(\sqrt{N/2}/d)$. The one-variable RH Möbius convolution in this diagonal gives $L/2+O(b_*^2)$ as an upper bound, with $o(1)$ CRT error. The two mixed strip terms do not require this diagonal estimate. Prime rows alone give squared norms $\gg L$, so the normalized pure parity covariance is $O(\mathfrak S(N)/L)$. None of this gives the strict sign for $g_{\rm band}>0$: the two mixed strip–prime terms have only size control and can still account for the missing main term.
 
 
+
+### Forty-seventh checkpoint: a nonradial square reprices the true rank-two prime count
+
+On the primitive line of checkpoint 45, let $C_2(pq)=2\min(\log_{pq}p,\log_{pq}q)$ for distinct primes $p,q$, and let it vanish on all other rows. This is **not** the rank-two part $4u(1-u)$ of checkpoint 45's weight, and it has no rank-three contribution. The following are fixed-target estimates:
+$$
+\frac{[P,C_2]}B+.649636\,\frac gB\le 3.487910+o(1),\qquad
+\frac{[P,C_2]}B+.670761\,\frac gB\le 3.545459+o(1).
+$$
+The second uses only ordinary Bombieri–Vinogradov; the first uses the unconditional factored estimate below. The former direct price from $[P,C_2]\le[W,C_2]$ was $8\log2=5.545177\ldots$. Neither inequality alone proves $g>0$.
+
+**A square depending on the full small-prime profile.** Write $D=N^{1/4}\exp(-L/\sqrt{\log L})$, $L=\log N$. On unit squarefree $r\le D$ put $g_p=1/(p-1)$, $h_p=1/(p-2)$, extend multiplicatively, and set $G=\sum_r h_r,\ \pi_r=h_r/G$. Define
+$$
+b(x)=\sum_{j=1}^{5}B_j\binom5j x^j(1-x)^{5-j},\quad
+U(r)=\sum_{p\mid r}b(\log_Dp),\quad X(r)=z+\mathbb E_\pi U-U(r).
+$$
+Take $y_r=\mu(r)\pi_rX(r)$, $\lambda_d=g_d^{-1}\sum_{d\mid r}\mu(r/d)y_r$, and $S(n)=\sum_{d\mid n}\lambda_d$. Then $\lambda_1=z$ exactly. The coefficients $\lambda_d$ are bounded since $b(x)=O(x)$, and $\pi\{d\mid r\}\le g_d$ (adjoining divisors of $d$). The gcd identity for $g_{[d,e]}$ diagonalizes the square:
+$\sum_{d,e}\lambda_d\lambda_e g_{[d,e]}=\sum_r y_r^2/h_r=\mathbb E_\pi X^2/G$.
+Ordinary BV applies up to $D^2$; divisor-bounded multiplicities are absorbed as before. Since $L/(\mathfrak S G)\to4$, we get
+$$
+[P,S^2]/B=4(z^2+\int_0^1 b(x)(\mathcal Rb)(x)\,dx/x)+o(1)=:C+o(1).
+$$
+Here
+$$
+(\mathcal Rb)(x)=(1-x)b(x)-\int_0^1\min(xy,(1-x)(1-y))b(y)\,dy/y.
+$$
+For completeness, for $l=p$ or $pq$ squarefree, $\pi\{l\mid r\}=h_lG_{Nl}(D/l)/G_N(D)$. Thus its ratio to $g_l$ tends to $(1-\log_D l)_+$ uniformly on positive exponent ranges; the underlying harmonic sum is $G_N(Y)=\log Y/\mathfrak S(N)+O((\log L)^{O(1)})$. Apply the prime harmonic measure to the first two moments of $U$, separating the diagonal $p=q$; the omitted small coordinates cost $O(\delta)$ because $b(x)=O(x)$. This yields the stated quadratic form. The same formula applied to $\mathbb E_\pi[X{\bf1}_{p\mid r}]/g_p=-\lambda_p$ gives on a true rank-two row $S(pq)=f(\min(4u,1))+o(1)$ uniformly on fixed compact angular cells, where $u=\min(\log_{pq}p,\log_{pq}q)$ and $f(x)=zx+\mathcal Rb(x)$. Only the smaller prime can be below $D$, and $f(1)=z$ handles the cutoff boundary. On a central prime row $S=z$.
+
+**Pay only the remaining nonnegative defect.** The same square pays once for the prime-pair mass and for its pointwise part of $C_2$. The uncovered defect is bounded by a separate ordinary upper sieve on the true opposite-prime sequence. For $0<u\le1/4$ an admissible exponent is $\ell=153/256-3u/8$ by the grouping of checkpoint 18 and [Lichtman, Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20). In the greedy split use the first group of size at most $u-\sigma$; when the second capacity covers the whole complementary set take the third group empty. In that case either the total exponent is at most $.45$ and $2u+b<.95$ with strict slack, or the second group is at most its analytic upper bound and $2u+b<.80$; the other case uses the same gap inequality as checkpoint 18. For $1/4\le u\le1/2$ take $\ell=\min(1-u,57/160+3u/5)$ with strict slack, using the two-factor split $u-\eta,\ell-u+\eta,0$ in Proposition 5.2 and ordinary BV at the endpoint. For the BV-only assertion simply take $\ell=1/2$ with slack everywhere. Fixed compact cells can be refined before letting the slack tend to zero; the small-exponent positive defect costs $O(\delta)$ since $C_2=2u$ and an ordinary tagged upper sieve bounds the reciprocal mass. This gives
+$$
+[P,C_2]/B+z^2g/B
+ \le C+\int_0^{1/2}\frac{2(2u-f(\min(4u,1))^2)_+}{u(1-u)\ell(u)}\,du+o(1).
+$$
+Use $z=.806,\ 1000 B=(449,236,474,737,-240)$ for the factored case and $z=.819,\ 1000 B=(510,30,743,383,-104)$ for the BV-only case.
+
+**Directed evaluation.** For $n\ge1$ use
+$(\mathcal R x^n)(x)=(1-x)x^n-[(1-x)-(1-x)^{n+1}]/(n(n+1))$.
+For the lower sector set $x=4u$, $P(x)=1/2-f(x)^2/x$ (a degree-11 polynomial). Split $x\in[0,1]$ into 20,000 equal intervals. On each, express $P$ in the local degree-11 Bernstein basis; the mean of its positive part is bounded by the mean of the positive parts of the Bernstein coefficients. Use the decreasing denominator at the right end. For the upper sector use 20,000 equal intervals on $[1/4,1/2]$, convexity of the positive-part numerator, and the lower bound for the denominator from endpoint values. Round each bound upward in $10^{-18}$ units. With the two parameter sets, respectively, the square terms are $361524473/123200000$ and $1251543741131/415800000000$; the integral terms in integer units are $(96807018083865916,456650663972488163)$ and $(93704121658405722,441788829221603277)$. The full directed sums are $268569037143339264083/77000000000000000000$ and $7371008550534538708921/2079000000000000000000$. The supplied coefficients and inequalities, not the optimizer that found them, are the certificate.
+
+This is a different observable from checkpoint 45. It cannot be compared directly with checkpoint 45's threshold or stacked with another credit from the same square.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
