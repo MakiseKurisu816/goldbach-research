@@ -1,0 +1,365 @@
+\section*{Approximating the ordered prime-pair count by one finite signed composite self-correlation}
+
+For even $N\to\infty$ put $L=\log N$, $l=\log L$ and
+\[
+ C_N=\prod_{p>2}\left(1-\frac1{(p-1)^2}\right)
+      \prod_{p\mid N,\,p>2}\frac{p-1}{p-2},\qquad
+ H_N=C_NN/L^2,\quad Y=L^{10}.
+\]
+Use real weights on $k>N/L^4$ and the symmetric bilinear form
+\[
+ [F,J]=H_N^{-1}\sum_{m+n=N,\,(m,N)=1}F(m)J(n).
+\]
+Write $P$ for the prime indicator with this truncation and
+$\mathfrak g=[P,P]=G(N)/H_N+o(1)$, where $G$ counts ordered prime
+pairs. Removed endpoints cost $O(N/L^4)$ and nonunit prime pairs
+$O(\log N)$. No positivity of this reflected bilinear form is presumed.
+
+For $k>1$ define
+\[
+ Q_r(k)=\sum_{d\mid k}\mu(d)(1-2\log_k d)_+^r,\quad
+ Q=3Q_4-2Q_6,\qquad Q_*(k)=\mu^2(k)1_{P^-(k)>Y}Q(k).
+\]
+For squarefree $k$ of rank $h$ let $x_i=\log_k p_i$, summing to one.
+Then $Q_r$ is the centered difference of $t_+^r$ at zero with increments
+$x_i$. For even $h,r$, complementary pairing gives half the difference
+of the polynomial $t^r$, hence $Q=0$ at even ranks $\ge8$. Also
+$Q=0$ at odd ranks $\ge9$ with $\max x_i\ge1/2$ since the other
+increments give a polynomial difference of order $h-1$.
+Both $Q$ and $Q_*$ equal one on surviving primes.
+
+For $\delta=10^{-30}$ and odd $k_0\in[7,25]$ let
+\[
+ W_{k_0}(k)=\mu^2(k)1_{P^-(k)>N^\delta,\ 2\le\Omega(k)\le k_0}Q(k).
+\]
+These weights use composites only. The unconditional inequalities are
+\[
+ |[W_{k_0},W_{k_0}]-\mathfrak g|\le e_{k_0}+o(1),\qquad
+\begin{array}{c|rrrrrr}
+ k_0&7&9&11&13&15&25\\ \hline
+ e_{k_0}&.120522&.008553&.001349&.000265&.000068&.000000466
+\end{array}
+ \tag{1}
+\]
+The constants do not assume GRH, a level beyond $1/2$, or any
+quarter-rough numerical baseline. A lower bound on a displayed
+self-correlation strictly exceeding its error by a fixed amount
+would imply a positive prime count; no such lower bound is asserted.
+
+\paragraph{Finite algebra, no uncontrolled double remainder.}
+Write $W=W_{k_0}$, $B=W_{25}-W$, $C=Q_*-P-W-B$.
+The zero-slope transfer proved next yields
+$[P,Q_*]=[W,Q_*]=[B,Q_*]=o(1)$. Expanding these three equations gives
+\[
+ [W,W]-\mathfrak g
+   =2[P,B]+[B,B]+[P+B-W,C]+o(1).
+ \tag{2}
+\]
+In particular there is no estimate or identity for $[C,C]$ needed.
+
+\paragraph{Zero-slope transfer.}
+For any of the fixed compact sources $J=P,W,B$,
+\[
+ [J,Q_*]=o(1).
+ \tag{3}
+\]
+Indeed $f(t)=g(1-2t)$ with $g(z)=3z_+^4-2z_+^6$ is polynomial
+on $0\le t\le1/2$ and $f(0)=1$, $f'(0)=0$.
+Common factors with $N$ cost a power saving since the
+opposing bounded sequence is supported on products of primes
+$>N^c$ for a fixed $c>0$. The same is true of repetitions on the
+opposing side. In estimating these exceptional rows one may use
+$\tau(k)=N^{o(1)}$ for $k\le N$. On the tapered side nonsquarefree
+$Y$-rough integers can be discarded by Cauchy and
+$\sum_{k\le N}\tau(k)^2\ll NL^3$ at cost $O(NL^{3/2}/\sqrt Y)$.
+
+Here are details of the transfer. Use $E_0=\exp(l^3)$,
+$D=\sqrt N/E_0^2$ and trim the divisor sum at $D$.
+Terms $D<d\le\sqrt k$ have weight $O((l^3/L)^4)$, so their entire
+absolute cost is $\ll N(1+l^3)(l^3/L)^4=o(H_N)$ even before sieving.
+For smaller divisors $d$ impose $P^-(d)>Y$ and $(d,N)=1$; in the
+variable divisible by $d$ sieve away primes $\le Y$ off $N$ at
+level $E_0$. Separate signs of the source and coefficients before
+applying the upper and lower fundamental lemma. The local density
+off $N$ is $1/(p-1)$; $2\mid N$. Its relative error saves every log
+power because $\log E_0/\log Y=l^2/10$. The sieve divisor $e$ and
+$d$ are uniquely determined by $de$, so the arithmetic progression
+errors are covered by ordinary product BV at $\sqrt N/E_0$.
+The source is a fixed-rank prime product with every label
+$>N^c$, and its angular weights are bounded and Lipschitz on this
+region. One can freeze all angles in prime intervals of relative
+width $L^{-C}$, and the tapered argument $\log k$ on intervals
+of this same relative width, at total cost $\ll NL^{1-C}$ by the
+divisor bound in mean. Boundary strips for the total-product
+limits cost $\ll(NL^{-C}+1)^{1/2}(NL^3)^{1/2}$ by Cauchy.
+For source primes use ordinary BV. For other ranks split one prime
+of size $U$ and the other labels of total size $V$, both polynomial.
+With $q=ak$ of inducing conductor $k\asymp K_0>L^B$, ordinary
+character large sieve and Cauchy at fixed $a$ bound the dyad by
+\[
+ \ll\frac{L^{O(1)}}{\varphi(a)}
+      (N/K_0+N/\sqrt U+N/\sqrt V+K_0\sqrt N).
+\]
+Keep coprimality to $a$ on both factors. Conductors $\le L^B$ use
+Siegel--Walfisz on the prime interval by subtraction; primes
+dividing $a$ cost at most $O(L)$ removals. Sum
+$1/\varphi(a)\ll L$ in aggregate; choose $B$ large relative to
+the log losses. Removing the principal unit restriction on the source
+costs $\ll NL N^{-c}$ in aggregate. This proof also gives the product
+BV estimates below with a fixed divisor-power multiplicity: absorb
+it by Cauchy, using the trivial discrepancy bound
+$\ll N\tau(q)/q+1$ for bounded compact-rank sources, and the ordinary
+divisor moments.
+
+The principal divisor sum after recombination is
+$\sum_{d\le D,(d,N)=1,P^-(d)>Y}\mu(d)f(\log_kd)/\varphi(d)$.
+Remove $1/\zeta(1+s)$ from the series of the unweighted coefficients.
+The remaining Euler product has absolute norm $l^{O(1)}$ at
+$\Re s=-1/\log Y$: at excluded primes it has the reciprocal
+$(1-p^{-1-s})^{-1}$; elsewhere the nonconstant norm is
+$O(p^{-2+1/\log Y})$. Primes of $N$ above $Y$ cost $o(1)$ in the
+logarithm of this norm. Convolution with the harmonic M\"obius
+PNT now gives an arbitrary log saving for the constant term and
+$O(l^{O(1)})$ for each unnormalized moment $(\log d)^j$, $2\le j\le6$.
+Indeed the correction tail beyond $\sqrt D$ saves exponentially
+in $L/l$; the harmonic $\mu(a)/a$ moments are bounded, while each
+correction log moment costs at most a fixed power of $\log Y$.
+Because $f'(0)=0$, the normalized series is $O(l^{O(1)}/L^2)$.
+The source has mass $\ll_c N/L$ by ordinary rough-number sieving.
+This proves (3).
+
+\paragraph{Uniform absolute tails and axes.}
+For $Q$ on squarefree $k>N/L^4$ with least factor $>Y$,
+opposite $N-k$ rough to $N^c$ for fixed $c>0$, the actual absolute
+sum weighted by $\rho^{\Omega(k)}$ is $O_{\rho,c}(H_N)$ for
+$1<\rho<2$. Smoothly continue $f$ to negative arguments with compact
+support. Its Fourier transform decays as $(1+|\xi|)^{-5}$ by
+piecewise smoothness and the fourth-order vanishing at $1/2$.
+Inverting $f(t/\alpha)$, $\alpha=\log_N k\in[.9,1]$, bounds the
+taper by that decay integrated against
+$\prod_{p\mid k}|1-e^{i\xi\log_N p}|$.
+For rank $j$ mark the largest $p$, $R_0=k/p$, $X=N/R_0$. Then
+$X\ge N^{1/(2j)}$, $X\le pL^{12}$ and $p>L^{10}$, so $p>X^{1/20}$.
+The two-linear Selberg sieve for $b(N-R_0 b)$ at
+$X^{\min(c/2,1/20)}$ gives
+$\ll_c C_N Xj^2/L^2$ possibilities, without requiring $N-R_0p$
+prime. Indeed the two roots coalesce or drop to one on primes
+dividing $NR_0$, and
+$\prod_{s\mid R_0,s>2}(s-1)/(s-2)=O(1)$ since
+$j\le L/(10l)$ and $P^-(R_0)>Y$. A coefficient cutoff $X^{1/4}$
+retains at least half the full denominator product by the mean-log
+bound $2\log z+O(1)$ for the sieve limit $z$; the lcm error is
+$O(\sqrt X\log^5X)$.
+
+Drop the marked factor at cost two. The remaining unordered labels
+contribute at most $S(\xi)^{j-1}/(j-1)!$ where
+$S=\sum_{p\le N}\min(2,|\xi|\log_Np)/p
+\le2\log(2+|\xi|)+O(1)$ by splitting at
+$\exp(L/(1+|\xi|))$ and using Mertens.
+The rank sum costs $O_\rho((1+S^2)e^{\rho S})$, integrable against
+the fifth-order decay. For fixed rank $j\ge2$ an arbitrarily small
+least angle below $\epsilon$ costs an extra marked small factor
+$O(|\xi|(\epsilon+1/L))$ in place of one unmarked reciprocal sum.
+This proves the necessary axis tightness. Thus one may first prove
+an upper estimate on compact angular cells at bounded rank, and
+then take the axis and rank limits. Constants here may depend on
+$c=\delta$; the following limiting prices do not.
+
+\paragraph{True angular pricing.}
+Put $d_h(F)=\frac1{h!}\int_{\sum x_i=1}F(x)\prod_i x_i^{-1}
+\,dx_1\cdots dx_{h-1}$ with positive coordinates. A compact
+nonnegative angular source of rank $h$ has total asymptotic
+$(N/L)d_h(F)$ by the PNT on the last prime and reciprocal-prime
+summation on the others. Upper-sieving the opposite integer to
+$N^\sigma$ for $0<\sigma\le1/4$ costs at most
+$(2/\sigma)d_h(F)H_N+o(H_N)$ by ordinary product BV and the
+Selberg square with coefficient cutoff just below $N^\sigma$.
+Indeed the Selberg denominator for cutoff $R$ is
+$\sum_{d\le R,(d,N)=1}\mu^2(d)\prod_{p\mid d}(p-2)^{-1}
+\sim\log R/(2C_N)$. To see uniformity, divide the Dirichlet series
+by $\zeta(1+s)$; the correction has value $1/(2C_N)$ at zero and
+absolute norm $l^{O(1)}$ on $\Re s=-1/l$ by the Euler factors.
+Convolution with the harmonic sum gives the assertion for fixed
+positive exponents. A downward slack and then its limit handle
+$\sigma=1/4$.
+
+In particular the prime indicator on the opposite arm costs at
+most 8 in these units. On fixed rank $h\ge2$, let $x\le y$ be the
+two least angles. Since $|g|\le1$ and $|g''|\le24$ on $[-1,1]$,
+\[
+ |Q|\le 2^h,\qquad |Q|\le24\cdot2^hxy .
+\]
+The latter follows by two centered differences of widths $2x,2y$.
+Use $y\le(\prod_{i\ne\min} x_i)^{1/(h-1)}$ and integrate the other
+angles to bound the mass lost at $x\le\delta$ through rank $R$ by
+\[
+ D_R(\delta)=\delta\sum_{h=2}^R
+ \frac{24\cdot2^h(h-1)^{h-1}}{(h-1)!}.
+\]
+Indeed the simplex factor is
+$\Gamma(1/(h-1))^{h-1}/\Gamma(1)\le(h-1)^{h-1}$
+by log-convexity. Replacing $\log_k$ by $\log_N$ costs only an
+$o(1)$ error in this bound.
+
+\paragraph{One-mark price for ranks through seven.}
+On the charged side take any part of the ranks $2,\ldots,H$ of $Q$
+with $P^->N^\delta$; the source on the other side is an arbitrary
+fixed compact nonnegative angular weight.
+On $x\ge.1$ for the $n$-side least angle the direct price is
+$20\cdot 2^H$. On $x<.1$ mark the least prime $q$ of $n$ and use
+$y=\int_0^1 1_{y>t}\,dt$. The remaining $n/q$ is rough to
+$N^{\max(x,t)}$ in $\log_N$ coordinates. Sieve only to exponent
+$\sigma=\min(.19,\max(x,t))$. The progression depth satisfies
+$x+2\sigma\le.48$. The price at this fixed mark is
+$2/(\sigma(q-1))$ in the same angular units: impose $q\mid n$
+and omit $q$ from the quotient sieve, changing its constant by
+$1+O(1/q)$ since $q>N^\delta$. The resulting modulus $q[d,e]$
+in the Selberg square has divisor-bounded multiplicity and is covered
+by product BV as above. Integrate $t$ and sum $q$ by reciprocal
+Mertens; the factor $x$ cancels $dx/x$. All changes from $\log_n$
+to $\log_N$ have relative error $o(1)$ on the fixed support, and one
+may use actual $\log_N$ for the partition at $.1$ and for sieving.
+Thus the total price for $H=7$ is bounded by
+\[
+ 2560+6144\int_0^{.1}\int_0^1
+       \frac{dt\,dx}{\min(.19,\max(x,t))}
+ =2560+6144\cdot .1(1/.19+1+\log 1.9)<7000 .
+\]
+For general $H$ this argument costs at most $55\cdot2^H$.
+The bound is for the union of these ranks, not a bound per rank
+to be applied without adding.
+
+\paragraph{Four-mark price $p_h$ on each higher rank.}
+On the charged arm of rank $h\in\{9,11,\dots,25\}$, let $a,b,c,v$
+be the four least angles in increasing order. Set
+$j=h-4$, $T=a+b+c+v$, $Y_0=1-T$, and
+$b_j=\binom{j-1}{(j-1)/2}$. We have
+\[
+ |Q|\le384abcv\left(3b_j+240(Y_0/j)^2 b_{j-2}\right).
+\]
+Indeed the first four differences of $t_+^4$ integrate
+$24\cdot1_{t>0}$ against the box of the first four increments.
+The remaining $j$ differences of a step on any translate have absolute
+value at most $b_j$: first difference in the least residual coordinate
+forces the other subset sums into a half-open interval of that length,
+hence an antichain, so Sperner applies. This gives
+$|Q_4|\le384abcv b_j$. The same proof with six marks gives
+$|Q_6|\le720\cdot64abcv x_5x_6 b_{j-2}$, where the two least remaining
+angles have $x_5x_6\le(Y_0/j)^2$. Only four marks must be put
+in the arithmetic modulus.
+
+The four least primes provide one genuine tuple. Upper-sum instead
+over all ordered increasing marks with $T\le4/h$, $Y_0\ge jv$ and
+over quotients surviving the sieve to
+$\sigma=\min(v,(1/2-T)/2)$ in exponent, taking fixed downward slack.
+All extra terms are nonnegative. Use actual $\log_N$ coordinates
+for these necessary inequalities and the sieve; on the compact
+support the resulting change of weights is $o(1)$ in relative
+terms. More explicitly, the four $\log_N$ angles sum to at most
+$4/h$, and $1-T$ can only increase relative to the required residual
+mass. The progression exponent is at most $T+2\sigma\le1/2$ before
+slack. The marked primes are polynomially large and may be omitted
+from the Selberg square at $1+o(1)$ cost. With their product $M$,
+the multiplier is $2/(\sigma\varphi(M))$ in the stated units.
+The modulus $M[d,e]$ from the square has divisor-power multiplicity,
+absorbed by ordinary product BV as already proved. Use small fixed
+cells and refine after taking limits. No distribution hypothesis on
+the marked primes in long progressions is being made.
+
+Put $a=vx,b=vy,c=vz,\ \theta=1+x+y+z,\ s=Y_0/v$, so
+$v=(s+\theta)^{-1}$ and $s\ge j$. The harmonic mark measure times
+$abcv$ becomes Lebesgue measure on the four angles; its Jacobian in
+the new variables is $(s+\theta)^{-5}$. Also
+$1/\sigma=(s+\theta)\max(1,4/(s-\theta))$ and $Y_0\le1$.
+Symmetrize the three ratios on $[0,1]^3$ with factor $1/6$, and use
+$\int_{[0,1]^3}(s+\theta)^{-4}\,dx\,dy\,dz=
+1/\prod_{i=1}^4(s+i)$ and $\theta\le4$. The resulting upper price is
+\[
+ p_h=128\left(3b_j+\frac{240b_{j-2}}{j^2}\right)
+  \int_j^\infty\frac{\max(1,4/(s-4))}{\prod_{i=1}^4(s+i)}\,ds.
+ \tag{4}
+\]
+For $j\ge9$ use $1/[3(j+1)^3]$ for the integral. For $j=5,7$ use
+the decreasing integrand on the left grid of width $.01$ through
+40 and the upper tail $1/(3\cdot41^3)$.
+
+Each price is first proved against a compact bounded-rank source.
+For a source contained in $|C|$, first cut its rank and small angles
+off, then remove both restrictions by the true uniform tail and
+axis bounds, since the charged weights are bounded and rough to
+$N^\delta$. Constants in that removal may depend on $\delta$;
+the final displayed prices do not.
+
+\paragraph{Directed angular bounds.}
+For $r=4,6$ and odd $h>r$, write $a=2r/h\in(0,2)$ and
+$\operatorname{sinc} u=\sin(u)/u$. The following upper bound has
+only positive beta integrals:
+\[
+ d_h(|Q_r|)\le \frac{r!}{\pi h!}
+ \sqrt{\frac2{(2r-1)!}
+       \left[\frac{h^2}{2r^2\operatorname{sinc}(\pi r/h)}\right]^h
+       2^{2r+1}\left[B(h,1)+\frac{r+1}3B(h-r-1,3)\right]},
+\qquad B(k,i)=\prod_{j=1}^k\frac{2rj}{2rj+ih}.
+\]
+Indeed $Q_r$ is the centered $h$-fold difference of $t_+^r$ at zero.
+The difference is compactly supported, with transform
+$r!\prod_i 2i\sin(\xi x_i)/(i\xi)^{r+1}$.
+Apply Cauchy on the simplex with factor $\prod x_i^a$, whose integral
+including the reciprocal measure is $\Gamma(a)^h/(h!\Gamma(2r))$.
+For the other factor order the two positive frequencies as $v, tv$
+and substitute $v_i=vx_i$; the scale cancels since $ah=2r$.
+The single integral equals
+\[
+ \int_0^\infty 4\sin u\sin(tu)\frac{du}{u^{1+a}}
+ =\frac{\pi((1+t)^a-(1-t)^a)}{\Gamma(1+a)\sin(\pi a/2)}.
+\]
+The absolute analogue is $O_a(t^{\min(a,1)})$ since $a\ne1$;
+the resulting integral converges as $\min(2r,h)>r$.
+The remaining factor is
+\[
+ \int_0^1\frac{((1+t)^a-(1-t)^a)^h}{t^{r+1}}dt
+ =2^{2r+1}\int_0^1\frac{(1-z^a)^h}{(1-z^2)^{r+1}}dz,\qquad
+ z=(1-t)/(1+t).
+\]
+Use $1-(1-z^2)^{r+1}\le(r+1)z^2$ and $1-z^a\le1-z^2$,
+then integrate the two beta bounds. This proves the formula.
+
+The replay \texttt{conductor\_square.py} uses
+$333/106<\pi<22/7$ and the lower sinc series through degree six.
+The ratio of consecutive analytic majorants is at most
+$e/(r\sqrt{2\operatorname{sinc}(\pi r/(h+1))})$ by decreasing
+beta factors and increasing sinc. Thus the two-step ratio is below
+$1/2$ on the ranges used, giving a geometric tail from rank 31.
+Write $d_h$ for the directed bound obtained by adding three times
+the $r=4$ majorant and twice the $r=6$ one. Then
+\[
+ d(|C|)\le D_{25}(\delta)+d_{27}+d_{29}+2d_{31}.
+\]
+With all rank sums below over odd ranks $9,\dots,25$, the three
+terms on the right of (2) cost, up to $o(1)$,
+\[
+ 16\sum_{h>k_0}d_h,\quad
+ \sum_{h>k_0}p_h\left(d_h+2\sum_{i>h}d_i\right),\quad
+ \left(8+7000+\sum_h p_h\right)d(|C|).
+\]
+The second estimate orients the smaller rank for charging; no maximum
+of overlapping rank bounds is used. The last term is below
+$.000000466$. The sum of all three gives (1).
+
+\paragraph{Arbitrary accuracy with fixed ranks before the limit.}
+For each fixed odd $k_0$ instead set $\delta=100^{-k_0}$, retain
+only $P+W_{k_0}$ and put all omissions into $C$. Then directly
+$[W_{k_0},W_{k_0}]-\mathfrak g=[P-W_{k_0},C]+o(1)$.
+The one-mark bound gives price $8+55\cdot2^{k_0}$, and
+$D_{k_0}(\delta)\ll\delta(2e)^{k_0}$. For each $r$ the ratio of the
+successive beta majorants has limsup at most
+$e/\sqrt{r(2r+1)}\le e/6$: the new factor in each beta product
+is at most $2r/(2r+1)$ and the older factors decrease.
+Consequently for every $e/3<\rho<1$,
+\[
+ \limsup_{\substack{N\to\infty\\N\ {\rm even}}}
+ \left|[W_{k_0},W_{k_0}]-G(N)/H_N\right|\ll_\rho \rho^{k_0}.
+\]
+No statement here allows $k_0$ to grow with $N$. In particular this
+approximation does not furnish the required strict positivity.
+
