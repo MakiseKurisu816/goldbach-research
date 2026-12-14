@@ -4330,6 +4330,58 @@ Expand the factorial moments. With a marked product \(t\le N^{.5-\delta}\) the r
 \]
 The last directed bound follows already from \(\log z\ge2(z-1)/(z+1)\) for each of the three logarithms. The claimed .094 decrement now follows. The calculation does not bound the signed interaction of \(P-A\) with \(V\).
 
+### One-hundred-third checkpoint: a super-root packet removes a fixed fraction of prime energy
+
+Use the complete primitive Dirichlet GRH input cited in §92 and the parabolic union \(\mathcal U\) of §93. This extends §102 from an additive \(N\)-scale energy gain to a fixed fraction of the \(N\log N\)-scale energy. It does **not** control the signed interaction left after the subtraction.
+
+Set \(L=\log N\), \(I=(.047,.095)\), \(J=(.130,.238)\) in the exponent variable, and put \(a=\log(95/47), b=\log(238/130)\). Choose nonnegative smooth \(F\) of integral one supported in \((.5002,.501)\). For a directed choice convolve the uniform probability density of \([.50021,.50099]\) with a nonnegative smooth probability bump supported in \((-.000009,.000009)\), so \(\int F^2\le1/.00078\). Write \(W(q)=\omega_I(q)\omega_J(q)F(\log_N q)\), where \(\omega_I,\omega_J\) count prime factors with exponents in the stated bands. Define
+\[
+ a_0(n)=\sum_q\frac{\mu(q)c_q(n)}{\varphi(q)} W(q),\qquad
+ A(\alpha)=\sum_n w(n/N)a_0(n)e(n\alpha).
+\]
+With \(W_2=\int|w|^2\) and \(\lambda=.4246/1494\), the exact signed coefficient on \(\mathcal U^c\) is unchanged by \(P\mapsto P-\lambda A\) up to \(o(N)\), and the complement prime-side squared norm decreases by **more than \( .000120\, NW_2 L\)** for sufficiently large \(N\). This is a fraction of the prime energy, not an increase in the \(8B\) ledger.
+
+**Full signed packet coefficient.** Open the Ramanujan sum in the full pairing with genuine \(V\), as in §102. For small \(d\mid q\) use ordinary product BV; large \(d\) leaves \(l=q/d\le N^{.001}(\log N)^C\), too small to contain either mark. Counting with the two marks gives \(W(q)\) with its exact multiplicities, and the harmonic \(l\)-sum costs only log powers. The same grouped modulus charts apply with total exponent at most .501: with \(g_0\le.063\) and second group \(v\in I\!I=J\), the first wall is \(2(.501)+2g_0-v\le.998\), the second \(7/32+2(.501)+g_0+3v\le1.99775\), and the separate condition saves since the second-to-third ratio exponent is at most .304. Use the tiny prime tag of the actual \(V\) for Siegel–Walfisz, and separate the smooth weight of the modulus by Mellin inversion. The principal Ramanujan tail and nonunit error are as in §102. Thus the full signed pairing of \(A\) and \(V\) is \(O_A(N(\log N)^{-A})\).
+
+**Exact packet norm.** For \(i,j=1,2\) let
+\[
+ J_{ij}(t)=\int_{\substack{(x_1,\ldots,x_i)\in I^i,\ (y_1,\ldots,y_j)\in J^j\\
+                    \sum x+\sum y<t}}
+             \prod_{\ell=1}^{i}dx_\ell/x_\ell\prod_{\ell=1}^{j}dy_\ell/y_\ell.
+\]
+The true Hilbert norm and prime overlap are
+\[
+ \frac{\|A\|_2^2}{NW_2 L}=\int F(t)^2\sum_{i,j=1}^2 J_{ij}(t)\,dt+o(1)
+ <1494+o(1),\qquad
+ \frac{\langle P,A\rangle}{NW_2 L}=ab+o(1)>.4246+o(1).
+\]
+For the overlap every central prime exceeds \(q\), so \(c_q(p)=\mu(q)\); mark the two labels and sum the remaining squarefree reciprocal totient measure as in §102. For the norm, Mellin-expand \(F\) in each copy at \(s=S/L,r=R/L\) with \(\Re S=\Re R=1\). The unmarked \(q\)-factor extracted in one copy is \(Z(s)=\prod_p(1+p^{-s}/(p-1))\sim1/s\). After dividing by \(Z(s)Z(r)\), the unmarked integer multiplicative factor at \(p\mid n\) is
+\[
+ W_p=\frac{(1-p^{-s})(1-p^{-r})}
+ {(1+p^{-s}/(p-1))(1+p^{-r}/(p-1))}.
+\]
+Its Dirichlet series in the integer Mellin variable \(\sigma\) is
+\(\zeta(\sigma)\zeta(\sigma+s+r)\mathcal H/(\zeta(\sigma+s)\zeta(\sigma+r))\), with \(\mathcal H\) absolutely convergent on \(\Re\sigma\ge.9\), equal to \(1+O(|s|+|r|)\) at the main poles. For a band prime \(p\), write \(X=p^{-s},Y=p^{-r}\). Left-only marking contributes \(X/p+O(p^{-2})\) if \(p\nmid n\), or \(-X+XY+O(p^{-1})\) if \(p\mid n\); right-only is symmetric. Shared marking gives \(O(p^{-2})\) or \(XY+O(p^{-1})\). At polynomially large band primes the tag Euler ratios are defined and the displayed errors sum to negligible terms.
+
+To justify inversion, first restrict \(|S|+|R|\le L^{.01}\) by Schwartz decay. The absolute \(q\)-Euler bound is log-powered times a fixed divisor moment in \(n\), uniformly in Mellin ordinates, so the discarded tails are negligible. Shift the smooth integer Mellin integral to \(\Re\sigma=.9\), using RH for the denominator zetas. The maximum total exponent \(\gamma\) of the \(p^{-\sigma}\) tag shifts is .666, so this line saves a power \(N^{-.1(1-\gamma)}\). The two main poles at \(1\) and \(1-s-r\) are distinct. For tag shifts \(\alpha,\beta\) on the two \(q\) variables and \(\gamma\) on the integer variable, the residue pair gives the kernel \(\int_0^{1-\gamma}F(\alpha+t)F(\beta+t)\,dt\) after inversion. Replacing the upper endpoint by infinity is exact at this scale, since \(\gamma-\max(\alpha,\beta)\le.333<1-.501\). In particular the paired left-only terms \(X/p\) and \(-Xp^{-\sigma}\) cancel after this endpoint release, and similarly right-only. The remaining \(XYp^{-\sigma}\) term survives, both for an independent mark and for a shared mark across the two copies. In each band the remaining factors are therefore \(D^2+D\) with coincident-prime diagonals omitted from the squared part, giving precisely \(J_{ij}\). The residue errors are \(O_{F,w}(N)\) by Schwartz integration and summable Euler derivatives; band sums are converted by Mertens with log slack. This proves the norm formula. Finally \(a<.704,b<.605\) and \(ab>.4246\) by directed atanh series, so \(K\le(a+a^2)(b+b^2)/.00078<1494\).
+
+**Transfer on the actual major union.** Write \(a_0(n)=\sum_{d\mid n}a_d\), where
+\(a_d=\mu(d)d\sum_{(l,d)=1}\mu^2(l)W(dl)/\varphi(dl)\), \(|a_d|\ll(\log N)^C\), \(d\le N^{.501}\). For any \(h\le P_*\) and residue \(c_0\), its formal progression mean is exactly zero. Indeed for fixed squarefree packet modulus \(q_0\), summing over \(d\mid q_0\) under the condition \((d,h)\mid c_0\) gives a zero local factor \(1-1\) at every \(p\mid q_0\), \(p\nmid h\). Such a prime exists because \(q_0>N^{.5002}>h\).
+
+Here the quantitative zero at residue \(N\) follows by product BV. With \(g=(h,N)\), put \(n=gz\), \(r=h/g\), and replace \(d\mid gz\) by \(e=d/(d,g)\mid z\). The new \(e\)-coefficients are \(O(\tau(g)(\log N)^C)\); \(z\) is in a unit progression modulo \(r\). For \(g>N^{.1}\) trivial errors cost \(N^{.9+o(1)}\) after summing \(g\mid N\). Otherwise \(e\le N^{.1}\) gives a negligible progression floor sum, and for \(e>N^{.1}\) the complementary unrestricted variable \(z/e\ge N^{.399+o(1)}\) gives ordinary product BV up to \(r\le P_*/g\). Its main is the exact zero above; the remaining unit-count floors and \(\sum_{g\mid N}\tau(g)/g\) preserve arbitrary log savings. This works with \(w(n/N)e(sn/N)\) for \(|s|\) in any fixed logarithmic core, by partial summation.
+
+For residue zero, the needed separate estimate may also be obtained directly. The progression error of a divisor \(d\) is a smooth Poisson rounding function of \([d,h]/N\), with any fixed log derivative bounded by powers of the logarithm on that core. Its principal sum is again exactly zero. Sum trivially over \(d\le N^{.497}\) or \((d,h)>N^{.01}\). Otherwise \(l\le N^{.004+o(1)}\) and factor \(d=(d,h)p r z\) with the two marks \(p\in I,r\in J\), leaving \(z\ge N^{.154+o(1)}\). Sum the \(\mu(z)z/\varphi(z)\) variable by smooth Mellin shift to real part .8 under RH, retaining its fixed coprimality mask; the reciprocal-zeta bound and Euler corrections give a saving \(Z^{-.2+o(1)}\) on a box of length \(Z\). The other labels and \(l\) together have at most \(N^{.501+o(1)}\) weighted product count before this saving. Summing \(h\le P_*\) gives a power saving (the small-\(d\) range costs at most \(N^{.997+o(1)}\)). Thus both residue families are negligible in aggregate.
+
+For use against \(V\), its GRH pole approximation on \(\mathcal U\) is scalar in the numerator with squared error \(O_A(NL^{-A})\). To see this, partition by \(h_0=(m,q)\) in the exact squarefree tagged support, and expand the lift from \(q/h_0\) on the polynomial prime slots of \(m/h_0\). Remove repeated slots at power cost by Parseval. For each fixed dyadic log box separate the angular constraints by Mellin/Perron. On each free slot use the twisted GRH prime mean plus \(O(\sqrt Y L^C)\) at polynomial imaginary heights. After radial Plancherel the all-error squared Mellin cost is \(O((N/h_0) H_q L^C)\), \(H_q=(P_*/q)^2\); the mixed main-error terms occur only in the principal character and have squared cost \(O((N/h_0)^2 N^{-.1} L^C)\), by integrating one main slot and using at least one error. Radial high-frequency tails are negligible by the smooth guard. Summing lifted Gauss coefficients uses \(\sum_\psi|\tau_{q/h_0}(\psi)|^2=\varphi(q/h_0)^2\); the all-error bound is \(O(P_*^2 L^C)\), the mixed bound \(O(N^{.9}L^C)\). The all-main scalar is \(O(N L^C/[q(1+|s|)])\) by integration in one free slot, including the finitely many possible \(h_0\) per \(q\). Take the logarithmic slack in \(P_*\) large. Therefore Cauchy against the full packet norm makes all pole errors negligible for both \(P\overline A\) and \(AV\). The high-shift principal tails cost an arbitrary log saving, and the intact low cores have exactly the Ramanujan divisor sum controlled above, with residue zero for \(P\overline A\) and residue \(N\) for \(AVe(-N\alpha)\). This proves \(\int_{\mathcal U}A V e(-N\alpha)=o(N)\) and \(\int_{\mathcal U}P\overline A=o(NL)\), without requiring a separate upper bound on the packet's norm restricted to \(\mathcal U\).
+
+Now
+\[
+ \|P\|_{\mathcal U^c}^2-\|P-\lambda A\|_{\mathcal U^c}^2
+ \ge(2\lambda\, .4246-\lambda^2\,1494+o(1)) NW_2 L
+ >.000120\,NW_2 L .
+\]
+Here the full norm of \(A\) in the debit is a safe upper on its complementary norm. No implication about the size or sign of the remaining true integral is inferred from this Hilbert norm inequality alone.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
