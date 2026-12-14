@@ -2745,6 +2745,62 @@ $$
 $$
 including the possible \(p\)-factor of \(D(Y)\) costs \(p/(p-1)\). Summing this bound for \(p<N^\beta\) gives \(O_g(\beta^2/L)\), by \(\sum_{p<x}(\log p)^2/p=O((\log x)^2)\). Hence the exact CRT main bound, after the weights \(L\log q\) and \(N/q\) and the sum over \(q\), is \(O_{R,g,w}(\beta^2 N\mathfrak S(N))\). This proves the stated discarded-mass estimate on the true reflected rows. The remaining fixed-rank signed sum has not been bounded at the strength required for the prime discriminator.
 
+### Seventy-third checkpoint: a direct true half-cutoff calibration and an exact low-rank sign split
+
+This gives a taper-free formulation of one signed fixed-target test. It does not identify the genuine rank-three negative mass with its model, and does not prove a positive prime-pair term.
+
+Let \(0<\eta<1/12\), \(\theta=1/2-\eta\), and choose a much smaller fixed \(0<\beta<\eta/3\). Put \(T=1-\beta\), and on \(\beta\)-rough slopes use
+$$
+ V_\beta(k)=\sum_{\substack{d\mid k\\ t_d\le\theta}}\frac{\mu(d)}{1-t_d}.
+$$
+Use the moving cutoff in §42, exactly \(k<N^{1-\beta}\) on \(p+kq=N\). The following true calibration follows from ordinary distribution and the linear sieve:
+$$
+\left|\sum_{\substack{k<N^{1-\beta}\\P^-(k)>N^\beta}}V_\beta(k)\Delta_k\right|
+ \ \le\ \left[\frac{\theta}{(1-\theta)\beta^2}
+ (F_{\rm lin}-f_{\rm lin})(\eta/\beta-1)+o(1)\right]M_1 .
+$$
+In particular the coefficient tends to zero with \(\eta\) when \(\beta=\eta^2\). This error is from the roughness restriction, not from replacing primes by a synthetic measure.
+
+First expand \(V_\beta\) in its \(\beta\)-rough squarefree divisors \(d\). For each sign of \(\mu(d)\), sandwich the roughness condition under the **positive** actual and model measures by ordinary upper/lower linear-sieve weights at level \(N^{\eta-\beta-\varepsilon}\) with threshold \(N^\beta\). Their supported divisors \(e\) are coprime to \(d\), so every calibration modulus \(de\) is at most \(N^{1/2-\beta-\varepsilon}\), with divisor-bounded coefficients, including when summing all \(d\). Apply (42.1) and extend only the nonnegative model slack to all \(k\) supported on primes at most \(N\). In the model reciprocal Euler product, the local divisibility density is \(1/(p-1)\), since the local total is \((p-1)/(p-2)\) for \(p\nmid N\). After the Euler normalization, the sieve gap per \(d\) is at most \((1/\beta+o)(F_{\rm lin}-f_{\rm lin})(s)/\prod_{p\mid d}(p-1)\), \(s=(\eta-\beta-\varepsilon)/\beta\). Summing these \(d\) reciprocals gives at most \(\theta/\beta+o(1)\) by Mertens, and the divisor coefficient has magnitude at most \(1/(1-\theta)\). Let \(\varepsilon\downarrow0\). One may use \(F_{\rm lin}(s)-f_{\rm lin}(s)=2e^\gamma\rho_D(s-1)/s\) (their shared delay equation and initial range), with \(\rho_D\) the Dickman function; its factorial tail makes the choice \(\beta=\eta^2\) small.
+
+**Collapse the real omissions on each integer.** Put \(n=N-p\), and for \(n=\prod_i q_i\) squarefree write \(x_i=t_{q_i}\), \(X=t_n=1+O(1/\log N)\). The main \(\beta\)-rough contribution groups all omitted prime factors \(q_i\); the actual logarithmic weight of the omission is \(x_i\) times \(w(p/N)\log p\log N\). The cutoff \(k<N^{1-\beta}\) corresponds to \(t_q>\beta+\log_N(1-p/N)\); moving this to \(t_q>\beta\) pays \(o(M_1)\) by a fixed-ratio prime boundary interval in the harmonic model and §62 on the actual slopes. Squares of primes \(>N^\beta\) cost \(o(M_1)\) by the elementary repeated-divisor count and their reciprocal model bound. This leaves precisely the grouped coefficient
+$$
+ \sum_i x_i V_\beta(n/q_i)
+  =\sum_{\substack{d\mid n\\t_d\le\theta}}\mu(d)\frac{X-t_d}{1-t_d}
+  =Q_\theta(n)+O_\beta(1/\log N),\qquad
+ Q_\theta(n)=\sum_{\substack{d\mid n\\t_d\le\theta}}\mu(d).
+$$
+The summed final error is \(o(M_1)\) by the bounded total mass for fixed \(\beta\). For composite \(n\) with a prime factor \(P>N^{1-\theta}\), its cofactor is \(1<n/P<N^\theta\); summing over all divisors of the cofactor gives \(Q_\theta(n)=0\). The bound therefore needs no independent dominant-prime subtraction here.
+
+**Exact model mean, including rank one.** On the sum-one rough prime-factor simplex let \(\kappa_\beta(dt)=1_{t\ge\beta}dt/t\), \(R=\exp_*(\kappa_\beta)\), \(M=\exp_*(-\kappa_\beta)\). As in §67, \(R=\delta_0+\beta^{-1}\omega(t/\beta)dt\) and \(M=\delta_0+\beta^{-1}\rho_D'(t/\beta)dt\). The model sum of \(Q_\theta\), normalized by \(M_1\), is the density at \(1\) of \(M|_{[0,\theta]}*R\). Indeed color the selected divisor and its complement; the sign belongs to the selected color and the omitted-label weights sum to one. The model rank-one term alone is \(1\). Since \(M*R=\delta_0\), the **total** model density is instead a small nonnegative number:
+$$
+\mu_{\beta,\theta}
+=\rho_D(1/\beta-1)+\beta^{-2}\int_\theta^1
+ (-\rho_D'(t/\beta))\omega((1-t)/\beta)\,dt
+\le \rho_D(1/\beta-1)+\beta^{-1}\rho_D(\theta/\beta).
+$$
+In particular a hypothetical null does not imply that the uncentered composite \(Q_\theta\)-sum is \(+M_1\); it is close to zero with these small parameter errors.
+
+**Which genuine low ranks can carry this score.** For even \(m=\Omega(n)\), complementary subsets have the same sign, so
+$$
+2Q_\theta(n)=-\sum_{\substack{d\mid n\\\theta<t_d<X-\theta}}\mu(d).
+$$
+For any fixed rank ceiling \(m_0\), the narrow middle strip on these ranks has model mass \(O_{m_0}(\eta(1+\log(1/\beta))^{m_0-2})M_1+o(M_1)\), and the same order actual mass by §62. In a fixed subset strip, both it and its complement have an exponent bounded below in at least one label; integrate one of those exponents over width \(O(\eta)\), use the other to eliminate the simplex constraint, and sum the remaining reciprocal logarithms. For the true count a missing exponent differs from \(1-t_k\) by \(O(1/\log N)\), so an enlarged strip suffices. This is a fixed-rank statement, not asserted uniformly up to rank \(1/\beta\).
+
+In rank three, off the same strips, \(Q_\theta=-2\) precisely when all three factors have exponent below \(\theta\), and is zero otherwise. Thus, after accounting for rank one and the paid rank-two and rank-four walls, the actual signed sum on composite ranks at least five is the negative of the genuine rank-three triangle contribution, up to the explicit roughness and strip errors. Equivalently it is twice that genuine nonnegative triangle mass at a prime-pair null, within those errors. A model triangle mass is not a lower bound for the genuine one; a null could satisfy the remaining necessary discrepancy via deficiencies on the negative rank-three sector, not necessarily via large positive surpluses on higher ranks. Bounding those genuine alternatives is the remaining arithmetic question.
+
+More explicitly, take \(\beta=\eta^2\) and then let \(\eta\downarrow0\) after the fixed-parameter \(N\)-asymptotic. Let \(T_3\) be the genuine rank-three triangle mass in \(M_1\) units with the common weight \(w(p/N)\log p\log N\). On the angular model the full limiting rank-three score is \(-2\sigma_3=-\pi^2/6\), since
+$$
+ 2\sigma_3=\frac23\int_0^{1/2}\frac{-\log(1-2x)}{x(1-x)}\,dx
+          =\frac{\pi^2}{6}.
+$$
+The lower angular cutoff tends to zero and the low-rank walls have vanishing mass as above. The limiting model score on ranks at least five is therefore \(\pi^2/6-1\). At a null, the two **centered** scores (true minus model, in \(M_1\) units) are
+$$
+ \Delta_3=\pi^2/6-2T_3+o_\eta(1)+o_N(1),\qquad
+ \Delta_{\ge5}=2T_3-(\pi^2/6-1)+o_\eta(1)+o_N(1),
+$$
+so at least one of these two scores is at least \(1/2-o_\eta(1)-o_N(1)\). The first can be positive solely from a deficit of genuine rank-three triangle mass; this does **not** force a positive score of the same size on genuine higher ranks.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
