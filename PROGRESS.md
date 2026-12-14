@@ -1557,6 +1557,75 @@ Use these tests only when $j\beta<2t-1$ (discarding tests favors the proof). For
 The [replay](papers/factor-restricted-goldbach/verify_direct_rosser_cap_699.py), using the pinned archive in checkpoint 35 and the checkpoint 41 replay, checks the interval tests and these optimistic discounts in rational arithmetic. A linear optimizer proposes a dual and the replay verifies all 218 column inequalities after rounding. It gives exact pre-exclusion cap $2374939302559549/10^{15}=2.374939302559549$, below $6.633776680679\log(1/.699)$ by more than $.0006462$. Thus varying the weights and the anchor from modulus to modulus cannot obtain $1+1.699$ by this direct full-support repricing alone. A different support, a genuinely new bilinear or Heath–Brown decomposition, sharper lower rows, or a new estimate in the excluded sector is not covered. The achieved asymptotic result remains $1+1.699900$.
 
 
+
+### Forty-fifth checkpoint: a fixed-target test using only nonnegative ranks two and three
+
+On the original primitive reflected line, use its smooth symmetric bracket $[\cdot,\cdot]$, $P=P_0$, $J=W-P$, $g=[P,P]$, and normalization $B$ as in checkpoints 36–38. For squarefree $m$, write $u_i=\log_m p_i$ for its normalized prime logs. Put
+$$
+Q(m)=\mu^2(m)\sum_{d\mid m}\mu(d)(1-2\log_m d)_+^2=P(m)+F(m)+V(m).
+$$
+Here $F$ is nonnegative and supported only on squarefree ranks two and three: $F=4uv$ on rank two; on rank three it is $8uv$ when the largest coordinate $w\ge1/2$, and $2-4\sum u_i^2$ when all three are at most $1/2$. The signed remainder $V$ is supported on odd ranks at least five. The identity follows by pairing complementary divisors: with $D_h=\prod_i(\tau_{u_i}-\tau_{-u_i})$ evaluated at zero, the even part is $\frac12D_h x^2$ and the odd part $\frac12D_h(x|x|)$.
+
+For the angular measure $\nu_h(Y)=\frac1{h!}\prod_i du_i/u_i$ on $\sum u_i=Y$ (last differential eliminated), let $d(A)=\sum_h\int_{Y=1}A\,d\nu_h$. Then
+$$
+d(F)=2+4\log 2-\pi^2/6,\qquad d(V_+)<.1295 .
+\tag{45.1}
+$$
+These are bounds for the angular weights, not a distribution conclusion about a true fixed target.
+
+**Angular audit.** For odd $h\ge3$ the signed moments of $Q$ are
+$$
+d_h=\frac{(-1)^{(h+1)/2}2^{h+1}}{\pi h!}
+       \int_0^{\pi/2}t^h\frac{\cos t}{\sin^3t}\,dt .
+$$
+Indeed, scale the homogeneous weight from $1$ to $Y$ and Laplace transform at $1$. Using
+$x|x|=(4/\pi)\int_0^\infty(x\xi-\sin(x\xi))\,d\xi/\xi^3$ and $\int_0^\infty e^{-u}\sin(\xi u)\,du/u=\arctan\xi$ gives the formula. Absolute integrability before the swap follows from $O(\min(|\xi|,1+\log(1+|\xi|)))$ for the single absolute sine integral. Integration by parts gives $d_3=4\log2-\pi^2/6$ and, on summing the sine series, $\sum_{h\ge3,\ {\rm odd}}d_h=1$. Also $d_2=2$. Rank five is nonpositive pointwise: the first three centered differences of $x|x|$ are four times a convolution of three centered intervals, which is even and decreasing on the positive half-line. The last two differences compare the value at $u+v$ with the larger value at $|u-v|$. The displayed integral gives $|d_{h+2}/d_h|\le\pi^2/((h+1)(h+2))<5/21$ for $h\ge5$. By alternating signs the sum from rank seven is nonnegative and at most $(5/21)(d_3-1+\sum_{h\ge7,\ {\rm odd}}d_h)$, hence less than $.04$.
+
+For the absolute moment above rank five, take the two smallest marks $u\le v$ and put $Y=1-u-v$. For a smooth compactly truncated $G$ the centered-difference second moment on residual coordinates is
+$$
+\sum_{h\ge1}\int |D_hG|^2\,d\nu_h(Y)=2\int_{-Y}^{Y}|G'(x)|^2\,dx .
+$$
+This follows by Fourier and Laplace transforms: the exponential of $\int_0^\infty e^{-zy}4\sin(\xi y)\sin(\eta y)\,dy/y$ minus one is $4\xi\eta/(z^2+(\xi-\eta)^2)$, the Laplace transform of the right-hand kernel. Approximate a compactly supported Lipschitz $G$ in $H^1$; for upper bounds Fatou suffices. For $G=\frac12D_{u,v}(x|x|)$ on the relevant range, $G'=2\min(2u,(u+v-|x|)_+)$ and the residual-square bound is at most $64u^2v$. Restrict to residual odd ranks $h\ge5$ with each coordinate at least $v$, and apply Cauchy–Schwarz. If $M(s)=s\sum_{h\ge5,\ {\rm odd}}\nu_h(s;u_i\ge1)$, change variables to $s=Y/v$ and $t=u/v$ to bound the desired absolute moment by
+$$
+8\int_5^\infty\frac{\sqrt{M(s)/s}}{(s+1)(s+2)}\,ds.
+$$
+Counting the two marked coordinates absorbs their factorials exactly. Write $M_h(s)=s\nu_h(s;u_i\ge1)$; then $M_1(s)=1$ on $s\ge1$ and $M_h(s)=\int_{h-1}^{s-1}M_{h-1}(t)\,dt/t$. The total over all ranks is at most $s$ by this recurrence. Upper right-endpoint quadrature of the recurrence, using left endpoints in denominators, yields the following integer certificate for an upper bound $.21833191294828219837$:
+~~~python
+from math import isqrt
+L, A, S = 16, 400, 10**20
+K = L*A
+M = [0]*(K+1)
+p = [0]*L + [S]*(K-L+1)
+for h in range(2,A+1):
+    q = [0]*(K+1)
+    for i in range(h*L+1,K+1):
+        j = i-L-1
+        q[i] = q[i-1] + (p[j+1]+j-1)//j
+        if h>=5 and h%2:
+            M[i] += q[i]
+    p = q
+b = (8*S+A)//(A+1)
+for i in range(5*L,K):
+    s = isqrt(M[i+1]*L*S//i)+1
+    d = (i+L)*(i+2*L)
+    b += (8*L*s+d-1)//d
+assert b == 21833191294828219837
+~~~
+The initial term in the last sum covers $s>A$. Thus $d(V_+)<(.219+.04)/2$, as asserted.
+
+**Fixed-target arithmetic.** In the original bracket, ordinary Bombieri–Vinogradov gives $[P,Q]=(4+o(1))B$. Trim divisors above $R=\sqrt N\exp(-(\log N)^{1/8})$: the weight there is $O((\log N)^{-7/4})$, and Brun–Titchmarsh against a true prime arm costs $O(N(\log N)^{-21/8})$ after summing $1/\varphi(d)$ over the trimmed strip. Open $\mu^2$ by $t^2\mid m$ with $t\le(\log N)^{100}$, discarding the tail by divisor moments. Apply BV at $[d,t^2]$ with multiplicity bounded by a divisor power. The unrestricted principal Dirichlet series in the divisor $d$ has local factors $1-1/(p(p-1))-p^{-1-s}$ at primes $p\nmid N$; it is $\zeta(1+s)^{-1}H_N(s)$ with $H_N(0)=\mathfrak S(N)$. Its residual absolute coefficient mass is $O(\mathfrak S(N))$ and its first absolute log moment is $O(\mathfrak S(N)\log\log N)$ by the Euler factors. The PNT gives $\sum_{a\le y}\mu(a)\log^2(y/a)/a=2\log y+O(1)$, so taking $y=\sqrt m$ gives the factor $4$.
+
+For $[P,V_+]$ first restrict every angular coordinate to exceed a fixed $\delta>0$. The rank is then bounded and $[P,V_+]\le[W,V_+]$ since $W\ge P$. Use the fixed-rank product-distribution calculation of checkpoint 38 on a finite angular partition, giving $(4+o(1))d(V_+{\bf1}_{\min u_i>\delta})B$. To remove the cutoff, the Fourier transform of a compact continuation of $x_+^2$ is $O((1+|\xi|)^{-3})$. Its squarefree divisor difference is bounded by integrating $\prod_{p\mid m}|1-\exp(i\xi\log_N p)|$ against this decay (using $\log_m$ instead only dilates the integration by $1+O(1/\log N)$). For $|\xi|\le(\log N)^2$, the reciprocal-prime sum of these factors is at most $\sqrt2\log(2+|\xi|)+O(1)$, with an additional $O(\log\log\log N)$ allowed for $|\xi|>\sqrt{\log N}$: use the small-angle bound below $N^{1/(1+|\xi|)}$, and Cauchy–Schwarz with $|1-e^{ix}|^2=2-2\cos x$ above it. PNT partial summation controls the cosine sum at primes with $\log p\ge(\log\log N)^4$; the smaller primes cost the stated extra term. For higher Fourier frequencies use the trivial reciprocal sum $2\log\log N+O(1)$. The rising-prime prefix upper sieve of checkpoint 38, with a true prime on the opposite arm, bounds each product by $O(B)$ times the exponential of this reciprocal sum. These majorants have uniformly tight Fourier tails. At any bounded frequency, forcing a factor $p\le N^\delta$ in the prefix costs $O(\delta|\xi|)$ in the reciprocal sum, and placing it beyond the prefix costs an exponentially small tail in $1/\delta$. This removes the axes after taking $N\to\infty$ and proves $[P,V_+]\le(4d(V_+)+o(1))B$.
+
+Consequently
+$$
+\frac gB\ge 3.482-\frac{[P,F]}B+o(1)
+\qquad\text{and}\qquad
+\frac gB\ge\frac{[F,J]}B-9.03+o(1).
+$$
+The latter uses $[F,W]=(4d(F)+o(1))B$, with fixed-rank product distribution and the same axis truncation. A uniform upper bound strictly below $3.482B$ on the specified nonnegative rank-two-plus-three reflected prime weight would suffice. The same tail estimate applied to $V_-$ does give a genuine improvement: $[P,F]=[P,Q]-g-[P,V]\le(4+4d(V_-)+o(1))B<(5.03+o(1))B$, using only $g\ge0$. This improves on the previous direct bound $[P,F]\le(4d(F)+o(1))B=(12.5106186\ldots+o(1))B$. The new upper bound remains above $3.482B$; no new lower bound for $g$ follows. This is a replacement for an infinite signed tail by a fixed-rank test, not a gain on the retained $8B$ floor.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
