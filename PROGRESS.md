@@ -4169,6 +4169,34 @@ The mask can remove, for example, prescribed local products \(\chi_p\psi_p\) fro
 
 **Denominators to which it applies.** Large repeated primes \(p>(\log N)^D\) with \(p^2\mid q\), or large \(p\mid(q,N)\), occur in \(O(Q(\log N)^{1-D})\) denominators. After dropping those, denominators with no simple prime above \((\log N)^D\) are smooth; Rankin with exponent \(1-1/(2D)\) gives \(O(QN^{-1/(4D)+o(1)})\) such \(q\). On each ordinary cell \(q>P_*\), the GRH squared \(P\)-norm, including pole, is \(O(\sqrt N(\log N)^{B+C})\) by the per-denominator argument and \(N/\varphi(q)\ll\sqrt N(\log N)^{B+C}\). Pairing with the actual \(V\) by Parseval removes these sparse subfamilies. On the remaining ones there is at least one genuine large simple prime, and the sparse local relations can be removed simultaneously as above. No nonprincipal correlation estimate stronger than this deletion, and no bound on the complementary local pairs, is assumed.
 
+### One-hundredth checkpoint: a forced opposite-sign composite crossing with one exact compact arm
+
+Use the symmetric actual bracket and \(g=[P,P]\) of §82. There is a calibrated composite test \(Y\) with
+\[
+ [Y,Y]=g-1+o(1)
+\]
+whose negative part is supported on **one explicit compact factor sector**: exactly one prime tag in each of \((.010,.012)\) and \((.020,.022)\) in \(\log_N\)-exponents, with every other prime factor greater than \(N^{.22}\). On that sector \(Y=1-\lambda_N<0\); elsewhere \(Y\ge0\). At a null, the two orientations of the true sector-to-complement crossing must therefore pay at least 1 in total, plus the actual same-sign terms. This is a necessary condition, not an upper bound for that crossing.
+
+**Separate truly small primes in the sieve.** Put \(w_0=\exp(\sqrt{\log N})\). Use Bonferroni upper and lower masks \(a^+,a^-\) on primes \(\le w_0\), through an even \(k\asymp(\log\log N)^2\) factors and its odd successor. They have support \(N^{o(1)}\) and sandwich exact small-prime roughness. For \(w_0<p\le z\) let \(b^\pm\) be dimension-one upper/lower linear-sieve weights at level \(N^{.46}\). Write
+\[
+ R^+=a^+b^+,\qquad R^-=a^+b^-+(a^--a^+)b^+ .
+\]
+Then \(R^-\le1_{P^->z}\le R^+\) pointwise, \(R^+\ge0\), and both equal one on the rough support. Take \(B=R^+(m;z=N^{.009})\), and
+\[
+ Q_0(m)=\sum_{\substack{p q\mid m\\
+                 \log_N p\in(.010,.012),\ \log_N q\in(.020,.022)}}
+                R^-(m/(pq);z=N^{.22}).
+\]
+On the stated sector the tags are unique, all other factors exceed the roughness cutoff, and \(B=Q_0=1\). Off it \(Q_0\le0\), because no tagged residual cofactor is rough. On the central prime arm \(B=1,Q_0=0\). One may keep the integer definitions, or drop repeated powers in the compact negative support at a power-small cost. Their number is \(O(N^{1-.010+o(1)})\) in the central region and all coefficients are divisor bounded.
+
+**Actual pair calibration, not an assumed independent model.** Let \(b_N,q_N\) be the normalized prime-arm principal values of \(B,Q_0\). All one-arm moduli have exponent at most \(.46+.012+.022+o(1)=.494+o(1)\), so actual prime correlations use BV. Double expansion has direct CRT floor error \(O(N^{.988+o(1)}(\log N)^2)=o(N)\). In principal terms replace \(a^\pm\) by exact roughness below \(w_0\): the omitted mass is bounded by a log power times \((O(\log\log N))^k/k!\), arbitrarily log-small. This applies on both arms by sign splitting the other coefficient sums, whose absolute harmonic norm is log-powered. In the small range the CRT local density is \(1-2/p\) for \(p\nmid N\) and \(1-1/p\) for \(p\mid N\); the corresponding single conditional prime-arm density is \(1-1/(p-1)\) or one, respectively. The ratio of the CRT product to the square of the single-arm product is \(\mathfrak S(N)^{-1}(1+o((\log N)^{-A}))\) for every fixed \(A\). In the large range, replacing \(1/(p-1)\) by \(1/p\) in reciprocal harmonic factors, and omitting intersections of the supports across arms, costs \(O((\log N)^C/w_0)\). Mandatory distinct tags change these estimates only by \(O((\log N)^C N^{-.010})\); cross-arm equal tags vanish on unit rows and have power-small reciprocal mass. Thus the actual normalizations are
+\[
+ [P,B]=b_N+o(1),\quad [P,Q_0]=q_N+o(1),\quad
+ [B,B]=b_N^2+o(1),\quad [B,Q_0]=b_N q_N+o(1),\quad
+ [Q_0,Q_0]=q_N^2+o(1).
+\]
+The positive rough main at parameter \(.46/.22>2\) gives \(q_N\) bounded below away from zero for large \(N\); its upper rough sieve bound is small because of the two fixed reciprocal tag masses. Meanwhile \(b_N\) is bounded, with a lower bound given by the upper weight's rough main at .009. In particular \(\lambda_N=(b_N-1)/q_N>1\) and is bounded independently of \(N\). Take \(Y=B-\lambda_N Q_0-P\). The displayed calibrations give \([Y,Y]=g-1+o(1)\), and the pointwise sign description follows directly from the sieve sandwich. No absolute high-rank remainder or positive-semidefinite property of reflection is used. What remains is a true upper on the specified opposite-sign crossing, or a constraint coupling it to another genuine test.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
