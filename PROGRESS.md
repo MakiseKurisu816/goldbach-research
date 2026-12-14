@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### The last fixed-bin right-triple mixed term
+
+The [last fixed-triple estimate](notes/last-fixed-triple.md) controls the original right-triple mixed term on \(5/64<\gamma\le .098\), with normalized binwise bound \(O_{\rm ls}(\eta^{.064})\). It retains the full original cofactor tests and pays its measured-side walls before splitting modulus factors. Along with the fixed-gap, moving, and terminal estimates this fills the last right-triple mixed strip in this comparison. It does not estimate the product of the original columns or imply the uniform Goldbach lower bound.
+
 ### Both signs in the actual four-term remainder
 
 The [crossing-sign calculation](notes/selberg-crossing-signs.md) gives fixed-target families with positive and negative **net** contributions to the four-term composite remainder, on the same mask and in both orientations. The exceptional extra crossings are counted with their actual weights. Consequently neither a nonnegative per-row assertion nor a proof based only on retaining one positive family can bound the full remainder without controlling the complement.
