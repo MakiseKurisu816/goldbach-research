@@ -547,6 +547,51 @@ Expand the two averages with Ramanujan sums $c_q(h)$. The zero shift is the exac
 
 Thus a uniform $Y_q\le .637E_q$ at just $q=2^{\lceil\log_2(N/\sqrt L)\rceil}$ would imply the positive prime-pair lower bound of the seventeenth checkpoint, with its fixed margin. This reduces the required frequency family; it does **not** establish that inequality or the sign of the exact reflected pair term.
 
+### Twentieth checkpoint: two strict refinements of a factor-restricted Goldbach theorem
+
+These are deductions from [Guo, Li, Luo, Shen and Yan, arXiv:2612.04463, Theorems 3.12 and 4.1](https://arxiv.org/pdf/2612.04463), not independent proofs of their inputs. Let $D_b(N)$ count distinct primes $p$ such that $N-p=rq$, where $q$ is prime, $r$ is 1 or prime, and $r\le q^b$. As in that paper, write $H_N=C_NN/(\log N)^2$ with $2C_N=\mathfrak S(N)$.
+
+**Asymptotic refinement.** For all sufficiently large even $N$, the cited estimates give
+$
+ D_{0.6999972}(N)>9\cdot10^{-7}H_N .
+$
+To retain the slack in the proof of Theorem 3.12, use the authors' actual finite-error bound on p. 33,
+$
+ 2\cdot10^{-5}+10^{-6}+(3\cdot10^{-7}/18)\,739.3281823
+ =0.000033322136371666\ldots,
+$
+in place of its upward rounding $1/25000$. Their final subtraction, unchanged, then gives $D_{b_0}(N)>0.0000101171216283 H_N$ at $b_0=.699998$. This step changes no cutoff or certified angular inequality in their proof.
+
+Here is a separate bound for a thin discarded strip, so the cited finite certificate need not be rerun at another exponent. For fixed $b_1<b_0$ close to $.70$, the primes lost when imposing $r\le q^{b_1}$ belong to $q^{b_1}<r\le q^{b_0}$. Discard $rq\le N/(\log N)^4$ and complements dividing $N$ at $o(H_N)$ cost. The remaining $r$ lie between $(N/(\log N)^4)^{a_1}$ and $N^{a_0}$, $a_i=b_i/(1+b_i)$, and $q>N^{.58}$. Partition $r$ into intervals $(R,(1+(\log N)^{-3})R]$ and enlarge the $q$ interval to $(N^{.58},N/R]$. Remove prime divisors of $N$ from each sequence. The combined unsieved total is at most
+$
+ \frac{N}{\log N}\left(\int_{a_1}^{a_0}\frac{du}{u(1-u)}+o(1)\right)
+ =\frac{N}{\log N}\big(\log(b_0/b_1)+o(1)\big)
+$
+by the prime number theorem and partial summation. There are $O((\log N)^4)$ boxes; allowing $rq>N$ within a box only increases the sieve upper bound on $|N-rq|$.
+
+For clarity, the required mean remainder bound for these bilinear boxes follows by expanding $rq\equiv N\pmod d$ in characters, for $d\le N^\theta$ at any fixed $\theta<1/2$. For $(d,N)>1$ there are no hits. For $(d,N)=1$ the principal term is the unsieved mass divided by $\varphi(d)$, when the primes dividing $d$ are excluded. The $q$ primes exceed $d$; the correction from $r\mid d$ sums to $O((N/\log N)\log N\,N^{-.4})$, using $\sum_{r\mid d,\ d\le N^\theta}1/\varphi(d)\ll \log N/r$. For a nonprincipal conductor $c\asymp C$ in $d=ck$, fix $k$ and incorporate its excluded prime divisors into both coefficient sequences. By Cauchy and the primitive multiplicative large sieve, the conductor sum on a box is at most
+$
+ \frac{\sqrt{RQ(R+C^2)(Q+C^2)}}{C}
+ \ll N/C+N^{.81}+\sqrt N\,C,\qquad Q=N/R ,
+$
+before the factor $1/\varphi(k)$. This uses $1/\varphi(ck)\le1/(\varphi(c)\varphi(k))$. Small conductors use Siegel–Walfisz on the $r$ sum; removing prime divisors of $kN$ changes only $O(1)$ terms there. Divide conductors at a sufficiently large power of $\log N$, and sum the boxes, conductor dyads and $\sum_{k\le N^\theta}1/\varphi(k)\ll\log N$. The remainder has arbitrary fixed logarithmic savings.
+
+Apply the [upper linear sieve](https://doi.org/10.1017/S0305004100063568) to this sequence at level $N^\theta$ and prime cutoff $N^{\theta/2}$; positive prime complements below the cutoff cost $o(H_N)$. The local density is $1/(\ell-1)$ for $\ell\nmid N$ and zero otherwise. The Mertens product is $(2C_Ne^{-\gamma}+o(C_N))/\log(N^{\theta/2})$ and the upper sieve function at $2$ is $e^\gamma$. The resulting upper limit for the lost count divided by $H_N$ is at most $(4/\theta)\log(b_0/b_1)$ for each fixed $\theta<1/2$, hence at most $8\log(b_0/b_1)$. With $b_1=.6999972$ this is less than $0.000009142894$ by $\log(1+x)\le x$. Subtraction leaves more than $9\cdot10^{-7}H_N$ eventually. No explicit threshold is asserted for this improved exponent.
+
+**All-even refinement.** Set $M=E_7(14000)$ with the paper's tower convention, and let $\eta=1/(2500M^{2500})$. The two cited theorems imply
+$
+ D_{\,0.9996-\eta}(N)>0\quad\text{for every even }N\ge4.
+$
+For $N\ge M$ use their stronger large-$N$ exponent. For $N<M$, take a representation from Theorem 4.1. In the prime case $r=1$ nothing changes. Otherwise $r^{2500}\le q^{2499}$, with equality impossible for primes by unique factorization. Thus
+$
+ 2499\log q-2500\log r
+ \ \ge\ (q^{2499}-r^{2500})/q^{2499}
+ \ \ge\ M^{-2499}.
+$
+Divide by $2500\log q\le2500M$. This strict global improvement is explicit but numerically minute.
+
+Both statements improve particular bounds in the cited paper and are weaker than binary Goldbach. No claim of an asymptotic record is made: a [December report](https://news.sciencenet.cn/htmlnews/2026/12/576160.shtm) describes a further Our Proof result at “$1+1.69$”; this checkpoint does not rely on or independently verify that reported result.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
