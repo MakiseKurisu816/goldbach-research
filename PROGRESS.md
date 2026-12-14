@@ -2089,6 +2089,17 @@ Use fixed cutoff cells first and then refine. Quotient squares exclude the tagge
 
 The marginal shared relation itself places M in [25.003901−o(1),25.115421+o(1)]. These constraints prevent simultaneous worst cases in different charge ledgers. They improve the quartic interval when the observed mixed moment is sufficiently far from the middle, but no estimate excluding its midrange is supplied, and the unconditional quartic floor from checkpoint 51 is unchanged.
 
+**Refined shared square price.** Start instead at cutoff exponent 1/4 with log slack, of price 4. On exactly one tag x<1/4 the underlying square retains (4x)^2, so the single tag pays D(x)=(4x−20x²)_+ with quotient cutoff c(x)=1/4−x/2 (with downward slack). Its integrated price is 8+12 log(.6). On two tags x<y<1/4 the three already retained credits are (4x+4y−1)_+², D(x) min(1,y/c(x))², and D(y) min(1,x/c(y))². Charge only the positive part R of 8xy minus their sum, using cutoff (.5−x−y)/2 with downward slack. The harmonic price is the integral of R/[xy(.5−x−y)] over the full square [0,1/4]² (the ordering is included). The paired divisor asymptotic gives these scores uniformly up to vanishing log errors even near tiny tags or the cutoff; their total cost still vanishes after multiplying by the square of the total reciprocal tag mass.
+
+A directed 100-by-100 grid gives double-tag price at most .059708460522. In a cell x∈[a,b], y∈[c,d], lower-bound the base credit divided by xy by (4(a+c)−1)_+²/(bd), and the x-tag credit divided by xy by (4−20b)_+ min(1/d,c/(1/4−a/2)²), then exchange x,y for the other credit. Use the right-endpoints in .5−x−y and round up in 10^−12 units. This uses only positive denominators even on the axes. If both coordinates are ≥.2 the base square alone wins: for s=x+y≥.4, (4s−1)²−8xy≥14s²−8s+1≥.04. Omit that whole corner, so there is no division by zero. The exact grid sum is 59708460522 in the stated units. Thus **K<5.930** replaces 7.898 in the same common comparison.
+
+In the notation of this checkpoint the directed envelopes become 25.008220−o(1)≤M≤25.091953+o(1) and
+
+    48.05475 + 2(M−25.047830)_+ − o(1) ≤ Q
+    Q ≤ 48.19478 − 2(25.016120−M)_+ + o(1).
+
+They imply 20.192608+g/B−o(1)≤[F2,F4]/B≤21.447871+g/B+o(1). This is a narrower joint price, not a new unconditional quartic lower bound: the interval of M still includes the midrange of both positive-part corrections.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
