@@ -6,6 +6,12 @@
 
 ## 2026-12-14
 
+### Joint true labels and the restricted sign classes
+
+The [joint-label prefix estimate](notes/joint-label-prefix.md) keeps both the complete cofactor of the measured least prime and the reflected integer's complete small-prime part. It permits an interval and cutoff chosen jointly for each such pair of labels, under the stated bounded-variation hypothesis. The selected signed contribution balances on nonempty reflected labels; the empty label still has an explicit negative prime payment. No condition depending arbitrarily on the remaining reflected cofactor is allowed.
+
+The [actual sign-class estimate](notes/maximal-sign-classes.md), combining the [hard angle](notes/primitive-hard-angular-extension.md) and [soft prefix](notes/maximal-soft-prefix.md) inputs, gives moving-prefix and signed comparison identities on the \(Y\)-rough restriction of the original \(U\) columns. These identities do not compare the two prime payments strictly and do not cover arbitrary tests on the opposite gap.
+
 ### The nonempty labels and the full moving-prefix estimate
 
 The [profile consolidation](notes/primitive-profile-consolidation.md) completes the original nonempty integer labels on the two prime half-columns and the restricted triple. Its last shapes use the [two-wall bound](notes/primitive-giant-two-walls.md), [the primitive-band fold](notes/primitive-giant-fold.md), and the [small](notes/full-label-small-giant.md) and [larger](notes/primitive-giant-outer-completion.md) cofactor estimates. The [genuine giant-prime fold](notes/giant-prime-fold.md) supplies its own separate signed estimate and does not turn an outer coefficient phase into an arbitrary opposite-integer phase. In the original product-minus-strips expression the consolidation leaves the exact prime payment and the product on the empty complete profiles.
