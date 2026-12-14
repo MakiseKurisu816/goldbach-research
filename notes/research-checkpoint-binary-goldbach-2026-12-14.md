@@ -58,6 +58,8 @@ The [Liouville criterion and directed replay](quarter-rough-liouville-binary-cri
 - **Centered finite criterion.** The [composite-only signed sum](centered-composite-liouville-criterion.md) has two finite rank cutoffs and an independently replayed error budget. The needed signed lower bound is still open.
 - The [partial Richert cancellation](tagged-rank-four-richert-alternative.md#a-partial-same-row-cancellation-of-the-semiprime-payment) covers at least 26.5% of one marked semiprime packet, not all semiprimes.
 
+- **Complete marked-packet removal.** The [sharper Richert bound](richert-complete-semiprime-packet-removal.md) removes all semiprimes with smaller exponent in (.13,.18) from the payment and retains a positive prime-plus-remaining-semiprime lower bound. The remaining semiprimes are not removed.
+
 ## Checked secondary result: factor-restricted exponent 0.699691
 
 The [1+1.699695 preprint](../papers/factor-restricted-goldbach-1.699695/README.md) extends to 1+1.699691 with the same analytic inputs, signed chart at 0.7, and fixed thin-strip level 0.5881. This concerns sufficiently large even targets, without a new effective starting point.
