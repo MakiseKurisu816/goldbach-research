@@ -106,3 +106,41 @@ assert (R,C,R-C)==(42692886002295,41955731230660,737154771635)
 ```
 
 The certified difference is .0737154771635, leaving the displayed .0737154 after rounding. No positive lower bound for the prime-only term follows unless one separately controls the marked semiprime payment.
+
+
+## A partial same-row cancellation of the semiprime payment
+
+On the entire tagged rank-four source, let $`B_X`$ be the part of $`B_2`$ with least prime exponent in $`X=(.13,.14)`$. Let $`C`$ be the nonnegative contribution of $`-R`$ on rough squarefree ranks at least three. Then the Richert identity on the same reflected rows is $`A_4+B_2=[R,V_4^+]+C+o(1)`$. In this identity one can pay at least $`0.265 B_X`$ from $`C`$ (up to $`o(1)`$); $`B_X`$ is only one packet, not all of $`B_2`$.
+
+For every squarefree $`n`$ rough above $`N^{.13}`$, let $`J(n)`$ count actual prime pairs $`p,q\mid n`$ with exponents $`x\in X`$, $`y\in(.14,.18)`$, $`x+y<.315`$. Pointwise on rank at least three,
+$$
+-R(n)\ge .556 J(n)-2\,1_{\Omega(n)=7}.
+$$
+At rank three the third prime has exponent above .68 and the loss per tagged pair is at least $`(.535-x-y)/.395>.556`$. At ranks four through six the general loss is at least $`(\Omega-3).465/.395`$, and $`J\le2,4,6`$, respectively. At ranks four and five at least one label must lie outside the two small bands, since even all labels at .18 would have total exponent less than one. At rank six, if all six lie in the bands with at least two in $`X`$, an eligible pair would force total exponent below $`.315+.14+3(.18)=.995`$, impossible centrally for large $`N`$; if only one lies in $`X`$, $`J\le5`$. At rank seven $`J\le12`$ and the displayed error suffices. Rank at least eight is impossible on this rough support.
+
+On the actual rows the pair is lower-sieved via the quotient $`n/(pq)`$ at cutoff .13. In the third modulus group combine the two tags, and use the same two-free-factor mechanism as above at total exponent $`\min(.89-x-y,.41625+.6(x+y))`$. The $`B_X`$ upper bound uses one mark in the second modulus group at total exponent $`.5+x/2`$; the cofactor sieve may use half of its remaining level. These are physical lower and upper bounds; no independence between the two arms is assumed. For the reverse rank-seven error, the angular mass of the genuine rank-seven source is at most $`.09^6/(6!\,7!\,.13^6\,.22)<1.38\cdot10^{-7}`$. On the reflected side the tagged rank-four factor has amplitude at most .44 and is rough at exponent .09; the ordinary product upper sieve at level .25 costs at most $`8`$, so the entire error before its factor of two is at most $`.44\cdot8\cdot1.38\cdot10^{-7}+o(1)`$.
+
+A directed replay gives the marked pair lower price .02707462947514 and the $`B_X`$ upper price .05635210009594, both per $`D_3`$. Hence $`C/D_3>.0149516`$ in the limiting lower-bound sense, using $`D_3>.0095425`$. It follows that $`C\ge .265 B_X+o(1)`$. Combining this with the original directed receipt yields $`A_4+B_2>.0008461`$, and also $`A_4+B_2-.25B_X>.0007116`$. Neither implies a lower bound on $`A_4`$ by itself.
+
+~~~python
+M=100000; T=10**14; z=13000
+def up(a,b): return -(-a//b)
+def loglo(a,b):
+    p=(a-b)*T//(a+b); s=0
+    for j in range(1,15,2):
+        s+=2*p//j
+        p=p*(a-b)**2//(a+b)**2
+    return s
+F=[0]*32000
+for t in range(27000,31500):
+    l=min(89000-t-2,41625+3*t//5)
+    if l-t-2>2*z:
+        F[t]=2*M*loglo(l-t-2-z,z)//(l-t)
+U=J=0
+for x in range(13000,14000):
+    L=(M+x)//2
+    U+=up(2*M*T*(x+1-7000),39500*x*(L-x-1))
+    for y in range(14000,18000):
+        J+=F[x+y]//((x+1)*(y+1))
+assert (U,J,J*556//1000)==(5635210009594,2707462947514,1505349398817)
+~~~
