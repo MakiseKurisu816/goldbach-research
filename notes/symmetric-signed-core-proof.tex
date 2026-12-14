@@ -1,0 +1,252 @@
+\section*{A positive signed contribution from a symmetric subset of the finite composite square}
+
+Use the finite-square normalization
+$H_N=C_NN/(\log N)^2$, $L=\log N$, $\delta=10^{-30}$ and
+\[
+ [F,J]=H_N^{-1}\sum_{m+n=N,\,(n,N)=1} F(n)J(m),\qquad n,m>N/L^4.
+\]
+All statements are for individual even $N\to\infty$.
+Write $P$ for the prime indicator,
+$g(t)=3t_+^4-2t_+^6$,
+$Q(n)=\sum_{d\mid n}\mu(d)g(1-2\log_n d)$,
+$Q_*=\mu^2 Q\,1_{P^->L^{10}}$ and
+$W_k=\mu^2 Q\,1_{P^->N^\delta,\,2\le\Omega\le k}$.
+Use the preceding zero-slope transfer and angular bounds from the
+finite-square calculation. In particular $Q_*=P+W_k+C_k$, where
+the omitted absolute angular masses $d(|C_k|)$ are bounded by
+\[
+ \begin{array}{c|ccc}
+ k&7&9&25\\\hline
+ \eta_k&.005074&.000370&.000000000044
+ \end{array}.
+\]
+Here $d$ sums the measures
+$(h!)^{-1}\prod_{i=1}^h x_i^{-1}\,dx_1\cdots dx_{h-1}$ on
+$\sum x_i=1$ for fixed squarefree ranks. For the $k=7,9$ omissions
+one may sum all odd-rank absolute bounds from $k+2$ on and the
+finite-square axis bound $D_{25}(\delta)$.
+
+\paragraph{Actual subset.}
+Let $\mathcal S$ consist of squarefree integers $n>N/L^4$ with
+$P^-(n)>N^\delta$ and at least three prime factors. Denote the two
+least factors by $p<q$ and put
+\[
+ x=\log_Np,\quad y=\log_Nq,\quad T=x+y,\quad Y=1-T,\quad D=1/2-T.
+\]
+Require $T<1/4$, $y<D/2$ and
+$P^-(n/(pq))>N^{\max(y,Y/6)}$.
+These integers have ranks $3$ through $7$ because six further
+factors above $N^{Y/6}$ would force $n>N$. We show $Q<0$ there
+for sufficiently large $N$. Put $K=-Q\,1_{\mathcal S}$ and
+$K_<(n)=K(n)1_{n<N/2}$.
+For $k\in\{7,9,25\}$ the signed contribution to $[W_k,W_k]$ from
+the symmetric subset $\min(m,n)\in\mathcal S$ is exactly
+$2[-K_<,W_k]$. In the indicated order, its lower bounds are
+\[
+ \boxed{1.047,\qquad 1.329,\qquad 1.3518}\quad\text{up to }o(1).
+ \tag{1}
+\]
+This counts both signs of the other summand. The orientations are
+disjoint since unit rows have no diagonal for $N>2$.
+
+\paragraph{A common negative weight.}
+If $Y/6\le z\le D/2$ and $y<z$, impose
+$P^-(n/(pq))>N^z$. Define $c(T,z)$ as the minimum of
+\[
+ \begin{split}
+ c_3&=496T^4-1440T^3+1512T^2-672T+96,\\
+ c_5&=32(195Y-81/Y)z^2(Y-2z),\\
+ c_6&=46080z^3(Y-3z),\\
+ c_7&=\frac{92160z^4(Y-4z)}
+                {\sqrt{T^2+4z^2+(Y-4z)^2}}
+        \quad\text{only if }z\le Y/5 .
+ \end{split}
+\]
+It is strictly positive and nondecreasing in $z$; here
+$D/2\le Y/4$, and the seventh-rank term drops out above $Y/5$.
+On every surviving row
+\[
+ -Q(n)\ \ge\ xy\,c(T,z)+o(1).
+ \tag{2}
+\]
+The normalized prime angles $\log_n p_i$ differ from their
+$\log_N$ counterparts by $O(\log L/L)$ uniformly. For the
+pointwise verification below use normalized angles summing to one,
+and then restore $\log_N$ at this error. The normalized residual
+minimum is at least $z$, the normalized total of the two least
+angles differs from $T$ by $o(1)$, and if $z>Y/5$ rank seven
+is impossible on the original row. All lower bounds have positive
+margins at $T=1/4$, so this replacement also preserves the sign.
+
+At rank three the largest angle is greater than $1/2$. With
+$u=xy$ the value $-Q/(xy)$ equals
+\[
+ 768T^4-1920T^3+1728T^2-672T+96
+     +(-1152T^2+1920T-864)u+256u^2.
+\]
+This decreases through $u=T^2/4$, giving $c_3$.
+At rank four complementary pairing gives
+$Q=192\prod x_i(3-10\sum x_i^2)$.
+If $w$ is the product of the other two angles,
+$5Y^2/36\le w\le Y^2/4$, then
+$-Q/(xy)\ge192w(5T^2+10Y^2-20w-3)$.
+This concave quadratic takes its minimum at the larger endpoint
+since $65T^2-40T-7<0$. That value is
+$c_3+8T^2(3-2T^2)\ge c_3$.
+
+For rank five let $Z$ be the sum of independent centered uniforms
+of radii the five angles and $\psi$ its density.
+Integrating the fifth derivative of $g$ over the box gives
+\[
+ -Q=(720\,\mathbb E|Z|-72\psi(0))32\prod_i x_i .
+\]
+Deleting the first two uniforms decreases the absolute moment
+by Jensen and can only increase the central maximum. For the
+three remaining uniforms the smallest absolute moment and largest
+central density at fixed sum of radii $Y$ occur at equal radii:
+equalizing a pair changes its trapezoidal density by a function
+crossing once on the positive axis from positive to negative.
+This increases every centered interval probability; convolving
+with the other symmetric unimodal uniform preserves the comparison.
+Iterated equalization and continuity give the claim. For three
+uniforms of radius $Y/3$ direct integration yields absolute moment
+$13Y/48$ and central density $9/(8Y)$. Thus
+$-Q/(xy)\ge c_5$ since the other product is at least $z^2(Y-2z)$.
+At rank six $Q=-46080\prod x_i$, giving $c_6$.
+
+At rank seven $Q_4\le0$: five centered differences of $t_+^4$
+are $24$ times the convolution of five centered interval indicators,
+which is symmetric unimodal. The remaining two differences compare
+the value at the sum of the two radii with that at their absolute
+difference. Also $Q_6=720\cdot128\,\psi(0)\prod x_i$ with the
+corresponding seven-uniform density. If $S=\sum x_i^2$, its variance
+is $S/3$, so $\psi(0)\ge1/(2\sqrt S)$ by comparison with the
+uniform density of the same height, minimizing the variance.
+Now $S\le T^2+4z^2+(Y-4z)^2$, and the residual product is at least
+$z^4(Y-4z)$, giving $c_7$ from $-Q\ge2Q_6$.
+The product minima used here follow by transferring mass down to
+the lower bound on all but one coordinate.
+
+\paragraph{True two-tag lower sieve.}
+For any bounded, nonnegative, fixed-rank compact angular source $V$
+on the other arm, we have
+\[
+ [K,V]\ge A\,d(V)+o(1),\qquad
+ 2[K_<,V]\ge A\,d(V)+o(1),
+\]
+where
+\[
+ A=\int_0^{1/4}\int_{Y/6}^{D/2}
+ \frac{4(\min(T-\delta,z)-T/2)_+\,c(T,z)}
+             {z(D-z)}\,dz\,dT >1.3519 .
+ \tag{3}
+\]
+One may also take $V=P$, $d(P)=1$, or sum finitely many such
+sources. Here and below a compact source has polynomially large
+prime labels and piecewise Lipschitz angular coefficients with
+ordinary linear angle cuts, as in the fixed-rank product BV proof.
+
+For the proof, impose $pq\mid N-m$ and sieve the remaining quotient
+to $N^z$. Outside $Npq$ the local densities are $1/(s-1)$ for
+primes $s$. The prefactor for the marks is $1/\varphi(pq)$.
+Ordinary product BV on $V$ allows sieve level $D-\epsilon$ in
+exponent, since $T+D-\epsilon=1/2-\epsilon$. The combined modulus
+$pqd$ has at most divisor-power multiplicity; the usual Cauchy and
+trivial-discrepancy argument absorbs it. The fixed labels exceed
+$N^\delta$, so omitting $p,q$ from the quotient sieve changes the
+constant by $1+o(1)$. Repetitions and nonunit hits cost a power
+saving; on nonunit rows the opposing compact source has a large
+factor of $N$. In particular if the quotient sieve has allowed
+a repeated marked prime the corresponding exceptional integer lies
+among the $O(N^{1-\delta})$ integers with a squared factor above
+$N^\delta$, with bounded mark multiplicity. For the selected total
+the quotient cannot be one since $T<1/4$.
+Use narrow fixed exponent cells, then let their mesh and the level
+slack decrease. For $2\le D/z\le3$ the linear lower function gives
+\[
+ \frac{2e^{-\gamma}}{z}\,
+ \frac{2e^\gamma}{D/z}\log(D/z-1)=\frac4D\log(D/z-1)
+\]
+in units $d(V)H_N/\varphi(pq)$; before taking the slack limit use
+zero if the sieve ratio is below two. Restricting $m>N/2$ for
+$K_<$ halves the compact source mass, including the prime case,
+as follows by the PNT on the last prime. The opposite endpoint
+cut $n>N/L^4$ costs $o(H_N)$, or may be kept throughout.
+
+Use (2) by taking the initial weight $c(T,z_0)$ at
+$z_0=\max(y,Y/6)$ and all nonnegative increments of $c$ as the
+survival cutoff increases to $D/2$. A row is charged only for
+the layers it survives, and the two least marks are unique.
+The step at $Y/5$ is taken on the higher-cutoff side.
+This can first be done on finite lower step partitions, using
+the smallest valid weight on each parameter cell. Passing to the
+limit is harmless on the compact domain; at $z_0=y$ require a
+strictly larger third factor, as ensured by squarefreeness.
+Integration by parts uses the vanishing of the sieve lower at
+$D/2$ and derivative $-4/[z(D-z)]$. In the two harmonic prime
+measures $dx\,dy/(xy)$ the factor $xy$ cancels. For fixed $T,z$
+the allowed $y$-interval is $(T/2,\min(T-\delta,z))$, giving (3).
+
+\paragraph{Upper price on the same selected rows.}
+On these rows $|Q|\le500xy+o(1)$.
+Indeed on ranks three and four the two-difference estimate
+$|Q|\le24\cdot2^hxy$ suffices. At rank five use the sign already
+proved and $|Q|\le2Q_6\le720\cdot32\,xy/(27\sqrt3)$ by the
+variance bound and AM--GM on the last three factors. At rank six
+the estimate is $46080xy/4^4$. At rank seven the deterministic
+step bounds from four and six tags, with remaining antichain
+numbers $2$ and $1$, yield at most
+$(3\cdot384\cdot2/25+2\cdot46080/625)xy$ since the two or four
+least remaining coordinates have mean at most $1/5$.
+Each constant is below $500$.
+
+Use just the initial sieve level $z_0$ in the preceding two-tag
+calculation. The linear upper for $D/z_0\in[2,3]$ gives $4/D$.
+Consequently
+\[
+ [K,V],\quad 2[K_<,V]\ \le\
+ 500\,d(V)\int_0^{1/4}\frac{4\min(T/2,1/4-T)}{1/2-T}\,dT+o(1)
+ =500\log(9/8)\,d(V)+o(1)<60d(V)+o(1)
+\]
+for nonzero source mass, with the non-strict version in general.
+The source can be $|C_k|$ by first cutting its rank and small
+coordinates off and then removing these cuts using the true
+uniform tails with the opposite fixed roughness $N^\delta$.
+For comparison, the one-mark bound on all ranks through seven
+from the finite-square proof was $7000$, not $60$; the new
+constant applies only to this two-tag region.
+
+\paragraph{Signed conclusion and remaining problem.}
+The compact transfer gives $[K_<,Q_*]=o(1)$: the extra interval
+and the least-tag linear angle gates are legitimate fixed-rank
+product cuts. For example with label boxes of relative width
+$L^{-C}$ a box hitting a linear angle boundary fixes one label
+to an interval of the same order of relative width, after the
+other labels are fixed. Its integer-count error is absorbed by
+taking $C$ large since each such label is polynomially large.
+It follows that
+\[
+ 2[-K_<,W_k]=2[K_<,P]+2[K_<,C_k]+o(1)
+    \ \ge\ A-60\eta_k+o(1),
+\]
+proving (1). The identical oriented estimate $[-K,W_k]$ holds
+without restricting to the smaller side, but the two estimates
+must not be added. If the total square fails to exceed its
+sufficient threshold $e_k$, its disjoint symmetric complement
+must contribute at most $e_k-(A-60\eta_k)+o(1)$. No lower bound
+excluding that cancellation is proved here.
+
+\paragraph{Directed check.}
+The script \texttt{conductor\_signed\_core.py} substitutes
+$z=Y/6+u(1-4T)/12$ and uses $128^2$ rational cells in $(4T,u)$.
+On $T\in[a,b]$, $z\in[z_{\rm lo},z_{\rm hi}]$ use $b,z_{\rm lo}$
+for $c_3,c_5,c_6$, as $c_3$ decreases and $c_5,c_6$ increase in
+$Y,z$ on the stated domain. If $5z_{\rm lo}>1-a$, the seventh
+term is absent; otherwise take
+$w=\min(z_{\rm lo},(1-b)/5)$, lower product
+$w^4(1-b-4w)$ and upper square root
+$\sqrt{b^2+4w^2+(1-a-4w)^2}$, rounded upward by integer square root.
+The denominator bound uses $z_{\rm hi}(1/2-a-z_{\rm hi})$.
+The directed lower result is
+$88604597636432253/65536000000000000$.
+
