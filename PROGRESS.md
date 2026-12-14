@@ -16,7 +16,7 @@ The [joint directed estimates](notes/joint-directed-gap-strips.md) separately bo
 
 ### An ordinary rank obstruction on genuine reflection entries
 
-The [matrix estimate](notes/joint-mask-rank.md) rules out bounded rank-\(N^{.008-\epsilon}\) masks as accurate approximants on the measured reflected-prime entries and finds fully observed rectangular submatrices with rank exponent \(.008\). It uses real prime-versus-composite rows and the actual signed divisor prefix. This is an ordinary matrix-rank obstruction, not tensor subrank or a lower bound for the original prime-pair count.
+The [matrix estimate](notes/joint-mask-rank.md) rules out bounded rank-\(N^{.008-\epsilon}\) masks as accurate approximants on the measured reflected-prime entries and finds fully observed rectangular submatrices with rank exponent \(.008\). It uses real prime-versus-composite rows and the actual signed divisor prefix. This is an ordinary matrix-rank obstruction, not tensor subrank or a lower bound for the original prime-pair count. The [single fully observed rectangle](notes/single-rectangle-rank.md) strengthens this to unrestricted approximants with a fixed relative squared-error tolerance, through an independently bounded operator norm on the original domain. The corresponding signed-column tests have no sign restriction on the other endpoint.
 
 ### Actual quotient signs and a finite angular-rank reduction
 
