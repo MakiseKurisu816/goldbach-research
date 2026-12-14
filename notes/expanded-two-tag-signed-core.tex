@@ -1,0 +1,111 @@
+\paragraph{Enlarging the two-tag region without using the three-tag rows.}
+Keep $x<y$, $T=x+y<1/4$, $Y=1-T$, $D=1/2-T$, $y<D/2$,
+$\delta=10^{-30}$ and all squarefree and endpoint conventions from
+the preceding symmetric two-tag receipt. Define $\mathcal S_2^+$
+by requiring rank $3$ through $7$ and replacing the residual least
+factor threshold $Y/6$ by $D/3$:
+\[
+ P^-(n/(pq))>N^{v_0},\qquad v_0=\max(y,D/3).
+\]
+It contains the old sector since $D/3\le Y/6$. The third least
+exponent $w$ is $>D/3$, whereas the three-tag sector requires
+$w<(\tfrac12-T-w)/2$, equivalently $3w<D$. The four-tag sector
+with fourth exponent $r$ satisfying $13r<2(Y-w-r)$ is disjoint
+as well: it would require $17w<15r+2w<2Y$, while
+$w>\max(T/2,D/3)\ge Y/8$. A two-label extension with $y>D/2$ is
+also disjoint. Put $K_2^+=-Q1_{\mathcal S_2^+}$ and select the
+smaller member as before. We obtain
+\[
+ 2[-K_2^+1_{n<N/2},W_{25}]>1.75211+o(1).
+\]
+The enlarged sector replaces, rather than adds to, the old bound.
+With the separate three-label bound $.44045$ this gives a signed
+contribution exceeding $2.19256+o(1)$ on their disjoint union.
+
+\paragraph{Valid lower weight on genuine ranks.}
+For each layer $v_0\le v\le D/2$, all earlier lower functions
+$c_3,c_5,c_6,c_7$ and their minimum $c(T,v)$ are unchanged.
+Indeed $v_0\ge Y/8$ by $y>T/2$ and
+$\max(T/2,D/3)\ge Y/8$ (split at $T=1/5$).
+The only earlier estimate using the larger initial cutoff was
+the rank-four product interval. Its lower endpoint can now be
+$7Y^2/64$; the concave quadratic is still minimized at $Y^2/4$
+since $5T^2+45Y^2/16-3<0$ on $0\le T\le1/4$.
+The rank-five, six and seven residual product bounds already
+use the variable $v$. The upper $500xy$ bound on ranks three
+through seven remains valid, and the upper sieve at $v_0$ always
+has $2\le D/v_0\le3$. Thus the price against compact opposing
+weights is still at most $500\log(9/8)<60$, with the same extension
+to the omitted $|C_k|$ by uniform tails and axes.
+
+\paragraph{Gross lower and removal of inadmissible ranks.}
+Initially include all survivors of the lower linear sieve, with no
+rank restriction. Assign the weight
+$xy\,c(T,\min(D/2,\log_N P^-(n/(pq))))$.
+It is a lower bound for the selected weight on ranks three to
+seven up to $o(1)$ per row, and all weights and cuts involved are
+on fixed compact angular regions. The total number of such rows
+with a prime opposite is $O_\delta(H_N)$ by the same upper sieve,
+so this error is $o(H_N)$. The earlier linear lower at level $D$
+after a limiting downward slack now has $D/v\le3$ throughout.
+The identical positive-layer calculation, including the endpoint
+weight at $v_0$, therefore gives the gross lower
+\[
+ A_2+\int_0^{1/4}\int_{D/3}^{Y/6}
+ \frac{4(\min(T-\delta,v)-T/2)_+c(T,v)}{v(D-v)}\,dv\,dT ,
+\]
+where the original $A_2$ has directed lower bound
+$88604597636432253/65536000000000000$.
+This is one integral split into two ranges, not an attribution
+of the extra integral solely to the added rows.
+
+As the residual is rough to at least $Y/8$, at most seven further
+factors are possible. For a residual of rank $j=6,7$ the initial
+sieve has assigned positive weight although these rows are not in
+$\mathcal S_2^+$. This is paid even for total rank eight, where
+$Q$ itself vanishes. The residual least exponent is at most
+$Y/j\le Y/6$. Thus the assigned coefficient before $xy$ is
+at most $c_7(T,Y/6)\le 51Y^4$, since the denominator there is
+at least $\sqrt2Y/3$.
+Write $b=\max(T/2,D/3)$. For $jb<Y$, the residual angular
+volume is at most
+\[
+ \frac{(Y-jb)^{j-1}}
+ {(j-1)!j!b^{j-1}(Y-(j-1)b)} .
+\]
+This uses the minimum product $b^{j-1}(Y-(j-1)b)$, and zero
+volume for $jb\ge Y$. The three restrictions $x>\delta$, $x<y$,
+$y$ at most the residual least exponent leave a $y$-interval of
+length at most $\min(T/2,(Y/j-T/2)_+)$. The factor $xy$ cancels
+the two tagged harmonic denominators.
+Use the true upper price $8$ against a prime by ordinary product
+BV on this compact spurious-rank source. Its restriction to
+$n<N/2$ halves the principal density, cancelling the factor two
+in the symmetric subset. Thus an upper on each spurious payment is
+\[
+ 8\!\int_{\substack{0<T<1/4\\jb<Y}}
+ \min(T/2,(Y/j-T/2)_+)\,51Y^4\,
+ \frac{(Y-jb)^{j-1}\,dT}
+ {(j-1)!j!b^{j-1}(Y-(j-1)b)} .
+\]
+No such price is asserted against a general opposing weight.
+
+\paragraph{Directed replay.}
+The new integral uses $v=D/3+uT/6$ on the unit $u$ interval.
+The script \texttt{conductor\_two\_extension.py} takes $512^2$
+rational cells in $(4T,u)$ and replaces $\delta$ by $10^{-6}$
+only for the gross lower. Endpoints and all directions follow the
+earlier two-tag checker, now with Jacobian $T/6$.
+For each $T$-interval $[a,a']$ the upper overcount uses
+$b_{\min}=\max(a/2,(1/2-a')/3)$, upper $Y=1-a$ in numerators,
+lower $Y=1-a'$ in the product denominator, and the larger of the
+possible $y$-lengths bounded by
+$\min(a'/2,((1-a)/j-a/2)_+)$.
+The extra integral is at least $.400436796962$ and the two
+overcounts are less than $.000316953$ and $.000000059$.
+The resulting prime test gives $2[K_2^+1_{n<N/2},P]>1.75211865+o(1)$.
+Apply the compact zero-slope transfer to the actual
+$K_2^+1_{n<N/2}$ and subtract $60\eta_k$ as in the original proof.
+This yields lower bounds $1.4476,1.7299,1.75211$ for $k=7,9,25$
+respectively. No sign is inferred on the disjoint complement.
+
