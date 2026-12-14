@@ -24,7 +24,7 @@ The [moving-prefix estimate](notes/maximal-primitive-prefix.md) permits each tru
 
 ### A positive net on complete rows of the composite remainder
 
-The [complete-row estimate](notes/selberg-positive-rows.md) gives a strict positive lower bound on one genuine six-prime sector, with no restriction on the other endpoint. It retains the same joint mask and removes the negative double-hit overlap exactly. This is a local contribution; the sign and magnitude on the complement remain open.
+The [complete-row estimate](notes/selberg-positive-rows.md) gives a strict positive lower bound on one genuine six-prime sector, with no restriction on the other endpoint. It retains the same joint mask and removes the negative double-hit overlap exactly. This is a local contribution; the sign and magnitude on the complement remain open. The [separated-cone formula](notes/selberg-separated-cone.md) extends the same incidence budget to a specified whole angular region and also gives a strictly negative complete incident family. The earlier positive box is contained in this calculation, not an additional term. Two disjoint endpoint sectors can still have overlapping incident rows.
 
 ### The last fixed-bin right-triple mixed term
 
