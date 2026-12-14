@@ -1515,6 +1515,37 @@ To evaluate that comparison mass, use inclusion–exclusion over $d\mid\mathrm{r
 If $g_I(N)=0$, (43.1) forces $C_I(N)\ge(.54461-o(1))B_I$. Choose the primorial step through primes $\le L/\sqrt{\log L}$, for which $k=N^{o(1)}$ and $S_k(N)/\mathfrak S(N)=1+o(1)$ uniformly (the omitted primes dividing $N$ have reciprocal sum $O(1/\sqrt{\log L})$). Then the average in (43.2) drops by at least $(.19058-o(1))B_I$ from $C_I(N)$. This is a necessary signed spike at the fixed null, not an exclusion of an isolated spike. The numerical statement concerns prime–semiprime differences, not the $8B$ retained-row floor.
 
 
+
+**Unconditional large-stride addendum.** The same necessary spike can also be obtained without GRH, at the cost of averaging over strides near $N/L^{9+\epsilon}$ instead of allowing every stride including short ones. Fix $0<\epsilon<1$ and let $H=\lceil L^{2+\epsilon}\rceil$, $Q=\lfloor N/L^{9+\epsilon}\rfloor$. Formula (43.2) holds unconditionally for all but $o(Q)$ even $Q<k\le2Q$. Indeed, write $W_k(x)=\sum_{j\le H}\vartheta(x+kj)$ with $\vartheta(n)=(\log n){\bf1}_{n\ {\rm prime}}$ and $U_k(x)=k{\bf1}_{(k,x)=1}/\varphi(k)$. For $J=[N/5,4N/5]\cap\mathbb Z$,
+$$
+\sum_{Q<k\le2Q}\sum_{x\in J}|W_k(x)-H U_k(x)|^2\ll QNHL .
+$$
+The diagonal in $W_k^2$ is $O(QHNL)$. For $i<j$ switch to $y=x+ki$, replace the shifted interval by $J$ and apply Siegel–Walfisz in $y+(j-i)k$ as $k$ varies: the stride $j-i$ is at most $H$. When $\vartheta(y)$ is nonzero, $y$ is a prime greater than $j-i$, so the contribution has main term $Q|J|(j-i)/\varphi(j-i)$. The sum of endpoint costs over the pairs is $O(Q^2H^3 L^2)$; the Siegel–Walfisz savings absorb any fixed log powers. Put $C_0=\sum_{r\ge1}\mu^2(r)/(r\varphi(r))$. From $\sum_{d\le u}d/\varphi(d)=C_0u+O(\log(2u))$ (expand over divisors) the total off-diagonal main term is $Q|J|C_0H^2+O(QNH\log H)$. For the cross term $\sum_x U_k W_k$, every surviving prime $x+kj$ is greater than $k$ and hence lies at a unit $x$; use the ordinary prime number theorem for the shifted interval. For $U_k^2$, complete periods give $|J|k/\varphi(k)+O(k(k/\varphi(k))^2)$. Together these subtract the off-diagonal main term, up to $O(QNHL)$, proving the bound.
+
+All but $O(Q/L^{\epsilon/2})$ strides now have square error $O(NHL^{1+\epsilon/2})$. Cauchy–Schwarz against $A_N$ and $|A_N|$ as above costs $o(N/L)$ in logarithmic prime units. In the main term use ordinary Siegel–Walfisz for divisors $d\mid k$ up to $L^8$, for primes and with the smaller semiprime factor fixed. Averaging over $k$, the larger divisors cost $O(N\log(L^8)/L^8+\log Q)$ before multiplication by $k/\varphi(k)$, using
+$\sum_{d\mid k,d>L^8}(N/d+1+N/\varphi(d))$ and divisibility frequency at most $2/d$ in the averaging bound. Thus except on $O(Q\log L/L^5)$ strides the cost before that multiplication is at most $N/L^3$. The same cutoff-freezing also applies, since $2QH\ll N/L^7$. This proves (43.2) on this family without GRH. Taking $k$ divisible by the primorial through $y=(\epsilon/4)\log L$ leaves enough good strides ($\prod_{\ell\le y}\ell\le L^{\epsilon/3}$), and $S_k/\mathfrak S(N)\le1+o(1)$ there. So the signed drop of $(.19058-o(1))B_I$ is also necessary **unconditionally** for these larger translated strides. This does not remove the remaining singleton-exclusion problem.
+
+
+### Forty-fourth checkpoint: direct full Rosser support cannot reach 1+1.699 in the repriced ledger
+
+This is a restriction on one **certificate family**, not an upper bound for the arithmetic count or for sieve methods in general. Keep the receipts and maximum marker budget of checkpoint 35; add checkpoint 41's stronger ordinary singleton and pair prices. For the twenty nonincreasing prefix penalties allow every original adjacent fee and every new directed integral between prefix endpoints: shortest paths give the smallest cumulative fees. Summation by parts shows that these cumulative minima dominate any of those fee options for nonincreasing penalties; relaxing the penalties afterward is favorable to the proof.
+
+Also allow a new direct upper-sieve price in each angular cell. At any candidate level $T$ the standard, full ordinary Rosser support must pack **every** admissible decreasing word by the medium-modulus walls with all data anchors taken from the original prime factors and their products. The anchor and grouping are allowed to change for each modulus. For a three-prime cell with exponents $x_1+x_2+x_3=1$, write $n$ for an anchor, so $n$ is one of $x_i,1-x_i$. In the favorable three-wall relaxation, the grouped exponents $q,s,r$ of a saturated word satisfy
+$$
+q+s+r=T,\qquad q\le n,\qquad 2n+s+2r\le1,\qquad
+23/64+n+q+4s+2r\le2.
+$$
+Hence $r\le1-T-n$ and $2T-1\le s\le105/128-T$, so $T\le233/384$. Any additional Weil restriction only makes the obstruction stronger; none is needed below. The function in the standard direct charge $4A_+(T/z)/T$ has $A_+\ge1$. If the sieve cutoff $z<T/5$, then $A_+(T/z)\ge A_+(4)>1.06$, so even the largest allowable $T$ gives no reduction below the ordinary rate $K=6.633834718896$.
+
+For each $m\in\{5,7,11,13,19\}$ take $m-1$ marks just below $T/m$ and fill the remaining mass with sufficiently many much smaller marks. Admissible words can approach $T$ in this way, satisfying the odd-prefix Rosser cubes. At a lower grid level $t<T$, set $\beta=t/m$ and $j=\lceil(105/128-t)/\beta\rceil-1$. At most $j$ large marks fit in $s$; therefore some $i=0,\ldots,m-1-j$ must satisfy
+$$
+i\beta\le n\le1-t-(m-1-j-i)\beta .
+$$
+Use these tests only when $j\beta<2t-1$ (discarding tests favors the proof). For each $m$ these are separate necessary conditions and may use different anchors. Reflect the intervals to account for anchors $1-x_i$ and intersect the resulting unions on the simplex inside each cell. For the grid $4/K,.604,.605,.606,233/384$, give all cells that could pass at a given lower endpoint the whole reciprocal-level discount up to the next endpoint. Optimistically give **all** ranks above three the maximum discount regardless of feasibility. Give the markers their original maximum rate, even alongside these favorable direct savings. The excluded $rq$ sector near $b=.699$ has both original anchor exponents above $.411$, so $n\le1-T$ prevents a better direct price there in this model.
+
+The [replay](papers/factor-restricted-goldbach/verify_direct_rosser_cap_699.py), using the pinned archive in checkpoint 35 and the checkpoint 41 replay, checks the interval tests and these optimistic discounts in rational arithmetic. A linear optimizer proposes a dual and the replay verifies all 218 column inequalities after rounding. It gives exact pre-exclusion cap $2374939302559549/10^{15}=2.374939302559549$, below $6.633776680679\log(1/.699)$ by more than $.0006462$. Thus varying the weights and the anchor from modulus to modulus cannot obtain $1+1.699$ by this direct full-support repricing alone. A different support, a genuinely new bilinear or Heath–Brown decomposition, sharper lower rows, or a new estimate in the excluded sector is not covered. The achieved asymptotic result remains $1+1.699900$.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
