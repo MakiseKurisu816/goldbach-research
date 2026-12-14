@@ -1900,6 +1900,22 @@ Finally use the factorized linear price $\rho=896/249$ of checkpoint 45 for both
 
 
 
+
+**A direct rank-seven mixed comparison.** The lower endpoint in (51.1) can be raised to **$48.05475+g/B-o(1)$**, without changing the upper endpoint. On rank seven take the three least marks $a<b<u$, and again write the marked function as $C\mathbb E(x+T)_+$ with $C=192abu$ and $Y$ the remaining exponent. For the four residual coordinates $y_1\le\cdots\le y_4$, let $A(x)=D_{y_1,y_2}x_+(x)$. It is the convolution of the first two interval indicators and is bounded by $\min(2y_1,(y_1+y_2-|x|)_+)$. With $d=y_4-y_3$, the negative fourth difference at $T$ is bounded by $A(T+d)+A(T-d)$. If both terms are nonzero, use $|T+d|+|T-d|\ge2|T|$ and $2(y_1+y_2)\le Y$; if at most one is nonzero use $2y_1\le Y/2$. In either case the sum is at most $Y-2\min(|T|,Y/4)$. Conditional on the two smaller shifts, the remaining shift is uniform on an interval of radius $u$; the mean of $\min(|T|,Y/4)$ is minimized on the centered interval and is at least $u/2$ since $Y\ge4u$. Therefore the true rank-seven magnitude is bounded by $C(Y-u)$ on the marks.
+
+Apply the same tagged Selberg comparison of checkpoint 50 to this deterministic envelope, with $V_+$ on the first arm, instead of Cauchy–Schwarz on rank seven. The directed angular price per unit mass of $V_+$ is at most
+$$
+16\int_4^\infty\frac{(s-1)\Delta(s)}{\min(1,(s-3)/4)}\,ds < 1.376.
+$$
+One rational upper uses a grid of width $1/1000$ to $100$, the right endpoint in $s-1$, both left endpoints for $\Delta$ and the cutoff factor, and the tail bound $48/100^2$; upward rounding in $10^{-15}$ units gives $1.375860893508511$. Hence the actual mixed rank-seven term satisfies $[V_+,|V_7|]/B\le1.376\,d(V_+)+o(1)$.
+
+Let $H=|V|{\bf1}_{\Omega\ge9}$. The ordered bracket is symmetric and has nonnegative underlying row weights, so $[H,H]\ge2[V_+,V_{-,\ge9}]$. The four-marker bound $[H,H]/B\le.067^2+o(1)$ proved for that full tail therefore halves the charged higher-rank cross term. In the lower endpoint calculation this replaces $2(.248)(.067)$ by $2(1.376)(.002195)+.067^2$. With $\rho=896/249$ the remaining positive margin above $48+g/B$ is at least
+$$
+(16-2\rho)(.00921)-2\rho(.002195)-2(1.376)(.002195)-.067^2
+ =340824991/6225000000>.05475 .
+$$
+Dropping only $g\ge0$ gives the stronger unconditional composite-square floor. It is still below the sufficient level $48.23299B$.
+
 ### Fifty-second checkpoint: a genuine two-tag composite lower bound on the reflected prime line
 
 Use the interval and full binary normalization $B_I=\mathfrak S(N)|I|/(\log N)^2$ of checkpoint 43. Write scaled prime exponents as $x=7\log_N p$. With $d=1/2000$ and $e=1/4000000$, for every sufficiently large even $N$ there are at least
