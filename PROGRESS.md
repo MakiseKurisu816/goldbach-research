@@ -1809,6 +1809,48 @@ $1-2/p^2-(p-1)(p^{-s}+p^{-t})/p^2$ there, as in checkpoint 46. At $p\mid N$ the 
 This covers an additional band of bilinear tests; it does not establish a sign for the mixed strip–prime term. In particular it leaves configurations in which the source factors are all too large to furnish the small Type II variable.
 
 
+
+**Remaining source configurations.** In the Heath–Brown prime decomposition, take order $r\ge100$ (or sufficiently large compared with the bottom of the Type II range) and use smooth dyadic boxes. Any subproduct with exponent in a closed subinterval $[\delta,\beta]\subset(0,1/72)$ can be removed by (49.1). If $2\delta<\beta$, then, outside those removable boxes, all slots of exponent at most $\beta$ have combined exponent less than $\delta$, by greedily accumulating slots until the sum first reaches $\delta$. For sufficiently large $r$ this includes all Möbius slots. A free slot of exponent above $9/19+\epsilon$ can also be removed by (48.1): fix the complementary divisor $q\le N^{10/19-\epsilon}$ and freeze the smooth free-slot weight and logarithm across the central window. Thus the remaining boxes have at least three large free slots, all in $(\beta,9/19+\epsilon)$, with exponent sum $1-O(\delta)$; in the three-slot case each is greater than $1/19-2\epsilon-O(\delta)$. This identifies a surviving range, not an estimate in that range.
+
+
+### Fiftieth checkpoint: a nonnegative two-composite test with ranks two through five
+
+Use the original smooth primitive line and normalization $B$ of checkpoints 36–38, not the narrow spectral band. Put
+$$
+Q_4(m)=\mu^2(m)\sum_{d\mid m}\mu(d)(1-2\log_m d)_+^4,\qquad
+F_4=Q_4\,{\bf1}_{2\le\Omega\le5},\qquad V=Q_4-P-F_4 .
+$$
+Both arms of $[F_4,F_4]$ now have explicit nonnegative weights on actual composites of ranks two through five. The following uniform bounds hold without GRH:
+$$
+ \frac gB\ \ge\ \frac{[F_4,F_4]}B-48.560432+o(1),\qquad
+ \frac{[P,F_4]+g}B\ \le\ 8.083771+o(1).
+\tag{50.1}
+$$
+For the single-prime arm a sufficient upper threshold is $[P,F_4]/B<7.9709249$ with fixed margin. This is not an estimate of the still missing positive square lower bound.
+
+**Reduction and signed angular price.** With $D_h$ denoting the centered difference in the $h$ prime-log coordinates, the quartic on even rank equals $\tfrac12D_h(x^4)(0)$, and on odd rank equals $\tfrac12D_h(x^4\operatorname{sgn}x)(0)$. Ranks two through five are nonnegative by the nonnegative derivatives, as measures, of $x_+^4$ through order five; even ranks six and above vanish. On rank seven the first five differences give a constant times the convolution of five centered interval indicators, even and decreasing on the positive axis. The last two differences are therefore nonpositive. The angular signed mass $v=d(V)$ lies in $(-.0152,0]$: its odd-rank terms beginning at $h=7$ alternate with absolute values
+$$
+\frac{4\,2^h}{\pi h!}\int_0^{\pi/2} t^h\frac{\cos^3 t}{\sin^5 t}\,dt.
+$$
+This follows by Laplace transform in the total exponent and the integral of $\sin(x\xi)-x\xi+(x\xi)^3/6$ against $(48/\pi)\xi^{-5}\,d\xi$. The ratio of terms two ranks apart is at most $\pi^2/((h+1)(h+2))$. At $h=7$ use $\sin t/t\ge\cos^{1/3}t$ to majorize the integrand by $t^2\cos t$, whose integral is $\pi^2/4-2$.
+
+**Three marked factors control the remaining square.** Mark the three smallest exponents $a_1<a_2<u$, put $Y=1-a_1-a_2-u$, and $s=Y/u$; on the tail $s\ge4$. Write $C=192a_1a_2u$. On residual arguments the three differences of $x_+^4$ are $C\mathbb E(x+T)_+$ for the sum $T$ of three independent symmetric interval shifts. The second-moment identity in checkpoint 45 bounds the total residual squared difference by $2C^2Y$ by Jensen. The one-slot term alone is $C^2Y$ since $|T|\le Y$, leaving at most $C^2Y$ for the actual residual even ranks $\ge4$. Use an opposite-arm Selberg square of cutoff $N^{c(s)u}$ with $c(s)=(1-\eta)\min(1,(s-3)/4)$ and let $\eta\downarrow0$ after the limits. The marked modulus exponent is less than $1/2$, because with $\vartheta=1+a_1/u+a_2/u<3$ it is $(\vartheta+2c(s))/(s+\vartheta)$.
+
+More explicitly, on fixed compact angular cells the mark-dependent Cauchy weight is the square root of the residual second-moment bound divided by the opposing Selberg price $1/(c(s)u)$. Apply Cauchy on both arms, majorize the marked factor by summing all eligible three-prime tags with the nonnegative Selberg square, and use ordinary product BV on the other arm. The true three least exponents supply their tag with square equal to one; all extra tags are nonnegative. Refine the fixed compact mesh and then remove the low-coordinate axes using the Fourier-prefix estimate as in checkpoint 38 (the quartic cutoff has faster Fourier decay). This gives $[|V|,|V|]/B\le b_4^2+o(1)$, where
+$$
+b_4=16\int_4^\infty\sqrt{s/\min(1,(s-3)/4)}\,\Delta(s)\,ds,\qquad
+\Delta(s)=\frac1{(s+1)^2}-\frac2{(s+2)^2}+\frac1{(s+3)^2}.
+$$
+For the angular positive part $d(V_+)$, discard the nonpositive rank seven, so the residual even rank is at least six. The corresponding bound is $16\int_4^\infty\sqrt{M_{\rm even\ge6}(s)}\,\Delta(s)\,ds$, where $M$ is the residual density of checkpoint 45. These integral forms follow by substituting $a_1=ux$, $a_2=uy$, $u=1/(s+1+x+y)$ and integrating $0<x<y<1$. The Jacobian before conversion to the reciprocal angular measure is $u^4$. The recurrence of checkpoint 45 on mesh $1/16$ to $100$, and $\Delta(s)=6\int_{[0,1]^2}(s+1+x+y)^{-4}\,dx\,dy$, give directed bounds $b_4<.509$ and $d(V_+)<.00808$. Use right endpoints for the numerators, left endpoints for $\Delta$ and the sieve cutoff, and add the tail bound $96\int_{100}^{\infty}s^{-7/2}ds=.000384$ to each. The resulting rational upper grid sums are $.508735632809432$ and $.008070795958446$.
+
+**True-line moments and final bounds.** Ordinary product BV gives $[Q_4,Q_4]/B=64+o(1)$, $[P,Q_4]/B=8+o(1)$ and $[Q_4,V]/B=8v+o(1)$. For the product step, first restrict the test arm to bounded ranks and coordinates bounded away from zero, then separate smooth angular boxes and apply product BV to the squarefree expansion on the other arm. The principal computation is the one in checkpoint 45, now with fourth logarithmic power, giving normalized factor $8$ rather than $4$. Axis removal on both arms uses the same prefix bound with the quartic Fourier decay. The all-rank factorized upper of checkpoint 45 prices $[P,V_\pm]/B$ by $(896/249)d(V_\pm)+o(1)$. Finally,
+$$
+\frac{[F_4,F_4]}B=48-16v+\frac gB+
+          \frac{2[P,V]+[V,V]}B+o(1).
+$$
+Insert $|v|<.0152$, $d(V_+)<.00808$, $d(V_-)<.02328$ and the bound on $[|V|,|V|]$. This gives (50.1) and the sufficient prime upper threshold. The independent angular prediction for the positive square is $(7-v)^2\ge49$; it is not a lower bound on any actual fixed target, and the small relative gap is not a probability of success.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
