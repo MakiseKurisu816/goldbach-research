@@ -828,6 +828,61 @@ $
 $
 On $[.001,.03]$, ordinary level $t=1/2$ gives $.05994883B$. Even granting an arbitrary-square prime distribution estimate up to $t=153/256$ gives $.04981045B$, already larger than the current $.04967994B$ upper charge on the full range. The numbers use the primitive $64(-t\log(t-u)-u)$ evaluated at the two endpoints. The larger hypothetical distribution budget is not claimed, or provided by the existing factorized linear-sieve transfer. This benchmark does not rule out signed least-factor subtractions, estimates that exploit cancellation among larger moduli, or a different primality certificate.
 
+### Twenty-eighth checkpoint: a two-tag decrement on the same retained rows
+
+A second least-prime tag reduces the upper charge $2[H_s,P_0]$ on the **same** rows, without adding an independently supported witness. A directed calculation certifies a saving above $.00000256B$. The twenty-third checkpoint's overlap and its existing one-tag saving are unchanged, and the retained lower bound improves to
+$
+ [J,J]/B\ \ge\ 7.950143-o(1).
+$
+This remains below $8$ and does not imply prime-pair positivity.
+
+**Double Buchstab decomposition.** Put $U(y,z)=e^{-\gamma}F(y/z)/z$ and $D(y,z)=e^{-\gamma}f(y/z)/z$ for the ordinary linear-sieve functions; write $\Lambda=153/256-3u/8$ as in checkpoint 18. Lower the outer prime cutoff from $.12$ to $.085$ and subtract the uniquely tagged rows with least prime of exponent $v$ in the inserted range. The identity $-\partial_z U(y,z)=D(y-z,z)/z$ makes the baseline first-tag subtraction exactly cancel the cost of lowering the outer cutoff. On $v\in(.085,.145)$, the old direct one-tag level $w(v)$ is smaller than $\Lambda-v$, so the existing improvement in checkpoint 18 is not lost when refining these baseline first tags. The old improved tags outside this range are retained.
+
+For such a first tag, lower the quotient's lower-sieve cutoff from $v$ to $.06$. Subtract the rows where the quotient has least prime of exponent $t\in[.06,v)$, and enforce the $t$ cutoff on the final quotient. This uses the least factor of the quotient of the *lower-cutoff* sifted set: the tag order is $t<v$, and these terms are a correction to the lower-sieve estimate, not an independently counted part of the first-tag family. Equivalently apply Buchstab within the cofactor sieve before imposing its $v$ cutoff. The identity $-\partial_z D(y,z)=U(y-z,z)/z$ exactly recovers the baseline $D(\Lambda-v,v)$ when the inner upper bounds use the baseline remaining level $\Lambda-v-t$. For the proof of these transfers, insert $t$, then $v$, into the decreasing prime lists at levels $\Lambda-v$ and $\Lambda$ exactly as for the unique-tag subtraction in checkpoint 18; the inequalities $t<(\Lambda-v)/2$ and $v<\Lambda/2$ hold in this box. The full linear-sieve derivative identities apply, not just the elementary formulas up to ratio four.
+
+For the inner upper bound, let $V=v+t$ and use the better of that baseline and
+$
+ w(V)=\min((1-V)/2,(2-7/32-5V)/2).
+$
+The latter is a **remaining** level after the two tags. Put the product of the two tagged primes in group $q_2$ of [Lichtman Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20), with the independently ranged sieve factors in $q_1,q_3$ of exponents just below $u$ and $w(V)-u$. The two binding constraints (after inserting fixed slack) are $V+2w(V)\le1$ and $7/32+5V+2w(V)\le2$. On the improvement region $w(V)>\Lambda-V$, one has $.1728<V<.2029$, and $w(V)-V<.25$ takes care of the last constraint. The independently boxed tag product has bounded multiplicity. In the principal terms unused unit restrictions and a repeated tag in the divisor weight contribute relative power savings on fixed positive exponent slices, since $v,t\ge.06$; the short convolution prime is disjoint from both tags. Apply the two alternatives on fixed slices and then remove the widths and slack. This replaces a subset of the *upper* bounds in the inner correction by smaller upper bounds, increasing the outer lower subtraction.
+
+The resulting normalized gain is bounded below by
+$
+ 32\int_0^{.03}\frac{u\,du}{1-u}\int_{.085}^{.145}\frac{dv}{v}
+       \int_{.06}^{v}\frac{dt}{t}
+ \bigl[U(\Lambda-v-t,t)-U(w(v+t),t)\bigr]_+ .
+$
+There is no extra overlap charge: both applications of Buchstab partition the relevant sifted sets by their unique least factor, and the baseline integrals repay each cutoff change.
+
+**Directed certificate.** The following integer sums specify a reproducible lower evaluation of the integral. Let $m=10^5$, $Q=10^8$, and $a_i^-,a_i^+$ and $b_i^-,b_i^+$ bound $Qe^{-\gamma}F(i/m)$ and $Qe^{-\gamma}f(i/m)$ respectively. For $m\le i\le7m$ use
+$
+\begin{split}
+ a_i^-&=\left\lfloor(2mQ+\sum_{\ell=3m}^{i-1} b^-_{\ell-m})/i\right\rfloor,&
+ a_i^+&=\left\lceil(2mQ+\sum_{\ell=3m}^{i-1} b^+_{\ell+1-m})/i\right\rceil,\\
+ b_i^-&=\left\lfloor(\sum_{\ell=2m}^{i-1}a^-_{\ell+1-m})/i\right\rfloor,&
+ b_i^+&=\left\lceil(\sum_{\ell=2m}^{i-1}a^+_{\ell-m})/i\right\rceil .
+\end{split}
+$
+Empty sums are zero; these are left and right rectangles for the delay equations, using that $F$ decreases and $f$ increases. Set $H=20000$, $L_0=100000$, and $S_0=10^{22}$. In the $(V,t)$ variables take cells $V\in[j,j+1]/H$, $t\in[k,k+1]/H$ with $3456\le j<4056$, $k\ge1200$ and $2(k+1)\le j$. Let
+$
+ W_j=\min(32(H-j),57H-160j),\quad
+ e_j=\min(W_j+64j,W_{j+1}+64(j+1)),\quad
+ h_i=4L_0 e_j-153HL_0+96H i.
+$
+For each fixed $j$ set
+$
+ X_j=\sum_{0\le i<3000}\left\lfloor
+ \frac{S_0\,i\,(h_i)_+}{256 H L_0^2(L_0-i)}\right\rfloor.
+$
+This is the scaled lower sum for $\int u[w(V)+V-\Lambda]_+du/(1-u)$ over the $u$ mesh. For each retained cell put $r=\lceil mW_j/(64k)\rceil$ and add
+$
+ \left\lfloor
+ \frac{32 X_j(a_r^--b_{r-m}^+)_+\,m H^2}
+ {Q r(k+1)^3(j+1-k)}
+ \right\rfloor.
+$
+Indeed the derivative magnitude of $e^{-\gamma}F(x)$ on this range is $e^{-\gamma}(F(x)-f(x-1))/x$, nonnegative and decreasing. Its lower evaluation at $r/m$ bounds the upper-sieve difference divided by the level gap and multiplied by $t^2$. The cell denominator $vt^3$ is at most $(j+1-k)(k+1)^3/H^4$. The integer total is $25606553070851640$, which divided by $S_0$ exceeds $.00000256$. Adding this to the directed balance of checkpoint 23, $8-.05877856-.000183606+.008976+.00012661$, gives the stated rounded lower bound.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
