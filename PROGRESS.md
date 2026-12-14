@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### A continuous-model obstruction, not an integer counterexample
+
+The [fixed-slice parity construction](notes/selberg-slice-parity.md) gives continuous rank couplings that pass the stated support-limited conditional tests despite excluding prime–prime pairs in the model. The [rigidity calculation](notes/selberg-parity-rigidity.md) describes the remaining parity parameter and gives finite-radius identities. Neither note asserts the needed conditional moments for actual reflected integers or a counterexample to Goldbach.
+
 ### A fixed-shift trilinear extension and a narrower two-large range
 
 The [merged trilinear estimate](notes/trilinear-fixed-merge.md) extends the available fixed-shift progression cover to, for example, slot exponents \((.28,.27)\), under its stated unit and Siegel–Walfisz hypotheses. It does not cover the equal pair \((.28,.28)\). Independently, the [central two-large-prime estimate](notes/primitive-two-large-centre.md) removes the \((2,0)\) conductor shape only through largest prime exponent \(.2769\). The larger-prime portion and the sign on the remaining conductor shapes are open.
