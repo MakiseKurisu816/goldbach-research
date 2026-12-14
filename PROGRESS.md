@@ -449,6 +449,12 @@ $
  \ \le\ n^\pm_{\mathrm{full}}(\delta_N)
  \ \le\ n^\pm_{\mathrm{band}}\!\left(\frac{\delta_N-\epsilon_N}{(1+C/W)^2}\right).
 $
+**An exact right-cutoff projection.** In the isometric coordinate $V=\varphi-\varphi'$, the closed space of tests supported on $x<R$ is exactly $L^2((-\infty,R),w_\alpha dx)$. In fact an orthogonal complement to the image of compact smooth tests there would satisfy $(w_\alpha h)'=-w_\alpha h$, hence $h=C e^{-x}/w_\alpha$; it is not square integrable near $-\infty$ unless $C=0$. Thus multiplication of $V$ by $1_{x<R}$ is the Hardy orthogonal projection $P_R$. If $J$ is the embedding into the strip with left boundary $1/R$, strip-independence on compact tests yields $T_\alpha=J^*T_{1/R}J$ on the full completion. Here $\|J\|\le\sqrt2$ and $\|J(I-P_R)\|\le\sqrt2 e^{-(\alpha-1/R)R}$. Therefore
+$
+ \|T_\alpha-P_R T_\alpha P_R\|\ll R^2e^{-R/L}.
+$
+This gives the full-to-compressed signed counting comparison directly at thresholds $\delta_N$ and $\delta_N-O(R^2e^{-R/L})$, with no multiplier-norm loss. The compression in this version includes the entire left half-line. The two-sided compact cutoff above is still useful when tracing both physical endpoints.
+
 For the weaker objective of operator norm $o(\mathfrak S(N))$, the same proof allows $R=(2+\rho)L\log L$. Both upper endpoints still grow faster than any fixed power of $N$. Neither the fixed-band estimates nor this cutoff give the needed uniform control on the intervening scales or prove Hypothesis S.
 
 ## 2026-12-13
