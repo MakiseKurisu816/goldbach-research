@@ -1263,6 +1263,67 @@ $
 $
 The switched bounds give the same last power for $[|T_k|,P_0]/B$ and its square for the two-triple-type term. Finally $[\lambda R_k,R_k]=[C_k,C_k]-[P_0+T_k,P_0+T_k]$, proving the assertion. The remaining task is an actual positive lower bound for the signed composite square, not a faster approximation of the identity.
 
+### Thirty-ninth checkpoint: a true triple-factor diagnostic for a fixed-target exception
+
+Let $T$ be the rank-three weight $T_3$ of checkpoint 36 restricted to triples whose least prime has exponent at least $.20$ relative to the logarithm of the operand. Use $W$ at the original Selberg cutoff and set
+$
+ Z_N=[\lambda W,P_0]+\tfrac14[\lambda W,\lambda W].
+$
+On the actual primitive central reflected rows, uniformly for even $N$,
+$
+ g\ \ge\ (25/64-o(1))[T,T]-Z_N+o(B).
+$
+In particular, a target with $g=0$ must have either $Z_N\ge(.02-o(1))B$ or $[T,T]\le(.0512+o(1))B$. This is an alternative about two real arithmetic quantities, not a deduction from a product model.
+
+For the pointwise comparison, on a triple with sorted logarithmic exponents $x\le y\le z$ and $x\ge.20$, one has $W/T\ge 5/8-o(1)$. If $x\ge.25$, then $W=1$ to leading order and $T\le8/9$. If $x<.25\le y$, use $W=(4x)^2+o(1)$ and obtain the ratio at least $8x/[3(1-x)^2]$. If $y<.25$, set $s=x+y\ge.4$; the ratio bound is $(4s-1)^2/[6s^2(1-s)]\ge5/8$. No two factors can enter together into the Selberg cutoff on these rows. The weight $T$ is supported on the original odd composite component $J_-$. The pointwise cancellation $[\lambda W,W]=o(B)$ in checkpoint 34 gives $[J_-,J_-]=g+Z_N+o(B)$, proving the comparison.
+
+**Localization independent of a prime-pair lower bound.** For every fixed $\epsilon,A>0$ and each interval $[X,X+H]$ with $X^{1/3+\epsilon}\le H\le X$, the direct restricted-triple estimate gives $[T,T]\ge(.1024-o(1))B$ off $O_{\epsilon,A}(H/(\log X)^A)$ even targets. The proof below uses only the actual triple-factor sequences on both ends, not a prior lower bound on $g$.
+
+Put $t=.20$, $L_+=\log(2X)$ and
+$
+ F(m)=4L_+^{-3}\!\!\sum_{\substack{pqr=m\\p,q,r\ge \exp(tL_+)}}\log p\log q\log r
+$
+with ordered primes. On squarefree unit rows $F\le T$. Repeats or a factor dividing the target contribute $O(X^{1-t}(\log X)^C)$ uniformly and can be removed. The density associated to $F$ is
+$
+ D(m)=2L_+^{-3}(\log m-3tL_+)_{+}^{2}.
+$
+Use the Cramér approximant $M$ of [Matomäki–Radziwiłł–Shao–Tao–Teräväinen](https://arxiv.org/pdf/2411.05770), at cutoff $\exp((\log X)^{1/10})$, and truncate its inclusion-exclusion before $(\log\log X)^2$ factors to get $M^*$. The omitted part has squared norm $O_A(X/(\log X)^A)$ by the factorial tail of reciprocal prime sums and divisor moments.
+
+For completeness, the short Fourier discrepancy needed here is the following at $h\asymp X^{1/3+\epsilon'}$ with fixed $0<\epsilon'<\min(\epsilon,1/12)$:
+$
+ \int_{x\asymp X}\sup_\theta
+ \left|\sum_{x<m\le x+h}(F(m)-D(m)M^*(m))e(\theta m)\right|^2dx
+ \ll_{A,\epsilon'} Xh^2/(\log X)^A.
+$
+To verify it divide the prime factors into boxes of fixed relative width and retain the boxes meeting the relevant dyadic product interval. The matching $D_{\rm box}$ is the convolution of the three log-interval indicators, multiplied by $4L_+^{-3}$; their sum on the product interval is $D$. On boxes the smallest prime factor is a Type II variable of length between $X^{.20+o(1)}$ and $X^{1/3+o(1)}$. The model has a Type I factor of length $X^{o(1)}$ after opening its bounded-variation density and the truncated divisor sum. If the discrepancy persists on more than a log-power exceptional set of starts, [the inverse results in Theorem 4.2(i),(iii)](https://arxiv.org/pdf/2411.05770#page=40) on one of the separated terms supply a common twist $T_0$ with $|T_0|\ll (X/h)^2(\log X)^C$ (zero in the Type I case), and controlled variation on a residue class of modulus at most a log power. Remove that variation by partial summation in the original discrepancy.
+
+Here is the corresponding variance check for the twisted box difference in a fixed residue class at lengths $h'=h/(\log X)^K$. In the Dirichlet-polynomial variance bound of [Lemma 3.3(ii)](https://arxiv.org/pdf/2411.05770#page=28), for spectral integration length $U\ge (X/h')(\log X)^R$, ordinary mean value with the prefactor $X/(h'U)$ gives arbitrary savings. For smaller $U$, work at frequencies $v=T_0-s$, $|s|\le U\le X^{2/3-\epsilon'/2}$. At $|v|\le(\log X)^J$ the prime and model box sums agree to arbitrary log accuracy by Siegel–Walfisz on every prime slot, inclusion-exclusion on the model, and partial summation. The common continuous density in a unit residue is $D_{\rm box}/\varphi(q)$; nonunit residues give zero. At larger $|v|$, use [Lemma 3.2](https://arxiv.org/pdf/2411.05770#page=27) on the smallest prime slot, whose normalized sum is log-small to arbitrary order for $J$ large; the other two factors together have mean square bounded by a log power because their length is $\gg X^{2/3}$. For the model, open $d\le X^{o(1)}$ and treat the progression of step $[d,q]$. The first derivative test, up to $|v|=X^{.9}$, and the second derivative test thereafter up to $X^{4/3+o(1)}$ give in total $O((\log X)^C/|v|+X^{-1/3+o(1)})$ for the normalized sum. Its square is log-small on the relevant integration range. Thus each fixed twist/residue meets the variance bound with arbitrary log savings. A log-fine grid for endpoints, with the residual endpoints bounded by divisor moments, handles the subinterval supremum. This contradicts persistent large Fourier sums; fourth moments of the divisor-bounded coefficients upgrade the log-small exceptional measure to the asserted integral bound.
+
+Finally, on a target interval of length $h$, partition the opposite summation variable into $h$-blocks with a common random translation or use the continuous partition identity from checkpoint 33. Each block only meets a segment of length at most $2h$ of the first operand. Parseval and Cauchy–Schwarz with the displayed Fourier-discrepancy integral give $\ell^2$ target error $O_A(X\sqrt h/(\log X)^A)$ for $F*F-(DM)*(DM)$; separate the smooth row weight by finite Fourier expansion. The model correlation has its main term at every target by CRT on the two small-divisor expansions, with local factor $(1-\nu_p(N)/p)/(1-1/p)^2$, $\nu_p(N)=1$ if $p\mid N$ and 2 otherwise. The factorial truncation and the tail beyond the Cramér cutoff are negligible. On the central range $D(m)=(2(1-3t)^2+o(1))/\log X$, so the constant is $(2(1-3t)^2)^2=.1024$. Partition larger target intervals into comparable $h$-blocks. This does not control either diagnostic at a specified exceptional target.
+
+**Stronger diagnostic entirely on the original carrier.** Instead of comparing against $T$, let
+$
+ Q_3(m)=J_-(m)\,1_{\mu^2(m)=1,\ \Omega(m)=3,\ \min_{p\mid m}\log_m p\ge .001}.
+$
+Then $[Q_3,Q_3]\le[J_-,J_-]$ exactly as a nonnegative subfamily, so for every even target $g\ge[Q_3,Q_3]-Z_N+o(B)$. In the same target intervals, outside the same kind of exceptional set, the angular-box argument above gives $[Q_3,Q_3]>.5914B$. Consequently any null target must have either $Z_N\ge(.2957-o(1))B$ or $[Q_3,Q_3]\le .2957B$.
+
+To see the stronger constant, sort the triple log fractions as $x\le y\le z$. The original Selberg square has continuous limiting profile
+$
+ \left[1-\sum_i(1-4u_i)_+
+          +\sum_{i<j}(1-4u_i-4u_j)_+\right]^2
+$
+uniformly on fixed compact positive-exponent boxes. No triple of the three factors enters the divisor cutoff. Use nonnegative constant minorants of this profile on fine angular boxes and unweighted prime indicators in the preceding proof. Partial summation in the prime slots supplies the unweighted PNT density and the same twisted bounds; the variation of the fixed angular box weights costs only log powers. Equivalently one may use log-weighted boxes with directed lower multipliers for the three reciprocal logarithms. In particular there is no use of a prime-pair asymptotic in evaluating the $Q_3$ subfamily.
+
+The one-arm normalized integral is at least the sum of the following three disjoint integrals, from $x\ge .25$, $x<.25\le y$, and $y<.25$ with $s=x+y\ge .251$, respectively:
+$
+\begin{split}
+ &\int_{.25}^{1/3}\frac{\log((1-2x)/x)}{x(1-x)}\,dx,\\
+ &\int_{.001}^{.25}\frac{16x}{1-x}\log(3-4x)\,dx,\\
+ &\int_{.251}^{.5}\frac{(4s-1)^2}{s(1-s)}\log(1/(4s-1))\,ds.
+\end{split}
+$
+The discarded parts are nonnegative. A grid of step $1/24000$ gives directed lower bounds $.14714366$, $.50363607$, and $.11829124$. On each cell evaluate the logarithm at the right endpoint. In the first term evaluate the reciprocal multiplier at the right, in the second the multiplier at the left, and in the third the numerator at the left and denominator at the right. Bound $\log u$ below by its first seventeen positive atanh terms, with argument $(u-1)/(u+1)$. These directed bounds sum to more than $.76907097$, whose square is greater than $.59147$. A fixed fine angular minorant and a small fixed trimming of the endpoints preserve the advertised $.5914$. This estimates the same supported rows, not a separate certificate to add to checkpoint 31.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
