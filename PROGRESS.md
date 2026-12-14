@@ -4024,6 +4024,38 @@ As in §90, \(\mu(D)\lambda(m)=\lambda(m/D)\) and the signed residual convolutio
 
 Finally the ratio bound above is at most \(159/59\) for \(u\le.410\). The nonnegative rank-four gain formula of §90 is monotone in the pair kernel, so its gain is bounded by \((159/59) I(.410)\). The same exact rational replay with \(V=41/59\) gives \(I(.410)<.056763\). Therefore \(2d(W)+(159/59)I(.410)<1.97101\). This margin depends on genuine signed probes through the beyond-half chart, not on semiprime marginals alone.
 
+### Ninety-fifth checkpoint: one signed test for higher-order short stopping trades
+
+Consider a different extension of the angular null trade: allow any finite or countable collection of ordered size-biased weights \(0\le A_r\le1\), \(r\ge2\), each supported on total exponent at most \(1/2\), and set
+\[
+ g=2\sum_{r\ge2}\sum_{i_1,\ldots,i_r\ {\rm distinct}}
+ A_r(x_{i_1},\ldots,x_{i_r})
+ \prod_{j=1}^r\frac{x_{i_j}}{1-\sum_{k<j}x_{i_k}},
+ \qquad f=1+\lambda(1-g).
+\]
+Assume the density is nonnegative on the angular rows. Higher orders may operate simultaneously. This is a model statement: one genuine signed test separates the entire stated family from the required low settlement. It does not classify other parity deformations or impose the required upper on real nulls.
+
+**One calibrated chart.** For \(R\in(.45,.50004)\) use five fixed prime bands, centered at .208, .0502, .0505, .0508, .0511 with half-width \(10^{-6}\), and a sixth moving tag \(z=1-R-t_d-\sum_{\rm fixed}x_i\in(.089,.140)\). Include the tiny \(d\) as in §90 and take weight \(\mu(D) z\chi(R)/b\), divided also by the five fixed reciprocal masses. Use \(\chi\) smooth compact in the displayed interval, rising with \(0\le\chi'\le1\) below \(1/2\) and \(\chi'=1\) on \([.45001,.5]\), then falling to zero above \(1/2\).
+
+Use the .208 band as the second group. Subset sums of the other five bands have gaps at most .05111: the four nearly equal tags have that gap bound, and the moving tag is shorter than their total, so the two shifted subset families overlap in range. Choose the first group to lie just below the SW exponent \(v\), leaving a gap at most .05114, until or unless these tags are exhausted. Use fixed box refinement and put the tiny product and sieve in the remaining group, as in §94. At total exponent \(t\le.5501\), the first two grouped inequalities are bounded by \(2t-.207999+2(.05114)<1\) and \(7/32+2t+3(.208001)+.05114<2\); the final condition \(v+C_3-B_2<1/2\) has margin as well. In an exhausted box the first bound is instead \(2v+B_2+2C_3\) with \(C_3\) tiny, and the second is bounded by \(7/32+v+t+4B_2+C_3\), again with margin. The one/two-long fallback is as in §94. The same actual upper/lower signed sieve and last-tag cancellation therefore give a vanishing genuine test in the iterated limit. Every fixed chart tag exceeds .05, so a configuration in \(g\) using even one of them has free total strictly below .45; its signed residual tail is negligible on the support of \(\chi\).
+
+**Free-label kernels and the single-score certificate.** For \(r\) free labels at total \(s\le1/2\), let \(F_r(s)\) be the remaining reciprocal kernel after the labels' factors cancel. Writing its first \(r-1\) partial sums as ordered variables gives
+\[
+ 0\le F_r(s)\le\frac{2[-\log(1-s)]^{r-1}}{(r-1)!}.
+\]
+The \(r\) marked free signs contribute \((-1)^r\). Thus the normalized model discrepancy of the above genuine probe is
+\(\int\chi'(s)(F_2(s)-F_3(s)+F_4(s)-\cdots)\,ds\).
+This follows from the distributional identity in §90. For countably many orders the displayed bound is summable. For terms also using tiny \(d\)-labels, the ordered placement factors are dominated by \(\binom{q+k}{k}2^{q+k} b^k s^{q-1}/(q-1)!\) for \(q\ge1\) free and \(k\) tiny labels, up to the common factor 2. This sums to \(O(b)\) when \(k\ge1\). Involving at least one of the six fixed chart tags gives only a fixed polynomial placement loss in \(q+k\) and still leaves the free total a fixed distance below .45. The resulting factorial signed tails vanish. Terms with no free label are controlled by the same tiny-label geometric sum and the separated signed complement. Thus the formula applies without a finite-order cutoff interchange.
+
+On the support where \(\chi'\ge0\) and \(s\le1/2\), the odd \(r\ge3\) kernels have sum at most \(2(\cosh[-\log(1-s)]-1)\le1/2\). Any term of order at least three cannot change the rank-two/rank-four settlement \(W\): rank two has total one, and on a rank-four row with nonzero debit, every three-label sum exceeds \(1/2\). The gain from pair sums up to .45 is at most \(I(.45)<.096324\) by the §90 rational replay with \(V=9/11\). Above .45 the positive kernel multiplying \(F_2(s)\) in the rank-four gain is at most \(4\log 2\) (the two-label inner factor attains its maximum at \(x=y=1/4\)). The initial transition of \(\chi'\) loses no more than \(2\log2\cdot10^{-5}\) in \(\int F_2\). Hence, writing \(Z_\chi\) for the normalized signed probe,
+\[
+ d(fW)-4\log2\,Z_\chi(f)
+ \ \le\ 2d(W)+.096324
+     +4\log2\,\big(.05/2+2\log2\cdot10^{-5}\big)
+ \ <\ 1.98372.
+\]
+The probe has actual value zero in the stated limit. Any model in this family matching it misses the required value 2 by at least .01628. This is a bound on the single joint observable, not a claim that individual errors have a sign.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
