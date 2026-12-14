@@ -1470,6 +1470,51 @@ Away from multiplicative $\exp(\sqrt L)$ boundary strips, the main term is $\mu(
 Removing the $k=1$ model term yields $\sum_{k>1}F(k)^2M_k\le(100/9+o(1))M_1$. If $C_1=0$, (42.1) gives $\sum_{k>1}F(k)^2\Delta_k=M_1+o(N)$. The slopes with $\Delta_k\le .08 M_k$ contribute at most $(8/9+o(1))M_1$. Every remaining positive summand is at most $N^{.90+o(1)}$ since $k>N^{.10}$. Consequently a null forces **at least $N^{.10-o(1)}$ distinct $N^{.10}<k<N^{.90}$, $(k,N)=1$, with $C_k>1.08M_k$**. The comparison is with the explicit singular-series model; this still does not bound the frequency of such excesses from above.
 
 
+
+### Forty-third checkpoint: a fixed null would force a signed semiprime spike under GRH
+
+Fix an interval $I\subset[.26N,.74N]$ with $|I|\asymp N$, keep it fixed when translating the target, and write $L=\log N$, $B_I=\mathfrak S(N)|I|/L^2$ (full binary singular series). Let $g_I(T)$ count primes $m\in I$ with $T-m$ prime, removing the $O(1)$ cases with $(T-m,T)>1$. Let $H_{2,I}(T)$ count $m=ab\in I$, $a\le b$ prime and $a\ge T^{1/7}$, with the same prime condition at $T-m$, weighted by $1/2$ when $a<T^{2/7}$ and by $1$ otherwise. Put $C_I=H_{2,I}-g_I$. A null of the unrestricted count is in particular a null of $g_I$.
+
+**Unconditional pointwise input.** For every such $I$,
+$$
+g_I(N)+H_{2,I}(N)\ge(.54461-o(1))B_I.
+\tag{43.1}
+$$
+Here the lower bound is for the specified local weight, not an appeal to a global Chen count. To derive it put $z=1/7,\ y=2/7,\ t=.555,\ b=.22$. On the rough sequence $m=N-p$ with $p$ prime, use weight $1-k/2$, where $k$ is the number of prime factors between $N^z$ and $N^y$. Discard prime squares above $N^z$ at an error $O(N^{1-z})$. A squarefree row with four or more factors and $k\le1$ cannot have $m<N$, since $z+3y=1$. The only positive triple corrections are weight $1/2$ when exactly one factor is below $N^y$, and $1$ otherwise. Switched to the actual ordered triple sequence, their unrestricted angular counts have respective densities
+$$
+J_1=\int_z^y\frac{\log((1-a-y)/y)}{a(1-a)}\,da,\qquad
+J_0=\int_y^{1/3}\frac{\log((1-2a)/a)}{a(1-a)}\,da
+$$
+times $|I|/L$. Use [Iwaniec’s one-dimensional Rosser sieve](https://doi.org/10.4064/aa-36-2-171-202) as the lower sieve at level $t$ on the untagged sequence; the upper sieve on the tagged rows uses remaining level $t-a$ for the tag exponent $a\in[z,b]$ and $1/2-a$ for $a\in[b,y]$. Sieve the switched triples at level $t$ and cutoff $t/3$. The local density is $1/(\ell-1)$ at primes $\ell\nmid N$, and the sieve product at exponent $r$ is asymptotic to $e^{-\gamma}\mathfrak S(N)/(rL)$. The excluded nonunit factors of the switched products have total main-term effect bounded by $O(N^{-z}L)$ times the unweighted triple count, by summing over moduli divisible by a factor of the triple. The linear sieve functions on these ranges give the directed lower coefficient
+$$
+\frac{2\log(t/z-1)}{t}
+ -\frac1t\log\frac{(t-z)b}{z(t-b)}
+ -2\log\frac{(1/2-b)y}{b(1/2-y)}
+ -\frac{J_1+2J_0}{t}.
+$$
+Both integrands are nonnegative and decreasing. Taking 5,000 left rectangles on each interval gives $J_1+2J_0<.590747517538$ and the coefficient above is $>.54461871064$: for the logs one can sum 30 terms of $2\sum_{j\ge0}s^{2j+1}/(2j+1)$, $s=(x-1)/(x+1)$, bounding the positive tail by $2s^{61}/(61(1-s^2))$.
+
+**Distribution audit for (43.1).** Use [Lichtman's Proposition 5.2 and prime decomposition](https://arxiv.org/pdf/2309.08522#page=20), with actual shift $N$, and ordinary Bombieri–Vinogradov for the portion at total level $1/2$ with log slack. For the .555 portions, split off the primes below $N^\eta$ by fundamental-lemma weights of level $N^{\sqrt\eta}$; use ordinary linear sieve upper and lower weights for the medium primes with fixed downward slack. For the lower product use $U_s L_m-(U_s-L_s)U_m$ with upper and lower factors for the small and medium primes. Box medium prime slots at relative width $L^{-K}$, so all Rosser and angular constraints hold on the whole box. Boxes crossing an equality boundary, or with two slots in the same width band, cost an arbitrary log saving: fixing the other slots, the exceptional slot has harmonic mass $O(L^{-K}+N^{-\eta})$, and one uses the trivial bounds on the progression and its main term. There are only $O_\eta(1)$ slots. On each box the descending exponents $x_i$ of ordinary Rosser weights satisfy $\sum_{j<i}x_j+2x_i\le$ their level. This follows from the odd or even prefix cube test and monotonicity; for the first lower-sieve slot also use $x_1\le z$.
+
+For each short variable of exponent $10^{-5}\le v\le1/3+2\cdot10^{-5}$ put $A=v-10^{-6}$ and $C=t-A-B$. Take $Q_1,Q_2,Q_3$ with exponents capped by $A,B,C$. For an untagged or switched row start $B$ at $.1102$; if the largest medium slot has exponent at least $.1102$, assign it to $B$ and pack the rest into $A,C$. Otherwise pack into all three; if an item $x$ fits none, the unused capacities of $B,C$ sum to more than $x$ by the prefix inequality, so move just enough unused capacity from $C$ to $B$ to place this item and then pack into $A,C$ by the same inequality. This keeps $B<.2204$. On tagged boxes take $B$ equal to the upper tag exponent ($\le.22$) and pack the rest into $A,C$. In all cases $C>.0012476$. With $\theta=7/32$, the exponents $2v+B+2C$ and $\theta+v+A+5B+2C$ are at most $.999802$ and $1.989951$; the extra factor of the third inequality is $2\theta(v+C-B)\le .669202\theta<\theta$. These bounds leave room for the very small prime factor in $C$ and the box slack. Products of disjoint labelled prime slots give bounded separated coefficients for the proposition.
+
+For the prime sequence use the roughened Heath–Brown identity with three slots as in the [proof on pp. 9–10](https://arxiv.org/pdf/2309.08522#page=10). A free rough or Möbius rough short slot has Siegel–Walfisz in the form used there: expand the small-prime restriction by convolution and remove smooth divisors above the square root of the slot length by a Rankin bound. The other sequence is divisor bounded; the same divisor-moment truncation as in Lichtman's proof handles the reduction to bounded coefficients. If there is no short slot, the single long free variable uses Lemma 3.4 and the two-long case uses Proposition 3.2, which have ample room for level $.555$. For switched triples use the smallest genuine prime as the Siegel–Walfisz variable, and the ordered complementary two primes as the second sequence. Product-interval and order boundaries can be separated by the same relative boxes: the product interval loses only $O(NL^{-K}+1)$ integers at the boundary; the order boundary between the first two slots has harmonic thickness $O(L^{-K}+N^{-z})$. Divisor moments absorb both. This verifies the local rather than just global error terms.
+
+**GRH progression average.** For every even step $k$ with $kH\le N/L^5$ and $H/L^3\to\infty$, one has uniformly
+$$
+\frac1H\sum_{j=1}^H C_I(N+kj)
+  = \left[\left(\tfrac12\log15-1\right)S_k(N)+o(1)\right]\frac{|I|}{L^2},
+\quad S_k(N)=\frac{k}{\varphi(k)}
+             \prod_{\ell\mid k,\ \ell\nmid N}\left(1-\frac1{\ell-1}\right).
+\tag{43.2}
+$$
+Indeed, freeze the semiprime cutoffs at $N$; a moving threshold $N^\alpha$ crosses at most $1+O(N^{\alpha-1}kH)$ integer tags, each with $O(N^{1-\alpha})$ multiples. This costs $O(kH+N^{6/7})$ per target. Write $A_N(m)$ for the resulting weighted semiprime indicator minus the prime indicator; $\sum_{m\in I}|A_N(m)|^2\ll N/L$. Using [Goldston–Yıldırım (1.3)–(1.4)](https://doi.org/10.4153/CJM-1998-031-9) with interval length $kH$, integrate each starting point over its adjacent interval of length $k$ in its own residue class, as in [Aquila (7)–(8)](https://hexagonmath.org/pdf/2611.01316v1#page=5). This gives square error $O(NHL^2+\sqrt N H^2L^2)$ for the sum of $H$ shifted prime logarithms, around $H(k/\varphi(k)){\bf1}_{(N-m,k)=1}$. The prime powers account for the second term. Cauchy–Schwarz against $A_N$ and also $|A_N|$ gives the log-weighted average with error $O(N\sqrt{L/H}+N^{3/4}\sqrt L)=o(N/L)$. Prime logarithms are $L+O(1)$ and the absolute comparison mass is $O((N/L)\log\log N)$.
+
+To evaluate that comparison mass, use inclusion–exclusion over $d\mid\mathrm{rad}(k)$. In a unit class modulo $d\le N^{.05}$ each prime and weighted-semiprime count has the total mass divided by $\varphi(d)$ with error $O(N^{.75}L^C)$ by the GRH prime-number theorem in progressions (for a semiprime fix its smaller factor and sum the errors for the larger). A nonunit class has no rows for these moduli. Larger divisors together cost $N^{.95+o(1)}$ by the trivial progression bound, and their omitted local terms cost the same. The inclusion–exclusion yields $S_k(N)$; the unconditioned angular integral is $\int_{1/7}^{1/2}(1-\tfrac12{\bf1}_{a<2/7})\,da/(a(1-a))=\tfrac12\log15$, from which subtract the prime density $1$. This proves (43.2). With stride $k=2$ the proof only needs RH.
+
+If $g_I(N)=0$, (43.1) forces $C_I(N)\ge(.54461-o(1))B_I$. Choose the primorial step through primes $\le L/\sqrt{\log L}$, for which $k=N^{o(1)}$ and $S_k(N)/\mathfrak S(N)=1+o(1)$ uniformly (the omitted primes dividing $N$ have reciprocal sum $O(1/\sqrt{\log L})$). Then the average in (43.2) drops by at least $(.19058-o(1))B_I$ from $C_I(N)$. This is a necessary signed spike at the fixed null, not an exclusion of an isolated spike. The numerical statement concerns prime–semiprime differences, not the $8B$ retained-row floor.
+
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
