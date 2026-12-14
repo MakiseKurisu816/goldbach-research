@@ -104,3 +104,9 @@ $$
 For a directed check, bound $`2\arctan x`$ from below and above by its alternating series with eight and seven terms respectively, and use $`333/106<\pi<355/113`$. Integrating the resulting polynomials gives $`.64511<d_4(A)<.65614`$. For $`\log 2`$, use $`2\sum_{j=0}^5 3^{-2j-1}/(2j+1)`$ with positive remainder less than $`9/(4\cdot13\cdot3^{13})`$. Thus $`6.06281<C<6.08487`$, wholly inside the preprint's interval. The angular floor can tend to zero by positivity and finiteness of the two weighted integrals.
 
 This is not an example of actual integers violating Goldbach. It identifies a test this particular comparison evades. A positive fixed-target lower bound on the rank-three portion alone would distinguish it immediately, whereas a lower bound pooling ranks three and four need not. Excluding one model is not sufficient to prove $`G>0`$.
+
+## Nonradial short-square improvement on the actual fixed line
+
+The [proof and directed replay](nonradial-short-selberg-square.md) use ordinary Bombieri–Vinogradov below its endpoint to lower the simultaneous upper price for the prime arm and positive rank-two to rank-four rows from 431/48 (about 8.97917) to **8.692644**. The square uses the individual prime factors of each short divisor rather than only its size, and pays for the overlapping rows once.
+
+This narrows the genuine upper bound for $`g+Z_{23}+\Gamma`$ to **8.692644932**, with prior lower endpoint **2.2332236056**. It does not raise the existing necessary null lower threshold $`Z_{23}\ge 1.9334-o(1)`$, and the two sides still do not give a contradiction. The same square also bounds the actual signed divisor-incidence probe.
