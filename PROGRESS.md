@@ -3955,6 +3955,31 @@ The Euler identity \(\sum_{h\mid q,(h,N)=1}h\mu(q/h)/\varphi(h)=\mu(q)c_q(N)/\va
 
 Under **full primitive Dirichlet GRH** one may instead directly bound the same nonprincipal primitive second moment by \(Q^2N(1+|s|)(\log N)^C\). With additive large sieve when \(Q\le\sqrt N\), the total error is \(O(\sqrt N\,Q\,H^{3/2}(\log N)^C)\). The same principal calculation works with log slack below \(\sqrt N\), so for example the signed contribution is \(M_1T_{\rm mod}+o(N)\) on the common rectangle \(Q=N^{.49},H=N^{.005}\) under this stronger assumption. Neither rectangle controls its complement.
 
+### Ninety-third checkpoint: a zero-density extension to wider tagged arcs
+
+Keep the exact tagged \(P,V\) and the external uniform \(7/8\) input of §92. Fix \(0<\eta<.01\), \(P_*=N^{.45-\eta}\). Let \(\mathcal U\) be the **union**, counted just once, of the reduced rational arcs
+\[
+ q\le P_*,\qquad |N(\alpha-a/q)|\le (P_*/q)^{5/3}.
+\]
+Then the signed genuine coefficient restricted to \(\mathcal U\) is \(M_1T_{\rm mod}+o(N)\), with the same negative constant \(T_{\rm mod}<-.00359\) as §92. Thus the same \(7/8\) input reaches beyond \(q=N^{.44}\), with wider shifts for small denominators. This is not a pointwise approximation on every individual arc and does not estimate the complement.
+
+**Mean-square pole approximation.** Write \(s=N(\alpha-a/q)\), \(W_s(z)=\int w(x)e(sx)x^{z-1}\,dx\). Associate a covered point to the covering center of smallest \(|s|\), resolving ties arbitrarily. The poles used on the assigned domains are \(\mu(q)N W_s(1)/\varphi(q)\). To bound the error, it is permissible to first count all arcs with multiplicity. Numerator character orthogonality, \(\sum_{q\le P_*,d\mid q}d/\varphi(q)\ll(\log N)^2\), and \(H_q=(P_*/q)^{5/3}\) bound its integrated squared norm by log powers times
+\[
+  N^{-1}\sum_{d\le P_*}\sum_{\chi\bmod d}^{*}
+  \int_{|s|\le H_d}|P_\chi(s/N)-1_{d=1}NW_s(1)|^2\,ds .
+\]
+Prime powers and primes dividing \(N\) cost \(O(P_*^2(\log N)^C)\) here, since \(\sum_{R\ {\rm dyadic}}R^2 H_R\ll P_*^2\). On a conductor dyad of size \(R\), shift the smooth \(-L'/L\) integral to \(\Re z=-1/2\). After subtracting the pole the nontrivial-zero term is \(-\sum_\rho N^\rho W_s(\rho)\). Possible contributions at zero and the left line are harmless by the functional equation and the rapid smooth transform. Truncate at \(T=C H_R N^{\eta/100}\) by nonstationary integration by parts; the tail is smaller than any power of \(N\) for fixed \(\eta\) by taking sufficiently many derivatives.
+
+Use physical Plancherel in the \(s\) variable, extending the finite zero sum to all real \(s\) to bound its square. Its Gram entries before the factors \(N^\rho\) are
+\(\int |w(x)|^2 x^{\beta+\beta'-2+i(\gamma-\gamma')}\,dx\), of modulus \(O((1+|\gamma-\gamma'|)^{-2})\). The ordinary local zero count bounds every row sum by \(O(\log N)\); thus the squared integral is at most a log factor times \(\sum_\rho N^{2\beta}\) for each character. [Heath–Brown, Theorem 2(3)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7BEA17255131BE21F20DED8223306040/S0008414X00014942a.pdf/the-density-of-zeros-of-dirichlets-l-functions.pdf#page=2) bounds the primitive zero count with \(\beta\ge\sigma\) by \(O_\epsilon((Q^2T^{6/5})^{(20/9)(1-\sigma)+\epsilon})\), uniformly for \(1/2\le\sigma\le1\). Here
+\[
+ (2R)^2 T^{6/5}\ll P_*^2 N^{.012\eta}.
+\]
+Bin the real parts in steps \(1/\log N\). From \(1/2\) to \(7/8\) the weighted count in each bin is \(O_\eta(N^{2-.53\eta})\) by taking the density epsilon sufficiently small compared to \(\eta\): at \(\epsilon=.01\eta\), the main savings are at least \(1.988\eta(20/9)(1/8)-.009\eta>.54\eta\). Below \(1/2\) the ordinary zero count suffices: \(R^2T\ll P_*^2N^{\eta/100}\). After dividing by \(N\) and absorbing log factors the integrated squared pole error is \(O_\eta(N^{1-\eta/2})\).
+
+**Actual signed pairing.** Restrict to the disjoint assigned domains before pairing with \(V\). Parseval bounds \(\int_{\mathcal U}|V|^2\ll N(\log N)^2\); hence the total error after pairing is \(O_\eta(N^{1-\eta/4}\log N)=o(N)\). The assigned principal term at \(|s|>(\log N)^B\) is also negligible: even counting overlaps its square is bounded by
+\(N\sum_{q\le P_*}1/\varphi(q)\int_{|s|>(\log N)^B}|W_s(1)|^2\,ds\), and \(W_s(1)\) decays rapidly. All logarithmic cores are intact under assignment, since reduced centers are separated by at least \(P_*^{-2}\gg(\log N)^B/N\). In that core the available denominators at fixed \(s\) satisfy \(q\le P_*/\max(1,|s|^{3/5})\). The absolute product-BV error estimates from §92 work with this variable truncation, and the singular-series tail above the truncated cutoff is still smaller than any log power. The same smooth radial convolution with the genuine tagged continuum measure therefore gives \(M_1T_{\rm mod}\). No duplicated main term is taken on overlapping arcs.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
