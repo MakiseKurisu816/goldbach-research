@@ -4213,6 +4213,66 @@ On the stated sector the tags are unique, all other factors exceed the roughness
 \]
 The positive rough main at parameter \(.46/.22>2\) gives \(q_N\) bounded below away from zero for large \(N\); its upper rough sieve bound is small because of the two fixed reciprocal tag masses. Meanwhile \(b_N\) is bounded, with a lower bound given by the upper weight's rough main at .009. In particular \(\lambda_N=(b_N-1)/q_N>1\) and is bounded independently of \(N\). Take \(Y=B-\lambda_N Q_0-P\). The displayed calibrations give \([Y,Y]=g-1+o(1)\), and the pointwise sign description follows directly from the sieve sandwich. No absolute high-rank remainder or positive-semidefinite property of reflection is used. What remains is a true upper on the specified opposite-sign crossing, or a constraint coupling it to another genuine test.
 
+### One-hundred-first checkpoint: a half-level comparison reserve and a genuine test that separates it
+
+This is a scoped obstruction to deriving a contradiction solely from abstract calibrated half-level divisor moments. It is **not** an arithmetic counterexample, does not describe the true rows at any \(N\), and does not include all-even target consistency or extra arithmetic constraints.
+
+Write \(d\nu_h=(1/h!)\prod_i dx_i/x_i\) on \(\sum x_i=1\) (eliminate the last coordinate), and let \(P\) denote the angular prime atom of mass one. Put \(r=.09,c=.49\), and for \(r\le t\le1-2r\) put
+\[
+ L(t)=\log\frac{\min(.5,1-r-t)}{\max(r,.5-t)},\qquad
+ a=\frac{3}{2\int_r^{.5}L(u)\,du/[u(1-u)]}.
+\]
+Set \(L=0\) above \(1-2r\). Define a signed reserve density \(R\) on ranks two through four with minimum at least \(r\), zero elsewhere:
+* On rank four let \(R=c\) on the balanced simplex \(\max x_i<.5\), zero otherwise.
+* On rank three let \(R=-a\) if balanced; if a giant factor is present and the sum of the other two is \(t\), let \(R=-cL(t)\).
+* On rank two with smaller label \(u\), let
+\[
+ R=aL(u)+\frac{c(1-u)}3
+  \int_r^{\min(.5,1-2r-u)}
+  \frac{(3\,1_{u+v<.5}-1)L(u+v)}{v(1-u-v)}\,dv.
+\]
+
+For every bounded measurable test \(F\) of the selected label multiset,
+\[
+ \int R\sum_{D:\,t_D<.5} F(D)\,d\nu=F(\varnothing).
+\]
+Indeed there are no eligible triples of selected labels on a balanced rank-four simplex. For a selected pair of total \(t<.5\) its giant-triple completion contributes \(-cL(t)/(1-t)\); its balanced-quadruple completions contribute exactly the reverse by integrating the remaining pair with both labels between \(\max(r,.5-t)\) and \(1-t-\max(r,.5-t)\). For a selected singleton \(u<.5\), the balanced triple contributes \(-aL(u)/(1-u)\), the giant triple contributes \(-c\int_r^{.5-u} L(u+v)\,dv/[v(1-u-v)]\), and quadruple completions contribute \(c/3\) times the same integral extended to \(\min(.5,1-2r-u)\). The rank-two definition cancels all three. Finally test \(F(D)=(-1)^{|D|}\). The half sum is zero on the even ranks and giant triples and is \(-2\) on balanced triples. Their angular density is \(\frac13\int_r^{.5}L(u)\,du/[u(1-u)]\), so \(\int R\,d\nu=1\). Half-boundary faces have zero angular mass here.
+
+**Boundedness and implication.** The following directed replay certifies \(|R|\le1\); the rank-three bounds also use \(c\log(.5/r)<1\). In the rank-two cells use endpoint extrema for \(L\) (its peak at \(.5-r\) is a grid point), independent bounds for reciprocal factors, and allow either sign if the cell crosses \(u+v=.5\).
+~~~python
+from fractions import Fraction as F
+N=1000; T=10**10; A=9*N//100; B=N//2; C=N-2*A
+def logs(n,d):
+    x=F(n-d,n+d); y=2*sum(x**k/k for k in range(1,61,2))
+    return int(T*y),int(T*(y+2*x**61/(61*(1-x*x))))+1
+Q=[logs(B,B-i) if i<=B-A else logs(N-A-i,A) if i<=C else (0,0)
+   for i in range(C+2)]
+def bounds(i,j):
+    return min(Q[k][0] for k in range(i,j+1)),max(Q[k][1] for k in range(i,j+1))
+s=t=0
+for i in range(A,B):
+    l,h=bounds(i,i+1)
+    s+=N*l//((i+1)*(N-i-1))
+    t+=N*h//(i*(N-i))+1
+alo=F(3*T,2*t); ahi=F(3*T,2*s)
+W=[bounds(k,k+2) for k in range(C)]
+lo=T; hi=0
+for i in range(A,B):
+    x=y=0
+    for j in range(A,min(B,C-i)):
+        k=i+j; a,b=W[k]
+        l=N*a//((j+1)*(N-k)); h=N*b//(j*(N-k-2))+1
+        x+=2*l if k+2<=B else -h
+        y+=-l if k>=B else 2*h
+    a,b=bounds(i,i+1)
+    lo=min(lo,alo*a+F(49,300*N)*min((N-i)*x,(N-i-1)*x))
+    hi=max(hi,ahi*b+F(49,300*N)*max((N-i)*y,(N-i-1)*y))
+assert (s,t,int(lo),int(hi)+1)==(18669533574,18797740549,7287362137,9813220739)
+~~~
+Thus \(\xi=\delta_P-R\,d\nu\) has zero mass and density bounded by one in absolute value on any finite rough truncation below \(r\). The pair comparison \(d\nu\otimes d\nu-\xi\otimes\xi\) is nonnegative, has the same marginals and zero prime-prime mass, and preserves pairings in which one arm is any of the calibrated half-level divisor sums above. Products of tests **on the same arm** require that the combined selected union stay below the half level (or separate proof). Across two arms one may use independent half-level tests. This includes the power ramps and selected marks, but does not include tests depending on exact prime identities, unit classes, or averaging over even targets.
+
+**Genuine beyond-half distinction.** In the true signed chart of §90 (no optional fourth large tag), use exponent bands \((.0928,.093),(.1908,.191),(.2169,.2171)\), so the sum lies in \((.5005,.5011)\). Choose a nonzero nonnegative smooth test of the residual exponent supported inside the resulting interval, and take the tiny divisor cutoff \(b<10^{-5}\). All chart estimates remain within §75's strict grouped region, with the \(z\) weight canceling its denominator as in §90. The actual normalized signed test tends to zero as roughness tends to zero with the tiny cutoff fixed. In the reserve there are no tiny tags, and the only possible completion is a balanced rank-four row with residual exponent in \((.4989,.4995)\). Its difference from the independent prime arm is a nonzero signed reciprocal integral: with \(\mu(D)\) as in §90 the integral is negative, proportional to \(-c\int\chi(1-x-y-z)\,dx\,dy\,dz/[xy(1-x-y-z)]\). Thus the genuine beyond-half input separates this specific reserve. It does not prove that every nonnegative coupled angular comparison, let alone every arithmetic null, must fail.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
