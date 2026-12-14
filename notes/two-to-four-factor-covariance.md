@@ -155,3 +155,19 @@ $$
 \frac{(5)_j(4)_j}{2h^j}\left(\frac{.555}{j+1}\right)^{j+1}<5
 $$
 for each $`j=0,\ldots,4`$. The factor $`(5)_j`$ accounts for the possible choices and the unordered price. Upon summing, any such cover must cost at least $`0.2`$ per unit source mass. On the whole $`B`$ source this is over $`0.7156`$, already much worse than the existing $`[Z,F]`$ proxy for $`[B,F]`$. The comparison does not limit signed weights or a genuinely joint constraint on both arms.
+
+
+### Marked replacement on the short pair strip
+
+For the genuine pair strip $`s=x+y\le.34`$, replace total level .4999 by .56 in the high-rank self-pairing price. Choose the larger of the two marked labels $`y`$ for the second modulus group, and in the $`F`$ source use a true prime slot with exponent $`u\le.2`$. The other two capacities are $`a=u-.0001`$ and $`c'=.56-y-a>0`$. The first two positions of the remainder may be taken as $`y,x`$; the prefix-square inequality at the second is $`y+2x\le1.5s\le.51`$, and all following slots meet the residual square conditions. After removing $`y`$, the two bins can be filled by the same descending-slot rule as above. On this strip $`y\in[t,.34-t]`$, hence $`2u+y+2c'<.99845`$ and $`7/32+u+a+5y+2c'<1.994`$. The remaining ratio wall follows from $`u+c'-y<.5`$. Fixed slack handles the progression endpoints. The upper sieve price is still $`2/(.56-s)`$, since the residual normalized sieve argument does not exceed 3.
+
+The directed saving in $`K_F`$ on this strip is at least .063334881037382. In the preceding integral replay use $`E=8213\cdot5600M`$, $`D=(8213\cdot3400M-2A)//M`$, and accumulate the following lower rectangle sum:
+~~~python
+saving=0
+for i in range(M):
+    S=2*A+i*D
+    J=sum((2*T*(S-2*A)**j)//(j*S**j) for j in range(1,70,2))
+    saving+=(2000*D*J*(B-S-D)*(E-C))//((S+D)*(C-S)*(E-S)*600)
+assert saving==63334881037382
+~~~
+Thus $`[B,F]\ge .34793825 f_0-o(1)\ge .01153140-o(1)`$. The relative upper coefficient for $`[B,B]`$ under a null is below .95122. Only the short strip is replaced; this improvement is not additive with a separate charge covering the same pairs.
