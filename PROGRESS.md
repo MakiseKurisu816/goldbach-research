@@ -3594,6 +3594,42 @@ assert (B,T,M,A,B-T-A)==(428649459921,232934021656,75722492380,42593901964,15312
 
 At a null the full signed higher-rank mass must therefore exceed .15312 even before charging \(U_2+U_3\). An exclusion would need an independent correlated restriction under the null on \(H-U_2-U_3\); the floor alone does not supply one.
 
+### Eighty-sixth checkpoint: fixed-target deletion of a tagged intermediate-arc range
+
+Write \(e(t)=\exp(2\pi it)\). On the genuine prime arm put
+$$
+ P(\alpha)=\sum_{\substack{p\ {\rm prime}\\(p,N)=1}}w(p/N)\log p\,e(\alpha p).
+$$
+Assume the same smooth central window supported in \((.27,.73)\). Put
+\[
+ V(\alpha)=\sum_{.27N<m<.73N}\log m\,b(m)e(\alpha m).
+\]
+The coefficient vanishes except on squarefree \(m=rc\) with \(a=\log_m r\in(.10,.11)\), \(r\) prime, and all prime factors of \(c\) greater than \(m^{.205}\). Put \(d=\log_m P^+(c)\) and \(b(m)=\lambda(c)\,2\min(2a,(1-2d)_+)\), with \(\lambda(c)=(-1)^{\Omega(c)}\). Its nonzero ranks are three, four and five. The fixed-\(N\) coefficient of \(PV\) is the signed genuine rank-three minus rank-four plus rank-five replacement on this tagged sector.
+
+**Deletion.** For dyadic \(Q\le N^{.195}/2\), keep the denominators \(Q<q\le2Q\) with \((q,N)\le Q^{1/4}\). Integrate in \(|t|\le Q^{.06}/N\) around \(a/q\), after summing the reduced numerators with their original \(e(-Na/q)\) phases. The sum of the absolute values of these integrated denominator contributions is
+\[
+ \ll N(\log N)^C(1+Q^{.06})^3Q^{-3/8}(1+Q N^{-1/6})
+ \ll N(\log N)^C Q^{-.04}.
+\]
+Thus the union for \((\log N)^B\le Q\le N^{.195}/2\) costs an arbitrary logarithmic saving for sufficiently large \(B\). These arcs are disjoint, since their widths are smaller than the rational spacing. This concerns the signed numerator sum, **not** the integral of the absolute values of the individual arcs. It says nothing by itself about the remaining arcs.
+
+For unit inputs expand both additive characters using multiplicative characters. If a character on modulus \(q\) is lifted from primitive conductor \(f\mid q\), its Gauss coefficient has magnitude at most \(\sqrt f/\varphi(q)\). The numerator sum gives a further Gauss factor at frequency \(N\), at most \(\sqrt{qg}\), \(g=(q,N)\): the unit sum vanishes unless its character descends to \(q/g\), then the lift multiplies the ordinary Gauss bound by \(\varphi(q)/\varphi(q/g)\le g\). With \(A_d(t),B_f(t)\) the primitive first moments of the twisted exponential sums on the two arms, count \(q\) by \(2Q/[d,f]\). The total unit bound at fixed \(t\) is at most
+\[
+ (\log N)^C Q^{-3/8}\Big(\sum_{d\le2Q}A_d(t)\Big)
+                         \Big(\sum_{f\le2Q}B_f(t)\Big),
+\]
+using \(\sqrt{df}/[d,f]\le1\). Principal conductors are included; their first moment is bounded trivially.
+
+For \(V\), every nonzero angular cell has a product split with one length between constant multiples of \(N^{.39}\) and \(N^{.5}\) and the other its complement: for rank three use the largest cofactor prime; for rank four use the largest if its exponent is at least .39 and otherwise adjoin the tag; for rank five use the two smallest cofactor primes. The lower bounds are strict in the selected label ranges. Dyadic decomposition, separation of the angular constraints, divisor moments, and the multiplicative large sieve on the two parts give \(\sum B_f(t)\ll N(\log N)^C(1+N|t|)\). To separate angular constraints, use Mellin/Perron cutoffs for integer monomials after clearing their fixed rational exponents. Shift any comparison endpoint to retain exactly its equality convention (distinct integer monomials have polynomially separated logarithms) and take polynomial height with log-sized kernel norm and a power-small error. The profile \(\log m\,b(m)\) is piecewise a linear combination of slot logarithms. Partial summation supplies the factor \(1+N|t|\).
+
+On \(P\), Heath–Brown with three convolution variables gives a split in \([1/3,2/3]\) in normalized dyadic exponents, unless a single slot exceeds \(2/3\). The split follows by accumulating slots smaller than \(1/3\) until crossing \(1/3\) if no singleton lies in the interval. Cauchy and the primitive large sieve then cost at most \(1+Q N^{-1/6}\). In the exceptional case the long slot is free, not a truncated Möbius slot; for nonprincipal conductor use the complete-period bound \(O(d)\) on that slot before applying partial summation, costing \(O(Q^3N^{1/3}(\log N)^C)\). Prime powers can be removed at \(O(Q^2 N^{1/2}(\log N)^C)\). This proves the asserted first moment for \(P\) with the one extra factor.
+
+The only possible nonunit label on \(V\) is the tag \(r\mid q\), with \(r^2\nmid q\). Expand formally using primitive twists, subtract those terms on \(m=rc\), and add its exact numerator expansion on modulus \(q/r\). Both corrections use the same primitive cofactor sums; their conductors \(f\mid q/r\) have total first moment \(\ll (N/r)(\log N)^C(1+N|t|)\) by the shorter-modulus large sieve and a cofactor product split (each cofactor prime is larger than \(N^{.205}\) up to constants). The denominator count now uses \([d,rf]\) and the coefficient can lose a factor \(r\). But \(r\sqrt{df}/[d,rf]\le\sqrt{(d,r)}\) and \(\sum_{r\ {\rm tagged}}\sqrt{(d,r)}/r\ll1\) uniformly in \(d\). This gives the same unit bound. Integrating in \(t\) gives the displayed cube of the width factor.
+
+**Sharper localization on polynomial denominator ranges.** If \(Q\ge N^\epsilon\) with fixed positive \(\epsilon\), one may also delete terms on *all* denominators provided that the two primitive conductors satisfy \((d,f,N)\le Q^{1/4}\); this assertion is about character terms, not whole arcs. Count separately by \(g=(q,N)\mid N\), with \(2Q/[d,f,g]\) instead. Prime by prime,
+\(\sqrt{gdf}/[d,f,g]\le\sqrt{(d,f,g)}=\sqrt{(d,f,N)}\).
+The divisor count \(N^{o(1)}\) is absorbed in the power saving. Before correcting the nonunit tag remove rows \(m\) sharing a label with \(N\), at integrated cost \(O(N^{.95}(\log N)^C)\) by Parseval and the \(O(N^{.90})\) exceptional support. Then \(r\nmid N\) and the corresponding factor \(r\sqrt{gdf}/[d,rf,g]\) is at most \(\sqrt{(d,f,N)(d,r)}\). Thus the surviving terms in this range have two primitive conductors sharing a large divisor of the fixed target. They have not been bounded here.
+
 ## 2026-12-13
 
 ### Arithmetic tensor geometry (primary direction)
