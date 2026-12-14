@@ -6,6 +6,10 @@
 
 ## 2026-12-14
 
+### Both directed strips with the actual opposite cells
+
+The [joint directed estimates](notes/joint-directed-gap-strips.md) separately bound both original strip terms, preserving the complete integer small-prime label, the opposite endpoint's actual prescribed gap cell and its sign. The [soft low-gap calculation](notes/low-strip-alternation.md) also verifies the alternating principal contribution in a narrower real regime, not on the hard column. In the original doubly rough comparison the two prime payments still require a strict comparison. Arbitrary two-cell or row-by-row choices are not covered.
+
 ### An ordinary rank obstruction on genuine reflection entries
 
 The [matrix estimate](notes/joint-mask-rank.md) rules out bounded rank-\(N^{.008-\epsilon}\) masks as accurate approximants on the measured reflected-prime entries and finds fully observed rectangular submatrices with rank exponent \(.008\). It uses real prime-versus-composite rows and the actual signed divisor prefix. This is an ordinary matrix-rank obstruction, not tensor subrank or a lower bound for the original prime-pair count.
