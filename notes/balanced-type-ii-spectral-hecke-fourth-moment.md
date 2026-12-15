@@ -67,3 +67,26 @@ All original geometric zero indices, including the proportional-pair contributio
 The number of label pairs with a given $g$ is $O((D/g)^2)$, so $g^{1/4}$ is summable with the same $O(D^2)$ total. Inserting this into the previous Gram summation gives the stated sufficient wall, with the usual arbitrarily small smoothness reserves and no target averaging.
 
 For instance, $a=.600$, $b=.601$, $x=.391$ have the old spectral exponent $+.023375$. This method gives $-.0108125$ instead, with $x+b=.992$, $a+2b=1.802$, and $a+x=.991$. The full centered box is negligible for any fixed even target on these scales, including targets for which the [divisor transfer](balanced-type-ii-target-divisor-hecke-transfer.md) offers no power saving. This still leaves boxes outside the geometric and spectral walls.
+
+## 4. Higher even moments on a shorter second index
+
+The same calculation works with integers $k\ge2$ using Hölder exponents $2,2k,2k/(k-1)$. In addition to the two original zero-frequency walls and the usual box assumptions, sufficient strict inequalities are
+~~~math
+ \begin{split}
+ k(x-b)+2(k-1)(a-x)&<0,\\
+ 2x+2(1-1/k)(a-x)&<1,\\
+ 2a+b/2-1-3x/2+\frac{7}{64k}
+     +\frac{k-1}{2k}\bigl(\tfrac12-2(a-x)\bigr)_+&<0 .
+ \end{split}
+~~~
+The first wall ensures $M^k<c$ by a power; the second ensures enough exceptional weight. This includes the fourth moment above as $k=2$.
+
+To bound the $2k$-th moment, open the $k$-th power of the Hecke polynomial with bounded coefficients on $j\asymp U$. Successive Hecke products give a final index $v=(j_1\cdots j_k)/d^2$ for an integer $d$. For fixed $v,d$ there are at most $N^{o(1)}$ choices of the input factorization of $vd^2$ and of the intervening divisor choices, by the divisor bound for fixed $k$. The number of possible $d$ is $O_k(U^{k/2}/\sqrt v)$ because $v d^2\le (C U)^k$. Therefore the output coefficients have squared norm $\ll U^k N^{o(1)}$ and length $O_k(U^k)$. Apply the squared large sieve to this polynomial. The norm factor is $\sqrt U$ and the residual large-sieve factor is raised to $1/(2k)$.
+
+Interpolate the target singleton squared moment with its pointwise bound in exponent $2k/(k-1)$. This gives residue $P^{7/(64k)}(J^2+\sqrt P/c_0)^{(k-1)/(2k)}$. As before, after dilations the ambient level factors are $L^{1/2}/\sqrt{s_t}$, $L^{1/(2k)}$, and $L^{(k-1)/(2k)}$. Their product cancels the primitive normalization and the two dilation factors, using $\sqrt{M/s_m}$ on the short leg. For the exceptional sieve use $Y_k=c/M^k$ in the squared estimate of the power polynomial, with $p=M^k/c$ and $q=L/s_m^k$ in the same size calculation. The Bessel ratio is now
+~~~math
+ X^2/(Y_tY_k^{1/k})=R^2 c^{1-1/k}/\Theta .
+~~~
+The second inequality makes it power-small. Finally the gcd loss $g^{(k-1)/(2k)}$ remains summable over the pairs. This proves the stated higher-moment version.
+
+A strict new sixth-moment example is $a=.562$, $b=.640$, $x=.340$. The fourth-moment exponent is $+.0026875$, while $k=3$ gives $-.010875$. Here $x+b=.980$ and $a+2b=1.842$; the $M^3/c$ and Bessel ratio exponents are $-.012$ and $-.024$, respectively, before the small reserves. Thus this whole box is negligible uniformly in the arithmetic of the fixed even target.
