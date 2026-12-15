@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Directed replay of the fixed-target lower comparison above 8.95362.
+"""Directed replay of the fixed-target lower comparison above 8.95354.
 
 No data files, floating point, or numerical optimization are needed.
 Previously certified lower bound and masses are identified in the note.
@@ -172,14 +172,14 @@ def new_nested_tiers():
 def main():
     rows, lower, upper = new_below_bands()
     gains, masses, tiers = new_nested_tiers()
-    strict_old_bound = Q("8.95128")
+    strict_old_bound = Q("8.951207808")
     lower_credit = Q(lower, G) * Q("2.300")
     upper_credit = Q(upper, G) * Q("1.016")
     tier_credit = Q(tiers, G)
     improvement = lower_credit + upper_credit + tier_credit
     result = strict_old_bound + improvement
     assert improvement == Q(234004861723868456, 10**20)
-    assert result > Q("8.95362")
+    assert result > Q("8.95354")
     print("signed subband pairs (scale 10^17):", rows)
     print("signed net pair (scale 10^17):", (lower, upper))
     print("tier gain floors (scale 10^17):", gains)
