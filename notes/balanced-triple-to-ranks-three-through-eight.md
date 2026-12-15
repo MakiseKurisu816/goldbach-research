@@ -113,3 +113,30 @@ assert (Q(1,3)*Q('.003')*Q('.002')/(Q('.196')*Q('.309'))
 ~~~
 
 In particular the available estimate does not bound the ranks four through eight away from this count. It cannot substitute for the missing balanced triple × balanced triple lower bound or for the direct prime-pair criterion.
+
+## Why this particular Richert calculation stops at rank eight
+
+This is a limitation of the two full-shift walls above and the ordinary single Richert lower-bound calculation, not a limitation on the true arithmetic count. Write $`D=a_1+h+a_3`$ for total modulus level in that grouping and $`\vartheta=7/32`$. Since the first capacity $`a_1`$ is below $`v`$, those two walls imply
+$$
+       2D-h\le1,\qquad \vartheta+2D+3h\le2,
+       \qquad D\le(5-\vartheta)/8=153/256.
+$$
+For two measured marks of sum $`s>1/2`$, the ratio of the residual size exponent to its residual modulus level is thus at least
+$$
+ \mathcal R=\frac{1-s}{D-s}\ge\frac{128}{25}=5.12 .
+$$
+Let $`v=d/a>2`$ and $`t=d/b\in[1,v)`$ be the residual linear-sieve and weight ratios (in this paragraph $`v`$ is a sieve ratio, not a prime angle). With the ordinary linear lower price and upper prices on the once-marked cofactor, certifying at most $`k`$ residual factors by this single Richert calculation requires
+$$
+ k+1>\mathcal R t+
+  \int_{1/v}^{1/t}(1-tu)\frac{F_{\rm lin}(v(1-u))}{f_{\rm lin}(v)}\,\frac{du}{u}.
+$$
+This is the positive-margin condition obtained by comparing the subtraction price with the residual weight cutoff $`k+1-\mathcal R t`$. Its right side exceeds six for every such choice, so this calculation cannot certify five residual factors, i.e. total rank at most seven.
+
+Indeed $`t\ge6/\mathcal R`$ already suffices (the integral is positive in the nonempty window). Otherwise $`t<1.172`$. If $`v\ge6`$, use $`F_{\rm lin}\ge1\ge f_{\rm lin}`$ to bound the expression below by $`\mathcal R t+\log(v/t)-1+t/v\ge 5.12+\log6-1+1/6>6`$. On the intervals $`(2,3],(3,4],(4,5],(5,6]`$ respectively take $`(v_0,A_0)=(2,\log2),(3,\log3),(4,10/7),(5,12/7)`$. In each case $`f_*(v)\le A_0`$ and $`F_*(v(1-u))\ge1`$, with the normalized linear functions of the coupled note. Thus the integral is bounded below by
+$$
+ A_0^{-1}\int_{1/v_0}^{1/t}\frac{1-tu}{u(1-u)}\,du
+ \ge A_0^{-1}\{\log v_0+(t-1)\log(t-1)-t\log t\}.
+$$
+Minimizing the last $`t`$-dependent part together with $`\mathcal R(t-1)`$ gives the further lower bound
+$`5.12+A_0^{-1}(\log v_0+\log(1-e^{-\mathcal R A_0}))>5.12+.91>6`$;
+one may use $`\mathcal R A_0>5\log2`$ and $`-\log(1-1/32)\le1/31`$. Thus reducing the rank cap needs a change in the distribution walls or additional signed information, rather than just retuning these two sieve ratios.
