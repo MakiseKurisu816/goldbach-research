@@ -34,3 +34,20 @@ The sum over $v$ converges after taking out common scales. With the original Poi
 The divisor-bounded multiplicities in $d$ and the same separated central weights are allowed; the estimate is uniform in the literal row and the retained primitive index $h$. Hence a power saving in the displayed factor gives a negligible weighted squared norm of this **isolated** frequency block directly. Neither the full-block pointwise estimate nor the original zero mode is invoked here.
 
 For example, take $A=B=N^{.60}$, $L_1=L_2=N^{.30}$, $R=N^{.40}$ and $F=N^\lambda$. The relative exponent is $-.075+.75\lambda$. Thus every nonzero dyad below $N^{.09}$ can be discarded after small reserves. At $R=N^{.465}$ the analogous exponent is $-.0675+.75\lambda$, so the cutoff $N^{.085}$ is still valid. On these shapes the natural frequency extends to about $N^{.20}$; this result does not cover that remaining interval. It applies before a nonlocal conductor projection, and no projection commutation is claimed.
+
+## 3. Sparse selections at the natural frequency
+
+The same method can use the **cardinality** of an actual frequency selection rather than its interval length. In each fixed row and left modulus $d$, allow an arbitrary subset of a dyad $|n|\asymp F$, of size at most $W$. The set may depend on $d$; keep the ambient restrictions $F<r$ and $FL_1<A$ by powers. Then in the pointwise row bound one can replace $(FL_1)^{3/4}$ by $(WL_1)^{3/4}$, up to logarithms.
+
+Indeed, after fixing $v$, the ratio relation is still literal rational equality. For the restricted $n'$ sequence, fix one admitted $n'\asymp F/v$. The number of choices of $b_1,b'_1$ for $n'b'_1=n''b_1$ is
+~~~math
+ O\!\left(L_1\frac{(n',n'')}{F/v}\right)
+~~~
+when there is any solution: both labels are multiples of the reduced integer pair, and the existence of such a multiple bounds the displayed scale below by a positive constant. Summing over the whole ambient $n''$ dyad costs $O(L_1N^{o(1)})$ per admitted $n'$, by the divisor bound for the gcd sum. Thus the ratio energy is at most $WL_1N^{o(1)}$ even with the mask at fixed $d$. Interpolate with its absolute mass exactly as before. The modulus-average inverse estimate is unchanged. Losing the former $v^{-3/4}$ from the ratio-length bound leaves a harmonic $v$ sum, which still costs only a logarithm.
+
+For a natural-frequency example take $A=B=N^{.60}$, $R=N^{.41}$, $L_1=L_2=N^{.30}$ and $F\asymp N^{.20}$, so $d\asymp N^{.19}$. Restrict to the union of bands
+~~~math
+        |n-zd/q|\le N^{.070},
+                  \qquad q\le N^{.005},\quad z\in\mathbb Z.
+~~~
+In a fixed frequency dyad there are $O(qF/d+1)$ choices of $z$ for each $q$. Therefore there are at most $N^{.090+o(1)}$ admitted frequencies per $d$, with ample room for small reserves. The relative row exponent is at most $-.075+.75(.090)=-.0075$. Hence these specific low-denominator neighborhoods of natural-frequency slopes are negligible in the weighted squared norm even though the ambient frequency is much larger than the earlier cutoff. The remainder of the natural band is not estimated here; no conductor-projection commutation is needed or asserted.
