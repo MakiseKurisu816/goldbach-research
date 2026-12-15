@@ -136,3 +136,34 @@ The right-hand side is the ratio estimated by monotonicity together with the $m$
 For $m=0,t\ne0$ the existing averaged gcd argument only uses the second original wall $a+2b<2$, not the first. For $t=0,m\ne0$, the proportional-pair bound $O(DF N^{o(1)})$ holds on either side of $F=D$: after writing $d'_i=g d_i''$, the common numerator parameter is bounded by $O(Fg/D)$, so summing $O((D/g)^2)$ pairs over $g$ gives the bound. Use $\sum_{1\le |m|\ll M_*}|c_{rc}(m)|\ll M_*N^{o(1)}$ and the original prefactor $N^2/(R D^2 h^2)$. The contribution is at most $O(N^{1+o(1)} R/h)$ at the natural frequency, again negligible without the first wall.
 
 For example $a=b=.60$, $x=.41$ and $k=2$ have $E_2=-.0303125$ and $\Delta=.01$, so the both-nonzero part has exponent at most $-.01921875$, and both one-zero parts are also negligible. The enlarged Cauchy Gram is therefore, to this precision, its zero-zero term on this representative box. This does not imply cancellation of the original row norm: the upper majorant still has the positive diagonal cost, and the proof does not commute with replacing its Cauchy support by the different compatible-pair geometry.
+
+## 7. Two fourth moments and a singleton second moment
+
+For some asymmetric boxes the short target-multiplier second moment is inexpensive enough to put **both** frequency polynomials in fourth moments. This is another uniform estimate, with no factorization of the target. Write $d_* = a-x$ and $f_*=a+b-1$ at the natural upper frequency. Under the original two strict zero-index walls and the usual box assumptions, a sufficient final wall is
+~~~math
+ 2a+b/2-1-3x/2
+   +\frac{(\tfrac12-2d_*)_+}{2}
+   +\frac{\max(2f_*,d_*-f_*,0)}4
+   +\frac{(a-b)_+}{2}<0 .
+~~~
+The factors below clarify why one must keep the arithmetic support of the $t$ coefficient when moving to primitive levels.
+
+For any two coefficient sequences of polynomial length, the coefficient norm of their Hecke product is at most $N^{o(1)}$ times the product of their two $\ell^2$ norms. Indeed, after applying the primitive product relation, the coefficient at $w$ has the form $\sum_{uv=w}\sum_{j}a_{ju}b_{jv}$ with the appropriate coprimality filter on $j$. Cauchy over the divisor pairs reduces its squared norm to $N^{o(1)}\sum_{u,v}|\sum_j a_{ju}b_{jv}|^2$. This is bounded by the product of the Frobenius norms squared of the two matrices indexed by $(u,j)$ and $(j,v)$, at most $N^{o(1)}\|a\|_2^2\|b\|_2^2$ by divisor multiplicity. Thus the fourth moment can use an arbitrary complex sequence, not only bounded coefficients.
+
+At a primitive level $c_0\mid c$, let $L_0=c/c_0$. In the $t$ polynomial after the target Hecke divisor $l$ and oldform dilation $s$, the coefficients are supported on $s\mid t/l$. The number of pairs $n_1,n_2$ in this congruence is $O(F^2/s+F)$: with the two reduced slopes coprime, solve the linear congruence for $n_2$ after taking the gcd of its coefficient with $s$; the divisibility restriction on $n_1$ supplies the inverse factor. Requiring $ls\mid t$ only makes the count smaller. Each $t$ has at most $O(K)$ pairs, so the retained coefficient squared norm is $\ll K(F^2/s+F)N^{o(1)}$.
+
+Apply Hölder in the harmonic primitive family with exponents $(4,4,2)$ on $t,m,\lambda(\Theta/l)$. The target singleton costs $(J^2+\sqrt N/c_0)^{1/2}$ at spectral height $J$. With $Z_t=1+T^2/c$, after taking account of the $m$-moment level cost $L_0^{1/4}$, the target level cost $L_0^{1/2}$ and the oldform prefactors, the fourth power of the normalized remaining $t$ factor is bounded by
+~~~math
+ \left(\frac{s^2}{L_0}+Z_t\right)
+        \left(\frac1s+\frac1F\right)^2
+        \ll 1+T^2/c+T/F^2.
+~~~
+Here $s\le L_0$ and $s\ll T$; the $m$ dilation cancels with the $\sqrt{M/s_m}$ coefficient norm as before. The remaining $m$ size cost is $(1+M^2/c)^{1/4}$. These same size factors hold for the exceptional weighted quartics using $\max(1,c/T^2)$ and $\max(1,c/M^2)$, by the primitive-level size calculation in §5 applied separately to each sequence.
+
+The residual exceptional Bessel ratio is
+~~~math
+     \frac{(Rc)^2}{\Theta\max(T,\sqrt c)\max(M,\sqrt c)} .
+~~~
+Above $\sqrt c$ the $(1+T^2/c+T/F^2)^{1/4}$ factor increases at least as $T^{1/4}$, in the logarithmic derivative sense; below that point the ratio is constant in $T$. The same monotonicity holds for the $m$ norm, and the negative Bessel exponent from increasing either argument is at most $\theta\le7/64$. Hence one can use $T_*\ll FD/g$ and $M_*\ll Rc/B$ with the small reserves. The ratio is then at most a constant times $F_*/F$ where $F_*=RDB/\Theta$. In the resulting product the direct $F$ factor dominates both the possible $F^{-1/4}$ from $T_*/F^2$ and the $F^{-\theta}$ from the Bessel ratio. Thus one may use the natural upper $F_*$ in the bound. At those scales $T_*^2/c\ll F_*^2/g$, $T_*/F_*^2\ll D/(g F_*)$, and $M_*^2/c\ll N^{2(a-b)+o(1)}$. The singleton cost contributes at most $g^{1/2}N^{(\frac12-2d_*)_+/2}$; this extra gcd power is summable with the $O((D/g)^2)$ pairs. Inserting the factors yields the claimed last wall. Holomorphic and Eisenstein terms need no large target eigenvalue and can use the earlier squared estimates.
+
+For example $x=.334$, $a=.579$, $b=.504$ gives $d_*=.245$, $f_*=.083$. The base exponent is $-.091$ and the three extra costs are $.005$, $.0415$, $.0375$, giving $-.007$. The soft $m$-only fourth moment gives $+.0036875$ there, and taking higher integer moments only on $m$ does not remedy that example. Both original zero-index walls hold, and the bound treats the entire centered box independently of long smooth expansion labels.
