@@ -37,3 +37,20 @@ As a concrete check, take $r\asymp N^{.41}$, $a_i,b_i\asymp N^{.59}$, $D_i\asymp
 There is a stronger reason not to stop at a pointwise row estimate. In the same box there are up to $N^{.95+o(1)}$ choices of the labels $(D_i,b_i,n_i)$ on each side. Including the two amplitude factors $N^{-.18}$ and the variance weight $R=N^{.41}$, taking absolute values of all the outer coefficients leaves a total prefactor $N^{1.95+o(1)}$ before the inner exponential sum over $r$. To reach $o(H^2)$ by this accounting alone would need an inner estimate of size below $N^{.05}$ by a fixed power, far below even a square-root-size estimate on the row interval. These numbers quantify the loss in a particular argument; they are not a lower estimate for the true weighted sum.
 
 The useful next target is therefore a joint estimate for the displayed coupled kernel, summing the two signed label sequences and the shared Fourier variable before using absolute values. Fixed-shift bounds for a single Kloosterman sum or estimates that first replace the two factors by their absolute values do not supply that result.
+
+## A pointwise route really has a square-root obstruction
+
+The preceding benchmark is not just a weakness of Weil completion. Suppose both distinct $b_1,b_2$ are primes above the entire $r$ interval, and write $L_0=b_1b_2$. For any weights $w_r$ on the actual primes in that interval, set
+~~~math
+       {\cal R}(C)=\sum_r w_r e(C\bar r/L_0).
+~~~
+Then the exact second moment **over units only** is
+~~~math
+ \frac1{\varphi(L_0)}
+      \sum_{\substack{C\bmod L_0\\(C,L_0)=1}}|{\cal R}(C)|^2
+   =\left(1-\frac1{\varphi(L_0)}\right)\sum_r|w_r|^2
+       +\frac{|\sum_r w_r|^2}{\varphi(L_0)} .
+~~~
+Indeed for distinct $r,r'$ the residue $\bar r-\bar r'$ is a unit modulo both primes, since the entire interval is shorter than either modulus. Its Ramanujan sum at $L_0$ is exactly $(-1)(-1)=1$; on the diagonal it is $\varphi(L_0)$. This proves the equality without involving a sum over even targets.
+
+In particular even for unit $C$ there are values giving at least square-root size in the number of prime rows when $w_r=1$. Therefore a uniform pointwise claim for every unit $C$ strong enough to meet the outer-absolute-value benchmark $N^{.05}$ cannot hold at those scales. This does **not** prove that the application’s structured $C$ values attain large values or that their signed joint sum is large. It identifies why the two structured modulus sequences must appear in the bound rather than only the statement that $C$ is a unit.
