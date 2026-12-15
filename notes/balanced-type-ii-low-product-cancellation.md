@@ -41,3 +41,22 @@ The original full row norm is $O(H)$ before the ordered endpoint limits. Hence t
            du>(N/r)N^{-\rho}/Y^2.
 ~~~
 No assertion of individual smallness is made for those terms or for endpoint strips where the original Type II replacement was not used.
+
+## Stronger termwise deletion after the two divisor expansions
+
+The condition on $du$ above is only a sufficient way to discard **every** expanded term at once. After expanding, one can discard each term satisfying the sharper condition
+~~~math
+                   d u e f\le X N^{-\rho}.
+~~~
+Here $e=1$ or $f=1$ denotes the corresponding smooth logarithm branch. This statement also works with the asymmetric cutoffs of the [two-sided reduction](balanced-two-sided-type-ii.md#independent-and-asymmetric-cutoffs).
+
+The rounding cost now sums, for each $e,f$, only over $du\le XN^{-\rho}/(ef)$. Thus in place of the earlier estimate it is bounded by
+~~~math
+N^{o(1)}\sum_{e,f}\frac{X N^{-\rho} L}{ef}
+                    =X N^{-\rho+o(1)}.
+~~~
+For this larger deletion the original requirements $j>U_k$ and $v>U_p$ need not be automatic. They are retained as interval restrictions in the smooth lattice count. In the main integral, fix $x,u,e,f$ first: the reflected restriction is $N-x>u U_p$, and $d$ has upper endpoint bounded by
+~~~math
+      \min\{XN^{-\rho}/(u e f),\ x/(r U_k)\}.
+~~~
+The $d$-sum is still a single interval above $V_k$, subject to the same unit restriction and an affine logarithm. The uniform harmonic Möbius estimates therefore cancel the main integral exactly as above. Lower and upper interval endpoints can also be intersected with fixed dyadic boxes. Consequently the surviving logarithm–logarithm branch has $du>XN^{-\rho}$, the single-divisor branches have $due>XN^{-\rho}$ or $duf>XN^{-\rho}$, and the double-divisor branch has $duef>XN^{-\rho}$.
