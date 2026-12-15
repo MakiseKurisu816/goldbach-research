@@ -31,7 +31,7 @@ $$
     (-1)^{d_i-1}\sum_{k=0}^{\ell_i}(-1)^k
                     \binom{d_i}{k}(\ell_i+u_i-k)^{d_i-1}.
 $$
-This is the convolution density of $`d_i`$ unit intervals multiplied by the cycle coefficient; its factorial cancels the convolution denominator. For a sorted incoming list, divide by the factorials of equal-floor multiplicities; sum over ordered output blocks. As in the rank-four replay, a cell's coefficient function $`W_b`$ relative to $`M^{r-1}dt_1\cdots dt_{r-1}/r`!$ has relative density $`W_b\prod_i(b_i+u_i)/M`$ against $`\mu_\delta`$. Its degree is at most $`5-r`$.
+This is the convolution density of $`d_i`$ unit intervals multiplied by the cycle coefficient; its factorial cancels the convolution denominator. For a sorted incoming list, divide by the factorials of equal-floor multiplicities; sum over ordered output blocks. As in the rank-four replay, a cell's coefficient function $`W_b`$ relative to $`M^{r-1}dt_1\cdots dt_{r-1}/r!`$ has relative density $`W_b\prod_i(b_i+u_i)/M`$ against $`\mu_\delta`$. Its degree is at most $`5-r`$.
 
 For ranks four and five the verifier bounds $`W_b`$ at the binary vertices of the cell. For rank three it uses the quadratic Bernstein coefficients on the triangular cell, obtaining its three edge coefficients from midpoint values and endpoint averages. For rank two it uses the cubic Bernstein coefficients from the values at parameters $`0,1/3,2/3,1`$. The basis is nonnegative and sums to one. The maximum of the coordinate product is computed separately by filling the smallest tied floors first, sharing their available increment equally. Thus no estimate of a continuum density rests on sampled optimization values. The exact results are
 $$
