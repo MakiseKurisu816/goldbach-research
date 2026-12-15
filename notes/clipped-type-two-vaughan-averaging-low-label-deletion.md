@@ -39,3 +39,30 @@ Both $`\ell`$ and the actual opposite hard-box source $`N-ph\ell`$ avoid every p
 The true absolute mass of these low-label layers is therefore $`O_K(H(1+\log L)^K)`$: the prime marks $`p`$ have bounded reciprocal sum in their fixed angular band, and the reciprocal sum over $`h`$ is at most a constant times $`(1+\sum_{l\le N^a,\ l\ {\rm prime}}1/(l-1))^K`$ including arbitrary repeated prime powers. Multiplying by the leakage $`O_K(L^{-1/8})`$ gives $`o_K(H)`$. Nonnegativity of all other factors now proves (1).
 
 The proof does **not** allow $`K`$ to grow with $`N`$ without new estimates. It also cannot be proved by literally averaging the entire Vaughan identity from $`u=0`$ and carrying over the old Type I constant: the weighted inverse-zeta first moment at that endpoint contributes a nonzero main term. The remaining many-label part of the upper bound in (1) is unresolved; in particular there is no conclusion here that the full centered block is nonpositive or that Goldbach holds.
+
+## A growing cutoff is possible, but only below the typical scale
+
+There is a stronger version of (1) with a growing cutoff. For **every fixed** $`0<c<1`$ one may take $`K=\lfloor c\log L\rfloor`$, changing the lower integration endpoint to $`\eta=L^{-b}`$ for a suitable fixed $`b<1`$. This uses a sharper leakage count, rather than inserting growing $`K`$ into the preceding fixed-parameter $`O_K`$ estimates.
+
+The complete-average sign is still pointwise for all $`k\le K`$, now with polynomial degree $`j=K-1`$. Let $`m_\eta=1-(1-\eta/a)^j`$ be the omitted probability. If the complete coefficient is nonpositive, the truncated coefficient from above is at most
+$$
+ \frac{m_\eta}{1-m_\eta}\sup_{u\le\eta}|a_u(d)|
+ \ll j\eta\;2^{\omega_{\le N^\eta}(d)}.
+$$
+Here one counts **only** the primes no larger than $`N^\eta`$, since no other divisor term enters $`a_u`$ on the omitted segment. This can be substantially smaller than $`2^k`$.
+
+The two-root integer upper sieve used for (1) can be taken uniform in $`h`$ with price $`O(H\log L/(ph))`$. In fact the local factors of primes of $`h`$ at which one root disappears cost at most a constant times $`\prod_{l\mid h,l>2}(l-1)/(l-2)\ll\log L`$ for $`h\le N`$. Split the product at $`L`$: the lower part follows from Mertens, the upper part has bounded reciprocal-prime mass by $`\sum_{l\mid h}\log l\le L`$. The elementary Selberg denominator asymptotic is uniform with this enlarged unit adjustment by the same absolute Euler log-moment argument as for a binary singular series. The available interval length and the rounding error remain, respectively, at least $`N^{.029}`$ and at most $`N^{.008+o(1)}`$. Prime-power exceptions in $`r`$ still cost a fixed power, even against the divisor bound for the averaged coefficient.
+
+Including all the prime powers of $`h`$, its weighted reciprocal sum on exactly $`k`$ distinct labels is at most $`W^k/k!`$, where
+$$
+ W=\sum_{l\le N^a,\ l\ {\rm prime}}\frac{1+1_{l\le N^\eta}}{l-1}
+        =(2-b)\log L+O(1).
+$$
+Therefore the positive leakage relative to $`H`$ is at most
+$$
+      O(j\eta\log L)\sum_{k\le c\log L}\frac{W^k}{k!}
+          = L^{-b+c\log(e(2-b)/c)+o(1)} .
+$$
+For every fixed $`c<1`$ choose $`b<1`$ sufficiently close to one to make the exponent negative, since $`c(1-\log c)<1`$. The normalized averaging weight has total mass one, so a growing degree does not amplify the Type I errors. Those errors are still uniformly log-saving for $`u\ge\eta`$: $`\log(N^\eta)=L^{1-b}`$ is a positive power of $`L`$, and in the residual Euler convolution one can take a fixed absolute moment of order less than $`1-b`$ to make its tail exponentially small. The compact product BV bound is unchanged.
+
+Consequently one can delete up to $`\lfloor c\log\log N\rfloor`$ true small labels for any fixed $`c<1`$. This reaches any fixed fraction below the logarithmic label scale; it still leaves the dense part near or above that scale. No control at $`c=1`$ or sign of the complete centered block follows from this argument.
