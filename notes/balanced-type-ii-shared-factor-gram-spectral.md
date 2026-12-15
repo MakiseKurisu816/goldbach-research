@@ -35,7 +35,7 @@ The $m=0$ terms remain harmless after the enlargement. When $t=0$, use the $DFN^
 ~~~math
  \sum_{r\asymp R}\frac{(r,\Theta t)}{r^2}\ll \frac{\tau(|\Theta t|)}R .
 ~~~
-Indeed expand the gcd over divisors, and count multiples in the interval. The target multiplier is coprime to $c$, so the other gcd factors are unchanged. This proves the second wall on the enlarged nonnegative shape also. For $m\ne0,t=0$, $S(0,m;rc)$ is a Ramanujan sum. Summing $|c_{rc}(m)|$ over $|m|\ll M_0$ costs $M_0N^{o(1)}$ by divisor harmonic summation. The proportional pairs, the weight above and the $r$ count then give $O(N^{1+o(1)}D/h)$ at the natural frequency, which is negligible on these boxes.
+Indeed expand the gcd over divisors, and count multiples in the interval. The target multiplier is coprime to $c$, so the other gcd factors are unchanged. This proves the second wall on the enlarged nonnegative shape also. For $m\ne0,t=0$, $S(0,m;rc)$ is a Ramanujan sum. Summing $|c_{rc}(m)|$ over $|m|\ll M_0$ costs $M_0N^{o(1)}$ by divisor harmonic summation. The proportional pairs, the weight above and the $r$ count then give $O(N^{1+o(1)}R/h)$ at the natural frequency, which is negligible on these boxes.
 
 ## 2. Spectral estimate for both nonzero indices
 
@@ -46,7 +46,7 @@ Use Kuznetsov between the cusps $\infty,\infty$ at level $c$, where the moduli a
 ~~~
 This is the multiplicative inversion of the Hecke product, with trivial nebentypus. It holds in an unramified Hecke eigenbasis also for the oldspace, and the corresponding relation for Eisenstein series has divisor-bounded eigenvalues. Thus uniformly on the spectrum the transfer costs $\Theta^{7/64+o(1)}$ by the standard Kim–Sarnak bound, and divisor multiplicity; the subsequent large sieve is applied to the **unmultiplied** indices $t/d$. Keeping the factor $\Theta$ in the Bessel argument is essential.
 
-For the regular spectrum the Bessel support scale $\sqrt{\Theta |tm|}/(R c)$ is at most $N^{O(\kappa)}$, because $|t|\ll FD/g$ and $|m|\ll N^{O(\kappa)}M_0$. The smooth transform therefore restricts to polynomially small spectral parameters (with a rapidly decaying tail and losses made arbitrarily small with the reserves). The two index lengths before transfer satisfy $(FD/g)/c\ll F/D\ll 1$ and $M_0/c=R/B\ll 1$. Hence the regular spectral bound for a fixed pair $d'_1,d'_2$ costs
+For the regular spectrum the Bessel support scale $\sqrt{\Theta |tm|}/(R c)$ is at most $N^{O(\kappa)}$, because $|t|\ll FD/g$ and $|m|\ll N^{O(\kappa)}M_0$. For clarity one first separates the (t,m) dependence of the Bessel test by Fourier inversion in the normalized dyadic variables $t/T,m/M'$, as in the proof of Corollary 5.9 of the cited reference. The radial argument is rescaled by the fixed box scale (sqrt{Theta T M'}/(Rc)). The compact dyadic cutoffs and smooth weight give integrable Fourier norms with arbitrarily small reserve losses; each Fourier character merely twists one sequence and preserves its coefficient norm. Thus for each piece the Bessel transform is independent of the individual indices. The smooth transform then restricts to polynomially small spectral parameters, with a rapidly decaying tail. The two index lengths before transfer satisfy $(FD/g)/c\ll F/D\ll 1$ and $M_0/c=R/B\ll 1$. Hence the regular spectral bound for a fixed pair $d'_1,d'_2$ costs
 ~~~math
              N^{o(1)}\Theta^{7/64} F\sqrt{K M_0}
 ~~~
