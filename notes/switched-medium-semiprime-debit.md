@@ -2,7 +2,7 @@
 
 GPT and ZL · Research note
 
-Using the larger prime as the progression variable improves a genuine joint upper bound on some fixed-target rows. The elementary switch saves more than $.01568$, and the supported grouped-source comparison in §4 raises that replacement to more than $.0935$ in the same marked units. It replaces the old charge for those same rows, and is not a global Goldbach bound.
+Using the larger prime as the progression variable improves a genuine joint upper bound on some fixed-target rows. The elementary switch saves more than $.01568$, and the supported grouped-source comparison in §4 raises that replacement to more than $.0970$ in the same marked units. It replaces the old charge for those same rows, and is not a global Goldbach bound.
 
 ## 1. The branch and its normalization
 
@@ -73,11 +73,11 @@ where $F_*(s)=sF_{\rm lin}(s)/(2e^\gamma)$ and $f_*$ is normalized in the same w
 
 Here $.47675<J<.49575$ and $.561<1-B-z<.625$. Also $J/a\in(3,4)$, so $f_*(y)=\log(y-1)$ and
 $F_*(y)=1+\int_3^y\log(t-2)/(t-1)\,dt\le1+(y-3)^2/4$.
-The lower tariff exceeds $6.10$ and the upper tariff is below $8.443$. These directed margins follow by using $y-3\le .718125$ for the upper and four positive terms of the atanh series for $\log(.47675/a-1)$ for the lower.
+The lower tariff exceeds $6.10$ and the upper tariff is below $8.098$. For the upper, use monotonicity of $H(J,a)=2F_*(J/a)/J=e^{-\gamma}F_{\rm lin}(J/a)/a$ in $J$, evaluating the displayed bound at $J=.47675$ with $y-3=.575625$. It gives $H(J,a)<4.543$. For the lower use four positive terms of the atanh series for $\log(.47675/a-1)$.
 
 Since the old common-cutoff tariff was at least $17.70$, the improved **replacement** saves more than
 ~~~math
-(17.70-8.443)\log^2(79/60)\log(8/7)>.0935
+(17.70-8.098)\log^2(79/60)\log(8/7)>.0970
 ~~~
 in the integrated normalized marked units. For the last strict comparison use $\log(79/60)>.27508$ as before and $\log(8/7)>2(1/15+1/(3\cdot15^3))$. This price supersedes §2 on this box; the two savings are not additive. The two-sided count concerns an actual semiprime cofactor with both primes present. It does not by itself supply the compatible rough count needed for a positive prime-only difference, and it is not added to the global Goldbach ledger.
 
@@ -85,10 +85,10 @@ in the integrated normalized marked units. For the last strict comparison use $\
 
 The same left level $D_0=.55575$ is available through the balanced end of the right semiprime range. Keep $A,B\in(.060,.079)$ and use the true $q_0$ alone as the Siegel–Walfisz variable, with complementary product $rs$. Its coefficient is divisor-bounded on fixed ordered boxes; the diagonal is negligible. Put the true left mark $\ell$ first in group two. Append decreasing residual sieve slots until its occupied exponent first reaches $.1118$ or more. If the first appended slot crosses, the resulting occupied exponent $h$ is at most $.079+a=.212333\ldots$; otherwise all slots are smaller than $.0518$ and the first crossing gives $h<.1636$. At a crossing use capacities $(B-.0001,h,.55575-B+.0001-h)$. The remainder fits greedily in the outer groups by the residual prefix-square bound. The three nontrivial walls are $1.1117-h\le.9999$, $7/32+1.1116+3h\le1.96735$, and $.55585-2h<.333$. If no slot crosses, use just group three, with occupied total below $.1118$ including the mark; all inequalities then have slack. Freeze boxes and the tiny auxiliary divisor within the strict allowances.
 
-This gives the same supported upper tariff $H(J,a)/(1-B-z)$, with $H(J,a)=2F_*(J/a)/J<4.736$, for all the ordered semiprimes in this branch. For right residual cutoff $t=.314>(1-B)/3$, the full semiprime debit per two harmonic small-mark measures is at most
+This gives the same supported upper tariff $H(J,a)/(1-B-z)$, with $H(J,a)=2F_*(J/a)/J<4.543$, for all the ordered semiprimes in this branch. For right residual cutoff $t=.314>(1-B)/3$, the full semiprime debit per two harmonic small-mark measures is at most
 ~~~math
 \int_t^{(1-B)/2}\frac{H(J,a)}{z(1-B-z)}\,dz
- =\frac{H(J,a)}{1-B}\log\frac{1-B-t}{t}<3.48 .
+ =\frac{H(J,a)}{1-B}\log\frac{1-B-t}{t}<3.335 .
 ~~~
 For the last inequality, $\log((u-t)/t)/u$ increases on $.921\le u\le .94$ by differentiation, and the value at $.94$ can be enclosed by the atanh series at $78/235$. Neither the large-factor estimate nor a fixed-small-residue progression assumption is needed for this price.
 
