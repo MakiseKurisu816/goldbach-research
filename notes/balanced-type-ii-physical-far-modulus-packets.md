@@ -78,3 +78,34 @@ Once both $v_i$ are fixed, $b_1\equiv N\overline{v_1}\bmod r$ and $q b_1\equiv\D
 For a fixed $b_1$ the relation admits at most $\sum_{p,q\le Q}O(1+W/p)\ll QW\log(2Q)$ distinct $b_2$, with the same bound after reversal. Thus all terms involving one or two continuous centers cost at most $X^2 N^{o(1)}QW/B$, by §1. Dividing the physical bound by $X^2\asymp (BV/R)^2$ proves the estimate, including the original PM and MM terms.
 
 For example $R=N^{.41}, B=N^{.60}$ allow $Q=N^{.12},W=N^{.45}$, with margins $.02$ and $.03$ in the physical and center bounds respectively. The weighted contribution of the whole packet is $O(N^{2-.02+o(1)})$. This affects distinct moduli in the both-large core and applies without freezing the target or changing it across rows. It is a deletion on the physical far form only; the covariance of the unrelated moduli, and the sufficient $.539$ bound, remain open.
+
+## 6. Equidistribute the compatible determinant before the integer CRT
+
+The previous bound counts at most one possible $v_2$ for each $v_1,\Delta$. On a polynomial interval of determinant values, one can improve this by using the distribution of reciprocal residues modulo the literal row prime. Keep the assumptions $v_i<r$, $B>R$, $(r,N)=1$, and $Q<r$, with $1\le Q\le W$. The following estimate holds uniformly per row:
+~~~math
+ X^2 N^{o(1)}\left[
+  \left\{\frac{QW}{B}
+       +\frac{QR}{BV}\min(W,V,\sqrt R)\right\}
+      \left(1+\frac{QR}{B}\right)
+       +\frac{QW}{B}\right].
+~~~
+The factor $N^{o(1)}$ includes interval-completion logarithms and all original divisor weights. This is the bound for the whole centered far packet, not a bound after a selective Fourier projection. The argument also permits an arbitrary interval of length $O(W)$ for each fixed $p,q,r$, instead of just $|\Delta|\le W$.
+
+For fixed $v_1,p,q$ the exact congruence for the determinant is
+~~~math
+          \Delta\equiv qN\overline{v_1}-pN\overline{v_2}\pmod r .
+~~~
+The multiplier of $\overline{v_2}$ is a unit. Take enclosing intervals for the unweighted complementary variables if their actual supports are thinner. For determinant width $W<r$, complete the $v_2$ interval and the translated determinant interval modulo $r$. The count of compatible $(v_2,\Delta)$ equals the product of the interval lengths divided by $r$, with error $O(\sqrt r\log^2 r)$: each normalized interval Fourier transform has $\ell^1$ norm $O(\log r)$ and the nonzero complete sums of $e((h v_2+k\bar v_2)/r)$ satisfy the [prime-modulus Weil bound](https://pmc.ncbi.nlm.nih.gov/articles/PMC1079093/) (a single nonzero index only gives a Ramanujan sum). As the inverse map is a permutation on the units, the count is also $O(\min(W,V))$ by the two obvious injections. Thus one can use
+~~~math
+         O\!\left(VW/r+\min(W,V,\sqrt r\log^2 r)\right)
+~~~
+uniformly for $W<r$. If $W\ge r$, each allowable $v_2$ has at most $O(W/r)$ compatible integer determinants, giving the first term alone.
+
+For each compatible pair and each $v_1$, the integer CRT in §5 still gives at most $O(1+B/(r\max(p,q)))$ choices for the moduli. Summation over the $O(V)$ choices of $v_1$ and the reduced ratios therefore bounds the physical count by
+~~~math
+       \ll V \left(VW/r+\min(W,V,\sqrt r\log^2 r)\right)
+                 (Q^2+QB/r).
+~~~
+The mixed and continuous terms obey the same partner-degree estimate as in §5, including if the determinant interval is translated. This follows because at fixed $b_1,p,q,r$ an interval of determinants of length $O(W)$ gives at most $O(1+W/p)$ choices for $b_2$, regardless of its center. Division by $X^2\asymp (BV/R)^2$ proves the stated estimate.
+
+At $B=N^{.60}$, $R=N^{.41}$ one may now take $Q=N^{.20}$ and $W=N^{.385}$, strictly below $r$. The main physical exponent relative to $X^2$ is $.20+.385-.60+.01=-.005$, where $.01$ is the price of $Q>B/R$. The inverse-interval error exponent is $.20+.41+.205-.60-.40+.01=-.175$. The center terms save $.015$. The §5 bound alone at these parameters has a positive physical exponent. Thus this deletion covers a larger union of unrelated, distinct both-large modulus neighborhoods while preserving the same fixed $N$ and original centers. It leaves the rest of the signed covariance, and in particular the overall $.539$ bound, unresolved.
