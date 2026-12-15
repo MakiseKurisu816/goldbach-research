@@ -125,3 +125,22 @@ It follows that on these dyads the actual part of the residual with short $j$ ca
        a z+v j s_1s_2 u=N,\qquad s_1,s_2>N^{.024},
 ~~~
 carrying the two original Möbius signs $\mu(s_1)\mu(s_2)$ and the same factor $-\Lambda(v)g(j)/\log(j s_1s_2u)$. This replaces a long indivisible signed slot by a pair of genuinely nontrivial signed slots and a free variable; it is not a bound on their correlation. It does not affect the central complementary lengths $j>N^{.140}$ and does not by itself close the variance estimate.
+
+## 6. Delete long free slots in the true two-sign residual
+
+In the residue of §5, put a smooth dyadic localization on the free variable $u$, to $u\ge N^{.414}$ by a fixed power margin (in particular its dyad can have exponent $.414$). This whole localized **arithmetic contribution** is negligible in the true weighted row norm, even with both Möbius factors above $Y$. This claim is stronger than smallness of a nonzero-frequency projection of the long-slot subregion.
+
+Indeed the switched modulus is now the genuine product
+~~~math
+                  b=v j s_1s_2=\frac{N-w}{u}\ll N^{.586}.
+~~~
+Choose smooth dyads on $v,j,s_1,s_2$ and on the long $u$, and keep the original central radial weight. The short-modulus and Gram estimates of §4 cover the entire switched range after the box reserves. All four factors can carry their arithmetic weights when regrouped into the single bounded-divisor coefficient on $b$; on the actual row $r$ the left coefficients are unchanged. A cutoff on $u$ is a smooth weight on the sampled free variable in this completion. Thus the nonzero completion modes of this localized lattice are negligible.
+
+For the zero mode let $m=N-w$ at a fixed radial point, and fix the opposite completed label $a$ and the three labels $v,j,s_2$. The zero-mode harmonic sum over $s_1>Y$ is
+~~~math
+   \sum_{\substack{s_1>Y\\(s_1,aN)=1}}\frac{\mu(s_1)}{s_1}
+         \,\varphi\!\left(s_1,\frac{m}{v j s_1 s_2}\right),
+~~~
+where $\varphi$ here denotes the scaled smooth dyadic test, not the totient. The remaining signs, weights and the factor $1/[a\,v j s_2 A(N)]$ are outside this sum. On the $s_1$ dyad the test has bounded variation as a function of $s_1$, uniformly in the frozen parameters. By partial summation, the harmonic Möbius bound at polynomial arguments at least $Y$ makes the displayed sum $O_M(L^{-M})$ for every fixed $M$. This is valid with either endpoint from the cut $s_1>Y$; it does not factor the product restriction $s_1s_2u=m/(vj)$ into independent cutoffs. The remaining divisor-harmonic sums recover the usual per-row error $(N/r)L^{-M}$ after increasing $M$. Consequently the zero and nonzero modes together prove the stated deletion for the physical row itself.
+
+For instance, on the $\log_N j=.10$ dyad, the residue now requires $\log_N(s_1s_2)\ge .086-o(1)$ after removal of the long free slot, instead of the floor $.048$ supplied by the two short-label exclusions alone. This follows from $v j s_1s_2u\asymp N$ and $u<N^{.414}$ up to the smooth transition region. It excludes a true subregion while leaving the remaining signed terms, in particular the shorter-free-variable central region, without a useful upper bound.
