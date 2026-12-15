@@ -112,3 +112,7 @@ The [proof and directed replay](nonradial-short-selberg-square.md) use ordinary 
 This narrows the genuine upper bound for $`g+Z_{23}+\Gamma`$ to **8.692644932**, with prior lower endpoint **2.2332236056**. It does not raise the existing necessary null lower threshold $`Z_{23}\ge 1.9334-o(1)`$, and the two sides still do not give a contradiction. The same square also bounds the actual signed divisor-incidence probe.
 
 The [matching lower-price calculation](nonradial-short-selberg-dual.md) proves that any finite sum of real short divisor squares satisfying the same pointwise coverage (already just the primes and semiprimes) and paid at full principal price costs at least **8.692373277285**. The certified upper price is 8.692643672496, so less than **0.000271** is left within this class. This is a restriction on the method, not on the true arithmetic pairing; it does not restrict squares priced after joint conditioning or an additional signed correction.
+
+## One-seventh window threshold and continuous null
+
+The [directed threshold and model calculation](one-seventh-threshold-and-parity-null.md) gives a sufficient discrepancy threshold of **0.02378795** for the preprint's window, or **0.02381108** with a smaller fixed margin. This is not an arithmetic upper bound. The continuous opposite-parity model still has zero prime-pair mass and can give a discrepancy arbitrarily close to the full window constant, so the marked calibrations and tighter angular arithmetic alone do not yield the required upper bound.
