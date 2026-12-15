@@ -55,3 +55,33 @@ After the completion factor, the bound on each retained block divided by $X=N/r$
        +\frac{F(rD^2)^{1/4}}{\sqrt B}\right).
 ~~~
 Inserting $F\ll N^\kappa MBh/N$ gives exactly the three stated strict walls, with an arbitrarily small loss from $\gamma,\kappa$. The truncated large-$h$ tail is already power-small in the original lattice norm. Thus on these boxes the actual nonzero row amplitude is $O(XN^{-c})$ for some $c>0$ throughout the fixed margin, and its weighted square is $o(H^2)$. The generic boxes outside the three walls, for example the earlier representative $a_0=b_0=.59$, remain unresolved.
+
+## A sharper sum of the generic zero-frequency terms in the Gram completion
+
+The nonzero-numerator terms of the $b$-completion **zero Fourier mode** can in fact be summed more cheaply than the pointwise $F/(rD)$ estimate above. This improves the second wall, though not the nonzero Fourier error. In this paragraph fix a dyadic packet of $d'_1,d'_2,n_1,n_2$ and $h$, then keep the average over the actual prime labels $r\asymp R$ inside the estimate.
+
+Write $d'_1=g d_1$, $d'_2=g d_2$, $(d_1,d_2)=1$. For $t=d_1n_2-d_2n_1\ne0$, the normalized Ramanujan factor satisfies
+~~~math
+ \frac{|c_Q(\theta t)|}{Q}
+ \le (r^{-1}+1_{r\mid t})\,
+               \frac{(d_1,n_1)(d_2,n_2)}{d_1d_2},
+ \qquad Q=r g d_1d_2 .
+~~~
+Indeed $|c_Q(\theta t)|\le (Q,t)$, $(\theta,Q)=1$,
+and $(Q,t)\le (r,t)\,g(d_1,t)(d_2,t)$. Finally
+$(d_1,t)=(d_1,n_1)$ and $(d_2,t)=(d_2,n_2)$ by the coprime reduced labels. This does not require $r$ to be coprime to $g d_1d_2$.
+
+After including the squared completion factor and the variance weight $r$, the packet's nonzero-numerator part of the zero mode is bounded by
+~~~math
+ N^{o(1)}\frac{N^2}{D^2h^2}
+       \sum_{d'_1,d'_2,n_1,n_2\,:\,t\ne0}
+         \frac{(d_1,n_1)(d_2,n_2)}{d_1d_2}
+         \sum_{r\asymp R}\left(\frac1{r^2}
+                                +\frac{1_{r\mid t}}r\right).
+~~~
+The inner sum is $O(1/R)$: $t$ is independent of the row label and a nonzero integer of polynomial size has only $O(1)$ prime divisors $r\asymp R$. Summing the two gcd weights over $n_1,n_2$ costs at most $F^2N^{o(1)}$, since $\sum_{1\le |n|\le 2F}(d,n)\ll F\tau(d)$. Also
+$\sum_{d'_1,d'_2\asymp D}1/(d_1d_2)\ll D$, because it is bounded by $D^{-2}$ times the sum of $(d'_1,d'_2)^2$, which is $O(D^3)$. Thus the packet's total is
+~~~math
+                  \ll N^{2+o(1)}\,\frac{F^2}{R D h^2}.
+~~~
+At the natural frequency this is $o(H^2)$ with a fixed margin in $a_0+2 b_0<2$, in place of $a_0+\tfrac32b_0<\tfrac32$. The exact diagonal $t=0$ still uses the first wall, and the nonzero Fourier frequencies still need the final wall of the existing Weil proof. For the representative $a_0=b_0=.59$, the new inequality is safely satisfied; it does not give the missing bound for the nonzero Fourier error there.
