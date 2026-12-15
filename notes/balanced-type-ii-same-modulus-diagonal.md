@@ -27,11 +27,11 @@ Restrictions on $d$ to subintervals do not affect this bound. Partial summation 
 ~~~
 This also applies when the support of $d$ is narrowed by the box or product threshold.
 
-Sum this over $b\asymp B$, bounding the count by $O(B)$, and insert $F\ll N^\kappa MBh/N$. For fixed $e,f,h$ the result is
+Sum this over $b\asymp B$ with $f\mid b$, bounding the count by $O(B/f)$, and insert $F\ll N^\kappa MBh/N$. For fixed $e,f,h$ the result is
 ~~~math
-  \ll N^{\kappa+o(1)}\frac{N}{r e h}(B+D).
+  \ll N^{\kappa+o(1)}\frac{N}{r e f h}(B+D).
 ~~~
-For the joint sum in the row, Cauchy–Schwarz over the two short labels, $h\mid N$ and the frequency blocks costs at most $N^{2\sigma+o(1)}$ when both short label cutoffs are $N^\sigma$ or less. This uses their harmonic weights after summation (one may also keep the additional divisor multiplicity when $f\mid b$). Since $D\ll M/r$, after summing over all actual $r\asymp R$ the bound is
+For the joint sum in the row, Cauchy–Schwarz over the two short labels, $h\mid N$ and the frequency blocks costs at most $N^{2\sigma+o(1)}$ when both short label cutoffs are $N^\sigma$ or less. The resulting sums over $e,f,h$ use their displayed harmonic weights. Since $D\ll M/r$, after summing over all actual $r\asymp R$ the bound is
 ~~~math
      \ll N^{1+2\sigma+\kappa+o(1)}(RB+M)=o(H^2)
 ~~~
