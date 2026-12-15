@@ -39,3 +39,38 @@ Integrating the cosine expansion of $`\log(\sin\theta)`$ gives the displayed clo
 It would suffice to show $`[B,B]-[R,R]>1.909109867`$ by a fixed margin for every sufficiently large even target. This is a test on **two even-composite self-correlations**, with no assumed prime-pair input. The independent angular comparison predicts $`(1+\mu)^2-\mu^2=1+2\mu`$, since the uncut linear signed angular mass is two and prime mass one. This comparison is above $`4\mu`$ by $`1-2\mu=.0454450669\ldots`$. It is **not** an arithmetic estimate of the reflected line.
 
 More generally the same expansion works for any nonnegative compactly approximable even-rank weight $`R'`$ and $`B'=E+R'`$. Thus one can cancel an additional disjoint negative block of $`E`$ in this way while preserving this particular positive reference margin, provided its angular mass is less than $`1/2-\mu=.02272253345\ldots`$. Absolute rank and face estimates for the unaltered linear kernel make (1) a finite test to any fixed additive accuracy. The unresolved part is a genuine uniform lower bound for that finite difference (or a joint lower bound keeping the positive $`2[P,R]`$ credit).
+
+## One cannot remove the whole negative rank-six block and keep that margin
+
+The budget $`1/2-\mu`$ is already smaller than a particular part of the negative rank-six component. This is a directed angular statement; it is not an estimate of the actual reflected rank-six contribution.
+
+Let $`z`$ be the largest of the six angles and $`\beta=1/2-z`$. Write the other five as $`x_1,\ldots,x_5`$. Group complementary subsets of those five in the linear divisor weight to get the exact formula
+$$
+ A=-4\sum_{I\subseteq\{1,\ldots,5\}}(-1)^{|I|}
+                        \left(\beta-\sum_{i\in I}x_i\right)_+ .
+$$
+For example the part without the largest angle equals the negative of the part's unsigned kernel before inserting its divisor sign: use $`t_+=t+(-t)_+`$, cancel the full linear finite difference, and complement the five small labels. Now take $`z\in[.340,.495]`$, let exactly one of the other five angles be $`x<\beta`$, and require all four remaining angles at least $`\beta`$. This is possible for $`0<x<m(z)=\min(\beta,3z-1)`$. Each of the remaining angles is automatically below $`z`$ since its largest possible value is $`1-z-x-3\beta\le z`$. On this whole sector $`A=-4x`$.
+
+In the angular density the factor $`4x`$ cancels $`1/x`$. After choosing the two distinguished labels there is a factor $`1/4!`$ for the other four. Their simplex volume is $`(3z-1-x)^3/6`$, and AM–GM bounds the reciprocal of their product from below by $`(4/(1-z-x))^4`$. Setting $`x=m(z)v`$ therefore gives the lower bound
+$$
+ \frac{64}{9}\int_{.340}^{.495}\int_0^1
+     \frac{m(z)(3z-1-m(z)v)^3}{z(1-z-m(z)v)^4}\,dv\,dz
+      >.02587.
+$$
+A directed replay uses $`z`$ cells of width $`1/2000`$ and $`v`$ cells of width $`1/128`$; the kink of $`m`$ is a $`z`$ grid point. Use the smaller endpoint for $`m`$ outside the cube, the larger endpoint of $`m`$ and $`v`$ for the subtraction in the cube, and upper bounds for both denominator factors. The following pure integer code gives a lower sum, in units of $`10^{-24}`$, of 25872853386825197330673.
+
+~~~python
+D, V, F = 2000, 128, 10**24
+m = lambda z: min(D//2-z, 3*z-D)
+total = 0
+for z in range(680, 990):
+    lo, hi = sorted((m(z), m(z+1)))
+    for k in range(V):
+        num = 3*z*V-D*V-hi*(k+1)
+        if num > 0:
+            den = D*V-z*V-lo*k
+            total += 64*F*lo*num**3//(9*(z+1)*den**4)
+assert total == 25872853386825197330673
+~~~
+
+The compactly trimmed part of this sector can therefore already have angular mass exceeding $`.02272253345`$. Eliminating the entire negative rank-six block with the same identity would exceed the remaining budget and erase the **independent-reference** margin. This does not rule out targeted partial removal, a joint estimate, or a positive uniform arithmetic difference.
