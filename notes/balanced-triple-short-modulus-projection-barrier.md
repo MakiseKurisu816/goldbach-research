@@ -138,7 +138,7 @@ For the mixed term, expand $`G`$ in distinct reduced additive frequencies of den
 $$
                  \|\rho G\|^2=(NI+o(N))\mathbb E|G|^2 . \tag{6}
 $$
-For a fixed divisor $`k\le N^a`$ in $`S`$, at frequency denominator $`q`$ use $`l=[k,q]`$ in (4), with the restriction $`m\equiv N\pmod k`$. Each class modulo $`q`$ has at most one compatible class modulo $`l`$. Additive Parseval over the numerator gives squared frequency error at this $`k,q`$ at most $`q N L^{C_1}`$. Summing over $`q\le Q`$ and taking the square root gives $`O(\sqrt N Q L^{O(1)})`$; restriction to reduced numerators only decreases it. Sum over $`k`$ with the root's divisor-bounded coefficients. \ell^2`$ norm
+For a fixed divisor $`k\le N^a`$ in $`S`$, at frequency denominator $`q`$ use $`l=[k,q]`$ in (4), with the restriction $`m\equiv N\pmod k`$. Each class modulo $`q`$ has at most one compatible class modulo $`l`$. Additive Parseval over the numerator gives squared frequency error at this $`k,q`$ at most $`q N L^{C_1}`$. Summing over $`q\le Q`$ and taking the square root gives $`O(\sqrt N Q L^{O(1)})`$; restriction to reduced numerators only decreases it. Sum over $`k`$ with the root's divisor-bounded coefficients. The resulting $`\ell^2`$ norm
 $$
  O(N^{1/2+a+\sigma}L^{O(1)})=o(N/L).
 $$
