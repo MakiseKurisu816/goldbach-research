@@ -43,3 +43,11 @@ $$
  [S,T]_{\rm ind}=0,\quad [S,T]_{\rm par}=-1/15 .
 $$
 Both weights may be restricted to a fixed sufficiently small positive least angle; the displayed comparison changes by $`o(1)`$ as that angle tends to zero, since the weighted simplex densities are integrable. The required new input would be an estimate for the actual signed sum $`[S,T]`$ on the same fixed even target. For example an actual lower bound strictly above $`-1/15`$ with a fixed margin, on sufficiently small fixed compact cutoffs, would exclude this particular comparison. It would not alone exclude every possible zero-prime-pair configuration. No such arithmetic lower bound is proved here.
+
+## A quantitative target in an existing real estimate
+
+The [nonradial short-square note](nonradial-short-selberg-square.md#the-signed-xor-probe) already gives a real lower estimate against the same $`T`$ with a different positive semiprime weight $`R=U_2`$. Use its **full ordered** bracket and small floor, not the half-line normalization above; the model value is then $`-56/225+O(\delta)`$, since $`d(R)=28/15`$ before the floor. Writing $`J=P+U-R`$ and $`T=T_3-T_5+T_6`$ with each $`T_j`$ nonnegative, the published arithmetic lower bound is
+$$
+ [R,T]\ge-.4346322+[J,T_5]+[R,T_3+T_6]+o(1).
+$$
+Thus a fixed-target lower bound of $`.185744`$ for the **sum** of these two nonnegative credits, at the small floor specified in that proof, would separate this model using an existing arithmetic estimate. The unrestricted reference angular predictions are not such a lower bound. This highlights an explicit measurement to attempt rather than further changing the numerical threshold of a model-compatible observable.
