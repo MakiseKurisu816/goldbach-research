@@ -80,3 +80,36 @@ Since the old common-cutoff tariff was at least $17.70$, the improved **replacem
 (17.70-8.443)\log^2(79/60)\log(8/7)>.0935
 ~~~
 in the integrated normalized marked units. For the last strict comparison use $\log(79/60)>.27508$ as before and $\log(8/7)>2(1/15+1/(3\cdot15^3))$. This price supersedes §2 on this box; the two savings are not additive. The two-sided count concerns an actual semiprime cofactor with both primes present. It does not by itself supply the compatible rough count needed for a positive prime-only difference, and it is not added to the global Goldbach ledger.
+
+## 5. The full semiprime debit and a coarse lower-price check
+
+The same left level $D_0=.55575$ is available through the balanced end of the right semiprime range. Keep $A,B\in(.060,.079)$ and use the true $q_0$ alone as the Siegel–Walfisz variable, with complementary product $rs$. Its coefficient is divisor-bounded on fixed ordered boxes; the diagonal is negligible. Put the true left mark $\ell$ first in group two. Append decreasing residual sieve slots until its occupied exponent first reaches $.1118$ or more. If the first appended slot crosses, the resulting occupied exponent $h$ is at most $.079+a=.212333\ldots$; otherwise all slots are smaller than $.0518$ and the first crossing gives $h<.1636$. At a crossing use capacities $(B-.0001,h,.55575-B+.0001-h)$. The remainder fits greedily in the outer groups by the residual prefix-square bound. The three nontrivial walls are $1.1117-h\le.9999$, $7/32+1.1116+3h\le1.96735$, and $.55585-2h<.333$. If no slot crosses, use just group three, with occupied total below $.1118$ including the mark; all inequalities then have slack. Freeze boxes and the tiny auxiliary divisor within the strict allowances.
+
+This gives the same supported upper tariff $H(J,a)/(1-B-z)$, with $H(J,a)=2F_*(J/a)/J<4.736$, for all the ordered semiprimes in this branch. For right residual cutoff $t=.314>(1-B)/3$, the full semiprime debit per two harmonic small-mark measures is at most
+~~~math
+\int_t^{(1-B)/2}\frac{H(J,a)}{z(1-B-z)}\,dz
+ =\frac{H(J,a)}{1-B}\log\frac{1-B-t}{t}<3.48 .
+~~~
+For the last inequality, $\log((u-t)/t)/u$ increases on $.921\le u\le .94$ by differentiation, and the value at $.94$ can be enclosed by the atanh series at $78/235$. Neither the large-factor estimate nor a fixed-small-residue progression assumption is needed for this price.
+
+One particular coarse lower method does not give a usable counterpart. Start with both residuals rough at $a=2/15$, and subtract the first right prime $z\in(a,t]$ using the **same common cutoff** $a$ in both children (thus relaxing the true higher right cutoff). Even giving the entire best admissible level $Q=.9059$ to the parent after the two marks, its DHR lower coefficient is at most $e^{-2\gamma}/a^2<17.74$. The debit for the relaxed children with ordinary dimension-two upper prices exceeds $18.21$. For $a<z<.193$, use the lower bound $17.70$ for the price. For $.193\le z\le .314$ put $s=(Q-z)/a\le5.34675<\alpha_2$. The terminal price is $8/((Q-z)^2 R_2(s))$, where $R_2(s)=8e^{2\gamma}\sigma_2(s)/s^2$ and $R_2'=-2(s-2)^2 R_2(s-2)/s^3$, as in the [six-depth verifier](verify_colored_dhr_six_depth.cpp). Since $R_2(s-2)\ge R_2(4)=2.25-2\log2>.86$, we have
+~~~math
+R_2(s)\le 1-.86\bigl(2\log(s/2)+8/s-4/s^2-3\bigr).
+~~~
+On each mesh interval use the left endpoint for the square denominator and the right endpoint for $s$ in this ratio bound. For $dz/z$ use $1/(j+1)$. Here is the directed calculation with rationals:
+~~~python
+from fractions import Fraction as F
+def log_lower(y):
+    x = (y-1)/(y+1)
+    return 2*sum(x**j/j for j in range(1,24,2))
+G = 10**12
+a, Q, c = F(2,15), F('.9059'), F('17.70')
+total = int(G*c*log_lower(F('.193')/a))
+for j in range(193,314):
+    s = (Q-F(j+1,1000))/a
+    Rhi = 1-F('.86')*(2*log_lower(s/2)+8/s-4/s**2-3)
+    price = max(c, 8/((Q-F(j,1000))**2*Rhi))
+    total += int(G*price/(j+1))
+assert total == 18210658155738
+~~~
+This excludes only the coarse relaxation. It does not exclude a lower estimate that retains the unequal cutoffs, or a different comparison using a genuinely exact-rank source.
