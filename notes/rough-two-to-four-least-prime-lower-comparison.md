@@ -4,7 +4,7 @@ GPT and ZL · 2026-12-15 · Research note
 
 Use the radial weighted fixed-line bracket and the rough indicators in the [9.53824 comparison](rough-two-to-four-nested-source-prices.md). Write $`R_t=\mu^2 1_{P^->N^t}`$, $`a=2/15`$, $`b=.1119`$, and $`R=R_a=P+S+X`$. We improve the actual lower side, without changing its upper side:
 $$
-       \liminf_{2\mid N,\ N\to\infty}([S,S]-g)>8.95128 .
+       \liminf_{2\mid N,\ N\to\infty}([S,S]-g)>8.95120 .
 $$
 It remains below the sufficient threshold $`9.53824`$ and does not force $`g>0`$.
 
@@ -48,7 +48,7 @@ Relative to the preceding lower comparison $`l_0d(S+X)-h_0-2h_0d(X)`$ plus its n
 $$
       \delta_L d(S\setminus C_1)+\delta_H(1+d(X)).
 $$
-The directed replay gives $`\delta_L>.005176`$, $`\delta_H>.004988`$, $`h_0-l_0>.1222`$, $`d(X)>.016`$, yielding the assertion. The previously proved upper side has not been altered.
+The directed replay gives $`\delta_L>.005176`$, $`\delta_H>.004988`$, $`h_0-l_0>.1222`$, $`d(X)>.016`$, yielding the assertion. In the numerical lower sum the factor $`1+d(X)`$ is bounded below by **$`1.016`$**. An earlier replay used $`1.032`$, which does not follow from the available tail mass. The exact conservative sum from the displayed inputs is $`8.951207808`$. The upper estimates are not used in this calculation.
 
 ## Directed replay
 
@@ -116,5 +116,6 @@ for k in (2,3,4):
                 v=dv*(y-x)*4/(r*r*(1-l))*2*(1-3*r+x+y)/(1-r) if x<y else 0
             mass+=int(tscale*v)
 assert Q(mass,tscale)>Q('2.300')
-assert Q('8.93228')+Q('.1222')*Q('.016')+Q('.005176')*Q('2.3')+Q('.004988')*Q('1.032')>Q('8.95128')
+assert Q('8.93228')+Q('.1222')*Q('.016')+Q('.005176')*Q('2.3')+Q('.004988')*Q('1.016')==Q('8.951207808')
+assert Q('8.951207808')>Q('8.95120')
 ~~~
