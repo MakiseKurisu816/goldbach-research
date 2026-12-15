@@ -116,3 +116,5 @@ The [matching lower-price calculation](nonradial-short-selberg-dual.md) proves t
 ## One-seventh window threshold and continuous null
 
 The [directed threshold and model calculation](one-seventh-threshold-and-parity-null.md) gives a sufficient discrepancy threshold of **0.02378795** for the preprint's window, or **0.02381108** with a smaller fixed margin. This is not an arithmetic upper bound. The continuous opposite-parity model still has zero prime-pair mass and can give a discrepancy arbitrarily close to the full window constant, so the marked calibrations and tighter angular arithmetic alone do not yield the required upper bound.
+
+The [mesoscopic shifted-pair criterion](one-seventh-mesoscopic-shift-criterion.md) replaces the needed discrepancy bound by an upper estimate on a nonzero-shift two-composite/two-prime correlation, with no original prime-pair summands. Its sharpened sufficient threshold is **0.0005669675307664**, by moving-sum Cauchy–Schwarz and removal of short shifts. No upper bound of that size is established.
