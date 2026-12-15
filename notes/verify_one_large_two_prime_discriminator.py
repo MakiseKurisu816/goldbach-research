@@ -38,16 +38,21 @@ def bound(a, b, c, d, singleton):
     rows = [bern2(*(poly(x, y, singleton) for y in [c,(c+d)//2,d]))
             for x in [a,(a+b)//2,b]]
     top = max(v for j in range(3) for v in bern2(*(row[j] for row in rows)))
-    return top, F(top,4*120*10**9*D**2)
+    return top, F(top,4*120*10**9*D**2), F(sum(v for j in range(3) for v in bern2(*(row[j] for row in rows))),9*4*120*10**9*D**2)
 
-top_l, left = bound(41900,42000,78200,78280,True)
-top_r, right = bound(55000,56000,78400,78600,False)
+top_l, left, mean_l = bound(41900,42000,78200,78280,True)
+top_r, right, mean_r = bound(55000,56000,78400,78600,False)
 assert top_l == -569840266275200000
 assert top_r == -3265306109715200000
-trim = F(3,10**16)
 norm = F(24442512173,24000000000)
-kl = (left+trim)*F(1,12500)/(norm+trim)
-kr = (right+trim)/500/(norm+trim)
+assert mean_l/12500/norm == -F(27334370693543,28643568952734375000)
+assert mean_r/500/norm == -F(8163265308941,61106280432500000)
+# TV: each removed slice has scaled volume <= 20 eps. Use at most
+# 5^5 block maps, 5 coordinates, cycle weights <= 4!, per input cell.
+trim = len(data)*F(max(map(abs,data)),10**9)*5**5*5*factorial(4)*F(20,10**30)
+assert trim < F(11,10**22)
+kl = (left/12500+20*trim)/(norm+trim)
+kr = (right/500+trim)/(norm+trim)
 assert kl < -F('0.000000931')
 assert kr < -F('0.00013346')
 assert -(kl*kr) < -F('0.000000000124')
