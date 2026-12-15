@@ -42,3 +42,21 @@ For the other frequencies use [Bettin–Chandee, Theorem 1](https://arxiv.org/pd
               +(FMB)^{3/8}(FM+FB)^{1/8}\right).
 ~~~
 The first prefactor is at most $N^{.5005}$ by the frequency cutoff, and the phase factor is at most $O(N^{.0005})$. In the stated modulus band, $F\ll N^{.0255}$, so the two bracket exponents are at most $.493425$ and $.459$. The retained total is therefore $O(N^{.995})$ upon choosing the theorem's exponent loss small enough. Summing all dyadic frequency blocks, the $N^{o(1)}$ possible divisors $h$, and the bounded $s$ integral, and restoring the $N^{.9955+o(1)}$ large-$h$ error, gives the stated conservative $N^{.996}$ bound. Since the $\gamma_r$ were arbitrary, this bounds the sum of absolute row contributions. This is a genuine fixed-target estimate on nonzero frequencies, but it supplies no power saving for every other dyadic box.
+
+## A wider criterion in completed exponents
+
+The same proof gives a power saving on any fixed compact set of dyadic scales with a strict margin in both inequalities
+~~~math
+ \frac7{10}s+\frac14 m<\frac{17}{20},
+ \qquad
+ \frac78 s+\frac18 m<1,
+ \qquad
+ s=\log_N(MB),\quad m=\max(\log_N M,\log_N B).
+~~~
+Here take the log-divisor cutoffs small enough that the free-variable constraints are automatic on the compact set. To derive the inequalities take $h\le N^\eta$ and $F\ll N^\kappa MBh/N$ with $\eta,\kappa$ arbitrarily small fixed positive numbers after the margins are specified. The two trilinear terms including the completion prefactor have exponents at most
+~~~math
+ \frac3{20}+\frac7{10}s+\frac14 m+O(\eta+\kappa+\varepsilon'),
+ \qquad
+ \frac78s+\frac18m+O(\eta+\kappa+\varepsilon'),
+~~~
+where $\varepsilon'$ is the arbitrarily small theorem loss. The discarded primitive tail costs $N^{1-\eta+o(1)}$ in the sum of absolute row contributions. The dyadic-box proof avoids any nonseparable angular cutoff. In particular when $s=1$, the first condition is $m<3/5$, not $m=1/2$: near the product threshold the removal covers unequal moduli as well. These inequalities do not cover all large-product boxes.
