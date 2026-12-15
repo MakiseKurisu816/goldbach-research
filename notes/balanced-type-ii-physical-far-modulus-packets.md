@@ -59,3 +59,22 @@ The right side is nonzero, since $\Delta$ and $v_2$ are nonzero modulo the liter
 For the mixed or continuous terms, at fixed $b_1$ the number of $b_2$ is at most $\sum_{p,q\le Q}O(1+W/p)\ll QW\log(2Q)$ under $Q\le W$. The reversed count is identical. With the center mass bound these terms cost only $O(X^2QW N^{o(1)}/B)$ per row. The stated power margin finishes the union estimate. Nothing here separates phases after projecting in characters.
 
 At $B=N^{.60}$ and $R=N^{.41}$ one can, for instance, take $Q=N^{.05}$ and $W=N^{.13}$. This removes a union of genuinely distinct low-height modulus-ratio windows, not just $b_1\approx b_2$. It still leaves the bulk of unrelated moduli.
+
+## 5. Wider rational packets using the actual target residue
+
+In the setting of §3, write $V=N/B$ for the complementary scale and suppose the support has $v_i<r$ (in particular this follows from $RB>N$ with a power margin). For $1\le Q\le W$ and $Q<r$, the centered far contribution of the union in §4 is bounded per row, in absolute value, by
+~~~math
+ X^2 N^{o(1)}
+   \left\{\frac{QWR}{BV}\left(1+\frac{QR}{B}\right)+\frac{QW}{B}\right\}.
+~~~
+Constants are uniform for $r\asymp R$. In particular $W$ need not be smaller than $r$. To prove this, retain both target congruences $b_i v_i\equiv N\bmod r$. For each reduced pair $(p,q)$ fix the integer $\Delta=q b_1-p b_2$. Reduction modulo $r$ now gives
+~~~math
+   (qN-\Delta v_1)v_2\equiv pNv_1\pmod r.
+~~~
+For every permissible $v_1$ the right side is nonzero. Thus either the coefficient vanishes and there are no solutions, or there is a unique residue for $v_2$, giving at most one permissible integer because $0<v_2<r$. This saves a whole factor of $V$ compared with allowing both complementary variables to range independently as in §4. It also handles $\Delta=0$ and nonzero multiples of $r$ directly.
+
+Once both $v_i$ are fixed, $b_1\equiv N\overline{v_1}\bmod r$ and $q b_1\equiv\Delta\bmod p$. By coprimality these fix one residue modulo $rp$. Interchanging the sides if needed gives at most $O(1+B/(r\max(p,q)))$ choices for the pair of moduli. Summing over $O(WV)$ possible $(\Delta,v_1)$ and using $\sum_{p,q\le Q}1/\max(p,q)\ll Q$ bounds the physical pair count by $O(WV(Q^2+QB/r))$. The far mask and absolute divisor weights do not enlarge this beyond $N^{o(1)}$ times the count. This step does not use any distribution theorem for the moduli.
+
+For a fixed $b_1$ the relation admits at most $\sum_{p,q\le Q}O(1+W/p)\ll QW\log(2Q)$ distinct $b_2$, with the same bound after reversal. Thus all terms involving one or two continuous centers cost at most $X^2 N^{o(1)}QW/B$, by §1. Dividing the physical bound by $X^2\asymp (BV/R)^2$ proves the estimate, including the original PM and MM terms.
+
+For example $R=N^{.41}, B=N^{.60}$ allow $Q=N^{.12},W=N^{.45}$, with margins $.02$ and $.03$ in the physical and center bounds respectively. The weighted contribution of the whole packet is $O(N^{2-.02+o(1)})$. This affects distinct moduli in the both-large core and applies without freezing the target or changing it across rows. It is a deletion on the physical far form only; the covariance of the unrelated moduli, and the sufficient $.539$ bound, remain open.
