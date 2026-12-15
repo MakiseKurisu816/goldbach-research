@@ -46,3 +46,36 @@ up to negligible logarithmic errors after the harmonic label sums. Here $G$ deno
 using the change of variables $w=N-pv$.
 
 Thus, after centering, the large-prime package can be attacked as a single fixed-target shifted semiprime correlation with its explicit center, instead of treating the lone prime modulus and every multiple separately. In the $.60$ example the smaller variable has exponent $.40$, whereas the left progression modulus can have exponent $.60$. No known input in the preceding estimates supplies the required signed estimate at those scales. Also the regrouping cannot be combined additively with already removed constituent boxes without first checking overlap.
+
+## 3. Peel a second Type I term in the large prime without changing target
+
+In a smooth rectangular dyadic package let $p\asymp P$, $v\asymp V_1$, with $P V_1\asymp N$, $P>N^{1/2+\epsilon}$, and $v>U$ by a power. Suppose the left completed labels are $a=rde$ in a fixed-margin box with $a\le N^{1-\epsilon}$ and that the primitive conditions and smooth central weights are as above. Choose $Z=N^\xi$ with $\xi>0$ and $V_1Z^2<N^{1/2-\epsilon'}$. Then, in the genuine centered row norm, the package can be replaced by the uncentered primitive lattice with the right weight
+~~~math
+             -\frac{\Lambda(v) R_Z(p)}{\log p},\qquad
+ R_Z(p)=\sum_{\substack{d j=p\\d>Z}}\mu(d)
+                    \sum_{\substack{e\mid j\\e>Z}}\Lambda(e).
+~~~
+Here the symbol $p$ in the replacement ranges over integers in the original prime dyad. The residual is an actual three-variable correlation on the right, with $v$ and both of the large-variable factors of $p$ still present. There is no claim that this residual is small.
+
+First replace the large prime indicator by $\Lambda(p)/\log p$. Proper powers in the dyad have total number $P^{1/2+o(1)}$. After fixing $p,v$ with nonzero central weight, each genuine row prime divides $N-pv\ne0$ and the other arithmetic labels have divisor-bounded multiplicity. Hence the power-pair error has summed absolute rows $\ll V_1P^{1/2}N^{o(1)}=N^{1+o(1)}P^{-1/2}$. Each absolute row is $\ll (N/r)N^{o(1)}$ by the single-divisor bound on a fixed physical row point. These two estimates give a power saving in the weighted square norm.
+
+Use the [exact Vaughan expansion](balanced-two-sided-type-ii.md) $\Lambda(p)=T_Z(p)+R_Z(p)$, where
+~~~math
+ T_Z=\mu_{\le Z}*\log-\mu_{\le Z}*\Lambda_{\le Z}*1 .
+~~~
+In the physical Type I terms reopen $p=c y$ with $c\le Z$ or $c=d f\le Z^2$, respectively. The new right completed modulus is $v c\ll V_1Z^2$, and $y$ is an independent smooth summation variable after the logarithms and dyadic endpoints are put in the weight. The coefficient on $v c$ is divisor-bounded up to logarithms, with the actual $\Lambda(v)$ included. The long modulus $rde$ still factors into the genuine row prime and $de$. The [short-modulus character estimate](balanced-type-ii-short-modulus-character-sieve.md) therefore makes the **nonzero modes** of these Type I terms power-small in the actual row norm. For smooth weights originally depending on $p,v$, substitute $p=c y$ and, at fixed radial point, $p=(N-w)/v$. Logs such as $\log y=\log p-\log c$ separate exactly. Smooth cutoffs and factors depending separately on $c,v$ can be expanded on their scaled log dyads with rapidly decaying coefficients; phases of $\log c,\log v$ are absorbed into their bounded sequences before regrouping $vc$. The remaining amplitude has the scaled derivatives used by the short-modulus proof. Thus the regrouping does not require smoothness of a coefficient on a product of integers.
+
+It remains to compare means. Fix $a$ and the radial point $w$, put $m=N-w$, and temporarily factor out all common left weights and signs. With $v$ frozen and $(v,aN)=1$, the explicit zero mode for $T_Z$ is the harmonic expression from [the two-sided Type II mean calculation](balanced-two-sided-type-ii.md#1-the-residual-has-zero-short-progression-main-term), with $K=aN$ and the physical value $p=m/v$. Its three terms are $\log p\,S_0(K)$, $-S_1(K)$, and $-S_0(K)\sum_{f\le Z,(f,K)=1}\Lambda(f)/f$. The same primitive factor $1/A(N)$ yields density $1/\varphi(a)$ after the evaluation, with arbitrarily small logarithmic error. Including $dp=-dw/v$ in absolute value and the smooth weight $F(p,v)$ (which can include the common $w$ dependence), the Type I zero mode at $w$ is therefore
+~~~math
+ -\frac1{\varphi(a)}
+       \sum_{(v,aN)=1}\frac{\Lambda(v)}{v}
+                 \frac{F(m/v,v)}{\log(m/v)} .
+~~~
+By contrast §2 expresses the old center at the same $w$ as
+~~~math
+ -\frac1{\varphi(a)}
+       \sum_{\substack{p\ \mathrm{prime}\\(p,aN)=1}}\frac{F(p,m/p)}p .
+~~~
+By partial summation with the ordinary prime number theorem on polynomial-size smooth dyads, their harmonic sums agree up to $O_M(L^{-M})$ for any fixed $M$: the first is approximated by $\int F(m/v,v)\,dv/[v\log(m/v)]$, the second by $\int F(p,m/p)\,dp/[p\log p]$, and these are identical by $pv=m$. Removing prime or prime-power divisors of $aN$ from the sums costs at most $N^{o(1)}/\min(P,V_1)$ on these dyads. The remaining left label sums are harmonic with fixed log-power costs, so the total center mismatch per row is $O_M((N/r)L^{-M})$. This proves the reduction without assuming prime equidistribution for modulus $a$.
+
+At $a,P$ of exponent $.60$, $V_1$ of exponent $.40$, and $Z$ of exponent $.04$, the second Type I completion uses only moduli of exponent at most $.48$. This step does not depend on any smooth atom in the original prime package. It neither bounds the residual on the both-large core nor allows it to be added to earlier deletions of constituents of the package.
