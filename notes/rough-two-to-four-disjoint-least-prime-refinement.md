@@ -9,9 +9,9 @@ support. Here $`P`$ denotes the primes, $`S`$ the rough squarefree ranks two thr
 four, and $`X`$ the rough squarefree ranks five through seven. Write $`g=[P,P]`$ and
 $`d(W)`$ for the one-arm angular mass in this normalization. Then
 ```math
-\liminf_{\substack{N\to\infty\\2\mid N}}\bigl([S,S]-g\bigr)>8.95362.
+\liminf_{\substack{N\to\infty\\2\mid N}}\bigl([S,S]-g\bigr)>8.95354.
 ```
-This raises the actual lower bound from $`8.95128`$. It does not change the
+This uses the corrected starting bound from $`8.951207808`$. It does not change the
 sufficient upper threshold $`9.53824`$ or prove $`g>0`$.
 
 ## 1. The accounting retained from the previous proof
@@ -22,7 +22,7 @@ also supplies the directed least-prime comparison from $`R_{b_1}`$ to $`R_a`$
 using total level $`D_1(t)=(1+t)/2-.0002`$ after marking the actual least
 prime of exponent $`t`$. That comparison was applied at level $`q_0`$ only
 on $`S\setminus C_1`$ and on the prime and tail sources. We retain these
-payments and the previous lower bound $`8.95128`$ as certified in that note.
+payments and the corrected previous lower bound $`8.951207808`$ as certified in that note.
 In particular $`d(S\setminus C_1)>2.300`$ and $`d(X)>.016`$.
 
 On the disjoint nested regions $`C_j\setminus C_{j+1}`$ retain the original
@@ -188,8 +188,8 @@ increment of at least
 ```math
 \frac{234004861723868456}{10^{20}}=.00234004861723868456.
 ```
-The starting bound $`8.95128`$ was already strict, so the resulting
-strict lower bound is $`8.95362004861723868456`$. The numerical replay
+The starting bound $`8.951207808`$ was already strict, so the resulting
+strict lower bound is $`8.95354785661723868456`$. The numerical replay
 certifies these integral and angular comparisons; the fixed-target
 arithmetic inputs are the supported quotient sieve and the proved
 source transfers cited above. This bound still leaves a positive gap
