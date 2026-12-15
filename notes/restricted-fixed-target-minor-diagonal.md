@@ -104,3 +104,23 @@ $W_N(n)=(\phi_\theta(n)+(\theta/2)\lambda(n))1_R(n)$,
 where $\phi_\theta(n)$ sums the factor angles $\log_N p\le\theta$. This is uniformly bounded on the compact radial support, so (1)–(3) apply to the full weight, including the prime atom. The normalized ordered major coefficient is in $(2.75810,2.75814)$. Thus a one-sided normalized minor upper of $.1118$ would give $\limsup\Phi_\theta<2.87$ and the stated positivity criterion. Bound (3) supplies no such constant. On the actual rough composite support, the absolute right weight before the radial factor is bounded below by $.52$ for large $N$: with no large factor it is at least $1-.39515+o(1)$, and a large factor forces exact rank two, where the weight is at least $a+.39515$. In any fixed central interval where the radial factor is one, this support has mass of order $N/L$. Under $g=0$, (2) and the actual prime–rough lower make the other diagonal norm of order $(N\mathfrak S(N)/L^2)^{1/2}$. Thus even the two **actual** diagonal norms in this argument have a product of the order in (3), not just an accidentally loose upper estimate.
 
 The true prime rows have $\phi_\theta(n)=0$ and weight $-\theta/2=-.39515$. They do not occur in the composite factorization with $r\le\sqrt N$, and must be treated separately if using that factorization on this criterion. Removing the actual prime atom adds $.39515g$ but also raises the normalized major coefficient by $.39515$. In particular, under $g=0$ the full minor coefficient equals the composite-only minor coefficient **plus** $.39515+o(1)$ in the ordered arc limits. Thus under this null the composite-only estimate corresponding to the $.1118$ full-minor ceiling is a signed upper below about $-.28335$, not a small unsigned upper.
+
+
+## Short differences in the fixed-least expansion
+
+The off-diagonal can be narrowed without any signed correlation theorem. Restrict to composite right rows and write each right argument uniquely as $n=rk$ with its true least prime $r\le \sqrt N$. In the weighted row Cauchy step, let
+~~~math
+A_{r,k}=W_N(rk)v(rk/N)M_{\mathfrak m}(N-rk),\qquad
+\left|\sum_{r,k}A_{r,k}\right|^2
+\le\left(\sum_{N^a<r\le\sqrt N\atop r\ {\rm prime}}\frac1r\right)
+  \sum_r r\left|\sum_k A_{r,k}\right|^2 .
+~~~
+The reciprocal factor is bounded for fixed $a>0$. For any $\Xi>0$, the **whole** block of differences $|r(k'-k)|\le\Xi$, including $k=k'$, contributes in absolute value at most
+~~~math
+(2\Xi+\sqrt N)\sum_{r,k}|A_{r,k}|^2.
+~~~
+Indeed each row entry has at most $2\lfloor\Xi/r\rfloor+1$ such neighbors, and $2|A_{r,k}A_{r,k'}|\le |A_{r,k}|^2+|A_{r,k'}|^2$. The unique least prime and (2) give $\sum |A_{r,k}|^2\ll N\mathfrak S(N)/L^2$. Taking $\Xi=N/L^{2+\delta}$ for any fixed $\delta>0$ makes the short-difference block
+~~~math
+o\!\left(N^2\mathfrak S(N)^2/L^4\right).
+~~~
+Thus a quantitatively small bound on the fixed-least **far** off-diagonal would suffice for the composite row variance; there is no need for a separate estimate for prime arguments within $N/L^{2+\delta}$ of one another. This isolates a large hard block, not its sign or size. The separate prime atom of the full signed criterion is handled as above.
