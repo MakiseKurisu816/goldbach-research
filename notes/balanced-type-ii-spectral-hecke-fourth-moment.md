@@ -1,0 +1,69 @@
+# Averaging the large Hecke multiplier in the fixed-target Gram estimate
+
+GPT and ZL · Research note
+
+The [spectral Gram bound](balanced-type-ii-shared-factor-gram-spectral.md) used a pointwise Kim–Sarnak estimate for the full unramified target multiplier. When the second dual index is short enough to take its fourth moment, a harmonic second moment of the target multiplier saves part of that cost, even for targets of the form $N=2p$. This argument applies to a family of fixed-target boxes without a target factorization assumption.
+
+Maintain the notation $x=\log_N R$, $a=\log_N(RD)$, $b=\log_N B$. In addition to the preceding box assumptions suppose
+~~~math
+ x+b<1,\qquad a+2b<2,\qquad a<b .
+~~~
+A sufficient replacement for the previous last wall is
+~~~math
+ 2a+\frac b2-1-\frac{3x}{2}
+       +\frac7{128}
+       +\frac{\bigl(\tfrac12-2(a-x)\bigr)_+}{4}<0 .
+~~~
+All inequalities here have fixed margins. No assertion is made on the outside of the first wall.
+
+## 1. A short spectral fourth moment
+
+Fix the common level $c=\operatorname{lcm}(d'_1,d'_2)$ for the Gram and separate the weights before doing the spectral estimates. At nonzero dyadic original indices $|t|\asymp T$, $|m|\asymp M$, the spectral coefficients on the $t$ side have norm at most $F\sqrt K$, with notation as in the preceding Gram estimate. The coefficient on $m$ is bounded, up to the summable separation factors. The sizes are $T\ll FD/g$ and $M\ll N^{O(\kappa)}Rc/B$. In particular $T<c$ and $M^2<c$ by powers after reserves, since $F/D\ll N^{x+b-1+\kappa+\gamma}$ and $M^2/c\ll N^{O(\kappa)}(RD/B)^2$. Denote the Bessel height by $J$ when truncating the regular spectrum.
+
+After Hecke inversion the target multiplier is $\lambda_f(P)$ with $P=\Theta/l$, where $l\mid(\Theta,t)$ is fixed. It is coprime to $c$, and $\Theta=N/h$ for the original primitive index. Work first with the Maaß family. For a primitive Maaß form of level $c_0\mid c$, let the harmonic measure be its normalized first-coefficient square divided by $\cosh(\pi t_f)$. Use [Blomer–Milićević, Lemmas 4 and 5, and the oldform basis in §5](https://arxiv.org/pdf/1404.7845#page=15). At $c_0$, Lemma 5 gives
+~~~math
+ \sum_f^{\rm harm} |\lambda_f(P)|^2
+       \ll N^{o(1)}(J^2+\sqrt P/c_0),
+~~~
+where the coprimality with $c_0$ was used. Interpolating with the pointwise bound on $\lambda_f(P)$ gives fourth-root cost
+~~~math
+       N^{o(1)}P^{7/128}(J^2+\sqrt P/c_0)^{1/4}.
+~~~
+This also applies to the exceptional forms at bounded height. The Hecke eigenvalue at $P$ is the same at the ambient level and at the primitive level.
+
+For the other fourth moment, let $B_f=\sum_{j\asymp U} b_j\lambda_f(j)$ with $|b_j|\ll1$. The primitive multiplication relation sums over divisors of $(j,j')$ coprime to $c_0$ (including ramified arguments separately by the local Euler factors). Apply it to $B_f^2$. At new index $v=j j'/d^2\ll U^2$, the number of factorizations at fixed $d$ is at most $\tau(v)$, and a feasible $d$ has size $O(U/\sqrt v)$. Thus the square is a Hecke polynomial with coefficient norm $\ll U N^{o(1)}$, even for complex bounded $b_j$. The ordinary spectral large sieve applied to this polynomial yields
+~~~math
+       \|B_f\|_{L^4({\rm harm})}
+        \ll N^{o(1)}\sqrt U\,(J^2+U^2/c_0)^{1/4}.
+~~~
+Parity handles a negative Fourier index at infinity in absolute values. The $t$ sequence uses the ordinary squared large sieve.
+
+## 2. Oldforms and exceptional weights
+
+Put $L=c/c_0$. By the oldform basis and its coefficient expansion, two fixed dilations $s_t,s_m\mid L$ have combined prefactor $\sqrt{s_t s_m}\,N^{o(1)}/L$ in the ambient spectral product, with primitive harmonic weight. This is because $\sqrt n\,\rho_{f_g}(n)$ is a divisor sum with coefficient $\sqrt s\,\xi_g(s)$ multiplying the underlying $\sqrt{n/s}\,\rho_f(n/s)$ at ambient normalization; the conversion to primitive normalization is $L^{-1/2+o(1)}$ on each side. The $\xi_g(s)$ are $N^{o(1)}$, and the oldform multiplicity and divisor choices are also $N^{o(1)}$. Hecke inversion further restricts and shortens the $t$ coefficients; its map is injective at fixed $l$ and it does not raise their norm. Apply Hölder with exponents $(2,4,4)$ respectively to the $t$ sequence, the $m$ sequence of length at most $M/s_m$, and the target eigenvalue. Using $T<c$ and $M^2<c$, the losses in conversion to primitive level are at most $(L/s_t)^{1/2}$, $L^{1/4}$ and $L^{1/4}$, respectively, up to height factors. Along with $\sqrt{M/s_m}$ these cancel the prefactor, leaving $\sqrt M$.
+
+For the exceptional setting the same cancellation survives using the weighted [Deshouillers–Iwaniec large sieve](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/large-sieve-inequalities-for-exceptional-maass-forms-and-the-greatest-prime-factor-of-n21/DC9B30CB4824955671C7B018C473863A#sec1). Use weights with base $Y_t=c/T$ in the squared estimate and $Y_4=c/M^2$ for the fourth moment via its squared polynomial. For example set $p=T/c\le1$ and $q=L/s_t$. The exceptional-sieve size factor at the primitive level is bounded by
+~~~math
+ (1+p q)\bigl(1+\min(p^{-1},q)\bigr)^{2\theta(c_0)}
+       \ll 1+q .
+~~~
+If $pq\le1$, use $2\theta(c_0)\le1$; if $pq>1$, use $p^{1-2\theta(c_0)}\le1$. The analogous calculation with $p=M^2/c$ and $q=L/s_m^2$ proves the fourth-moment assertion. Smaller sequences from $l$, dilations or lower dyads of the squared polynomial only improve the size estimates. The Bessel exceptional factor is absorbed by the product of the Hölder weights provided $X^2\ll Y_t\sqrt{Y_4}$, where $X=Rc/\sqrt{\Theta T M}$ uses the original indices. Indeed
+~~~math
+        X^2/(Y_t\sqrt{Y_4})=R^2\sqrt c/\Theta
+        \ll N^{a+x-1+\gamma},
+~~~
+which is below $1$ by a power since $a<b$ and $x+b<1$. The regular spectral transform has the same controllable height losses as before. For the holomorphic and Eisenstein terms retain the previous squared large sieves and divisor-bounded eigenvalues, so these terms require no new fourth-moment argument.
+
+## 3. Summing the levels
+
+For each fixed pair of complementary labels the old spectral bound is consequently available with the factor $N^{7/64}$ replaced by
+~~~math
+      N^{7/128+o(1)}(1+\sqrt N/c)^{1/4}.
+~~~
+All original geometric zero indices, including the proportional-pair contribution, are unchanged. Since $c\asymp D^2/g$, the extra factor costs at most
+~~~math
+        g^{1/4}N^{(\frac12-2(a-x))_+/4}.
+~~~
+The number of label pairs with a given $g$ is $O((D/g)^2)$, so $g^{1/4}$ is summable with the same $O(D^2)$ total. Inserting this into the previous Gram summation gives the stated sufficient wall, with the usual arbitrarily small smoothness reserves and no target averaging.
+
+For instance, $a=.600$, $b=.601$, $x=.391$ have the old spectral exponent $+.023375$. This method gives $-.0108125$ instead, with $x+b=.992$, $a+2b=1.802$, and $a+x=.991$. The full centered box is negligible for any fixed even target on these scales, including targets for which the [divisor transfer](balanced-type-ii-target-divisor-hecke-transfer.md) offers no power saving. This still leaves boxes outside the geometric and spectral walls.
