@@ -184,3 +184,24 @@ The moved shared exponent is $x=.386$ and the opposite exponent is $\beta=.600$.
 This controls the nonzero modes of the Type I lattice on the actual row, with small power reserves. For the genuine zero, fix $a,w,u,j,s_2,\ell$ and sum $\mu(s_1)/s_1$ with $s_1>Y$, using the same harmonic partial summation as in §6. All right product and log weights have bounded scaled variation in $s_1$, at worst with fixed log powers; the only variable arithmetic mask on this label is $(s_1,aN)=1$. The other signed labels or the factors of $\ell$ are merely summed with their divisor-harmonic bounds. Hence this Type I contribution has negligible mean as well.
 
 For example $(v,j,s_1,s_2,u)=(.400,.100,.050,.064,.386)$ satisfies the required product relation and lies strictly below §6's free-variable range. The identification is an exact replacement of the $\Lambda(v)$ weight on this localized residue by $R_Z(v)$, up to negligible rows. The new variable $v$ ranges over integers, not primes; $R_Z(v)$ cannot be set to zero on the old prime support and discarded. Its signed correlation, and the full variance bound, remain open.
+
+## 9. Freeze all repeated primes in a short factor of the physical integer
+
+For the **uncentered physical residues** of §§4–8, one can isolate all repeated right primes in a single short factor, uniformly at the fixed target. This is not just the removal of repeated primes above a prescribed threshold: the product of many repeats at small primes is also controlled.
+
+For each $m=N-rk>0$ put
+~~~math
+  D(m)=\prod_{\ell}\ell^{\lfloor v_\ell(m)/2\rfloor},\qquad
+  C(m)=\prod_{\ell:\,v_\ell(m)\ge2}\ell^{v_\ell(m)} .
+~~~
+Thus $D(m)^2\mid m$, and $C(m)\mid D(m)^3$ because $e\le3\lfloor e/2\rfloor$ for $e\ge2$. For any fixed $\epsilon>0$ set $G=N^\epsilon$. The part with $D(m)>G$ has absolute mass per genuine row at most
+~~~math
+ N^{o(1)}\sum_{G<d\le\sqrt N}
+           \left(\frac{N}{r d^2}+1\right)
+       \ll N^{o(1)}\left(\frac{N}{rG}+\sqrt N\right).
+~~~
+Indeed $r\nmid N$ implies that when $(d,r)>1$ there is no solution, and otherwise $k$ occupies exactly one class modulo $d^2$. On positive central support the divisor multiplicity from every fixed number of convolution slots and all logarithmic weights is $N^{o(1)}$ at an actual row point. For $R=N^{.410+o(1)}$ the two displayed terms both save a power relative to $N/r$, so this deletion is legitimate in the weighted row norm. The same estimate holds for any fixed smooth dyadic restriction on the expanded variables.
+
+For each remaining term $C=C(m)\le G^3$ is a uniquely determined squarefull integer, and $m/C$ is squarefree and coprime to $C$. Freeze $C$, and distribute its actual prime powers between the factor slots $v,j,s_1,s_2,u$ in §§5–7, or the further expanded slots of §8. These are genuine labeled factorizations of $C$, not an assumed integer independence. After division by the assigned factors, all remaining right slots are squarefree and pairwise coprime, and each is coprime to $C$. Conversely these conditions reconstruct exactly the frozen part, with no duplication from $C$ or the assignments. For the two Möbius factors this yields one Möbius sign on the product of their remaining coprime squarefree parts, multiplied by the two signs or zeros from the assigned factors of $C$. This combines the signs without requiring the individual slots to range freely under that sign.
+
+There is a useful consequence for the logarithmic weights. If $G^3<F_0$, then in $g(j)=\sum_{e\mid j,\ e>F_0}\Lambda(e)$ the label $e$ must be a genuine prime in the squarefree part of $j$: a higher prime power would come entirely from $C$ and be too small. In the unexpanded $\Lambda(v)$ slot on the $.399$ or $.400$ scale, $v>C$, so a nonzero prime-power weight instead forces $v$ to be prime. After §8, taking $G^3<Z$ as well gives the same genuine-prime conclusion for the long $\Lambda_{>Z}$ inside $R_Z(v)$. These assertions are about the true arithmetic lattice. The short frozen factor and coprime squarefree slots are available for the residual estimates; they do not supply a sign estimate or automatically permit a Fourier completion with the extra conditions. No center of the original package has been redefined.
