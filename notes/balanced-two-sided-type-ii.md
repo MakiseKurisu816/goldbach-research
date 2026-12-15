@@ -49,3 +49,16 @@ Consequently the actual balanced far variance, by the original near-strip reduct
   \frac{R(k)R(N-rk)}{\log k\,\log(N-rk)}
 ~~~
 on the displayed truncated balanced sector. In expanded form the variables satisfy $r d j+u v=N$ with all four slots $d,j,u,v>Y$; the two Möbius-signed slots and the exact shared true prime $r$ remain. This is the joint bilinear estimate still to be controlled.
+
+## Independent and asymmetric cutoffs
+
+The preceding equal cutoffs are not necessary. In the cofactor Vaughan identity take small-factor cutoffs $V_k=N^{\nu_k}$ for the Möbius factor and $U_k=N^{\upsilon_k}$ for the von Mangoldt factor; the initial cofactor-Type-I removal needs $\nu_k+\upsilon_k<\epsilon/2$. In the reflected identity take $V_p=N^{\nu_p}$ and $U_p=N^{\upsilon_p}$. These exponents can be chosen independently subject to
+~~~math
+\nu_p+\upsilon_p<\tfrac14,\qquad
+\nu_k+\upsilon_k+\nu_p+\upsilon_p<\tfrac12,
+\qquad
+\nu_k,\upsilon_k,\nu_p,\upsilon_p>0.
+~~~
+In fact the reflected short modulus is at most $V_pU_p$, whereas the cofactor prime progression scale is $X\gg N^{1/2}$, and the total CRT rounding in §1 is at most $N^{o(1)} V_kU_k V_pU_p$. The harmonic Möbius proof uses $\sqrt{V_k}$ for its Rankin split and is otherwise unchanged. The large terms now have $d>V_k,j>U_k,u>V_p,v>U_p$. In particular the reflected signed slot $u$ can be forced past $N^{1/4-\gamma}$ for any fixed $\gamma>0$ by taking $\upsilon_p$ small enough; equal reflected cutoffs can both approach $N^{1/8}$. These are genuine restrictions on the residue sum, not a larger coefficient or sieve level.
+
+The [low-product cancellation](balanced-type-ii-low-product-cancellation.md) still works with the threshold $du\le (N/r)N^{-\rho}/(U_kU_p)$: the exact divisor expansions use $e\le U_k$ and $f\le U_p$, and their product is the rounding multiplicity. The [imbalanced-box removal](balanced-type-ii-imbalanced-boxes.md) uses $U U_p$ and $R D U_k$ in its two respective modulus conditions in place of $U Y$ and $R D Y$.
