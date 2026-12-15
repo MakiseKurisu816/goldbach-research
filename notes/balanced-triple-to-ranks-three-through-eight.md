@@ -140,3 +140,67 @@ $$
 Minimizing the last $`t`$-dependent part together with $`\mathcal R(t-1)`$ gives the further lower bound
 $`5.12+A_0^{-1}(\log v_0+\log(1-e^{-\mathcal R A_0}))>5.12+.91>6`$;
 one may use $`\mathcal R A_0>5\log2`$ and $`-\log(1-1/32)\le1/31`$. Thus reducing the rank cap needs a change in the distribution walls or additional signed information, rather than just retuning these two sieve ratios.
+
+## An expanded collection of boxes gives 0.00017516
+
+The same argument can be summed over disjoint *marked* rectangles. On this variant the second arm is the balanced squarefree ranks three through eight, with least prime above $`N^{.0215}`$ and marks in
+$$
+                   .177<x<.201,\qquad .500<s<.514,\qquad y=s-x.
+$$
+The resulting full-ordered lower constant is **.00017516**, replacing (not adding to) the earlier constant. All distribution inputs are the same, and the tail ranks have not been removed.
+
+Use rectangles $`[X,X+h]\times[S,S+h]`$ of side $`h=.0005`$. Give each rectangle its own residual level
+$$
+ d=\min\{(1+X)/2,\;57/64-3(X+h)/2\}-.00025-(S+h),
+$$
+keeping only $`d>.086`$. Choose one $`w\in\{.88,.90,.92,.94,.96,.98,.99\}`$, set $`a=d/4,\ b=wd,\ \lambda=7-(1-S)/b`$ and retain cells with positive net lower price. The source prime now obeys
+$$
+ .0002<v-y<d-b-.0001\quad\text{or}\quad
+ b+.0002<v-y<d-.0001 .
+$$
+Each interval has length $`u=d-b-.0003`$. The first interval leaves capacity $`\ge b+.0002`$ in group three, the second leaves capacity $`\ge b+.0001`$ in group one after $`y`$. Thus the extra negative prime fits before the same prefix-square grouping is run. The wall margins from the two bounds in the definition of $`d`$ are respectively $`.9997`$ and $`1.9996`$; the others follow as in the original boxes. The larger residual size bound $`1-S`$ suffices for the same rank majorization by the Richert weight.
+
+Choose **only the smallest eligible source prime**. One can make this selection on independent interior boxes including the other source slots, exhausting the open conditions as before. To bound its angular mass, the separate marked densities are at least $`4.30`$ and $`5.85`$ on the two intervals (the endpoints are at least $`.299`$ and $`.37468`$). The angular density for two distinguished source factors is $`1/[vv'(1-v-v')]`$, at most $`41`$ on $`[.299,.435]^2`$: concavity of the log of the denominator reduces the check to the corners. A union lower bound by subtracting unordered double hits gives source angular mass at least $`10.15u-82u^2`$. There is no source multiplicity cost after selection. Globally the opposite mark pairs are a bipartite star and number at most three as before, since $`4(.177)+.299>1`$ and $`.177+3(.299)>1`$. Only one choice of $`w`$ is used per rectangle. This avoids doubling credit on overlapping underlying rows.
+
+For each candidate the same sieve computation replaces the negative-price integral by $`J(w)=\log(4w)-(1/w-1)\log((3/4)/(1-w))`$. The opposite mark mass is at least $`h^2/((X+h)(S+h-X))`$. The following lower calculation has integer total 175160420945 in units of $`10^{-15}`$.
+
+~~~python
+from fractions import Fraction as Q
+
+def bounds(x):
+    t=(x-1)/(x+1)
+    l=2*sum(t**i/i for i in range(1,601,2))
+    return l,l+2*t**601/(601*(1-t*t))
+
+def density(x):
+    return bounds(1/(1-2*x))[0]/(x*(1-x))
+
+assert density(Q('.299')) > Q('4.3')
+assert density(Q('.37468')) > Q('5.85')
+assert bounds(Q(3))[0] > Q('1.098612')
+Js={}
+for i in (88,90,92,94,96,98,99):
+    w=Q(i,100)
+    J=bounds(4*w)[1]-(1/w-1)*bounds(Q(3,4)/(1-w))[0]
+    Js[w]=Q(int(J*10**6)+1,10**6)
+
+total=0
+h=Q(1,2000)
+for i in range(354,402):
+    x=i*h
+    for j in range(1000,1028):
+        s=j*h
+        d=min((1+x)/2,Q(57,64)-3*(x+h)/2)-Q('.00025')-(s+h)
+        if d<=Q('.086'):
+            continue
+        best=0
+        for w,J in Js.items():
+            lam=7-(1-s)/(w*d)
+            if lam<=0:
+                continue
+            lower=2/d*(Q('1.098612')-J/lam)
+            width=d*(1-w)-Q('.0003')
+            best=max(best,lower*width*(Q('10.15')-82*width))
+        total+=int(Q(2,3)*h*h/((x+h)*(s+h-x))*best*10**15)
+assert total==175160420945
+~~~
