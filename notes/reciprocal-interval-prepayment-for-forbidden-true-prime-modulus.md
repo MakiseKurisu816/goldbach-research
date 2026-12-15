@@ -12,7 +12,7 @@ $$
        e\!\left(\frac{Ah}{iqdr_1r_2}\right).
  \tag{1}
 $$
-The same expression defines the extension on the otherwise eligible rows with $`r_2\mid q`$, retaining all old unit conditions except that one. To check the factorization take $`x=qdr_1`$. The original phase is $`e_x(Ah\overline{ir_2})e_{r_2}(Ah\overline{jx})`$. Multiplying its phase and (1) by $`i x r_2`$ reduces the equality to the CRT congruences modulo $`x,i,r_2`$, which are pairwise coprime. Modulo $`x`$ each side is $`Ah`$. Modulo $`i`$, the right side is $`Ah(1+(i-j)r_1\overline{jr_1})=0`$. Modulo $`r_2`$ it is $`Ah(1+(i-j)r_1\overline{jr_1})=Ah\,i\overline j`$, as on the left.
+The same expression defines the extension on the otherwise eligible rows with $`r_2\mid q`$, retaining all old unit conditions except that one. To check the factorization take $`x=qdr_1`$. The original phase is $`e_x(Ah\overline{ir_2})e_{r_2}(Ah\overline{jx})`$. Multiply the two phases by $`ixr_2`$. Modulo $`x`$ both resulting numerators equal $`Ah`$. Modulo $`ir_2`$ the left is $`Ah\,ix\overline{jx}\equiv Ah\,i\overline j`$, where the first inverse need only be taken modulo $`r_2`$ because of the factor $`i`$. The right is $`Ah(1+xf\overline{jr_1})\equiv Ah(1+(i-j)\overline j)=Ah\,i\overline j`$. Since $`(x,ir_2)=1`$, the two congruences suffice even when $`(i,r_2)>1`$ on a legal row.
 
 The increase $`E_{\rm bad}`$ satisfies, for each fixed target,
 $$
