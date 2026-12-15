@@ -43,3 +43,15 @@ In the original orientation the first Gram wall fails because $.41+.60=1.01$. In
 The oversize term here is zero at the power scales; the soft version permits the equal modulus exponents with a small residue reserve. Thus the entire centered modulus sector has negligible weighted squared row norm at every fixed target. The original explicit zero term is still kept as the center, and the argument does not require a long smooth atom on either side.
 
 This comparison uses an independent factor grouping, so it does not extend automatically to prime denominators or to a product cut whose chosen factors do not have separable coefficients. It is applied before any selective Fourier-conductor projection, and does not prove the full symmetric core.
+
+## 3. Grouping an independent factor on the same side
+
+There is a companion comparison when the original common label is too short. Suppose the first completed modulus is $a=r s d$ with an independent factor $s\asymp S$, so in a separated component the row has the expression $\sum_s\alpha_{r,s}K(rs)$, where $K$ still sums $d,b,n$. Retain any dependence on the literal row in $\alpha_{r,s}$. Cauchy in $s$ and grouping $r'=rs$ give
+~~~math
+  \sum_r r\left|\sum_s\alpha_{r,s}K(rs)\right|^2
+     \ll N^{o(1)} S\sum_{r,s}r|K(rs)|^2
+     \ll N^{o(1)}\sum_{r'} r'|K(r')|^2 .
+~~~
+The last inequality uses divisor multiplicity and $S r\asymp r'$. This is exactly the usual enlarged Gram with shared scale $RS$, while the full left modulus size is unchanged. The same fixed-target and centering qualifications apply.
+
+For a whole actual example at $A=B=N^{.60}$, use true least-prime exponent $.35$ and take the grouped complementary left label to be the product of two primes in disjoint bands of exponents $.04,.21$. Choose the left short log cutoff strictly below the smaller prime band; the nontrivial left log-divisor branches then do not enter this sector. Group the $.04$ prime into $r'$. The new shared exponent is $.39$, giving the same last wall $-.0103125$ as above even if the right full exponent remains $.60$. Neither that opposite coefficient nor the target has to be factorized in this comparison. For equal original exponents $.60$, the soft fourth-moment criterion allows a genuine independent common factor with exponent anywhere strictly between $.3796875$ and $.40$, in either of the two comparisons of this note.
