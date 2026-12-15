@@ -84,3 +84,7 @@ assert J==51924399694679594068
 ~~~
 
 Since $`4H_0-3\cdot10^{-7}<2.07697569`$, after choosing the calibration errors small enough a genuinely uniform bound $`\mathcal J>2.07697570`$ for these tests would prove $`g>0`$ with a fixed margin on all sufficiently large even targets. This threshold is for the displayed composite statistic alone; it is not comparable numerically with the thresholds for different clipped or rank-four-deleted tests. The missing step remains precisely a valid uniform lower bound on $`\mathcal J`$, not any of the positive receipts already used in its threshold.
+
+## Improved direct threshold from the expanded receipt
+
+The [expanded sieve and layer-integral receipt](balanced-triple-positive-prime-or-weighted-semiprime.md#expanded-boxes-and-a-layer-integral-00000129) raises the lower bound on **each** brace in the same exact identity to `0.0000129`. It replaces the earlier receipt, rather than adding to it. No change to the statistic or to either compact calibration is required. Thus the safe sufficient threshold for the same `J` is **2.07695020** with a fixed margin: the upper enclosure above yields `4H_0 - 2(0.0000129) < 2.07695019`, and the compact comparison errors may be chosen below the remaining gap. This is an arithmetic lowering of the sufficient threshold, not a lower bound on the statistic itself.
