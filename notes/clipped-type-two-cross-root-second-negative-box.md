@@ -11,7 +11,7 @@ $$
  x_3,x_4&\in(.1340,.1343),&x_5&\in(.1125,.1130),
 \end{split}
 $$
-and let the remaining prime have angle $`w=1-\sum x_i`$. Use any fixed compact smoothly separated weight inside this true box and the same central radial cutoff. The identical $`x_3,x_4`$ interval permits the usual ordered labelling divided by $!2!!$; repeated actual primes are excluded at a power-saving cost. The [moving Vaughan cutoff](clipped-type-two-moving-vaughan-cutoff.md) applies unchanged to this compact six-prime source. On each fixed even target the signed Type II sum of the new decomposition is $`o(H_N)`$ on the true prime region
+and let the remaining prime have angle $`w=1-\sum x_i`$. Use any fixed compact smoothly separated weight inside this true box and the same central radial cutoff. The identical $`x_3,x_4`$ interval permits the usual ordered labelling divided by $`2!`$; repeated actual primes are excluded at a power-saving cost. The [moving Vaughan cutoff](clipped-type-two-moving-vaughan-cutoff.md) applies unchanged to this compact six-prime source. On each fixed even target the signed Type II sum of the new decomposition is $`o(H_N)`$ on the true prime region
 $$
  .420<\log_N p<.4399,\qquad
  .50005<\log_N(pr)<.5005 .
