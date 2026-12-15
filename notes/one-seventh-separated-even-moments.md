@@ -22,3 +22,18 @@ $$
 $$
 
 With the one-seventh input $`G/H+E\ge c`$, a fixed-margin upper bound $`A_{4,M}<c^4`$ at a permitted length for each sufficiently large even $`N`$ suffices for eventual binary Goldbach. For $`c=.02381108`$ its numerical threshold is about $`3.21452\times10^{-7}`$. This is not an arithmetic upper bound. It is also not logically weaker than the quadratic criterion: Cauchy–Schwarz bounds the full quadratic energy by the square root of the full fourth energy times $`\sqrt{(n+M-1)/n}`$, and clipping changes each by only $`o(1)`$. Its use would depend on an independent estimate for the separated four-position correlation.
+
+## A one-sided third-plus-fourth moment test
+
+The separated tuple definition also makes sense for $`r=3`$, with its own separation distance $`\lfloor M/L^6\rfloor`$. The same absolute deletion estimate applies without requiring even $`r`$; only the preceding Hölder lower bound required evenness.
+
+Put $`X_t=(n/M)b_t`$, and use $`G/H+E\ge c`$ with any fixed available threshold $`c>0`$. The exact inequality
+$$
+ x^4+4cx^3-16c^3x+11c^4=(x-c)^2((x+3c)^2+2c^2)\ge0
+$$
+holds for every real $`x`$. Sum it over the $`n+M-1`$ windows, divide by $`n`$, and use $`n^{-1}\sum_t X_t=\sum_m u_m=E+o(1)`$. The constant term changes by $`O(M/n)=o(1)`$ and the two deletion errors are $`o(1)`$. Hence
+$$
+ A_{4,M}+4cA_{3,M}\ge16c^3E-11c^4-o(1)
+ \ge5c^4-16c^3G/H-o(1).
+$$
+Thus an independent upper estimate at most $`5c^4-\eta`$ for a fixed $`\eta>0`$, at one permitted length per sufficiently large even $`N`$, gives $`\liminf G/H\ge\eta/(16c^3)`$. This test retains signs: for constant local values $`x=-2c`$ the quadratic test fails but the cubic–quartic polynomial $`x^4+4cx^3`$ equals $`-16c^4`$, below $`5c^4`$. This is a comparison of tests, not an example on the arithmetic line. No independent upper bound for the signed sum is supplied.
