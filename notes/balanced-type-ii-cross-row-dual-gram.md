@@ -78,3 +78,32 @@ Indeed expand both gcds over divisors, use $(t,c_2)=1$, and count nonzero multip
                    N^{\kappa+o(1)}\,\frac{A^{3/2}}{\Theta\,g^{3/2}}
 ~~~
 per $g$. These bounds are summable with a power saving, since $A=N^{.60+o(1)}$ and $\Theta\ge N^{1-\gamma}$. In particular the remaining high-frequency obstruction can be restricted to units at both literal row primes without paying a new main term. This is an absolute bound on a subset of the cross-row Cauchy comparison, not joint cancellation for its surviving unit frequencies.
+
+## Large total frequency gcd is also removable
+
+There is a further deletion in the same cross-row comparison, now for frequencies that are units at both literal row primes. For fixed $g$ and $(c_1,c_2)$ write $k_i=(m,c_i)$, $c_i=k_i t_i$. The squarefree and coprime levels imply $k_i$ is coprime to $t_i$ and $k_1,k_2$ are coprime. Because the row primes do not divide $m$, one has $k_i\ll D/g$. Write $m=k_1k_2 n$ and keep $|n|\le H=M_g/(k_1k_2)$, where $M_g=N^\kappa A^2/(Bg)$ as above. If $H<1$ there is nothing to count. Put $T_i=A/(g k_i)$, the scale of $t_i$. Then the phase in the first local sum reduces to
+~~~math
+            e_{t_1}\!\left(\Theta n\,\overline{g t_2 v_1}\right).
+~~~
+The $v_1$ sum is still in its shared residue class modulo $g$ and imposes $(v_1,k_1t_1)=1$. The symmetric statement holds on the other side. We claim the following aggregate bounds, with the original size of the weights:
+~~~math
+   \sum_{n,t_2}|S_1|^2\ll N^{o(1)}H T_2 V/g\quad(t_1\text{ fixed}),
+   \qquad
+   \sum_{n,t_1}|S_2|^2\ll N^{o(1)}H T_1 V/g\quad(t_2\text{ fixed}).
+~~~
+
+Here is the ratio counting argument for the first bound. For a unit residue $\rho\bmod q$, $q=t_1\asymp T_1$, put all pairs $(n,t_2)$ with $n\equiv \rho t_2\bmod q$ in their rectangular box of sides $O(H),O(T_2)$, taking the two signs of $n$ separately if desired. The lattice of this congruence has determinant $q$. If the enclosing symmetric rectangle contains two independent lattice vectors, its point count is $O(HT_2/q)$: scale the axes by the half-side lengths, take a shortest lattice vector of sup norm $\lambda$, and use parallel determinant layers. Their number is $O(1+\lambda HT_2/q)$ and each holds $O(1+1/\lambda)$ points. Independence inside the box forces $\lambda HT_2/q\gg1$, and the shortest vector has $\lambda\ll1$. If a residue exceeds a sufficiently large constant times $HT_2/q$, its pairs are therefore collinear. Its primitive ratio $a/b$ satisfies $0<|a|\ll q/T_2$, $0<b\ll q/H$, since the number of allowed multiples exceeds that same density. Summing at most $\min(H/|a|,T_2/b)$ multiples over these primitive ratios gives $O(q)$ pairs altogether, by the bound $\min(u,v)\le\sqrt{uv}$. Each primitive ratio contributes to at most one unit residue because a denominator occurring in the actual pairs is a unit modulo $q$.
+
+For the ordinary residues use Parseval in $\rho$ and the bound $HT_2/q$ on multiplicity. The $v_1$ inverses are distinct modulo $q$ because $t_1$ contains $r_1$ and $V<R$ by a power. This gives $O(HT_2 V/g)$. For exceptional rational slopes the incomplete inverse sum is $O(q^{1/2}N^{o(1)})$ by the prime Weil bound and completion: $q$ is squarefree and the phase multiplier $\Theta\rho$ is a unit. Invert $(v_1,k_1)=1$ by divisors of $k_1$; the remaining progression steps are units modulo $q$ because $(gk_1,q)=1$. Each resulting interval has length below $q$, so the same completion bound applies. The exceptional pairs thus cost $O(q^2N^{o(1)})$. This is absorbed since
+~~~math
+ \frac{q^2}{H T_2 V/g}
+      \ll \frac{B g k_2^2}{A V k_1}
+      \ll \frac{B D^2}{A V},
+~~~
+which is a power saving at the displayed scales, also when $h\le N^\gamma$ with $\gamma<.005$. This proves the two aggregate bounds. They remain upper bounds with the actual coprimality restrictions, as all enlargements in the ratio argument were on squares.
+
+Use Cauchy over $n,t_1,t_2$, and then sum the $O(g)$ common residue classes. The resulting cost for fixed $g,k_1,k_2$, including the Cauchy scalar and Poisson weight, is
+~~~math
+                \ll N^{o(1)}\frac{B^2 M_g V}{g(k_1k_2)^2}.
+~~~
+Here $t_i$ determines the original label $c_i$ once $k_i$ is fixed and the number of allowed factorizations is divisor-bounded. The sum of $(k_1k_2)^{-2}$ over $k_1k_2\ge J$ is $O((1+\log J)/J)$. Hence the entire high-gcd subtotal costs, relative to $(BV)^2$, at most $N^{\kappa+o(1)} A^2/(\Theta J)$ after summing $g$. At $J=N^{.210}$ this is a power saving for small $\gamma,\kappa$. The part left by this comparison is therefore distinct-row, small common left gcd, high-frequency, and has $k_1k_2<N^{.210}$ after the row-prime deletions. Nothing here bounds the common case $k_1=k_2=1$.
