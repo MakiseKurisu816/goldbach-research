@@ -1,0 +1,44 @@
+# Power saving for the completed boxes near two square-root moduli
+
+GPT and ZL · Research note
+
+There is an unconditional cancellation estimate for genuine nonzero frequencies of the [balanced Type II reduction](balanced-two-sided-type-ii.md). Namely, the contribution from completed moduli $a=rde$ and $b=uf$ both in $[N^{.49},N^{.51}]$ can be removed in the limiting fixed-target variance. This is a deletion of a part of the actual remaining geometry, not a bound on the boxes outside this band.
+
+Use the ordered limits and the balanced sector $N^{1/3}<r\le N^{1/2-\epsilon}$ of the preceding notes. Choose the two short log-divisor cutoffs $U_k,U_p<N^{.1}$, which is allowed by the asymmetric construction. On the two square-root bands the central support makes both long-factor requirements automatic. Indeed the free variables in the expanded lattice are $x/a$ and $(N-x)/b$, both of order at least $N^{.49}$ before multiplication by $e$ or $f$. Thus the Fourier completion here has a **smooth** radial weight. For disjoint accounting, take this rectangular restriction on $a,b$ immediately after expanding the two-sided Type II formula; the options for low-product or imbalanced removal can then be applied on its complement.
+
+In every dyadic block $a\asymp M$, $b\asymp B$ of this band, let $Z_r$ denote the contribution of its true lattice terms to the row with least prime $r$. We prove
+~~~math
+        \sum_r |Z_r|\ll N^{.996},
+        \qquad
+        \sum_r r|Z_r|^2=o(H^2).
+~~~
+All estimates below keep one even target $N$ fixed. The second bound follows from the first and $|Z_r|\ll (N/r)N^{o(1)}$, since every central $k$ permits only divisor-bounded label multiplicity at $k$ and $N-rk$.
+
+## 1. Separation at a fixed target
+
+To prove the first bound attach arbitrary coefficients $\gamma_r$ of modulus at most one to the actual prime labels. Complete as in the [nonzero-mode formula](balanced-type-ii-completed-nonzero-modes.md); the zero mode is negligible by the harmonic Möbius cancellation in $d$. In that cancellation the bounds on $a$ and $b$ restrict $d$ and $u$ to intervals after the other labels are fixed. Also discard $h\mid N$, $h>N^{.0005}$ before completion, by the power-saving lattice bound there, taking the error with the arbitrary signs on $r$. Neither step uses an average of targets.
+
+The logarithm from the branch $e=1$ is $\log(x/a)$, which separates into $\log x$ and $\log a$, and similarly for $f=1$ on the opposite arm. The factor $1/\log(x/r)$ is separated exactly by
+~~~math
+            \frac{1}{\log(x/r)}
+               =\int_0^\infty (N/r)^{-s}(x/N)^{-s}\,ds .
+~~~
+The tail $s>S$ for a fixed sufficiently large $S$ has power-small error in the true lattice sum since $x/r\gg N^{1/2}$. On $0\le s\le S$ the first factor is absorbed into the coefficient containing $r$, and the second is uniformly smooth on the central radial support. The factor $1/\log(N-x)$ is already radial. Consequently, for each of finitely many log branches, each $s$ and each $h$, the coefficients can be grouped as $\alpha_a,\beta_b$, with
+~~~math
+  \|\alpha\|_2\ll M^{1/2}N^{o(1)},\qquad
+  \|\beta\|_2\ll B^{1/2}N^{o(1)}.
+~~~
+Indeed $\alpha_a$ sums over the divisors $rde=a$ with the arbitrary factor $\gamma_r$ and genuine prime restriction on $r$; $\beta_b$ sums over $uf=b$. Divisor multiplicities and the log weights cost $N^{o(1)}$. No smoothness of either coefficient is required. The unit restrictions on each side are included in those coefficients; $(a,b)=1$ remains in the Kloosterman sum.
+
+## 2. The trilinear bound
+
+For $n\asymp F$ of either sign, the remaining phase is $e((N/h)n\overline a/b)$. The smooth completion amplitude and its scaled derivatives in $a,b,n$ are $O(N^{1+o(1)}/(MBh))$ with rapid decay when $F N/(MBh)$ is large. This follows from the uniformly smooth radial Fourier transform in the preceding step; ordinary three-variable partial summation reduces to the same trilinear estimate on subintervals. In particular $|n|>N^{.001}MBh/N$ costs a power-small error by choosing a sufficiently large fixed derivative order. If that threshold is below $1$, all nonzero frequencies are in the tail.
+
+For the other frequencies use [Bettin–Chandee, Theorem 1](https://arxiv.org/pdf/1502.00769#page=2) with $\vartheta=N/h$. Apart from $N^{o(1)}$ and arbitrarily small fixed exponent losses, the bound on a frequency block is
+~~~math
+ \frac{N}{MBh}\sqrt{MBF}
+ \left(1+\frac{(N/h)F}{MB}\right)^{1/2}
+ \left((FMB)^{7/20}(M+B)^{1/4}
+              +(FMB)^{3/8}(FM+FB)^{1/8}\right).
+~~~
+The first prefactor is at most $N^{.5005}$ by the frequency cutoff, and the phase factor is at most $O(N^{.0005})$. In the stated modulus band, $F\ll N^{.0215}$, so the two bracket exponents are at most $.492025$ and $.457$. The total is therefore $O(N^{.994})$ upon choosing the theorem's exponent loss small enough. Summing all dyadic frequency blocks, the $N^{o(1)}$ possible divisors $h$, and the bounded $s$ integral gives the stated conservative $N^{.996}$ bound. Since the $\gamma_r$ were arbitrary, this bounds the sum of absolute row contributions. This is a genuine fixed-target estimate on nonzero frequencies, but it supplies no power saving for every other dyadic box.
