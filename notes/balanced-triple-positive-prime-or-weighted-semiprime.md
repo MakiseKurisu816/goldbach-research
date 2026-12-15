@@ -88,3 +88,47 @@ assert 2*delta*(F('.00675')-141*delta)>F('0.00000015')
 ~~~
 
 The receipt can enter any verified direct identity that retains $`[P,h_B]+[f_2,h_B]`$ with positive sign. It cannot be turned into either individual positive summand by subtraction of an upper bound from a different statistic, and it does not prove 1+1.
+
+## Expanded boxes and a layer integral: \(1.29\cdot10^{-5}\)
+
+The same directed receipt can be increased to
+$$
+                     [P,h_B]+[f_2,h_B]>.0000129.
+$$
+This replaces (1), rather than adding to it. Use the following disjoint source boxes indexed by $`j=360,\ldots,449`$, with $`a=j/1000,\ b=a+.001`$. Take the angles $`s\in(a,b)`$ and $`\max(.2,1-2a)<x<(1-b)/2`$, setting $`y=1-s-x`$. All these boxes are strictly balanced and sorted in the interior. On each source use its $`h_B`$ weight, rather than counting it as one.
+
+Use $`D=\min(57/160+.6a,1-b)-.0005`$, $`A=s-.0001,\ B=D-A,\ C=0`$. The two distribution walls have left sides at most $`.9996`$ and $`2-.0021`$. In the original Richert calculation put the upper-payment mark in group one for $`u<a-.0002`$, and use ordinary BV at .499 otherwise. For each source box discard it altogether if the resulting lower gain is nonpositive. The sum yields
+$$
+ [P,h_B1_X]+[1_{\mathrm{rank}\ 2,\ t>.15},h_B1_X]>.03649
+$$
+for the retained union $`X`$. The source mass lower estimate per box is
+$`4(.001)(R(x_{\max})-R(x_{\min}))/(a(1-a)^2)`$, where $`R(x)=2x^2`$ up to $`1/4`$ and $`R(x)=x-1/8`$ thereafter. This follows from $`xy\le (1-s)^2/4`$ and monotonicity of $`s(1-s)^2`$ on the indicated interval. The following rational lower calculation verifies the summed gain. All logs have arguments at most four; summing the positive atanh series with 61 terms and its geometric tail, plus the indicated rounding, gives the upper and lower directions used below.
+~~~python
+T,S,h,z=100000,10**18,45500,15000
+def L(p,q):
+    assert q<=p<=4*q
+    y=S*(p-q)//(p+q); v=y*y//S; a=0
+    for i in range(1,121,2):
+        a+=y//i; y=y*v//S
+    return 2*a
+def pay(u,v,d):
+    n=2*T*(h*(L(v,u)+1000)-(d-h)*L(d-u,d-v)); D=(3*h-T)*d
+    return (n+D-1)//D
+def R(q): return 2*q*q if q<=25000 else q*T-T*T//8
+J=0
+for i in range(360,450):
+    a=100*i; b=a+100; d=min(35625+60*i,T-b)-50
+    lo=max(T-2*a,20000); hi=(T-b)//2; t=a-20
+    g=2*T*L(d-z,z)//d-pay(z,t,d)-pay(t,h,49900)
+    J+=400*(R(hi)-R(lo))*max(g,0)//(a*(T-a)**2)
+assert J==36495955726024600
+~~~
+
+For the thin band on the **whole union** the measured prime cofactor and the source avoid all primes through $`N^{.199}`$; the source has least angle above .2. Use the preceding two-root Selberg square with legs $`N^{.199}`$. In either orientation the cofactor interval has length at most $`N/(2p)`$ (the measured argument occupies only one half of the line). Thus the upper price is less than $`51H/p`$ and the total thin band $`t>1/2-u`$ costs at most $`103u+o(1)`$ for each fixed $`u\le.00036`$. Here $`-\log(1-2u)\le2.01u`$ on this range and the total CRT rounding cost is $`N^{.898+o(1)}`$.
+
+Now integrate the retained lower estimate from $`u=0`$ to $`u_{\max}=.03649/103<.00036`$ and multiply by two. A prime is counted with weight $`2u_{\max}\le1`$; each semiprime with $`t>.15`$ has weight $`2\min(u_{\max},1/2-t)\le f_2(t)`$. Fatou's lemma on the nonnegative true row counts, or a finite lower Riemann sum followed by refinement, gives the receipt
+$$
+                 2\int_0^{u_{\max}}(.03649-103u)\,du
+                 =\frac{.03649^2}{103}>.0000129 .
+$$
+This uses one receipt and one layer integral. No layer is treated as a disjoint collection of integer rows with full weight. The conclusion still does not choose between the prime and weighted-semiprime terms.
