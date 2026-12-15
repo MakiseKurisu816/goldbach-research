@@ -64,3 +64,17 @@ At $L_0$ use Weil and expand its square-root gcd loss by the upper bound $\sum_{
                        \sqrt{L_0}\,A^2 M/r .
 ~~~
 Use $M\ll \ell L N^\kappa/C$. Multiplying by the $c'$ Poisson factor $C/(\ell L)$, the two original amplitudes and $rC$ from the row/Cauchy weights gives total $O(N R D^3 N^{o(1)+O(\gamma+\kappa)})$ after summing the complementary left labels and rows. This is power-small under the additional inequality. In the displayed $.60$ left box with $x=.41$, its exponent is $1.98$ before the small reserves. Thus in that example both nonzero dual indices can be assumed to be units at the literal prime as well. This still leaves the joint unit Kloosterman sum uncontrolled.
+
+## 4. Large common divisors of the two left labels
+
+There is a deletion covering **all** complete indices, including the two unit indices, for pairs with $(d_1,d_2)\ge G$ whenever $AC<N$ by a power and $G$ is any fixed positive power of $N$. In the exact mixed row formulation fix $r,d,c$, before completing in $c$. The product $Qy$ lies in a single residue modulo $r d$ (or there are no tuples) and ranges over integers of size $N/C$. Factoring this product has divisor-bounded multiplicity, so the actual subtotal and its separate harmonic zero mode are both
+~~~math
+                    O\big((N/(AC)+1)N^{o(1)}\big).
+~~~
+The same bound applies in the swapped presentation. This is a bound for full centered subtotals, not for individually projected characters or frequencies.
+
+There are $O(D^2/G)$ pairs $(d_1,d_2)$ in the chosen dyads with such a gcd, up to divisor losses. Include the number $O(C)$ of actual core labels, the Cauchy scalar $O(C)$, the row weight $O(R)$ and the number $O(R)$ of rows. The resulting bound is
+~~~math
+                   O\big((N+AC)^2 N^{o(1)}/G\big).
+~~~
+All terms in the preceding zero and prime-nonunit estimates were upper bounded absolutely and those upper bounds also work with the $d$-pair support restricted to $(d_1,d_2)<G$. One can therefore use this deletion first, and those phase deletions only on the complement, without claiming commutation of a sharp projection. In the displayed example $AC$ has exponent $.95$; the remaining mixed covariance can consequently be taken between distinct left labels with small common divisor and with both dual indices nonzero and units at $r$.
