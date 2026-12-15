@@ -90,3 +90,27 @@ Interpolate the target singleton squared moment with its pointwise bound in expo
 The second inequality makes it power-small. Finally the gcd loss $g^{(k-1)/(2k)}$ remains summable over the pairs. This proves the stated higher-moment version.
 
 A strict new sixth-moment example is $a=.562$, $b=.640$, $x=.340$. The fourth-moment exponent is $+.0026875$, while $k=3$ gives $-.010875$. Here $x+b=.980$ and $a+2b=1.842$; the $M^3/c$ and Bessel ratio exponents are $-.012$ and $-.024$, respectively, before the small reserves. Thus this whole box is negligible uniformly in the arithmetic of the fixed even target.
+
+## 5. Allowing the powered short sequence to exceed the level
+
+The separate size and Bessel-ratio conditions in the preceding section can be relaxed by retaining, instead of discarding, the ordinary large-sieve size factor for the $k$-th power. Keep the original two zero-index walls, in particular $x+b<1$. Put $d_*=a-x$. The relaxed sufficient strict last wall is
+~~~math
+ 2a+b/2-1-3x/2+\frac{7}{64k}
+  +\frac{k-1}{2k}\bigl(\tfrac12-2d_*\bigr)_+
+  +\frac12\left(x+2d_*-b-\frac{2d_*}{k}\right)_+<0 .
+~~~
+No separate requirement $M^k<c$ or uniform small Bessel ratio on all dyads is made in this version.
+
+In fact at fixed $c$ the spectral norm for the $m$ leg is now
+~~~math
+             \sqrt M(1+M^k/c)^{1/(2k)}.
+~~~
+The oldform cancellation persists. At the primitive level the regular size factor before taking the $2k$-th root is at most $O(L_0(1+M^k/c))$, where $L_0=c/c_0$ and the dilation only shortens the sequence. For the exceptional version use $Y_m=\max(1,c/M^k)$ to weight the squared moment of the $k$-th power. If $M^k\le c$, the same primitive-level size calculation as before bounds the weighted factor by $O(L_0)$; if $M^k>c$, then $Y_m=1$ and the ordinary oversized bound suffices. The first spectral leg still uses $Y_t=c/T$ since $x+b<1$ guarantees $T<c$ by a power.
+
+The residual Bessel factor after the two weighted estimates is bounded by a constant times
+~~~math
+    \max\left(1,\frac{R^2 c}{\Theta\max(M,c^{1/k})}\right)^\theta ,
+~~~
+where $\theta\le7/64$ bounds the exceptional parameters. Multiply this by the displayed $m$-leg norm. The product is increasing in $M$: below $c^{1/k}$ the Bessel factor is constant, and above it that factor can decrease at most as $M^{-\theta}$ while the norm increases at least as $M^{1/2}$. Thus in the combined bound we may use the natural upper scale $M_*=N^{O(\kappa)}Rc/B$. There the Bessel ratio is at most $R^2c/(\Theta M_*)\ll RB/\Theta$, power-small by the original first wall after the primitive reserve. This order of operations is important: simply dropping the Bessel weight on each dyad would be incorrect.
+
+What remains is exactly the ordinary oversize factor $(1+M_*^k/c)^{1/(2k)}$. Since $c\asymp D^2/g$ its cost is largest at the largest $c$, and gives the final positive-part term in the relaxed wall. It therefore costs no new gcd summation. As a strict example, set $a=.603$, $b=.592$, $x=.393$, and $k=2$. The old uniform fourth moment required $a<b$; here the extra cost of oversize is $.0055$, and the relaxed exponent is $-.0073125$, whereas the original pointwise-Hecke exponent is $+.021875$. No long free expansion label or factorization of the target is needed. The result still does not cross the original geometric first wall.
