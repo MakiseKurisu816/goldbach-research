@@ -1,0 +1,45 @@
+# Moving the shared-factor Gram to an actual factor of the opposite modulus
+
+GPT and ZL · Research note
+
+A factorable opposite modulus gives a choice of which label to share across the Gram pairing. The genuine prime $r$ need not be the shared label. Cauchy on the original row and an independent right factor allows the existing **enlarged** Gram estimate to be used with the right factor as its common variable. This removes a whole $.60/.60$ denominator sector with no exposed smooth atom.
+
+## 1. The nonnegative comparison
+
+Use the [original completed phase](balanced-type-ii-completed-nonzero-modes.md) in the direction
+~~~math
+             e\!\left(\frac{n\Theta\bar a}{b_1b_2}\right),
+             \qquad a=r d e,\qquad \Theta=N/h .
+~~~
+Treat the short divisor $e$ and primitive index $h$ as fixed first. Write $A$ for the size of $a$, $B=B_1B_2$ for the right size, and $D$ for the length of $d$; thus $R D e\asymp A$. Assume the right coefficient really separates into independent smooth-dyadic factor labels $b_1,b_2$, with coefficients bounded by divisor powers. This can be an expanded factor box, or an actual denominator sector with a unique marked factorization as in the example below. After the standard Fourier separation of the smooth completion weights and reciprocal logarithms, a typical row sum has the form
+~~~math
+ E_r=P\sum_{b_1,d}\alpha_{r,d}\beta_1(b_1)K(b_1,r d e),
+ \qquad P\asymp \frac{N}{ABh},
+ \qquad
+ K(b_1,a)=\sum_{b_2,n}\beta_2(b_2)\nu(n)
+             e\!\left(\frac{n\Theta\bar a}{b_1b_2}\right)
+~~~
+with the original arithmetic unit conditions. Smooth dependence on $r$ alone stays in its row coefficient. The frequency ranges are the natural retained completion ranges, with the usual arbitrarily small reserves. In particular the $\beta_2$ coefficients do not depend on $a$ or the literal prime label.
+
+Cauchy in $(b_1,d)$, followed by $r\ll R$ and divisor-bounded multiplicity of $a$, gives
+~~~math
+ \sum_r r|E_r|^2
+ \ll N^{o(1)}P^2 B_1 D
+          \sum_{b_1,r,d}r\,|K(b_1,rde)|^2
+ \ll N^{o(1)}P^2 B_1 A\sum_{b_1,a}|K(b_1,a)|^2 .
+~~~
+All enlargements are on the nonnegative square. In the last sum $a$ may vary over its enclosing dyad of integers; smooth majorants and unused target-unit masks are handled as in the existing Gram. Keep the true condition $(b_2,N)=1$, so the new complementary level $[b_{2,1},b_{2,2}]$ is a unit at $\Theta$. Keep also $(a,b_1b_2)=1$ for the inverse phase itself.
+
+The last expression is the [enlarged shared-factor Gram](balanced-type-ii-shared-factor-gram-spectral.md) with common scale $B_1$, complementary scale $B_2$ and opposite modulus length $A$. One can see this directly by expanding $K$: the common complete denominator is $b_1[b_{2,1},b_{2,2}]$, and the prefactor $P^2B_1 A$ is exactly that obtained by Cauchy in the opposite modulus of length $A$, with row weight of scale $B_1$. The argument being invoked already estimates the all-integer enlarged nonnegative norm. It does not require the new shared label to be prime, nor does it introduce a fictitious average over $N$. Consequently the existing Gram sufficient walls apply with the new scale assignments. Sum over $h$ and the short left divisor $e$ with the same arbitrarily small reserve as usual; a strict power saving absorbs their cost.
+
+## 2. A whole actual denominator sector
+
+Take the original scales $A=B=N^{.60}$ and genuine primes $r\asymp N^{.41}$. Let the right completed denominator have exactly three true prime factors in the pairwise disjoint exponent bands $.19,.20,.21$ (with sufficiently small fixed dyadic neighborhoods). Group the first two as $b_1$ of exponent $.39$, and the third as $b_2$ of exponent $.21$. The marked factorization is unique as a grouping, with independent prime ranges. The right short log-divisor cutoff is much smaller than $N^{.19}$, so all nontrivial small-prime log branches are absent on this actual denominator sector. The surviving $\log y$ weight in the original right free variable splits into $\log(N-w)-\log b_1-\log b_2$ at radial point $w$. Thus this is not only a single analytic term from expanding the signed coefficient.
+
+In the original orientation the first Gram wall fails because $.41+.60=1.01$. In the moved orientation its first two walls become $.39+.60=.99$ and $.60+2(.60)=1.80$. The [soft fourth-moment spectral wall](balanced-type-ii-spectral-hecke-fourth-moment.md) with the new shared exponent $.39$ and modulus exponents $.60,.60$ gives exponent
+~~~math
+        1.20+.30-1-.585+.0546875+.020=-.0103125.
+~~~
+The oversize term here is zero at the power scales; the soft version permits the equal modulus exponents with a small residue reserve. Thus the entire centered modulus sector has negligible weighted squared row norm at every fixed target. The original explicit zero term is still kept as the center, and the argument does not require a long smooth atom on either side.
+
+This comparison uses an independent factor grouping, so it does not extend automatically to prime denominators or to a product cut whose chosen factors do not have separable coefficients. It is applied before any selective Fourier-conductor projection, and does not prove the full symmetric core.
