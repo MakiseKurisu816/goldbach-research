@@ -33,7 +33,7 @@ $$
  \frac{27}{2}x^2-36x+5\log x-8\log(1-x)
 $$
 at $`1/2`$ and $`a`$, because its derivative is $`(3x-1)^2(5-3x)/(x(1-x))`$.
-On rank four with $`w<.32`$, write $`y_i=.32-t_i\ge0`$. The translated unrestricted simplex has volume $`.28^3/6`$. At the feasible vertices under the lower floor, the least possible product of the original angles is $`a(.32)^2(1-a-.64)`$ (minimize the concave log product over the polytope). Dividing by the labelled $!4!!$ gives the angular upper bound $`U=.28^3/(144a(.32)^2(1-a-.64))`$ for this subregion.
+On rank four with $`w<.32`$, write $`y_i=.32-t_i\ge0`$. The translated unrestricted simplex has volume $`.28^3/6`$. At the feasible vertices under the lower floor, the least possible product of the original angles is $`a(.32)^2(1-a-.64)`$ (minimize the concave log product over the polytope). Dividing by the labelled $`4!`$ gives the angular upper bound $`U=.28^3/(144a(.32)^2(1-a-.64))`$ for this subregion.
 
 Writing $`d_i`$ for the rank-$`i`$ angular masses, we obtain
 $$
