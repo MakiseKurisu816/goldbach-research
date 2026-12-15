@@ -60,3 +60,17 @@ Here take the log-divisor cutoffs small enough that the free-variable constraint
  \frac78s+\frac18m+O(\eta+\kappa+\varepsilon'),
 ~~~
 where $\varepsilon'$ is the arbitrarily small theorem loss. The discarded primitive tail costs $N^{1-\eta+o(1)}$ in the sum of absolute row contributions. The dyadic-box proof avoids any nonseparable angular cutoff. In particular when $s=1$, the first condition is $m<3/5$, not $m=1/2$: near the product threshold the removal covers unequal moduli as well. These inequalities do not cover all large-product boxes.
+
+## Very low nonzero frequencies in larger-product boxes
+
+Some larger-product boxes fall outside the full-box criterion, but their low nonzero frequencies can still be removed. Use a smooth dyadic cutoff in $|n|\asymp F=N^\lambda$, with $\lambda\ge0$ and $\lambda<s-1$ (fixed slack). The same compact-central assumption on the two free variables is used. In this band $(N/h)F/(MB)\ll1$, irrespective of $h$. Thus the same Bettin–Chandee and partial-summation argument gives absolute row-sum exponent at most
+~~~math
+ \max\{1-.15s+.25m+.85\lambda,\ 
+        1-.125(s-m)+\lambda\}+o(1).
+~~~
+This time one cannot bound the absolute size of a partial Fourier row by its original lattice count: they are not the same row. Instead use the pointwise absolute sum of the completed terms in this dyadic block. There are at most $(M/r)N^{o(1)}$ labels on the first side in each row and $BN^{o(1)}$ on the other; the coefficient size is $\ll N^{1+o(1)}/(MBh)$ per frequency. Since $a$ is a multiple of $r$, any nonempty row has $r\ll M$ and the endpoint rounding in this label count is harmless. This gives the crude row bound $N^{1+o(1)}F/r$. It follows that the partial frequency block is negligible in weighted square norm provided, with fixed margins,
+~~~math
+  1.85\lambda<.15s-.25m,\qquad
+  2\lambda<.125(s-m).
+~~~
+The primitive completion index $h$ may already have been truncated power-efficiently before making this frequency split. This removal is a genuine estimate for a part of the nonzero sum in higher-product boxes, but it only covers low frequencies, not the full natural frequency range.
