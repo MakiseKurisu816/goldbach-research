@@ -101,3 +101,27 @@ For $r,a,P,V_1$ with exponents $.41,.60,.60,.40$ respectively, take $D_0=N^{.180
 All margins are strict, so the four incoming exponents and the auxiliary completion reserves may vary in sufficiently small neighborhoods. In particular the $b_*$ upper endpoint is not a boundary assertion.
 
 Consequently, on these representative scales the entire centered large-prime package reduces to the primitive weight $-\Lambda(v)R_{D_0,F_0}(p)/\log p$, with the Möbius divisor strictly above $N^{.180}$. A character-sieve-only removal at $v$ exponent $.40$ could not reach even $.10$ on this divisor after paying the short factor. The gain here deals with actual switched moduli above the square root, without requiring an independent long smooth atom in the original package. The extended deletion replaces, rather than adds to, §3; no bound for the remaining signed three-variable sum is supplied.
+
+## 5. At the opposite end, split a long Möbius factor on the primitive lattice
+
+A short complementary factor can be used even if the corresponding long variable carries a Möbius coefficient rather than a smooth weight. Keep the setup of §4 and, in its residual, restrict by a smooth dyadic weight on $j=p/d$ to $j\le N^{.140}$. The restriction is imposed on the primitive convolution before completing, not on a frequency projection. On this part $d>N^{.46-o(1)}$ so the cut $d>D_0$ is automatic. Write $g(j)=\sum_{e\mid j,\ e>F_0}\Lambda(e)$. The physical weights on this part are $-\Lambda(v)g(j)\mu(d)/\log(dj)$ with $a z+v j d=N$.
+
+For $Y=N^{.024}$, set $M_0=\mu_{\le Y}$ and $M_1=\mu_{>Y}$. The exact identity
+~~~math
+     \mu=2 M_0-M_0*M_0*1+M_1*M_1*1
+~~~
+follows by expanding $M_1=\mu-M_0$ and using $\mu*1=\delta_1$. The first term vanishes on the actual $d$ range. After opening the second term, $d=s_1s_2 u$ with $s_i\le Y$ and $u$ genuinely free; its switched completed modulus is $b=v j s_1s_2$. Its exponent is at most $.400+.140+2(.024)=.588$, so the two estimates and the strict margins of §4 remove its nonzero modes. The sequence on $b$ is divisor-bounded after grouping even though both $v$ and $j$ carry arithmetic weights. All smooth factors at fixed physical radial point use $p=(N-w)/v$ and $d=p/j$, so the dependence on $v,j$ separates on scaled log dyads exactly as in §3. Choose small box reserves so the scaled inequalities stay strict.
+
+There is no new compensating mean for this term. At fixed left $a$, radial point $w$, and $v,j$ satisfying the unit masks, the zero mode has the common primitive factor from §2, the smooth factor from $p,d,v,j$, and the two harmonic sums
+~~~math
+    \sum_{\substack{s_1\le Y,\ s_2\le Y\\(s_1s_2,aN)=1}}
+            \frac{\mu(s_1)\mu(s_2)}{s_1s_2}
+        = S_0(aN)^2 .
+~~~
+No condition of being coprime to $v j$ is present between these right factors: the primitive lattice imposes coprimality only with the target and the opposite completed modulus. Repeated prime factors therefore do not change the product. The common smooth weights and the cut on $j$ are independent of $s_1,s_2$ in the radial integral. The uniform harmonic estimate, followed by the divisor-harmonic sums on the other labels, makes this mean smaller than $(N/r)L^{-M}$ per row for all fixed $M$.
+
+It follows that on these dyads the actual part of the residual with short $j$ can be replaced by the primitive lattice
+~~~math
+       a z+v j s_1s_2 u=N,\qquad s_1,s_2>N^{.024},
+~~~
+carrying the two original Möbius signs $\mu(s_1)\mu(s_2)$ and the same factor $-\Lambda(v)g(j)/\log(j s_1s_2u)$. This replaces a long indivisible signed slot by a pair of genuinely nontrivial signed slots and a free variable; it is not a bound on their correlation. It does not affect the central complementary lengths $j>N^{.140}$ and does not by itself close the variance estimate.
