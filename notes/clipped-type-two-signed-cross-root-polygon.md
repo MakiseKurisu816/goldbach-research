@@ -49,3 +49,26 @@ $$
           O(N L\Delta)=o(H_N)
 $$
 for $`B>3`$. This also handles endpoint cases. In particular the enlargement in (1) has not assumed a sign for the boundary or averaged the even target. It leaves the main positivity step of the conjecture open.
+
+
+## A source partition reaching nearer to the square root
+
+The preceding polygon kept the same four-short-slot convolution everywhere. One can reduce its upper short-source exponent from $.5008$ to $.5$ without making a coefficient depend jointly on the two modulus labels. If $`i_0`$ is the product of the large source prime and the first labelled short source prime, partition the true source as follows:
+
+* For $`i_0\le\sqrt N`$, use $`i=i_0`$ and the complementary four short primes as $`v`$.
+* For $`i_0>\sqrt N`$, use the complementary four short primes as $`i`$ and $`v=i_0`$. On the original radial support $`iv<N`$, the inequality $`i\le\sqrt N`$ is automatic; **retain it as a separate cutoff** before separating the radial weight.
+
+In both branches a genuine short prime is still a slot $`l`$, and the extra conditions are on $`i`$ and $`v`$ separately. In the E2 square the cutoff on the second short product, when opened as $`kl`$, is another interval in $`l`$ in the same common Fourier grid. Siegel–Walfisz of the short source continues to follow by fixing the complementary slots and applying prime Siegel–Walfisz on intervals. All sieve principal terms and the nonnegative Bonferroni error are split consistently using these same two actual supports.
+
+With $`.4992\le u\le .5`$ the larger polygon
+$$
+ .4325<t<.4399,\qquad .50001<d<\frac{3t+.452725}{3.5}
+ \tag{2}
+$$
+is allowed. The spectral cost is at most $`3.5d-3t-.452825\le-.0001`$. The condition $`F_0<R`$ holds by at least $.00001$ in the exponent. Here $`H_2`$ may be smaller than $`R`$; it is important not to use an argument requiring $`H_2/R\to\infty`$. The true diagonal still has $`O(RH_2)`$ pairs: when the two $`r`$'s differ, nonzero $`h`$'s must be multiples of them, and if the range is shorter there are no such pairs. The zero Poisson frequency uses $`O(H_2^2+RH_2)`$ as in the original rectangle proof. In the nonzero pair estimate one retains the full factor $`1+\sqrt{H_2/R}`$. Checking the four vertices of (2) and the two $`u,j`$ endpoints gives upper exponents below $`-.0513,-.1148,-.0572,-.4206,-.4270,-.2396`$ for the first six non-spectral costs in the table above. The two terms for the pair precaution are both below $`-.0572`$, and the last two exceptional-sieve exponents are at most $`-.1247,-.1848`$. Boundary separation and the absolute strip estimate are unchanged. Thus the signed total on (2) is also $`o(H_N)`$.
+
+There is a sharper **local** lower endpoint for $`t`$, not a uniform result over the entire source angular box. In a fixed compact source box with all five short angles in $(.124800,.124801)$, use four short slots as $`i`$, so $`u\le.499204`$ and $`j\le.124801`$. The rectangle
+$$
+ .432080<t<.432090,\qquad .067925<s<.067930
+$$
+then has largest relative spectral exponent $`-.0000215`$, with $`F_0<R`$ by more than $.0008$ and all the elementary costs still power-saving. Here $`pr`$ is strictly above the root, at exponents $(.500005,.500020)$. This illustrates the geometric limit of this particular estimate: even at the smallest available unsplit slot exponents $!u=.4992!,\ j=.1248!$, its spectral sufficient inequality as $`d\downarrow.5`$ requires $`t>.43205833\ldots`$. This is a limit on these estimates, not an impossibility result for fixed-target cancellation below that value.
