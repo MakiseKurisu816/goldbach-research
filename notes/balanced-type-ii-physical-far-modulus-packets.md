@@ -38,3 +38,24 @@ When $v\ne v'$ it determines one residue of $b\bmod r$. The number of possibilit
 The mixed and continuous terms cost at most $O(X^2 N^{o(1)} W/B)$ per row by the center mass bound and the degree $O(W)$ of the close-modulus relation. Therefore $W\le (B/R)N^{-\delta}$ suffices for negligible weighted centered far covariance. For example $R=N^{.41}$ and $B=N^{.60}$ permit the concrete window $W=N^{.18}$ in the symmetric core, even though the original completed first wall fails.
 
 These deletions are statements about the actual centered far measure on the indicated modulus relations. They are not statements about exact phase refinements of a later character projection, and cannot be subtracted from the positive zero-zero term of the old Cauchy majorant as if it were the same physical diagonal. The remaining target is the genuine signed covariance of distinct well-separated, small-common-divisor moduli.
+
+## 4. Close to any low-height rational modulus ratio
+
+Above the first wall the close-modulus estimate extends to the relation
+~~~math
+ |q b_1-p b_2|\le W,\qquad 1\le p,q\le Q,\qquad(p,q)=1.
+~~~
+Assume $Q\le W<R$, with a power margin where needed, $Q\le B/R$, and $QW\le (B/R)N^{-\delta}$. The whole indicated centered far packet is negligible, even with a union over the rational ratios.
+
+For the exact equality $q b_1=p b_2$, the common divisor is at least a constant times $B/Q$. This part is already removed by the large-common-divisor estimate. Now fix a nonzero $\Delta=q b_1-p b_2$ of size at most $W$. In the physical term write $N-rk_i=b_i v_i$ as before. Multiplying the compatible congruence by $p$ gives
+~~~math
+     b_1(pv_1-qv_2)\equiv-\Delta v_2\pmod r.
+~~~
+The right side is nonzero, since $\Delta$ and $v_2$ are nonzero modulo the literal row prime. It follows that $b_1$ lies in one residue modulo $r$. The exact relation also gives one residue for $b_1\bmod p$, since $(p,q)=1$. The two congruences are coprime because $p<r$. Thus there are at most $O(B/(rp)+1)$ choices of $b_1$ per tuple $(p,q,\Delta,v_1,v_2)$. Interchanging the two sides gives the bound with $q$ in place of $p$, so the better count is $O(B/(r\max(p,q)))$ under $Q\le B/R$. Since $\sum_{p,q\le Q}1/\max(p,q)\ll Q$, the total physical pair count is
+~~~math
+                  \ll Q W V^2 B/r
+                   \asymp X^2\,Q W R/B .
+~~~
+For the mixed or continuous terms, at fixed $b_1$ the number of $b_2$ is at most $\sum_{p,q\le Q}O(1+W/p)\ll QW\log(2Q)$ under $Q\le W$. The reversed count is identical. With the center mass bound these terms cost only $O(X^2QW N^{o(1)}/B)$ per row. The stated power margin finishes the union estimate. Nothing here separates phases after projecting in characters.
+
+At $B=N^{.60}$ and $R=N^{.41}$ one can, for instance, take $Q=N^{.05}$ and $W=N^{.13}$. This removes a union of genuinely distinct low-height modulus-ratio windows, not just $b_1\approx b_2$. It still leaves the bulk of unrelated moduli.
