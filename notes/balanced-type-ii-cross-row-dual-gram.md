@@ -55,3 +55,26 @@ For nonzero frequency $m$ fix a shared residue $s=v_1=v_2\bmod g$. The CRT phase
 At fixed $c_1\asymp A/g=:C_0$, summing $|S_1|^2$ in the other integer $c_2\asymp C_0$ visits each inverse residue modulo $c_1$ at most a bounded number of times. Parseval for $m\Theta$ then costs at most $O((m,c_1)c_1 V/g)$, because $v_i<c_i$ by a power and $\Theta$ is a unit at $c_i$. When bounding the nonnegative square one can enlarge the $c_2$ sum to its enclosing integer interval. Summing over $c_1$ uses $\sum_{c_1\asymp C_0}(m,c_1)\ll C_0\tau(|m|)$. Apply the symmetric bound to $S_2$, then Cauchy over the complementary level pair, and sum over the $O(g)$ residues $s$. The result is $O(N^{o(1)}C_0^2 V)$ for fixed $g,m$. Multiplicity of a complementary label is divisor-bounded, and all phases $\varepsilon_r$ remain unrestricted.
 
 The Poisson amplitude and Cauchy prefactor together cost $O(B^2N^{o(1)}/(g C_0^2))$. Summing over $g$ harmonically therefore costs $O(B^2 V N^{o(1)})$ **per nonzero frequency** of polynomial magnitude. In particular any common packet of at most $V N^{-\delta}$ nonzero frequencies costs $O((BV)^2N^{-\delta+o(1)})$ for fixed $\delta>0$. At $h=1$ this includes the full window $0<|m|\le N^{.390}$. Smooth Fourier decay restricts the natural remaining cutoff to order $A^2/(Bg)$ up to a small power reserve, much larger than $V$ for small $g$ in the example. The distinct-prime, small-$g$, higher modes in this cross-row comparison remain to be estimated. The partial estimates do not imply cancellation of the whole original centered row or any commutation with a selective projection of its previous Gram.
+
+## The remaining frequencies are units at both actual row primes
+
+On the distinct-row part one can also remove all nonzero $m$ divisible by $r_1$ or $r_2$, through the entire natural frequency range. Here fix $g\le G$, and write $M_g=N^\kappa A^2/(Bg)$ for that range, with a small smoothing reserve $\kappa>0$. By symmetry take $m=r_1 n$. Put $t=c_1/r_1\asymp D/g$. The first local phase then reduces modulo $t$; the unit condition at $r_1$ is automatic for $0<v_1<r_1$. Complete the smooth $v_1\equiv s\bmod g$ sum modulo $t$. Since $V/(gt)\asymp V/D$ is a fixed power, only the zero completion term matters, with an arbitrarily small power tail. Its Ramanujan sum gives
+~~~math
+          |S_1|\ll N^{o(1)}\,\frac{V}{gt}(n,t).
+~~~
+At the second modulus $c_2$, the multiplier $r_1$ is a unit. Completion in the $v_2$ interval of length $O(V/g)$ and the [Weil bound for complete Kloosterman sums](https://pmc.ncbi.nlm.nih.gov/articles/PMC1079093/) give
+~~~math
+          |S_2|\ll N^{o(1)}\sqrt{c_2(n,c_2)} .
+~~~
+The standard coprime-modulus product and prime-power versions yield the divisor factor implicit in $N^{o(1)}$; equivalently one may factor the squarefree modulus $c_2$ and use only the prime version here. The hypotheses $(g,c_2)=(\Theta,c_2)=1$ supply the other units in this step.
+
+For fixed $t,c_2$ the two gcd factors average at divisor cost:
+~~~math
+ \sum_{0<|n|\le M_g/r_1} (n,t)\sqrt{(n,c_2)}
+       \ll (M_g/r_1)\tau(t)\tau(c_2).
+~~~
+Indeed expand both gcds over divisors, use $(t,c_2)=1$, and count nonzero multiples of their product. After summing the shared residues $s$ and the complementary labels and multiplying by the same Poisson and Cauchy scalar $O(B^2/(g C_0^2))$, this costs relative to $(BV)^2$ at most
+~~~math
+                   N^{\kappa+o(1)}\,\frac{A^{3/2}}{\Theta\,g^{3/2}}
+~~~
+per $g$. These bounds are summable with a power saving, since $A=N^{.60+o(1)}$ and $\Theta\ge N^{1-\gamma}$. In particular the remaining high-frequency obstruction can be restricted to units at both literal row primes without paying a new main term. This is an absolute bound on a subset of the cross-row Cauchy comparison, not joint cancellation for its surviving unit frequencies.
