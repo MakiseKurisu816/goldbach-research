@@ -38,3 +38,19 @@ For the joint sum in the row, Cauchy–Schwarz over the two short labels, $h\mid
 on choosing $2\sigma+\kappa<\delta$. The argument is uniform for fixed dyadic-box margins and applies to the sum over blocks by Cauchy–Schwarz with log-power loss. It does not require the completed box to be in the [full Kloosterman cancellation polygon](balanced-type-ii-square-root-kloosterman-boxes.md).
 
 The remaining square contains the cross terms $b\ne b'$. The exact same-modulus Parseval step above gives no sign or upper bound for them. In particular this diagonal estimate cannot be used as a bound for the row square.
+
+## Distinct moduli with very large common divisors
+
+The same diagonal bound also allows deletion of some genuinely unequal-modulus cross terms. Suppose $b,b'\asymp B$ and $(b,b')>BN^{-\eta}$. For a given $b$, the number of $b'$ related to it in this way is at most
+~~~math
+  \sum_{\substack{g\mid b\\g>BN^{-\eta}}}O(B/g+1)
+                      \ll N^{\eta+o(1)}.
+~~~
+On this symmetric graph, $2|Z_{r,b}Z_{r,b'}|\le |Z_{r,b}|^2+|Z_{r,b'}|^2$ makes the absolute cross cost at most $N^{\eta+o(1)}\sum_b|Z_{r,b}|^2$. The result above therefore removes all such unequal pairs if $\eta+2\sigma+\kappa<\delta$ (with fixed slack). The same degree argument removes pairs with $|b-b'|\le N^\eta$. No cancellation is being assumed in these restricted cross terms; rather their absolute contribution vanishes by the power saving in the individual modulus block.
+
+There is also a reciprocal version for the first completed modulus. Fix $a=rde$ and use reciprocity, on $b=uf$, to write the oscillation as $e(-n(N/h)\overline{uf}/a)$ times the smooth factor $e(nN/(hab))$. On the Fourier scale $F\ll N^\kappa MBh/N$ its scaled derivatives cost at most a fixed small power $N^{C\kappa}$. Parseval modulo $a$ now gives $a(1+U/a)U$ in place of $b(1+D/b)D$, where $U\asymp B/f$. For fixed $r,e$ there are $O(M/(re))$ available $a$, so summing the square in the same manner yields
+~~~math
+  \sum_r r\sum_a |Z_{r,a}|^2
+      \ll N^{1+2\sigma+C'\kappa+o(1)}(RM+RB).
+~~~
+It is negligible in boxes with both $RM,RB\le N^{1-\delta}$. This deals with terms sharing $a$, even if their $b$ are different. As before, pairs in which both completed moduli differ and do not satisfy a low-degree relation still need an actual signed estimate.
