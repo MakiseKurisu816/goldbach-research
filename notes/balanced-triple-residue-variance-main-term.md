@@ -92,3 +92,27 @@ $$
        2\frac{\|c_N\|_2^4}{\|r_N\|_2^2}-\|c_N\|_2^2 .
 $$
 This is an exact lower certificate if $`\|r_N\|\ne0`$. No favorable bound for its right side is claimed. The shift-dependent weighting really removes a logarithm from the norm scale while preserving the target, but a positive margin still requires a usable symmetric component or a different sign estimate.
+
+### An angle-floor-independent numerical norm bound
+
+The same exact preservation can be obtained with the norm below $`78H`$, independently of how small the fixed least-angle bound of the boxes is. In the [nonradial short-square construction](nonradial-short-selberg-square.md#uniform-asymptotics-of-the-coefficients) use $`a=.249`$, the cutoff $`D=N^a`$, and
+$$
+ w(t)=(5/9)t^{-3/4}1_{t\ge\theta}
+$$
+with fixed positive $`\theta`$ strictly below the smallest relevant prime angle divided by $`a`$. The coefficient formulas there apply to this bounded piecewise continuous function: approximate it away from its one jump in the integral terms; the term taking its point value is kept exactly. On a supported balanced triple there is at most one prime at most $`D`$: two such primes would force the third above the square root for large $`N`$ on the compact radial window. Thus $`s(m)=1+o(1)`$ when there is none, and otherwise
+$$
+ s(m)=U_w(v)+o(1),\qquad v=\log_D p,\qquad
+ U_w(v)\ge(5/9)\{v+v^{1/4}(1-v)\}\ge(5/9)v^{1/4}.
+$$
+Here $`b(v,t)\le vt`$ for the kernel in (4) of that construction, and $`\int t w(t)dt\le4/9`$. In particular $`s(m)`$ is nonzero on the support for all sufficiently large targets. Use $`c_N(m)=b(m)s(N-m)/s(m)`$ there and zero elsewhere. The ratios cancel exactly in the reflected pair product. The short-square main term with compact source $`b^2/s(m)^2`$ now gives
+$$
+ \|c_N\|^2/H=\frac{2}{a}J(w)\int\rho^2\,
+               \int_A U^{-2}\,d\mu+o(1),
+$$
+where $`U=1`$ if there is no such prime and equals $`U_w(v)`$ otherwise. Uniform asymptotics on the fixed boxes justify replacing the actual inverse square by this angular function. By positivity of the subtracted kernel in $`J(w)`$ one has $`J(w)\le1+100/243`$. Also, with the marked density $`h(x)`$ above,
+$$
+ \int_A U^{-2}d\mu\le d_0+(9/5)^2
+                \int_0^a\frac{h(x)}{x}\sqrt{\frac ax}\,dx
+        \le .823+(9/5)^2(3.70)(.498)<6.80 .
+$$
+The last bound uses monotonicity of $`h(x)/x`$ and its value below $`3.70`$ at $`a=.249`$. Since $`\int\rho^2\le1`$, these bounds give the asserted strict $`78H`$ norm bound for all sufficiently large targets. The previous symmetric-projection formula was for the version **without** division by $`s(m)`$; it does not transfer unchanged to this normalized version. No positive lower bound for the normalized reflection is obtained here.
