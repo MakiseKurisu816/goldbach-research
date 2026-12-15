@@ -129,3 +129,29 @@ In the physical part, $b_i\equiv N/v_i\bmod r$ converts each relation exactly in
 For either orientation, fixing one modulus leaves only one residue modulo $r$ of the other modulus per map. Applying the §1 center bound to its $O(B/r)$ possible representatives, and summing over the first physical or continuous measure, costs $X^2N^{o(1)}(J_0+J_1)/R$. This is covered by the formula since $V<R$. No square or later Cauchy majorant is being repartitioned.
 
 For instance, the relation $b_1b_2\bmod r\in\mathcal C_r$ for any set of at most $N^{.380}$ nonzero residues has $J_0=0$ and $J_1\le N^{.380}$. For $R=N^{.410}, V=N^{.400}$ its weighted centered packet costs $O(N^{2-.030+o(1)})$; the other exponent in the relative bound is $-.215$. This can remove pairs with modulus differences of order $B$, so it is not a narrower interpretation of the absolute windows of §§4–6. It still leaves the generic covariance outside all selected packets without the required signed bound.
+
+## 8. Signed mixing for dense product and ratio intervals
+
+There is a signed result for intervals that are too large for the absolute packet deletion. Keep the high-product setup of §3 and assume $V>\sqrt R$ by a power. For each actual row $r$ let $I_r$ be any cyclic interval of residues, with $\delta_r=|I_r|/r$. The actual centered far covariance restricted to $b_1b_2\bmod r\in I_r$ equals $\delta_r$ times the unrestricted covariance in that row, up to
+~~~math
+                          O(X^2 N^{o(1)}\sqrt R/V).
+~~~
+The same assertion holds for $b_1/b_2\bmod r$. In particular intervals of positive density do not give an absolute saving on their own; they inherit the generic signed covariance as their main term.
+
+Write $\nu_z=\sum_{b\equiv z\bmod r}(P_{r,b}-M_{r,b})$ on the physical $k$ coordinate, for $z$ a unit modulo $r$. The genuine relation $bv=N-rk$ determines at most one $v<r$ for each $z$. For any such $v$ and $b$ there is at most one physical $k$. Divisor multiplicities and the $\ll B/r$ choices of $b$ give
+~~~math
+ \max_z\|\nu_z\|_{\rm TV}\ll N^{o(1)}B/r,\qquad
+ \sum_z\|\nu_z\|_{\rm TV}\ll N^{o(1)}X,\qquad
+ \sum_z\|\nu_z\|_{\rm TV}^{2}\ll N^{o(1)}X^2/V.
+~~~
+Here the center contributes at most $N^{o(1)}X/r$ per residue by §1, smaller than the same bound since $V<r$. The explicit center integral described in §1 also has density $\ll N^{o(1)}/b$ in $k$ for each $b$, by the same pointwise harmonic sum over the other labels. Its sum over the dyad is $\ll N^{o(1)}$.
+
+Consider the matrix on units
+~~~math
+ E(z,z')=1_{zz'\in I_r}-\delta_r .
+~~~
+By additive Fourier expansion of the interval, its nonzero coefficients have total absolute mass $O(\log(2r))$. For each nonzero additive frequency the matrix $(e_r(hzz'))$ is a restriction of a permuted unnormalized Fourier matrix, of operator norm at most $\sqrt r$. Hence $\|E\|_{2\to2}\ll\sqrt r\log(2r)$. For the ratio matrix the change $z'\mapsto 1/z'$ gives the same estimate. This argument preserves all signs; no envelope replaces a coefficient except in upper bounding its vector norm.
+
+For the precise far cutoff, first round the continuous coordinates $k$ down to unit bins, leaving the integer lattice atoms where they are. This changes the mask $1_{|k_1-k_2|>\eta X}$ only within a bounded-width boundary strip at distance $\eta X$. PP is unchanged; each term involving a center costs at most $O(XN^{o(1)})$ there using the pointwise density bound just proved. This error also holds with any bounded residue matrix weight. On the binned coordinates take a cyclic period greater than $2X+2$. The integer far mask depends on the difference of coordinates and is the indicator of at most two intervals on that period, so its Fourier coefficients have total absolute mass $O(\log(2X))$. Each separated phase gives a vector with entries $\int e(t\lfloor k\rfloor/L_0)\,d\nu_z(k)$, where $L_0$ is the chosen period; its squared norm is at most the last displayed total variation bound. Apply the operator estimate and sum the Fourier coefficients. The resulting error is as stated; the rounding cost is smaller since $X\asymp BV/R$ and $B>R$.
+
+For $R=N^{.410}$ and $V=N^{.400}$ the relative error is $N^{-.195+o(1)}$. Two equal-length product or ratio intervals therefore have the same signed far covariance at this precision, even when the intervals have fixed positive density and contain otherwise unrelated modulus pairs. Previously deleted sets may be excluded on both sides by adding their absolute covariance bounds to the error. This quantifies which part of these partitions is easy: the zero-mean fluctuations of the masks are negligible, but the constant component is exactly the original problem. No estimate for that component or the full $.539$ bound follows.
