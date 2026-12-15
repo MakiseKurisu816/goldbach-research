@@ -114,3 +114,25 @@ The residual Bessel factor after the two weighted estimates is bounded by a cons
 where $\theta\le7/64$ bounds the exceptional parameters. Multiply this by the displayed $m$-leg norm. The product is increasing in $M$: below $c^{1/k}$ the Bessel factor is constant, and above it that factor can decrease at most as $M^{-\theta}$ while the norm increases at least as $M^{1/2}$. Thus in the combined bound we may use the natural upper scale $M_*=N^{O(\kappa)}Rc/B$. There the Bessel ratio is at most $R^2c/(\Theta M_*)\ll RB/\Theta$, power-small by the original first wall after the primitive reserve. This order of operations is important: simply dropping the Bessel weight on each dyad would be incorrect.
 
 What remains is exactly the ordinary oversize factor $(1+M_*^k/c)^{1/(2k)}$. Since $c\asymp D^2/g$ its cost is largest at the largest $c$, and gives the final positive-part term in the relaxed wall. It therefore costs no new gcd summation. As a strict example, set $a=.603$, $b=.592$, $x=.393$, and $k=2$. The old uniform fourth moment required $a<b$; here the extra cost of oversize is $.0055$, and the relaxed exponent is $-.0073125$, whereas the original pointwise-Hecke exponent is $+.021875$. No long free expansion label or factorization of the target is needed. The result still does not cross the original geometric first wall.
+
+## 6. Beyond the first wall, the remaining cost can be isolated to the zero-zero term
+
+The preceding estimates also give a scoped statement past $x+b=1$. Here we do **not** bound the whole Gram by a power saving: we bound all parts of its expansion other than its simultaneous zero-frequency and zero-numerator term. This distinction is essential because that term has a [genuine positive singleton-slope cost](balanced-type-ii-gram-first-wall-singleton-slopes.md).
+
+Let $\Delta=(x+b-1)_+$ and let $E_k$ denote the relaxed exponent in §5. A sufficient condition for the part with **both** $t,m\ne0$ to be negligible is
+~~~math
+                      E_k+(1+7/64)\Delta<0 .
+~~~
+Keep the previous central box assumptions and $a+2b<2$ for the one-zero Ramanujan means. The cost above follows by allowing $T/c\ll N^{\Delta+o(1)}$ and repeating the same argument:
+1. The $t$-leg squared large sieve, with exceptional weight base $\max(1,c/T)$, costs at most $(1+T/c)^{1/2}$ in addition to the preceding norm after oldform normalization. This adds at most $\Delta/2$.
+2. The factor $\sqrt{K/g}$ in the final $d'_1,d'_2$ summation is now at most $(1+F/D)^{1/2}$, adding at most another $\Delta/2$.
+3. With the enlarged $t$ size and the capped exceptional weights, the ratio of the required exceptional factor to the supplied weights satisfies
+~~~math
+ \frac{R^2c^2}{\Theta\,\max(T,c)\,\max(M,c^{1/k})}
+ \le \frac{R^2 c}{\Theta\,\max(M,c^{1/k})}.
+~~~
+The right-hand side is the ratio estimated by monotonicity together with the $m$ norm in §5. At $M_*=N^{O(\kappa)}Rc/B$, it is at most $RB/\Theta$ up to reserves, hence it costs at most $(7/64)\Delta$ in the exponent. The regular and non-Maaß spectra satisfy the same upper bound, with no additional exceptional loss.
+
+For $m=0,t\ne0$ the existing averaged gcd argument only uses the second original wall $a+2b<2$, not the first. For $t=0,m\ne0$, the proportional-pair bound $O(DF N^{o(1)})$ holds on either side of $F=D$: after writing $d'_i=g d_i''$, the common numerator parameter is bounded by $O(Fg/D)$, so summing $O((D/g)^2)$ pairs over $g$ gives the bound. Use $\sum_{1\le |m|\ll M_*}|c_{rc}(m)|\ll M_*N^{o(1)}$ and the original prefactor $N^2/(R D^2 h^2)$. The contribution is at most $O(N^{1+o(1)} R/h)$ at the natural frequency, again negligible without the first wall.
+
+For example $a=b=.60$, $x=.41$ and $k=2$ have $E_2=-.0303125$ and $\Delta=.01$, so the both-nonzero part has exponent at most $-.01921875$, and both one-zero parts are also negligible. The enlarged Cauchy Gram is therefore, to this precision, its zero-zero term on this representative box. This does not imply cancellation of the original row norm: the upper majorant still has the positive diagonal cost, and the proof does not commute with replacing its Cauchy support by the different compatible-pair geometry.
