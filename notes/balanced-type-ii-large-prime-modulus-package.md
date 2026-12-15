@@ -79,3 +79,25 @@ By contrast §2 expresses the old center at the same $w$ as
 By partial summation with the ordinary prime number theorem on polynomial-size smooth dyads, their harmonic sums agree up to $O_M(L^{-M})$ for any fixed $M$: the first is approximated by $\int F(m/v,v)\,dv/[v\log(m/v)]$, the second by $\int F(p,m/p)\,dp/[p\log p]$, and these are identical by $pv=m$. Removing prime or prime-power divisors of $aN$ from the sums costs at most $N^{o(1)}/\min(P,V_1)$ on these dyads. The remaining left label sums are harmonic with fixed log-power costs, so the total center mismatch per row is $O_M((N/r)L^{-M})$. This proves the reduction without assuming prime equidistribution for modulus $a$.
 
 At $a,P$ of exponent $.60$, $V_1$ of exponent $.40$, and $Z$ of exponent $.04$, the second Type I completion uses only moduli of exponent at most $.48$. This step does not depend on any smooth atom in the original prime package. It neither bounds the residual on the both-large core nor allows it to be added to earlier deletions of constituents of the package.
+
+## 4. An asymmetric cutoff reaches the both-large switched moduli
+
+Section 3 can remove substantially larger Möbius factors by using the centered Gram estimate where the switched modulus exceeds the square root. Keep polynomial cutoffs $D_0,F_0$ separately for Möbius and the short von Mangoldt factor:
+~~~math
+ T_{D_0,F_0}=\mu_{\le D_0}*\log-\mu_{\le D_0}*\Lambda_{\le F_0}*1,
+ \qquad
+ R_{D_0,F_0}=\mu_{>D_0}*1*\Lambda_{>F_0}.
+~~~
+Then $\Lambda=T_{D_0,F_0}+R_{D_0,F_0}$ for integers greater than $F_0$: expanding $\mu=\mu_{\le D_0}+\mu_{>D_0}$ and $\Lambda=\Lambda_{\le F_0}+\Lambda_{>F_0}$ in $\mu*\log$ leaves the correction $\Lambda_{\le F_0}$, which vanishes there. The two harmonic moments for $\mu$ are now taken at $D_0$; the separate sum over the short $\Lambda$ factor only multiplies $S_0(aN)$, still negligible. Thus the center match of §3 holds unchanged with these distinct cutoffs.
+
+The switched completed modulus is $b=v c$, where $c=d\le D_0$ or $c=d f\le D_0 F_0$. Its coefficient after smooth separation is an arbitrary divisor-bounded sequence, as allowed in the [shared-factor Gram](balanced-type-ii-shared-factor-gram-spectral.md); the opposite shared label remains the actual row prime and the left cofactor is unchanged. Smooth majorants and the allowed truncation of the primitive index keep the same shape as in §3. In particular the Gram bound is applied only to the **nonzero** initial completion modes. The proof of that estimate uses no cancellation or special sign on the coefficient of $b$ and does not replace the mean just matched.
+
+For $r,a,P,V_1$ with exponents $.41,.60,.60,.40$ respectively, take $D_0=N^{.180}$, $F_0=N^{.008}$. Up to small box reserves, the exponent $b_*=\log_N b$ is at most $.588$. Use the character estimate when $b_*\le .49$, and use the [relaxed fourth-moment Gram wall](balanced-type-ii-spectral-hecke-fourth-moment.md#5-allowing-the-powered-short-sequence-to-exceed-the-level) for $.49\le b_*\le .588$. On the latter interval $b_*$ is strictly above $.41$, $x+b_*\le .998$ and $a_*+2b_*\le1.776$, with $a_*=.60$ and $x=.41$. The last wall is, uniformly on the interval,
+~~~math
+  2(.60)+b_*/2-1-3(.41)/2
+     +7/128+\tfrac14(.50-2(.19))
+     +\tfrac12(.60-b_*)=-.0303125 .
+~~~
+All margins are strict, so the four incoming exponents and the auxiliary completion reserves may vary in sufficiently small neighborhoods. In particular the $b_*$ upper endpoint is not a boundary assertion.
+
+Consequently, on these representative scales the entire centered large-prime package reduces to the primitive weight $-\Lambda(v)R_{D_0,F_0}(p)/\log p$, with the Möbius divisor strictly above $N^{.180}$. A character-sieve-only removal at $v$ exponent $.40$ could not reach even $.10$ on this divisor after paying the short factor. The gain here deals with actual switched moduli above the square root, without requiring an independent long smooth atom in the original package. The extended deletion replaces, rather than adds to, §3; no bound for the remaining signed three-variable sum is supplied.
