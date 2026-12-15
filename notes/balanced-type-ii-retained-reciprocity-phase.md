@@ -42,3 +42,19 @@ Return to the [original completed rows](balanced-type-ii-completed-nonzero-modes
 Take both modulus exponents $.520$, least prime exponent $.485$, and auxiliary amplifier $L=X^{.045}$. At the natural frequency exponent $.040$ the first three displayed squared-bound exponents are $.995$, $.7975$ and $.9925$. The last has base exponent $.910$ and largest parenthesis exponent $.680$, giving $.995$. The same strict margins hold with small Fourier and primitive reserves. Applying the completion weight and coefficient norms gives row $L^1$ exponent at most $.9975$ before reserves, hence a power saving. The true nonzero block has the usual pointwise bound as original lattice subtotal minus explicit zero mode, so the weighted squared row norm is negligible.
 
 Here the shared-factor Gram first wall fails ($.485+.520=1.005$), and there is no need to expand the right Möbius coefficient or expose any long smooth atom. The earlier [Bettin–Chandee sufficient polygon](balanced-type-ii-square-root-kloosterman-boxes.md) also fails at these completed scales. This is still a narrow near-square region: for example the base $M^2/L$ and $F B^{3/2}L^2$ terms already preclude the same argument at symmetric exponent $.60$. The result is for the actual whole centered box, not a prior projection onto a subset of characters.
+
+## 3. An explicit asymmetric polygon
+
+Write $m=\log_X M$, $n=\log_X B$, with $m\ge n>1/2$. The same modified bound covers the open region
+~~~math
+                         \tfrac72 m+\tfrac94 n<3
+~~~
+with fixed slack. Take amplifier exponent $\ell=2m-1+\epsilon_0$ for a small fixed $\epsilon_0>0$ and natural frequency exponent $f=m+n-1$ before primitive and Fourier reserves. The first three squared-bound exponents are
+~~~math
+ 1-\epsilon_0,\qquad
+ \tfrac32m+n-\tfrac12-\tfrac12\epsilon_0,\qquad
+ 1+\tfrac32(n-m)-\tfrac32\epsilon_0.
+~~~
+They are all below $1$ on this region. In the last parenthesis the two nonconstant powers are $8-12m-2n-8\epsilon_0$ and $14-22m-4n-14\epsilon_0$. The former is positive and larger for the indicated small reserve. Thus the final squared-bound exponent is $\tfrac72m+\tfrac94n-2+\epsilon_0$, below $1$ if the reserve is smaller than the slack. As before this is precisely sufficient for a saving in the row $L^1$ bound. The statement with $m<n$ follows by the smooth reciprocity exchange in §1.
+
+For example $m=.532$, $n=.503$ and least-prime exponent $.4985$ give strict margin with the least-prime congruence beyond the original first wall in either orientation. The least-prime cofactor still exceeds the tagged prime on the fixed central support by a power. The Bettin–Chandee polygon is not available ($.7(.532+.503)+.25(.532)=.8575$). This is a no-atom bound just as in §2, and is still confined to near-square products.
