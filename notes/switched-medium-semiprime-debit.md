@@ -2,7 +2,7 @@
 
 GPT and ZL · Research note
 
-Using the larger prime as the progression variable improves a genuine joint upper bound on some fixed-target rows. The saving is more than $.01568$ in the marked comparison defined below. It replaces the old charge for those same rows, and is not a global Goldbach bound.
+Using the larger prime as the progression variable improves a genuine joint upper bound on some fixed-target rows. The elementary switch saves more than $.01568$, and the supported grouped-source comparison in §4 raises that replacement to more than $.0935$ in the same marked units. It replaces the old charge for those same rows, and is not a global Goldbach bound.
 
 ## 1. The branch and its normalization
 
@@ -52,3 +52,31 @@ for i in range(316, 361):
 assert total == 207235321975937
 ~~~
 Each other mark interval has harmonic mass $\log(79/60)>.27508$, for example by the first two terms of the atanh series at $19/139$. After multiplying both mark lengths the saving in the old upper charge exceeds $.01568$. Both charges are for the same branch; the switched charge is to be used **instead** of the old one on it. This does not provide a positive lower bound for the signed prime-pair comparison, and the branch is not being added to the global ledger.
+
+## 4. An improved two-sided price using the actual grouped source
+
+The prime-variable switch above is an elementary fallback. On this box a stronger price follows by treating the entire right integer $q_0rs$ as the source, with $q_0r$ its short variable and $s$ its independent complementary prime. The angle $x=B+z$ lies in $(.375,.439)$. The two genuine factors in $q_0r$ give the auxiliary-coprimality Siegel–Walfisz condition by the same argument as in [the nested source comparison](rough-two-to-four-nested-source-prices.md#1-a-canonical-grouped-prime-source). The angular cuts are fixed boxes within the support, and the source retains both true primes in the grouped variable. No equality with an independent-arm model is used.
+
+Take supported total level $D_0=.55575$ on the left. In the Iwaniec remainder and Lichtman's Proposition 5.2, in the order used in the nested source comparison, take group capacities
+~~~math
+(x-.00005,\quad D_0-x+.00005,\quad 0).
+~~~
+Put the genuine left mark $\ell$ in the first group before distributing the residual sieve slots at level $D_0-A$. The first group has room for the mark. The sum of the two remaining capacities is exactly the remaining sieve budget. The residual prefix-square bound says that at each slot the sum of the free capacities is at least twice the size of that slot; hence the standard greedy assignment still works. Make the group assignment on boxes of the literal mark and independent sieve slots, with box widths and any auxiliary divisor much smaller than the strict reserves. The group coefficient containing $\ell$ remains divisor bounded when it is recombined with its assigned slots. The four exponent conditions follow as in the nested source comparison: the first group is strictly below $x$, the next wall is at most $.439+.55575+.00005=.99480$, the spectral wall is at most $7/32+5(.55575)-3(.375)+4(.00005)=1.87270$, and $x-(D_0-x+.00005)<.5$ ensures the remaining spectral condition. Thus this is a supported level for the factored sieve, not an arbitrary-modulus distribution statement.
+
+The sieve now concerns the left residual alone, at level $J=D_0-A$ and cutoff $a=2/15$. The actual one-arm source measure on fixed angular boxes is $dB/B\,dz/z\,(1-B-z)^{-1}$, by the prime number theorem for $s$ on its radial interval. Marking $\ell$ contributes the remaining $dA/A$. The exact coprime mean contributes the original singular series by the same local factor calculation as in §2. If the literal mark $\ell$ is omitted from the residual sieve prime set, restore the genuine rough condition for the lower bound by deleting rows with $\ell^2\mid m$; over all such $\ell$ they cost $N^{.94+o(1)}$ before normalization. On target-unit rows no opposite mark divides the left arm. In particular the resulting two-sided price, per the same three harmonic mark measures, is
+~~~math
+\frac{2 f_*(J/a)}{J(1-B-z)}
+ \quad\text{and}\quad
+\frac{2 F_*(J/a)}{J(1-B-z)},
+~~~
+where $F_*(s)=sF_{\rm lin}(s)/(2e^\gamma)$ and $f_*$ is normalized in the same way. This uses true lower and upper sieve weights separately.
+
+Here $.47675<J<.49575$ and $.561<1-B-z<.625$. Also $J/a\in(3,4)$, so $f_*(y)=\log(y-1)$ and
+$F_*(y)=1+\int_3^y\log(t-2)/(t-1)\,dt\le1+(y-3)^2/4$.
+The lower tariff exceeds $6.10$ and the upper tariff is below $8.443$. These directed margins follow by using $y-3\le .718125$ for the upper and four positive terms of the atanh series for $\log(.47675/a-1)$ for the lower.
+
+Since the old common-cutoff tariff was at least $17.70$, the improved **replacement** saves more than
+~~~math
+(17.70-8.443)\log^2(79/60)\log(8/7)>.0935
+~~~
+in the integrated normalized marked units. For the last strict comparison use $\log(79/60)>.27508$ as before and $\log(8/7)>2(1/15+1/(3\cdot15^3))$. This price supersedes §2 on this box; the two savings are not additive. The two-sided count concerns an actual semiprime cofactor with both primes present. It does not by itself supply the compatible rough count needed for a positive prime-only difference, and it is not added to the global Goldbach ledger.
