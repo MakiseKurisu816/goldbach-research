@@ -43,3 +43,18 @@ U_2(t)=\int_t^{1/4}\frac{2}{x}
 One can first restrict to $\rho\ge\kappa>0$, use a level $1/2-\varepsilon$ with $\varepsilon<\kappa/2$, and take the exponent limit there. Since $\rho\ge(2/3)(1/4-x)$, the omitted rows lie in $x>1/4-3\kappa/2$ and cost $O(\kappa)$ by the single-mark estimate. This handles the apparent zero-level corner without applying asymptotic formulas at vanishing sieve level.
 
 This calculation charges a rough survivor set for the remaining factors. After two marks the remaining cofactor can itself be prime or a product of two primes; an estimate specifically for the latter is a different input. A strictly positive lower count of right rank at most three in the stated branch remains open by this method.
+
+## 3. How much could a large-factor estimate help this debit?
+
+Suppose a separate estimate concerns a divisor with angle greater than $\theta$. Its possible effect on the semiprime debit in §1 is limited before using any arithmetic. The two residual angles sum to $v+o(1)$ on a fixed compact radial support. In a semiprime row the larger angle is $v-r+o(1)$. Thus only the interval
+~~~math
+t\le r<\min(v/2,v-\theta)
+~~~
+is affected. At a strict endpoint one can enlarge by an arbitrarily small fixed reserve and let it tend to zero. Even **removing the entire old sieve charge on the interval** can save at most
+~~~math
+C_\theta=\frac2D\log\frac{u(D-t)}{t(D-u)},\qquad
+u=\min(v/2,v-\theta),
+~~~
+when $u>t$, and zero otherwise. This is a limit on deletion within the existing debit. It is not an upper bound on what a new comparison combining disjoint ranges could prove.
+
+For $\theta=.6254$ and the example $v=.94$, $D=.9059$ above, the entire potentially affected interval is contained in $(.94/3,.3146)$. The best possible saving by this deletion, taken at the limit $t\downarrow .94/3$, is less than $.013632$, against a required saving greater than $.166287$: **less than 8.2% of the local gap**. For these bounds use $x=(u-t)D/(t(D-u))$ and the upper $\log(1+x)\le x-x^2/2+x^3/3$; for the gap use $z=(v-D)/D$ and $\log((1+z)/(1-z))\ge 2(z+z^3/3+z^5/5)$. The rationals give the stated directions. Whenever $v\le 3\theta/2=.9381$, a cutoff $t>v/3$ leaves no such semiprime row in the first place. This conclusion does not assume that a proposed large-factor estimate has been proved.
