@@ -144,3 +144,23 @@ For the zero mode let $m=N-w$ at a fixed radial point, and fix the opposite comp
 where $\varphi$ here denotes the scaled smooth dyadic test, not the totient. The remaining signs, weights and the factor $1/[a\,v j s_2 A(N)]$ are outside this sum. On the $s_1$ dyad the test has bounded variation as a function of $s_1$, uniformly in the frozen parameters. By partial summation, the harmonic Möbius bound at polynomial arguments at least $Y$ makes the displayed sum $O_M(L^{-M})$ for every fixed $M$. This is valid with either endpoint from the cut $s_1>Y$; it does not factor the product restriction $s_1s_2u=m/(vj)$ into independent cutoffs. The remaining divisor-harmonic sums recover the usual per-row error $(N/r)L^{-M}$ after increasing $M$. Consequently the zero and nonzero modes together prove the stated deletion for the physical row itself.
 
 For instance, on the $\log_N j=.10$ dyad, the residue now requires $\log_N(s_1s_2)\ge .086-o(1)$ after removal of the long free slot, instead of the floor $.048$ supplied by the two short-label exclusions alone. This follows from $v j s_1s_2u\asymp N$ and $u<N^{.414}$ up to the smooth transition region. It excludes a true subregion while leaving the remaining signed terms, in particular the shorter-free-variable central region, without a useful upper bound.
+
+## 7. Remove shorter free slots by sharing the smaller genuine prime factor
+
+In §6 the literal row prime $r$ is the shared variable in the Gram. Instead, one may share the smaller prime-power factor $v$ by using the [opposite-factor Gram comparison](balanced-type-ii-opposite-factor-gram.md). This gives a genuine deletion between the literal first wall and the long-slot range of §6.
+
+On a fixed physical dyadic box put $b=v c$ with $c=j s_1s_2$. The weight on $v$ contains $\Lambda(v)$, and the weight on $c$ is the divisor-bounded convolution in $j,s_1,s_2$. The factorization is independent in the expanded sum; it need not be unique in the integer $b$. Retain each weighted factorization. Freeze the short left divisor and the primitive index as in the opposite-factor comparison. At fixed radial coordinate, the dependent variables are $p=(N-w)/v$ and $u=(N-w)/(vc)$, with $d=p/j$. Smooth weights on these variables, the independent factors in $c$, and the left slots separate by Fourier inversion on scaled log boxes. Phases on the factors of $c$ are absorbed before forming its coefficient. Thus the comparison deals with the actual completed nonzero modes, while any zero mode is still the explicit original one. That zero is negligible by the harmonic partial summation of §6 for each smooth dyadic box, with no lower bound on the free-variable exponent other than having uniform scaled weight bounds.
+
+Take $r,a,v$ at exponents $.410,.600,.399$, respectively. If the free-variable exponent is in $[.391,.414]$, then the switched right completed modulus exponent $\alpha=\log_N(vc)$ lies in $[.586,.609]$ up to box constants. In the moved orientation the shared exponent is $x=.399$, the opposite exponent is $\beta=.600$, and the two geometric walls satisfy
+~~~math
+                x+\beta=.999,\qquad \alpha+2\beta\le1.809 .
+~~~
+Use the relaxed fourth-moment exponent in the moved orientation, where $d_*=\alpha-x$. At its worst endpoint $\alpha=.609$, it evaluates to
+~~~math
+ 2(.609)+.600/2-1-3(.399)/2+7/128
+       +\tfrac14(.50-2(.210))+\tfrac12(.609-.600)
+       =-.0013125 .
+~~~
+The exponent is increasing in $\alpha$ on the full indicated interval: the first linear term has slope $2$, and the only decreasing positive-part term can subtract slope at most $1/2$. All estimates thus have a strict reserve, including the common-modulus condition. For example the exponents $(v,j,s_1,s_2,u)=(.399,.100,.050,.060,.391)$ give a genuine eligible shape. There the literal shared row would have first-wall sum $.410+.609=1.019$, and §6 would not apply.
+
+Combined with the long-slot removal in §6 (valid with this small change of $v$ as well, since it only uses the switched modulus and the left scales), the resulting two-sign residue restricted to these input neighborhoods need keep only free-variable exponents below $.391$, up to smooth partitions. This is not a result on the exact geometric boundary $v$ of exponent $.400$, nor on generic shorter free variables.
