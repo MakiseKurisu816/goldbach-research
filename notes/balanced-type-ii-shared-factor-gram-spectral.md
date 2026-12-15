@@ -7,10 +7,9 @@ There is a further actual bound on the general different-modulus terms of the ba
 Write $r\asymp R$, $d'\asymp D$, $M=RD$, and $b'\asymp B$ for the original completed modulus opposite $r d'$. Let $x=\log_N R$, $a=\log_N M$, $b=\log_N B$. In addition to the balanced-source assumptions, work in a fixed compact set with $B$ above $R$ by a fixed power and otherwise with the same smooth completed boxes. A sufficient group of strict inequalities is
 ~~~math
  x+b<1,\qquad a+2b<2,\qquad
- E:=2a+b/2-1-3x/2+\frac7{64}
-                    +\frac7{64}(1-x-b)_+<0 .
+ E:=2a+b/2-1-3x/2+\frac7{64}<0 .
 ~~~
-The first two walls control the exact Gram diagonal and the Ramanujan mean, respectively. At $a=b=.59,\ x=.40$, $E=-.01453125$ and both preceding walls are strict.
+The first two walls control the exact Gram diagonal and the Ramanujan mean, respectively. At $a=b=.59,\ x=.39$, $E=-.000625$ and both preceding walls are strict; at $x=.40$ the margin is larger.
 
 ## 1. The enlarged nonnegative Gram norm
 
@@ -52,21 +51,15 @@ For the regular spectrum the Bessel support scale $\sqrt{\Theta |tm|}/(R c)$ is 
 ~~~
 up to the small smoothing losses. The coefficient in $t$ has squared norm $\ll F^2K$ because there are $O(F^2)$ total pairs and at most $O(K)$ pairs per value. The nonzero-index diagonal, if considered in a formula including it, is absent here because $|m|<\Theta$ in the stated wedge.
 
-For the exceptional spectrum let $\vartheta=7/64$. On a dyadic $|t|\asymp T$ block its coefficient norm is at most
+The exceptional spectrum does not actually require an additional exponent in this range. Use the [Deshouillers–Iwaniec exceptional large sieve, Theorem 1.2 as stated by Pascadi](https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/large-sieve-inequalities-for-exceptional-maass-forms-and-the-greatest-prime-factor-of-n21/DC9B30CB4824955671C7B018C473863A#sec1), which allows weight $Y^{2\theta_j}$ on a sequence of dyadic length $L'$ for $Y\ll\max(1,c/L')$ up to the standard level and length epsilon losses. In dyadic blocks $|t|\asymp T$, $|m|\asymp M'$ take $Y_t\asymp \max(1,c/T)$ and $Y_m\asymp \max(1,c/M')$ in the two Cauchy factors. Any Hecke divisor reduces the length of $t$ and so does not diminish this admissible weight. The exceptional Bessel factor is at most a constant times $1+X^{2\theta_j}$, where $X=R c/\sqrt{\Theta T M'}$. It is absorbed by those two weighted large sieves, because
 ~~~math
-                  \min(F\sqrt K,\sqrt T\,K).
+  \frac{X^2}{Y_tY_m}\ll\frac{R^2}{\Theta}\ll N^{-2\epsilon+\gamma}.
 ~~~
-Consequently $T^{-\vartheta}$ times that norm is at most $F^{1-2\vartheta}K^{1/2+\vartheta}$. Likewise the $m$-norm times $|m|^{-\vartheta}$ is bounded by $M_0^{1/2-\vartheta}$. The Bessel loss is bounded by the sum of one and $(R c/\sqrt{\Theta T |m|})^{2\vartheta}$. Combining it with these *dyadic* norm bounds, rather than taking $|t|,|m|\ge1$ and then the largest norms together, makes the exceptional part no larger than the regular-sized bound times, up to the small reserves,
-~~~math
-  1+\left(\frac{(R c)^2 K}{\Theta F^2 M_0}\right)^\vartheta
-     \ll 1+\left(1+\frac{D}{F g}\right)^\vartheta
-~~~
-at the natural scale $F=RDBh/N$. For smaller $F$ apply the unreplaced expression: the product with $F\sqrt K$ increases with $F$ since $\vartheta<1/2$, so the natural upper endpoint is still adverse. This is a spectral bound for the joint Gram sum, not a bound for any one of its individual Kloosterman sums.
+The last inequality uses $r\le N^{1/2-\epsilon}$ and $h\le N^\gamma$ with $\gamma<2\epsilon$. Thus the exceptional part obeys the same bound as the regular spectrum, without an extra Kim–Sarnak loss from the Bessel parameter. The remaining factor $\Theta^{7/64}$ is the unramified Hecke loss already paid in both parts.
 
 Finally $\sqrt{K/g}\ll1$ on the first wall, and there are $O(D^2)$ fixed pairs $d'_1,d'_2$. Summing, dividing by $H^2$, and absorbing fixed log powers gives the nonzero spectral contribution at most
 ~~~math
  N^{o(1)}\,
- \frac{N^{7/64}\,F D}{h^2\sqrt{RB}}\,
-            \left(1+\frac{N}{RB}\right)^{7/64}
+ \frac{N^{7/64}\,F D}{h^2\sqrt{RB}}
 ~~~
 with arbitrarily small scale losses. At the natural upper frequency and after summing the $h$ divisors, its exponent is at most $E+o(1)$. The strict margin therefore gives $o(1)$, and completes the whole-box estimate. The argument still leaves boxes where the first wall or the final spectral inequality fails; in particular it does not prove the full fixed-target variance bound.
