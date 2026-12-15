@@ -1,0 +1,51 @@
+# A two-sided Type II reduction for the fixed-target balanced variance
+
+GPT and ZL · Research note
+
+The [one-sided Type I removal](balanced-type-i-cofactor-removal.md) can be repeated on the reflected prime **after** the first removal, but not by applying a prime-progression theorem directly to a product of two residuals. The cofactor's remaining Vaughan term has zero main term in the short unit progressions used by the reflected Type I sum. This gives a four-slot correlation as the remaining balanced problem. No bound at the Goldbach threshold is proved.
+
+Use the preceding note's central weights and true prime labels $N^{1/3}<r\le N^{1/2-\epsilon}$, with $(r,N)=1$, $X=N/r$ and $m=N-rk$. Let $Y=N^\xi$ with $4\xi<\epsilon$ and $4\xi<1/2$. On each central interval define the Vaughan Type II term
+~~~math
+R(n)=\sum_{\substack{d j=n\\d>Y}}
+             \mu(d)\sum_{\substack{e\mid j\\e>Y}}\Lambda(e).
+~~~
+In this formula $j>Y$ automatically for any nonzero summand. The identity in the preceding note gives $\Lambda(n)=T(n)+R(n)$ there, with
+$T=\mu_{\le Y}*\log-\mu_{\le Y}*\Lambda_{\le Y}*1$.
+
+## 1. The residual has zero short-progression main term
+
+For a short modulus $a\le Y^2$ with $(a,N)=1$, let $b$ be any reduced class modulo $a$. With $(n,N)=1$ imposed, and endpoints in the central interval of size $X$, the sum of $R(n)$ over $n\equiv b\bmod a$ has zero main term in the maximal Bombieri–Vinogradov norm summed over $a$. More precisely, for any fixed divisor-power weight the sum of the maximal discrepancies is $O_M(XL^{-M})$ for every fixed $M$. The estimate is uniform in the row $r$ and the choices of reduced classes.
+
+For $\Lambda(n)$ the usual maximal Bombieri–Vinogradov theorem applies at scale $X$, since $a\le Y^2<X^{1/2-\varepsilon'}$ for some fixed $\varepsilon'>0$. The restriction $(n,N)=1$ on $\Lambda$ removes only prime powers of divisors of $N$, costing polynomially logarithmic totals even before taking interval differences. Its reduced-class main term is the interval length divided by $\varphi(a)$.
+
+For $\mu_{\le Y}*\log$, write $n=dj$, so $(d,aN)=1$, and count $j$ in its class with $(j,N)=1$ by Möbius summation. The mean density of $j$ is $1/(a A(N))$. At each integration point $x$ the resulting density of the convolution is
+~~~math
+ \frac{\log x\,S_0(aN)-S_1(aN)}{a A(N)},\qquad
+ S_i(M)=\sum_{\substack{d\le Y\\(d,M)=1}}\frac{\mu(d)(\log d)^i}{d}.
+~~~
+For $\mu_{\le Y}*\Lambda_{\le Y}*1$, the same count with $n=dej$ gives density $S_0(aN)\sum_{e\le Y,(e,aN)=1}\Lambda(e)/e$ divided by $a A(N)$. It is the product of the two harmonic sums even if $d,e$ share a factor; the denominator is the integer product $de$.
+
+The two harmonic evaluations uniformly for $M=aN$ are
+~~~math
+S_0(M)=O_A(L^{-A}),\qquad S_1(M)=-A(M)+O_A(L^{-A}),
+ \qquad A(M)=\prod_{\ell\mid M}(1-1/\ell)^{-1}.
+~~~
+To justify uniformity, use $\mu 1_{(\cdot,M)=1}=\mu*1_{\{P(n)\subseteq P(M)\}}$, where $P(n)$ denotes the set of prime factors. Split the smooth convolution variable at $\sqrt Y$. Its harmonic tail, including one log weight, is smaller than every power of $L^{-1}$ by Rankin with exponent $1/(2\log L)$: the associated Euler product is bounded by a fixed power of $L$, since primes $\le L^2$ are handled by the prime harmonic sum and at most $O(L)$ larger primes can divide $M$. A log weight uses half the same Rankin exponent again. On the other side of the split use the classical zero-free-region prime number theorem for the Möbius sum, and partial summation, so that the unrestricted two harmonic limits are $0$ and $-(1/\zeta)'(1)=-1$, with arbitrary logarithmic savings at arguments $\ge\sqrt Y$. This proves the evaluations.
+
+As $(a,N)=1$, $A(aN)/(a A(N))=1/\varphi(a)$. Thus the main term for $T$ equals that for $\Lambda$ while the second convolution has negligible main term. The errors from the integer counts and partial summation are bounded by $\tau(N)L^{O(1)}Y^2$ per modulus. Summed with the divisor weights over $a\le Y^2$, they are $N^{4\xi+o(1)}=o(XL^{-M})$. The divisor weights on the prime progression errors are absorbed by interpolation with the trivial progression bound and fixed divisor moments, as in the preceding note. The same estimates hold against smooth or bounded-variation test weights with fixed log-power norms by partial summation. This proves the zero-main-term assertion.
+
+## 2. Apply this directly to both reflected subtractions
+
+The preceding note replaces the genuine cofactor prime in the centered row by $R(k)/\log k$, using the predictor $\widehat M_Q(m)$ there. Now write $F(m)=w(m/N)\Lambda(m)/\log m$ up to prime powers. At most $O(\sqrt N\,L)$ prime powers can arise in a row, each with $N^{o(1)}$ coefficient, so on $r\le N^{1/2-\epsilon}$ their weighted row norm is negligible.
+
+For reflected $T(m)$, every short divisor $a$ of $m$ has $(a,N)=1$, since $(k,N)=(r,N)=1$. It imposes the unit condition $k\equiv N\bar r\bmod a$, as $r>Y^2$. Its smooth long factor, the radial weights, and the two logarithmic divisions have bounded variation in the central range. The assertion in §1 makes this whole row contribution $O_M((N/r)L^{-M})$, uniformly.
+
+For the predictor term, expand $c_u(m)=\sum_{a\mid (u,m)}a\mu(u/a)$ in the polylogarithmic modulus sum defining $\widehat M_Q$. Every resulting divisor condition is again a **unit** progression for $k$, not a nonreduced residue of the cofactor. The number and size of the extra weights are only polynomial in $L$, so the same zero-main-term bound applies. Squaring both deletions and summing with weights $r$ gives $o(H^2)$.
+
+Consequently the actual balanced far variance, by the original near-strip reduction and the endpoint limiting procedure in the preceding note, can be computed from the row sums
+~~~math
+ \sum_{\substack{k\\(k,N)=1}}
+  v(rk/N) w((N-rk)/N)\,
+  \frac{R(k)R(N-rk)}{\log k\,\log(N-rk)}
+~~~
+on the displayed truncated balanced sector. In expanded form the variables satisfy $r d j+u v=N$ with all four slots $d,j,u,v>Y$; the two Möbius-signed slots and the exact shared true prime $r$ remain. This is the joint bilinear estimate still to be controlled.
