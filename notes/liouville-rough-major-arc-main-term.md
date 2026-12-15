@@ -68,3 +68,17 @@ By symmetry the cross terms cancel in the exact arithmetic identity
 ~~~
 Thus an independent bound
 $\liminf([E,E]-[O,O]-2[P,O])>.259172$ would suffice for $g>0$ on all sufficiently large even targets. This is a complementary route using the measurable rough-rough signed count and two genuine composite diagonals. Neither the needed composite diagonal difference nor the needed sharp upper on $[P,O]$ is asserted here.
+
+## 5. Remove the right prime atom before trying the minor arcs
+
+For the minor-arc analysis it is cleaner to use $Z_C=[P,E-O]$, so that the right Fourier coefficient is supported on **genuine composites only** and no second prime sum occurs in its definition. The exact identity then is
+~~~math
+g=[P,R]-Z_C-2[P,O].
+~~~
+The same major-arc proof gives coefficient $1-\rho(13/2)$ for $Z_C$. For example, if an independent upper $[P,O]\le1.50+o(1)$ were available, a one-sided upper on the normalized $Z_C$ minor part below $.149437$ would suffice, using the stated lower on $[P,R]$. The signed real-data minor bound and the odd-rank upper are both missing.
+
+One should not expect a gain merely from showing that either factor has little minor-arc energy. In fact both factors retain asymptotically all their $L^2$ energy on the minor arcs in this polylogarithmic decomposition. For the prime factor this follows from the rapidly decreasing central approximation already proved. For the composite factor, fix the earlier primes of each true sorted product and use the prime number theorem on its largest prime. At scale $t=n/N$ the resulting density is a sum of terms of the form
+~~~math
+\frac{v(t)}{d\log(Nt/d)}\,1_{\{t\ge t_d\}},
+~~~
+with fixed earlier product $d$, one least admissible endpoint $t_d$, and the applicable rank sign. On the compact support the supremum plus variation of each term is $O(1/(dL))$, and the total reciprocal sum of the earlier prime tuples is bounded. The approximation error in its Fourier sum is $O_{A,B}(NL^{-A})$ on the central arc as before. Hence the composite central sum is $O(N/(L(1+N|\beta|)))$ up to that error. The sum over rational arcs now contributes $O(N\log Q/L^2)$ to each of the two squared norms, using $\sum_{q\le Q}\mu(q)^2/\varphi(q)\ll\log Q$. Parseval gives squared norms of size $N/L$ on the whole period for both sequences, since the composite sign is of modulus one on its support. For fixed $B$, $\log Q=O_B(\log L)$, so the major portion is negligible. The needed gain must come from the interaction of the two spectra and the fixed target phase, not from concentration of either energy on the major arcs.
