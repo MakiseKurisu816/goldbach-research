@@ -29,3 +29,12 @@ With $q=uf$ the first displayed size condition puts all the moduli inside the M�
 Now expand the coefficient on $j$ into a smooth logarithm and the short factors $e\le Y$. Freeze $v$ and sum $\mu(u)$ in the reduced class $N\bar v\bmod rde$. Nonunit cases again cannot occur among primitive solutions. Under the second size condition the moduli $q=rde$ are in the Möbius progression range at scale $U$. Sum the absolute row bounds over all actual $r$ in the dyadic block, grouping identical moduli with divisor multiplicity. There are $O(N/U)$ choices of $v$; the resulting bound on the sum of the absolute row contributions is $O_M(NL^{-M})$. This does not require an individual large-modulus estimate at any specific $r$.
 
 For squaring, the crude per-row bound is $O((N/r)L^C)$. Indeed the count for fixed $r,d,e,v$ is $O(U/(rde)+1)$; the main trivial term summed over the labels is $O((N/r)L^C)$, and the rounding count $O((N/U)DY)$ is smaller by the size condition. Thus multiplying the summed absolute bound by the largest $r$ times the pointwise row bound gives $o(H^2)$. Taking a polylogarithmic number of dyadic boxes does not change the conclusion, by increasing the log savings. This is a true restriction on the signed geometry; it asserts no cancellation when neither inequality is satisfied.
+
+## Combine the deletion with the exact divisor labels
+
+One can also apply the two bounds separately after expanding **both** coefficients into their logarithm and short-divisor branches. For fixed completed labels $e,f$, the actual conditions are
+~~~math
+   U f\le D^{1/2}N^{-\rho},\qquad\text{or}\qquad
+   R D e\le U^{1/2}N^{-\rho}
+~~~
+(up to the fixed box factors), instead of using the maximum possible $e$ or $f$. In the first direction freeze $e,j'$ instead of $j$, with $j=e j'$. The total number of such choices is $\ll (X/D)\log N$, since $e j'\asymp X/D$. The $uf$ progression estimate is unchanged. In the second direction freeze $f,v'$ instead of $v$, with $v=fv'$, adding only the same harmonic factor. In the per-row rounding bound one can use $\#\{(d,e):de\ll U^{1/2}N^{-\rho}/R\}\ll U^{1/2}N^{-\rho}L/R$, so the earlier squaring argument still works. These estimates retain the term-dependent condition $duef> XN^{-\rho}$ from [the refined lattice deletion](balanced-type-ii-low-product-cancellation.md#stronger-termwise-deletion-after-the-two-divisor-expansions): once all but the Möbius variable are fixed, it just alters the endpoint of its interval.
