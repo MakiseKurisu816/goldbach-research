@@ -38,3 +38,20 @@ such label tuples, before summing $r$. Thus the absolute weighted cost of this p
 The last step uses the frequency cutoff for the larger of $F_1,F_2$.
 
 Consequently, whenever $F_1F_2\le R N^{-\delta}$ for a fixed margin $\delta>0$, all these degenerate terms have total $o(H^2)$. Indeed $R\le\sqrt N$ and the smaller frequency length is at most $\sqrt R$ there. For equal-scale natural frequencies with $M_iB_i=N^{s+o(1)}$, a strict inequality $2(s-1)<\log_N R$ suffices after making the completion reserves small. The statement pertains to the genuine fixed-target Fourier boxes prior to any nonlocal character-conductor projection. It does not claim that this cut commutes with arbitrary later conductor filters. The part with nontrivial shared-prime phase still requires a signed estimate.
+
+## Sparse sets of shared-prime phase residues
+
+The same integer divisor argument applies to a sparse set of residues, not only zero. Up to the choice of overall sign, the residue in the shared-prime component is
+~~~math
+         c_r\equiv NK\overline{\eta_1\eta_2}\pmod r .
+~~~
+For any fixed integer set $\mathcal J$ of polynomially bounded representatives, a term with $c_r\equiv j\bmod r$ for $j\in\mathcal J$ forces
+~~~math
+                 r\mid NK-j\eta_1\eta_2 .
+~~~
+For a nonzero right-hand integer the same divisor bound applies, now summed over $j\in\mathcal J$. If it vanishes, for fixed $n_1,n_2,j,\eta_1$ the other label is determined by
+$Nn_2/\eta_2=Nn_1/\eta_1-j$; a zero right-hand side here is impossible. Thus the earlier exceptional counting bound also holds with the same factor $|\mathcal J|$. In particular the arguments of modulus $r$ lying within $N^\eta/r$ of zero can be removed with vanishing absolute cost whenever
+~~~math
+                F_1 F_2 N^\eta < RN^{-\delta}
+~~~
+with fixed margin and small reserves. One can also remove a union of sparse rational neighborhoods: if $c_r/r$ is within $N^\eta/(q r)$ of some fraction of denominator $q\le Q$, then $r\mid qNK-j\eta_1\eta_2$ for some $|j|\ll N^\eta$. Summing over $q,j$ costs just $O(QN^\eta)$, not the number of numerators independently. These deletions concern the shared-prime factor of the phase, not the remaining CRT phases; they still do not estimate a generic pair.
