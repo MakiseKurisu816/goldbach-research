@@ -109,3 +109,23 @@ For each compatible pair and each $v_1$, the integer CRT in §5 still gives at m
 The mixed and continuous terms obey the same partner-degree estimate as in §5, including if the determinant interval is translated. This follows because at fixed $b_1,p,q,r$ an interval of determinants of length $O(W)$ gives at most $O(1+W/p)$ choices for $b_2$, regardless of its center. Division by $X^2\asymp (BV/R)^2$ proves the stated estimate.
 
 At $B=N^{.60}$, $R=N^{.41}$ one may now take $Q=N^{.20}$ and $W=N^{.385}$, strictly below $r$. The main physical exponent relative to $X^2$ is $.20+.385-.60+.01=-.005$, where $.01$ is the price of $Q>B/R$. The inverse-interval error exponent is $.20+.41+.205-.60-.40+.01=-.175$. The center terms save $.015$. The §5 bound alone at these parameters has a positive physical exponent. Thus this deletion covers a larger union of unrelated, distinct both-large modulus neighborhoods while preserving the same fixed $N$ and original centers. It leaves the rest of the signed covariance, and in particular the overall $.539$ bound, unresolved.
+
+## 7. Modular fractional-linear packets outside the absolute-determinant windows
+
+There is a different packet restriction that does not require a small **integer** determinant or any bound on the difference of the two moduli. For each literal row prime $r$, take any family of fractional-linear bijections of the projective line over $\mathbb F_r$, and retain pairs for which
+~~~math
+              b_2 \equiv M(b_1) \pmod r
+~~~
+for at least one such map. Poles and zero outputs are not counted. Maps may depend on $r$ and the fixed target $N$. Let $J_1$ count the maps for which $T(t)=N/M(N/t)$ is nonaffine, and $J_0$ count those for which $T$ is affine. Under the high-product assumptions of §3 (in particular $B>R$ and $v_i<r$), the centered far packet costs per row at most
+~~~math
+ X^2 N^{o(1)}
+       \left[J_1\left(\frac1R+\frac{\sqrt R}{V^2}\right)
+                         +\frac{J_0}{V}\right].
+~~~
+The estimate assumes no factorization, primality or cancellation on either of the two modulus sequences. It includes the original mixed and continuous terms.
+
+In the physical part, $b_i\equiv N/v_i\bmod r$ converts each relation exactly into $v_2=T(v_1)$ modulo $r$. The complementary variables can be majorized by their enclosing intervals of lengths $O(V)$ below $r$. For an affine $T$ the count is at most $O(V)$ by injectivity. For a nonaffine $T$, rewrite it over the field as $A+B_0/(t-t_0)$ with $B_0\ne0$. Completing both interval indicators reduces the nontrivial frequencies to the same prime Kloosterman estimates as in §6, after translating $t$ by $t_0$. If one frequency is zero there is only a Ramanujan sum, up to the bounded loss for excluding invalid points. The zero frequency contributes at most $O(V^2/r)$ and the other frequencies cost $O(\sqrt r\log^2 r)$. Each compatible pair $(v_1,v_2)$ permits at most $O((B/r)^2)$ modulus pairs, by the two independently imposed target congruences. Multiplying and using $X\asymp BV/R$ proves the physical part of the formula. Overlap between maps is harmless in this absolute upper bound.
+
+For either orientation, fixing one modulus leaves only one residue modulo $r$ of the other modulus per map. Applying the §1 center bound to its $O(B/r)$ possible representatives, and summing over the first physical or continuous measure, costs $X^2N^{o(1)}(J_0+J_1)/R$. This is covered by the formula since $V<R$. No square or later Cauchy majorant is being repartitioned.
+
+For instance, the relation $b_1b_2\bmod r\in\mathcal C_r$ for any set of at most $N^{.380}$ nonzero residues has $J_0=0$ and $J_1\le N^{.380}$. For $R=N^{.410}, V=N^{.400}$ its weighted centered packet costs $O(N^{2-.030+o(1)})$; the other exponent in the relative bound is $-.215$. This can remove pairs with modulus differences of order $B$, so it is not a narrower interpretation of the absolute windows of §§4–6. It still leaves the generic covariance outside all selected packets without the required signed bound.
