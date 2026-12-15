@@ -25,3 +25,10 @@ For $n\ne0$, the factor $N/h$ is a unit modulo $b$. Thus the only possible nonun
       e\!\left(-\frac{n(N/h)\overline b}{a}\right).
 ~~~
 These are equivalent descriptions of the same fixed-target residue. In particular the completion does not provide averaging over $N$, and it does not justify treating either signed variable as independent in the remaining high-product boxes.
+
+The primitive completion index can be restricted to $h\le N^\gamma$ for any fixed $\gamma>0$ before completion. Indeed an inclusion-exclusion term indexed by $h\mid N$ forces $h\mid j'$ and hence $h\mid k=x/r$. For each admissible $k$, the number and weight of its labels $d,e$ and of the reflected labels $u,f$ are bounded by fixed divisor powers times fixed powers of $L$, uniformly $N^{o(1)}$. The absolute per-row cost of all $h>N^\gamma$ is therefore at most
+~~~math
+   N^{o(1)}\sum_{\substack{h\mid N\\h>N^\gamma}}(X/h+1)
+     \ll X N^{-\gamma+o(1)}+N^{o(1)}.
+~~~
+This is negligible in the same row norm. The argument takes absolute values before applying Poisson; it is not an absolute bound for the dual frequency series. Truncating $h$ in the zero-mode coefficient makes only a power-saving difference by $\sum_{h\mid N,h>N^\gamma}1/h\ll N^{-\gamma+o(1)}$.
