@@ -31,3 +31,12 @@ For $K<s\le L^{10}$ the two cofactors independently run in the class $N\bar r\bm
 For the remaining primes $s>L^{10}$ use the unsieved count $O((N/(rs))^2)$ per $r,s$. Its total weighted count divided by $H^2$ is $O(L^{4-10})$, even with the crude bounded-coefficient estimate. The first error tends to zero with $K$, and the second with $N$.
 
 Finally $r$ is coprime to all four variables already. Thus the reduction leaves pairwise coprimality among all five numbers $r,k,k',m,m'$ with no assumption on the sign or size of the surviving fixed-target true-prime correlation.
+
+## The switched determinant is a unit at every retained variable
+
+One may also discard $r\mid h$ for $h=k'-k\ne0$. For fixed $r$, ignoring all weights and roughness, the pairs with this relation number $O((N/r)(N/r^2+1))$. The weighted cost summed over $r$ is $O(N^{2-2/15}+N^{3/2})=o(H^2)$. On the remaining rows
+~~~math
+\Delta=mk'-m'k=Nh,\qquad
+(\Delta,\ rk k' m m')=1.
+~~~
+Indeed each entry is coprime to $N$. Any common factor of $h$ and a cofactor would divide both cofactors; any common factor of $h$ and a prime argument would divide both prime arguments. The prime $r$ is excluded from $h$ by the additional deletion. This is a unit assertion for divisors of the displayed variables, not for all moduli that can arise in a later analytic decomposition.
