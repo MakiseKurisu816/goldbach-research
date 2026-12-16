@@ -646,3 +646,35 @@ The upper bound follows since only $O(1)$ horizontal integers per $v$ hit the cl
 This is Poisson or finite Fourier expansion of the $k$ interval followed by the incomplete unit inverse bound in $v$. The leading term is a fixed positive multiple of $V$ because $|I|\asymp rd$ and $V\gg\sqrt{rd}$ by a power. Every incidence contributes a fixed positive amount to the square, so the compensator cannot remove this norm. For unit-magnitude label weights the aggregate equal-$d$ contribution is therefore of order $R D V/(\log R\log D)$ on such a prime box, by the prime counts in fixed dyads. The lower bound is about the horizontal row energy, not the signed Goldbach correlation.
 
 In particular the full-grid same-$d$ term cannot be made power-small relative to its natural size by another estimate of the same rowwise square. The loss occurs when translating that square back to the desired aggregate using active-row Cauchy. The exact switched correlation has already discarded physical pairs with a repeated $d$ or repeated $r$ by a different argument; the diagonal found here is a norm artifact, not a positive term that must persist in the target. A bound using the signed interaction across distinct literal rows, before introducing that square, is still needed.
+
+
+## A smooth outer weight is harmless for all physical composite labels
+
+The original physical comparison retains a signed outer weight in $b$. Its smooth component, with the correct progression center subtracted, can be bounded directly without taking absolute values of the distinct-row Gram entries. This claim is for the same $e=f=1$ rectangle, with **all squarefree $d\asymp D$**, not only prime $d$. It does not bound the full signed outer weight.
+
+Fix a smooth weight $W_b(b/B)$ with uniformly bounded rescaled derivatives and compact support in the physical dyad. Use the separated cofactor and label weights of the initial comparison. At each $r$ define $E_r^{\rm sm}$ by summing the physical progression $rd\mid\Theta-bv$ against these weights and $\mu(d)$, and subtracting its exact zero-frequency term
+~~~math
+         \sum_{d,v} \mu(d)w_d(d)w_v(v)
+               1_{(rd,N)=1,\ (v,rd)=1}\frac B{rd}\widehat W_b(0).
+~~~
+The unit condition $(v,rd)=1$ follows on the progression from $(rd,N)=1$ and $h\mid N$. With arbitrarily small fixed frequency and primitive reserves, the centered row norm satisfies
+~~~math
+ \frac{\sum_r |E_r^{\rm sm}|}{BV}
+   \ll N^{O(\kappa+\gamma)+o(1)}
+                    \left(\frac1D+\frac{D\sqrt R}{V}\right)^{1/2}.
+~~~
+In the representative box the nominal second exponent inside the root is $-.005$. The same estimate with a factor $(1+|\alpha|B)^{O(1)}$, or by increasing the truncation reserve, allows a smooth low additive twist $e(\alpha b)$ with $|\alpha|B$ at most a sufficiently small fixed power. This is a bound for a smooth substituted outer weight, not an approximation theorem for $\mu(b)$.
+
+For the proof, complete $b$ on its actual residue class. In the centered expression the only terms are $h\ne0$ and rapid decay permits $|h|\le N^\kappa$ since $rd\asymp B$. The amplitude $B/(rd)$ is of order one and the remaining label coefficients are bounded. For fixed $r$ apply Cauchy in $v$, retaining the signed summation over $d$ inside the square. Given its two labels $d,e$ and dual frequencies $h,h'$, put
+~~~math
+     g=(d,e),\quad d'=d/g,\quad e'=e/g,\quad
+     q=r[d,e],\quad j=he'-h'd'.
+~~~
+The cofactor phase is the single inverse phase $e_q(j\Theta\bar v)$ on $(v,q)=1$, by CRT. If $j\ne0$ it is a unit at $r$, because $|j|\ll N^\kappa D<r$. Also $g,d',e'$ are pairwise coprime, since $\mu(d)\mu(e)$ restricts both labels to squarefree integers. The possible gcd loss is bounded by
+~~~math
+             (q,j\Theta)=(q,j)
+                       \le g\,(d',h)(e',h')\le g|hh'|,
+~~~
+using $(q,\Theta)=1$. Completion of the smooth cofactor sum and the [Estermann bound](https://doi.org/10.1112/S0025579300002187) therefore give $N^{O(\kappa)+o(1)}\sqrt R D$: the common factor is canceled by the $1/g$ in $q=rde/g$. Smooth completion is uniform because $q\ge r>V$; the normalized transform coefficients have bounded $\ell^1$ norm. If $j=0$, then $d'\mid h$ and $e'\mid h'$. For fixed $h,h'$ their finite divisor choices and $g\ll D$ give $D N^{o(1)}$ label pairs, and the cofactor sum is bounded by $O(V)$. The squared row after cofactor Cauchy is consequently bounded by $N^{O(\kappa)+o(1)} V(DV+D^2\sqrt R D)$. Sum the square roots over at most $R$ rows and use $B\asymp RD$ to obtain the estimate. No independence of the two original moduli is used.
+
+The genuine signed outer coefficient in the Goldbach application is not assumed to be smooth. In particular, replacing it wholesale by $W_b$ is not justified by the estimates above. They do show that the smooth centered component on this entire composite-label rectangle is not the source of its generic obstruction; an estimate using the fine structure of the true outer arithmetic weight is still needed.
