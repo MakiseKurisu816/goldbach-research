@@ -12,7 +12,7 @@ Use [Pascadi, Sums of Kloosterman fractions and applications, §§3–4](https:/
 ~~~math
  |\vartheta| J \le X^\kappa M_1M_2 .
 ~~~
-In the bound obtained by (4.11) with its last term replaced by (4.12), the term $|\vartheta|J^2$ inside the squared bound is unnecessary in this range if one allows a factor $X^{O(\kappa)}$ in addition to the existing arbitrarily small losses. No such removal is claimed when $|\vartheta|J/(M_1M_2)$ is arbitrarily large.
+In the bound obtained by (4.11) with its last term replaced by (4.12), the term $|\vartheta|J^2$ inside the squared bound is unnecessary in this range if one allows a factor $X^{O(\kappa)}$ in addition to the existing arbitrarily small losses. No such removal is claimed when $|\vartheta|J/(M_1M_2)$ is arbitrarily large. In applying Proposition 4.6 slightly past its literal natural-range hypothesis, retain the usual factor $1+M_1' H/(R' (S')^2(C')^2)$ in the regular part of Corollary 4.5 (here the primed symbols denote the spectral parameters of Pascadi's proof, not the frozen Goldbach labels). In Proposition 4.6 this ratio is bounded by $(M_1M_2)^\epsilon |\vartheta|J/(M_1M_2)$ using $G_0D_0\ll M_2L_{\rm amp}/M_1$. Keeping rather than suppressing it therefore costs only another fixed power of $1+|\vartheta|J/(M_1M_2)$ under the stated $X^\kappa$ reserve. The arithmetic constraints and concentration hypotheses are unchanged.
 
 Here is the change in the proof. In Proposition 3.3, keep the first fraction of the exact phase (3.13) instead of bounding its exponential minus 1 to obtain (3.16). In the notation of that step put $n_1=gu_1,\ n_2=gg_2u_2$. The additional exponential is
 ~~~math
