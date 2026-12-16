@@ -240,3 +240,41 @@ uniformly through the original full natural dual range in each unit-mask expansi
 To prove it, at every prime $p\mid E$ the combined second argument $a_*\bar l$ is a unit, as noted above. Hence $p\mid n$ makes its local Kloosterman sum a Ramanujan sum of modulus one, gaining $p^{-1/2}$ relative to the square-root prime bound. The number of nonzero $n$ divisible by the specified factor also gains its reciprocal, without an endpoint term in the centered range. At the common primes of the two denominators use the worst possible local value, paying at most $\sqrt g$ against the ordinary $\sqrt Q$ bound. At fixed exact divisor $(n,E)$ this gives its $-3/2$ power; summing over the divisor-bounded number of choices loses only $N^{o(1)}$. The total natural frequency length $O(N^{O(\kappa)}Ql/R)$ cancels the Poisson scalar $R/(lQ)$, leaving $\sqrt Q\sqrt g=\sqrt{s_1s_2}\ll B$. The original Möbius expansion of the row unit condition adds only divisor-bounded costs, even though this estimate has spent the $1/l$ gain. Finally use at most $O(D^2)$ inner label pairs, at most $(BJ_0)^2$ actual $(b_i,j_i)$ pairs, and the outer row-count factor and cofactor amplitudes. This proves the asserted bound with the real $b$, not $bd$, reciprocity modulus.
 
 Ordinary unit dual indices do not have this local degeneracy. For them, gaining from the reduced-denominator signs and the short $d$ coefficients remains a joint problem; the exact coefficient formula above supplies no additional cancellation there by itself.
+
+
+## Ordinary main frequency: a barrier for a positive prime-sampling bound
+
+On the ordinary portion the reciprocal modulus is $b$ itself. One can group the genuine inner slope $j/d$ **before** using a norm:
+~~~math
+ T_b(x)=\sum_{d,j}\mu(d)w_d(d)\,w_j(j)
+                                  e_b(-xj\bar d),\qquad
+              x=\Theta\bar r\bmod b .
+~~~
+Here a fixed separated smooth profile is understood, and the unit restrictions and spectral coefficient separations must be retained in applications. This formula is on the corrected reciprocal side, with the smooth archimedean factor separated in the dyad scales. Since $JD\ll B$, the equality of two such residues modulo an actual unit modulus $b\asymp B$ reduces to the **integer** equality $j_1d_2=j_2d_1$. Thus grouping slopes does not lose their genuine signs and energies. The ordinary obstruction can instead be located at the next step: a positive sampling bound at the points $\Theta\bar r$ does not have the needed scale even under prime and unit conditions.
+
+For specificity take a genuine prime-$d$ subbox of multiplicative width less than two in $d$, and prime $b,r$ in fixed interior dyads at the representative scales. Take fixed bounded nonnegative $w_d,w_j$ with positive interior portions and $|j|\asymp J=A/V$, restricting to $(j,d)=1$. These are signed terms with actual $\mu(b),\mu(d)$, not a random model. Use a scale parameter $X$ and hold all these dyad scales fixed while varying an even target $\vartheta\in[X,2X]$ just for the following **diagnostic average**, not for an arithmetic deduction at a given target. Keep the unit constraints $(b r d,\vartheta)=1$ as in the ordinary prime subbox. Write
+~~~math
+ \mathcal A(\vartheta)=\sum_{\substack{b,r\ {\rm prime}\\(br,\vartheta)=1}}
+       \left|\sum_{\substack{d,j\\(d,\vartheta)=1}}
+             \mu(d)w_d(d)w_j(j)
+                      e_b(-\vartheta\bar r\,j\bar d)\right|^2 .
+~~~
+Then
+~~~math
+      \frac1X\sum_{\substack{X\le\vartheta\le 2X\\2\mid\vartheta}}
+                         \mathcal A(\vartheta)
+                     \gg \frac{B R D J}{(\log X)^C}
+~~~
+for an absolute fixed $C$ on this interior choice of ranges. This lower concerns the **positive sampling expression**, not the signed Möbius pairing or its error at any particular target.
+
+Indeed, first omit the $d,r$ unit exclusions while keeping $b\nmid\vartheta$. For each prime $b$ the frequencies $j\bar d$ from these reduced pairs are distinct: equality modulo $b$ implies the integer equality above, and prime $d$ with $(j,d)=1$ makes the reduced denominator unique. Complete-period Parseval gives exactly $b$ times the coefficient square sum, which is $\gg b D J/\log X$. Omitting the zero residue loses only $O((D J)^2)$, negligible because $DJ\ll b$ by a power. At fixed $b,r$ the even targets run through $\asymp X/B$ full periods, so their averaged norm has this scale uniformly. Summing the prime boxes proves the lower before the additional exclusions.
+
+The unit exclusions do not change this order. If $d$ is excluded, only $O(1)$ primes of its size can divide any one $\vartheta$. For fixed $d,b,r$ sum the resulting single-$d$ squared error over even $\vartheta$ divisible by $d$. This progression has length $\asymp X/d\gg b$ and advances by a unit modulo $b$, so complete-period Parseval for its $j$ sum costs $O((X/d+b)J)$. Summing the primes $d$ gives $O(XJ N^{o(1)})$ per $b,r$, a power smaller than the main scale $XD J/\log X$. The restricted $r$ part can likewise be bounded by at most $O(1+X/(r b))$ complete periods of the whole slope norm for $\vartheta$ divisible by $r$, costing $O((b+X/r)DJ)$ per prime pair. These estimates and the triangle inequality in the squared-sum norm preserve the lower bound. Thus neither forcing the true units nor restricting to prime labels lets this positive sampling method beat its natural scale.
+
+Indeed, on the linear ordinary main band, if one drops the outer $\mu(b)$ oscillation by Cauchy in $b$ and uses an independent positive Cauchy over the row coefficients, the resulting estimate has the form
+~~~math
+ \left|\frac VA\sum_{b,r}\mu(b)\varepsilon_r
+                                     T_b(\Theta\bar r)\right|^2
+                    \ \le\ N^{o(1)}(V/A)^2 B R\,\mathcal A(\Theta)
+~~~
+on a separated profile (masking or omitted weights can only tighten the row-count prefactors). To prove a square below $(BV)^2$ in this manner one would need $\mathcal A(\Theta)$ below $BA^2/R$, nominal exponent $1.390$. The natural positive scale in the diagnostic is $BRDJ$, nominal exponent $1.400$, even on this genuine prime subbox. Therefore a uniform improvement of the positive modulus-and-row sampling estimate to the required exponent cannot be the missing step. The desired fixed-target result must use the joint action of the common row phases and the outer $\mu(b)$ on the sampled ordinary slopes; the averaged lower bound above does not exclude that signed cancellation.
