@@ -281,3 +281,14 @@ Thus for the **whole** middle interval $[N^{.58},N^{.84}]$, summing the center o
                     {\log k\,\log(N-rk)}\,dk+o(H/r).
 ~~~
 In particular the center over the entire angular interval is of order $N/(rL)$ when the radial overlap integral is positive. The target row error scale is $H/r$, of order $N\mathfrak S(N)/(rL^2)$. This makes explicit why identifying the main term, or matching it up to a fixed fractional error, does not control the remaining signed row norm.
+
+
+### Extend calibration to all retained right primes with the lower left cutoff
+
+Take $U_k=N^{.005}$, $V_k=N^{.002}$ and the same $\eta<.0005$, so $D_0\le N^{.0075}$. The exact center with its genuine $c$ sum (now always omit $c=1$) applies to the **entire** retained right prime range $p>U_*$. To check the extra ranges, the character proof gives a normalized high-character error
+~~~math
+   N^{o(1)}\sqrt{\frac{R^2+P}{N}}\,
+                  \big(D_0+\sqrt{C D_0/R}\big)
+                  \qquad(C\asymp N/P).
+~~~
+For $U_*\le P\le N^{.84}$ the first factor has power at most $N^{-.08+o(1)}$, while the second is at most $N^{.04875+o(1)}$, using $C/R\le N^{.09+o(1)}$. For $N^{.84}<P\le N^{.95}$ the first factor is at most $N^{-.025+o(1)}$, and the second at most $N^{.0075+o(1)}$. The low-character step is unchanged throughout. For $P>N^{.95}$ ordinary maximal Bombieri–Vinogradov already applies to the full moduli $ra\le N^{.4275}$, with a fixed reserve; sum over $c$ and upgrade the errors to the row norm as before. The same exact harmonic computation gives the local center. This extension retains the discrete $c$ sum when $c$ is small; the continuous middle-band simplification is not asserted at such endpoints. A left true prime on this whole retained range is still paired with a true prime divisor of its reflected composite. No correlation estimate for that centered prime count follows from the calibration.
