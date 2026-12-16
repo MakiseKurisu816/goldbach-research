@@ -74,3 +74,53 @@ For $r\ne s$, the preceding rough overlap yields
 We used $B^2V^2=N^2$ on every block, and the usual comparability of the even-target singular series to $\mathcal A(N)$ up to absolute factors. For the diagonal, drop the rough masks and count by the cofactor: for fixed $r$ the number of $(b,v)$ is $O(V(1+B/r))=O(BV/r)$, so $G_{rr}\ll_\delta N^{1.61}(1+\log N)$. Its squared total is at most $N^{3.64+o(1)}$, negligible relative to $H^4$. The off-diagonal square sum is $O_\delta(H^4)$ because the prime harmonic sum on $[N^{.41},N^{.42}]$ is bounded. These are estimates for the actual signed operator matrix; only the estimation of its entries has used positive overlap. The spectral assertions now follow from the trace of $G^2$.
 
 This does not make the signed overlap small on its finite-dimensional exceptional part, nor does it cover the remainder of the rough row without the selected divisor interval. It does show at the actual $H$ normalization, over all the dyads in this fixed angular range, how few row directions can produce the unresolved contribution. No short-frequency cutoff, or assumption about how the rough mask commutes with one, is used.
+
+
+## Mixed grouping forces coherence across two different choices of the same divisor
+
+The same selected physical piece can be grouped in two ways, by its actual large divisor $b$ and by the complementary cofactor $v=m/b$. On this genuine rough block there is a mixed trace criterion at the $H$ scale. Its same-row and accidental coincident-product terms are power-small. The remaining mixed trace contains signed incidences from four distinct sites, not the positive diagonal of the first grouping.
+
+Let $C_r(b,v)$ be the true signed coefficient of the selected term with $m=bv$, and zero otherwise. It includes the actual selector; no factor pair is replaced by a different one. The support includes $r\mid N-bv$ and the same rough and squarefree conditions as above. Define $F_r(b)=\sum_v C_r(b,v)$ and $U_r(v)=\sum_b C_r(b,v)$. At each $r,b$ the first sum has at most one nonzero term. Define the two normalized matrices
+~~~math
+  M_{r,b}=\frac{\sqrt{r b}}{H}F_r(b),\qquad
+  P_{r,v}=\frac{\sqrt{r v}}{H}U_r(v).
+~~~
+If $x_b=1/\sqrt b$ and $y_v=1/\sqrt v$ on their actual rough support, with zero elsewhere, then the same normalized selected row vector is
+~~~math
+                              f=e/H=Mx=Py .
+~~~
+Both input norms are $O_\delta(1)$ by the one-dimensional rough upper sieve and summing over a fixed logarithmic angular interval. This equality uses the deterministic choice of $b$ in both matrices.
+
+For fixed $r,v$ the $b$ sum is in a single class modulo $r$, as $(v,r)=1$ on this box. On writing $b=b_0+r t$, the original $k=(N-bv)/r$ equals $k_0-vt$. The parameter $t$ has length $O(N/(rv))\ge N^{.18}$ on these angular ranges up to constants. The two affine factors $b$ and $k$ are both rough. At every small prime used in an upper sieve neither slope vanishes, since $r$ is large and $v$ is rough; the two roots are distinct unless that prime divides $N$. Counting the two-root progressions and applying the same Selberg square construction as above (with two rather than five exclusions and a smaller fixed level if needed) gives
+~~~math
+       |U_r(v)|\ll_\delta
+          \frac{N\mathcal A(N)}{rv(\log N)^2},
+             \qquad |P_{r,v}|\ll_\delta (rv)^{-1/2}.
+~~~
+The potentially discontinuous selector can be dropped in this positive count, while it is retained in the actual coefficient. In particular $\operatorname{tr}(PP^*)\ll_\delta1$. From the earlier two-row overlap, keeping absolute values inside each entry if desired,
+~~~math
+  \sum_b |M_{r,b}M_{s,b}|\ll_\delta (rs)^{-1/2}
+       \quad(r\ne s),\qquad
+  \max_r \sum_b |M_{r,b}|^2\ll N^{-.39+o(1)} .
+~~~
+For the first inequality use the overlap on each $b$ block and then sum the dyads exactly as for $G$, replacing its block multiplier $B$ by the comparable actual $b$. For the second use the previous one-row count.
+
+The two representations of $f$ and positivity imply the exact useful criterion
+~~~math
+                         \|f\|_2^4
+                    \ll_\delta \operatorname{tr}(MM^*PP^*).
+~~~
+Indeed $ff^*\preceq\|x\|_2^2 MM^*$ and $ff^*\preceq\|y\|_2^2 PP^*$; apply these inequalities successively inside a trace against a positive semidefinite matrix. No arbitrary independence between the two divisor choices is used. For example, if the mixed trace tends to zero this proves the entire selected contribution is $o(H)$, not just that its separate exceptional spaces have small dimension.
+
+The same-row part of this trace is $O(N^{-.39+o(1)})$ by the maximum $M$ diagonal times $\operatorname{tr}(PP^*)$. For distinct rows expand the product of the two Gram entries:
+~~~math
+   \frac{rs}{H^4}\sum_{b,v} b v\,F_r(b)\overline{F_s(b)}
+                     U_s(v)\overline{U_r(v)} .
+~~~
+There are three types of accidental site identifications, all negligible even with absolute values:
+
+* If $v$ is one of the at most two cofactors attached to the shared $b$, its $P$ product costs at most $O_\delta((rs)^{-1/2}N^{-.39})$ by the pointwise estimate and $v\gg N^{.39}$. Sum against the absolute $M$ overlap. This also covers reuse of that same $b$ by one of the two expanded $U$ incidences.
+* If the $U$ factors use the **same** $b'$ at the shared $v$, then $r,s$ both divide $N-b'v$. At fixed $v$ there is at most one such $b'$ in the entire range, because $b'<N^{.61}\ll rs$ and the congruence is a single class (or empty). Its total absolute contribution to the $P$ overlap is at most $O_\delta(\sqrt{rs}\,N^{.80}/H^2)$, using $\sum_{v\ll N^{.40}}v\ll N^{.80}$. Multiply by the $M$ overlap and sum all row pairs to obtain $N^{-.36+o(1)}$.
+* If the two $M$ factors at shared $b$ have the **same** cofactor $v'$, the same CRT argument gives at most one such $b$ per $v'$. Their absolute $M$ overlap costs at most $O_\delta(\sqrt{rs}N^{1.01}/H^2)$, by $b\ll N^{.61}$ and at most $O(N^{.40})$ choices of $v'$. Multiply by the full absolute $P$ overlap, which is $O_\delta((rs)^{-1/2})$ by the pointwise estimate and the bounded rough harmonic $v$ sum. Summing row pairs costs at most $N^{.84}$, for total $N^{-.15+o(1)}$.
+
+Summing the first case also costs only $O_\delta(N^{-.39})$ by the prime harmonic interval. The surviving mixed trace therefore concerns genuinely distinct rows and a four-site pattern: a shared large divisor $b$ with different cofactors on the first two sites, and a shared cofactor $v$ with different large divisors on the other two sites, with no reused physical product. All four are incidences at the same even target. The exact signed centered matrix estimate on this remaining pattern is not established here. Bounding the two separate positive Grams by their traces instead would simply recover the natural scale, and would not prove that their coherent directions fail to align.
