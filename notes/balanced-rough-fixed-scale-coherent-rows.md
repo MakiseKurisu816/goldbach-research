@@ -164,3 +164,28 @@ There is an elementary scope check on these congruences. For an enclosing **unse
 on the displayed angular ranges. For example the first two terms come from one rounding error in the two long-divisor progressions for each shared cofactor, and the third is the endpoint error in counting the common $v$ progression. These are counting estimates for the enclosing residue boxes. They do **not** permit throwing away the selector or replacing a prime flag in the signed expansion. In particular they cannot on their own convert the positive overlap estimate into cancellation in the four-site sum.
 
 The resulting main task is more explicit: control the signed combination of these short-divisor configurations, with at most four genuine left prime flags, on the same selected four-site lattice. This avoids treating the eight balanced residuals as independent arbitrary signs or introducing prime flags on the right where they vanish identically. No bound for that signed combination is concluded here.
+
+
+## Remove accidental short-prime sharing between distinct coordinates
+
+Retain the actual selector and all signed coefficients. Write the two parts of the four-site trace as
+~~~math
+ (b,u_1,k_1;\ b,u_2,k_2),\qquad
+ (b_1,v,k_3;\ b_2,v,k_4),\qquad
+ r_i k_i=N-(\text{divisor})(\text{cofactor}),
+~~~
+where $r_1=r_4=r$ and $r_2=r_3=s$, with $r\ne s$. The repeated $b$ and $v$ are shared coordinates by definition. Count each once, so there are ten coordinates. For fixed $0<\delta<.02$, imposing that no prime in $(N^\delta,N^{.02}]$ divides **two distinct coordinates** changes the normalized off-diagonal mixed trace by at most
+~~~math
+       O_\delta\big(N^{-\delta+o(1)}+N^{-.05+o(1)}\big).
+~~~
+The estimate uses absolute weights only to bound the discarded tuples; it does not replace the signs or selector on the surviving tuples.
+
+For the shared-$b$ pair, any two distinct coordinates among $b,u_1,u_2,k_1,k_2$ give at most $O(p)$ simultaneous zero residue triples modulo an eligible prime $p$. Indeed $r,s$ are units, $p\nmid N$ by primitivity, and each condition on $k_i$ is $bu_i=N\bmod p$. Either two conditions are incompatible, or specifying the remaining free variable leaves at most one choice for the other two (for two conditions on $k_i$, the free variable is the unit $b$). Apply the triple-residue estimate above with $t=p$. Even using the coarser error $O(p^3N^{.42+o(1)})$, summing over the eligible primes costs $N^{.50+o(1)}$, below the minimum enclosing pair scale $BV^2/(rs)\ge N^{.55+o(1)}$. The corresponding main terms cost the fraction $\ll\sum_{p>N^\delta}p^{-2}\ll N^{-\delta}$ of that enclosing scale.
+
+For the shared-$v$ pair take a dyad of size $V$; central support gives $b_i\asymp B=N/V$ and both row progression lengths are $\asymp B/r_i$. An eligible prime dividing $v$ cannot divide either $b_i$ by squarefreeness or either $k_i$ by primitivity. Likewise it cannot divide $b_i$ and $k_i$ on one site. In the other cases force one zero on each divisor progression. For fixed unit $v\bmod p$, each zero picks a single class in the corresponding progression parameter modulo $p$; the two parameters range independently in the enclosing intervals. Since $B/r_i\gg N^{.18}$ and $p\le N^{.02}$, the rounding is absorbed in $O(B/(r_i p))$. Thus any internal accidental coincidence costs the fraction $\ll\sum_{p>N^\delta}p^{-2}$ of the enclosing count $VB^2/(rs)$.
+
+Finally fix a genuine shared-$b$ tuple. Its five coordinates have $O_\delta(1)$ distinct prime divisors in total, because they are all $N^\delta$-rough and at most $N$. For each eligible prime on that list, the shared-$v$ pair has at most $O(VB^2/(rs p))$ tuples with the prime on any of its five coordinates: use $O(V/p)$ choices when forcing divisibility of $v$; otherwise use one shortened divisor progression when $v$ is a unit. Taking the union over the fixed tuple's list therefore costs the fraction $O_\delta(N^{-\delta})$ of the enclosing shared-$v$ scale, uniformly in the first tuple.
+
+To insert all three estimates in the trace, use boundedness of the actual coefficients. The enclosing weighted $M$ overlap in a dyad is $\ll N^2/(H^2\sqrt{rs})$ by multiplication by $\sqrt{rs}B/H^2$; the enclosing weighted $P$ overlap has the same bound by multiplication by $\sqrt{rs}V/H^2$. The factors $N^2/H^2$ and the number of dyads are at most fixed powers of $\log N$. Summing the products of the two overlaps uses $\sum_{r,s}1/(rs)=O(1)$. This proves the stated power error, with the original distinct-site restrictions and weights kept.
+
+In particular if $Y\le N^{.02}$, all divisibility labels in the exact short-divisor expansion can overlap only on the copies of the shared $b$ and the copies of the shared $v$. The least common multiple is still required on each shared coordinate. Outside those two coordinates the prime supports of the labels are disjoint, not assumed independent as random variables. The four possible left primality flags and the signed distinct-site estimate remain; this is a deletion in one selected rough block, not a bound for the overall variance.
