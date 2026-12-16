@@ -225,3 +225,34 @@ The original lower coefficient is greater than $1.041413$. This leaves the claim
 The same proof actually gives a coefficient $.0005$ up to the row exponent $.243$. Insert a tier with level $.508$ on $z\ge .423$ using $(\log_N Q_1,\log_N Q_2)=(.421,.087)$ as upper bounds; choose the factor of exponent $\max(z,1-z)$ so it lies in $[.5,.577]$. This meets the required $(.437,.579)$ window and $7(.421)+12(.087)=3.991<4$. Insert a final tier with level $.527$ on $[.4665,.4795]\cup[.5205,.5335]$ using upper bounds $(.4656,.0614)$ and the larger of the same two factors. Its factor exponent is in $[.5205,.5335]$, inside $(.5196,.5344)$, and the modulus inequality is $7(.4656)+12(.0614)=3.996<4$. As above, each tier uses the factorization of the actual upper-sieve remainder, not arbitrary moduli.
 
 For the nested levels $.4999,.508,.515,.522,.527$, the directed angular bounds are total upper $.187258$ and successive cumulative lowers $.150734,.129627,.099809,.029004$. The added tails use the same integral and directed sums; lower endpoints at $.423,.4665,.5205$ are respectively $.150734958408021482,.080566707248334287,.012389961984407655$, and upper endpoints at $.4795,.5335$ are $.059482485054763838,.004469902461801606$. At $\rho=.243$ the resulting upper coefficient is less than $1.040655$, compared with the original lower $1.041413$. This proves the stated rounded-down lower bound within that band. It gives neither a P2 receipt for each balanced row nor a new prime–prime variance bound.
+
+
+### Optimizing the same uniform-residue inequality reaches .247
+
+One can choose the level separately on fixed small angular rectangles instead of on four nested bands. For a chosen prime-group exponent $n$, the two length and size conditions in Maynard's Proposition 5.3 permit any total exponent strictly below
+~~~math
+           T(n)=\min\big((9+5n)/22,\ (9-5n)/12\big).
+~~~
+Indeed the exponent of $q_1$ can be chosen strictly between $(12\theta-4)/5$ and $\min(n-2\theta+1,1-n,\theta)$. The four usable choices are $y,z,1-y,1-z$, all genuine group lengths. On the small rows at issue the $q_1$ lower choice exceeds the row exponent. Retain the ordinary $.4999$ level wherever the optimized choice is worse.
+
+The following replay gives a directed upper angular integral. Parameterize $y=b+t((1-x)/2-b)$, $z=1-x-y$, with $t\in[0,1]$ and $x\in[a,1-2b]$. Reserve $.00025$ in the chosen Maynard level, so on each cell the same modulus split works uniformly. The code computes an upper integral of the weighted density divided by $\theta-.248$ (before multiplication by $2(1-.248)$):
+~~~python
+M=1600; D=6000*M; Q=2*D*M; S=10**9; T=10**18
+B=2120*Q//6000; total=0
+geom=lambda v:min((9*Q+5*v)*S//(22*Q),(9*Q-5*v)*S//(12*Q))
+for i in range(M):
+    xl=567*M+1193*i; xh=xl+1193
+    al=1760*M-xh; ah=1760*M-xl
+    vl=Q-2*M*xh-B; vh=Q-2*M*xl-B
+    num=1193*ah*Q*Q*S*T
+    for j in range(M):
+        yl=B+al*j; yh=B+ah*(j+1)
+        zl=vl-al*(j+1); zh=vh-ah*j
+        cuts=[(yl,yh),(zl,zh),(Q-yh,Q-yl),(Q-zh,Q-zl)]
+        theta=max(499900000,max(min(geom(v),geom(w))
+                                 for v,w in cuts)-250000)
+        den=4*D*M*xl*yl*zl*(theta-248000000)
+        total+=(num+den-1)//den
+assert total == 692844525524250374
+~~~
+The Jacobian is $(1-x)/2-b$, and the factor $1/2$ in the weighted density is the step weight on triples. The lower coordinate endpoints in the denominator and the upper Jacobian give the directed upper sum. On a cell each chosen $T(n)$ is bounded below by its smaller endpoint because $T$ is the minimum of two affine functions. Fixed slight inner reserves and the independent prime boxes of §7 implement the angular partition. Since $T(n)\le9/17<.52942$, passage from $\rho=.248$ to $\rho=.247$ reduces this upper coefficient by a factor at most $(1.506/1.504)(.52942-.248)/(.52942-.247)$, giving a coefficient below $1.03974$. The lower coefficient is still greater than $1.041413$. Thus the same receipt with coefficient $.001$ holds through row exponent $.247$. This optimizes existing distribution bounds; it does not obtain a level beyond Maynard's inequalities or reach the $.41$–$.42$ rows.
