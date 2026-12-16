@@ -42,7 +42,7 @@ Summing $e$ first and using the elementary coprime harmonic sum gives, for a dya
        \int G(v)\,\frac{dv}{v}
      +O\left(\frac{N^{o(1)}}{T\varphi(h)}\right).
 ~~~
-In fact the error of the inner harmonic sum at scale $T/e$ is $O(\tau(B)e/T)$ before the factor $1/e$. Sum the remaining $1/\varphi(e)$ harmonically up to $O(T)$, and use the convergent tail of $\sum_e\mu^2(e)/(e\varphi(e))$. The original center uses $q=hn$, $T=Q/h$, $G=W$. The switched center uses $n=c$, $T=m/Q$, $G(v)=W(1/v)$. Both have fixed polynomial scales, and the logarithmic integrals agree. The errors remain power-small after summing $d,s$ (equivalently $t,s$) using their harmonic divisor weights: for example $\sum_{t\le N^\sigma,(t,s)=1}\tau(t)^C/\varphi(t)$ costs only log powers, and allowing a common prime with $s$ costs at most $s^{o(1)}$ in the $1/\varphi(s^2)$ weighted sum by splitting $t$ at primes dividing $s$. This gives the asserted calibration.
+In fact the error of the inner harmonic sum at scale $T/e$ is $O(\tau(B)e/T)$ before the factor $1/e$. Sum the remaining $1/\varphi(e)$ harmonically up to $O(T)$, and use the convergent tail of $\sum_e\mu^2(e)/(e\varphi(e))$. The original center uses $q=hn$, $T=Q/h$, $G=W$. The switched center uses $n=c$, $T=m/Q$, $G(v)=W(1/v)$. Both have fixed polynomial scales, and the logarithmic integrals agree. The errors remain power-small after summing $t,s$ using their harmonic divisor weights: for example $\sum_{t\le N^\sigma,(t,s)=1}\tau(t)^C/\varphi(t)$ costs only log powers, and allowing a common prime with $s$ costs at most $s^{o(1)}$ in the $1/\varphi(s^2)$ weighted sum by splitting $t$ at primes dividing $s$. This gives the asserted calibration.
 
 ## Why this does not yet supply the Greaves remainder
 
@@ -54,3 +54,12 @@ The calibration above does not replace the actual Greaves coefficients by a shor
                    =\mu(m)\sum_{c\mid m}\mu(c)W(m/(cQ)).
 ~~~
 The factor $\mu(m)=\mu(N-rk)$ is now *inside* the prime-cofactor base sequence. The known short-modulus theorem does not apply to this changed base. Thus moving the modulus below $\sqrt N$ by complementary division does not automatically handle the sieve sign. Neither P2 in the balanced band nor the prime–prime variance follows from this note.
+
+
+## 4. Bounded periodic signs can be retained
+
+The same theorem permits multiplication of $\lambda_r(q)$ by any bounded $\xi(q\bmod c_0)$ with $c_0\mid N$ and $c_0\le L^C$ for fixed $C$. In particular the switch is not restricted to positive or untwisted modulus weights. This does not include the Möbius sign.
+
+Split the switched count according to the unit classes $q=u\bmod c_0$ and $c=v\bmod c_0$. As $h,c$ are coprime to $Nr$, the new actual class for $k$ modulo $c_0hc$ is $A\bar r$, with $A=N\bmod hc$ and $A=N-uv\bmod c_0$. When its character expansion is grouped by primitive conductor $s$, the numerator modulo $s$ is fixed by $s,u,v$, independently of the row $r$ and of the multiple $c_0hc$: split $s$ into its part dividing $c_0$ and its coprime part. Therefore the same row proof works for each $(u,v)$ branch: the multiplicity of an inverse residue class over $r$ and the small-conductor use of uniform Siegel–Walfisz are unchanged. The extra modulus factor and the number of branches cost only fixed powers of $L$.
+
+In the new deterministic center the factor $1/\varphi(c_0)$ is the reduced-class factor for $k$. The switched complementary divisor in a given unit class $v$ has $1/\varphi(c_0)$ of the harmonic main for the unrestricted complementary sum. This follows by the same expansion in §2, counting the inner variable in a reduced class; the uniform error gains at most fixed powers of $L$. Summing the $v$ classes leaves the factor $\sum_u\xi(u)/\varphi(c_0)$. The original $q$ center has the same division into unit classes and therefore the same factor. This proves the assertion for these actual periodic signs. The argument as written does not assert uniformity for power-sized $c_0$, and does not turn a nonperiodic long-divisor sign into a periodic one.
