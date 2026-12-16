@@ -186,3 +186,31 @@ The first follows by the ordinary prime upper bound on $O_B(1+\log L)$ dyads. Fo
                          =o(H/r).
 ~~~
 All long proper powers remain negligible with the polynomial mask by the same fixed divisor bounds as before. Summing the squared row errors with weight $r$ proves the assertion. A prime right argument already has zero residual identically. This new reduction does not estimate the fixed-$N$ signed correlation of the remaining unique-prime branch, and does not yet give the target variance bound.
+
+
+## Two angular regions cancel after marking a left prime
+
+Work in the unique-right-prime representation above, with the same one-sided polynomial $W(k)$ supported on divisibility labels $t\le N^\eta$, $\eta<.0005$. One may take the left cutoffs $V=N^{.002}$ and $U=N^{.005}$: the preceding initial and weighted removals only improve at this lower $U$. Mark a genuine left prime $q>U$ dividing $k$ and the genuine right prime $p>U_*$. Restrict to dyads $P,Q$ for $p,q$ where $p<m$ and $q<k$ by fixed power margins. For either of the two strict conditions below, the entire signed marked dyad contributes $o(H)$ in the weighted row norm:
+~~~math
+\begin{array}{ll}
+\text{short product:}&
+       P Q\, V N^\eta \le N^{.58-\rho},\\
+\text{long reflected prime:}&
+       N^{.42} Q\,V N^\eta \le P^{1/2}N^{-\rho},
+\end{array}
+~~~
+where $\rho>0$ is fixed. The estimates have enough logarithmic margin to sum over dyads in either closed region. No estimate for the band between these conditions is inferred.
+
+For the proof, the exact left contribution of $q$ is
+~~~math
+           -\log q \,1_{q\mid k}\sum_{\substack{d\mid k\\d\le V}}\mu(d).
+~~~
+This follows by taking complementary divisor terms in the full Möbius sum of $k/q>1$; $q>V$ so the short divisor sum is unchanged if $k$ is replaced by $k/q$. The right contribution is $-\log p\,1_{p\mid m}$ because $V_p=1$ and $m/p>1$. In taking either marked dyad one can temporarily allow all the right labels in it: the already bounded double-label mass remains negligible since the sum of absolute left marked weights is bounded by $\tau(k)\log k$, just as in the preceding upper sieve. Let $h=[d,t]$, where $t$ is one of the squarefree labels of $W$. As $q>V,N^\eta$ and $p$ is much larger than both $Q$ and $VN^\eta$ in the displayed regions, the true short system is $q h\mid k$, $p\mid m$. All nonzero terms are primitive and carry the original radial and divided logarithmic weights. They may be treated by partial summation on the actual interval.
+
+For the short product region, count in the forced progression modulo $pqh$, retaining $(k,N)=1$. The integral has density $1/(pqh\mathcal A(N))$ for the admissible labels; the rounding per term costs $N^{o(1)}$. The number of $(p,q,d,t)$ has the required $P Q V N^\eta$ bound. For each fixed $t$ split $d=g d'$ with $g=(d,t)$, so that $g\mid t$, $(d',t)=1$, and $h=td'$. In the remaining signed main term the $d'$ sum is the harmonic Möbius sum over integers coprime to $tN$, with cutoff $V/g\ge N^{.002-\eta}$. It is smaller than any fixed inverse log power by §1; all other coefficients cost only fixed log powers after harmonic summation. This estimates the actual complete marked dyad rather than a positive part of it.
+
+For the long reflected prime region freeze $c=m/p$, and count the prime $p$ in the actual reduced class $N\overline c\bmod r q h$. If $(c,rqh)>1$ there is no primitive contribution. At scale $P$ the maximal Bombieri–Vinogradov theorem applies to the moduli $rqh$ with the displayed fixed reserve. In using it sum over the literal row primes as well as $q,h$; the number of ways to obtain a modulus, with the other short divisor parameters, is bounded by fixed divisor powers. As in the initial Type I removal these powers are absorbed by interpolation with the trivial progression estimate and divisor moments. The weight on $p$ is handled by partial summation and the $\log p$ factor by the prime progression theorem in its logarithmically weighted form. There are $O(N/P)$ possible $c$ on a dyad; the total absolute discrepancy over all rows is therefore $O_M(N L^{-M})$ for any fixed $M$. Excluding primes $p\mid N$ costs a power here: there are $O(1)$ of such primes per dyad and $O(N/P)$ possible sites per row for each, with divisor-bounded weights.
+
+The exact density of the reduced class now gives $1/\varphi(rqh)$ rather than $1/(pqh)$. For fixed $r,c,q,t$ again split $d=g d'$. The factor from $h$ is $1/(\varphi(t)\varphi(d'))$; the coprimality condition on $d'$ is with $cNtrq$. The harmonic sum of $\mu(d')/\varphi(d')$ with cutoff $V/g$ is still smaller than any fixed inverse log power, uniformly in these coprimality conditions. Indeed its coefficients are the Dirichlet convolution of $\mu(n)/n$ with a multiplicative function having local coefficients $-1/(p^j(p-1))$ at $p^j$, $j\ge1$ (with the excluded primes suppressed). These coefficients are absolutely summable even with a fixed small positive power of $n$. Split their convolution at the square root of the harmonic cutoff and use the uniform coprime $\mu(n)/n$ estimate of §1. This controls the main term. The trivial bound on either actual or centered row contributions is $X$ times a fixed power of $L$: for the actual sums use fixed divisor moments with short forced-divisor decompositions as in the rough-transfer note, and for the centered sums use $1/\varphi(rqh)$ and harmonic divisor summation. Thus the summed absolute errors convert to the stated weighted row norm. Alternatively a divisor $N^{o(1)}$ bound on individual weights suffices for the power-small exceptional sets, but not for this conversion of inverse-log errors.
+
+For example, taking $\eta=.0001$, the short-product argument covers $p$ from the near-square cutoff to $N^{.54}$ with $q\le N^{.036}$, while the long-prime argument covers $p\in[N^{.91},N^{.98}]$ with $q\le N^{.030}$. Both statements require $q>U$. The explicit powers refer to the genuine primes, not to the auxiliary completed moduli. These are signed deletions for the new representation at the same target and do not lower the published global variance upper bound.
