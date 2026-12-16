@@ -808,3 +808,31 @@ In particular, after dyadic subdivision the remaining task is an estimate for a 
                           \qquad |A|,|C|\le \tau_{O(1)} ,
 ~~~
 where $A,C$ are the signed tuple coefficients just described, not arbitrary independently chosen majorants substituted into the identity. Both product variables are also at most $O(B/P)$ on the dyad. A power-saving estimate for these balanced weights in the original fixed-target row sum, with the correct progression centers, would finish the outer-weight step of this box. No such estimate is derived by the convolution identity; it leaves the dense joint arithmetic rather than proving the full box or the global $.539$ bound.
+
+
+## Bilinear outer factors: a whole-band determinant deletion
+
+The balanced outer product is $b=mn$ with both factors at least $N^{.048}$. On each dyad choose the shorter factor as $m\asymp M$ (so $M\ll N^{.30}$ on the representative scale), and write $n\asymp L$, $ML\asymp B$. The true tuple coefficients are kept. A first Cauchy in $n$ exposes a joint determinant with **both actual shorter factors still present**. Its near-zero range can be deleted through the whole natural unit frequency band, uniformly over all these balanced dyads.
+
+Specifically, dualize the row signs before applying Cauchy in $n$. The squared norm factor for the actual coefficient of $n$ is at most $L N^{o(1)}$, by its fixed-order divisor bound. The remaining comparison is the square of the real sums over $r,d,m,v$ for $rd\mid\Theta-nmv$. Write $U=MV$ and group $u=mv$ just for elementary counting. On the original central support $\Theta-nu$ is positive and nonzero. At fixed $n,u$ the labels $(r,d)$ and product splittings $u=mv$ have divisor-bounded multiplicity. A common row prime forces $u_1\equiv u_2\bmod r$, which now need not imply equality, but costs at most $O(1+U/R)$ choices of $u_2$ per $u_1$. Its contribution relative to $(BV)^2\asymp(LU)^2$ is $N^{o(1)}(1/U+1/R)$. For $g=(d_1,d_2)>G$ both $u_i$ lie in one class modulo $g$, and $U>D$ by a fixed margin. The same physical counting gives $N^{o(1)}/G$ after normalizing. These estimates do not require cancellation of either product coefficient.
+
+In the distinct-row, small-$g$ part let $c_i=r_i d_i/g\asymp C_0=A/g$. Poisson in $n$ has natural dual length $P_g\ll N^\kappa A^2/(Lg)$ and overall Cauchy and completion factor $O(L^2/(g C_0^2))$. On the full unit band $(p,c_1c_2)=1$ of this dual index $p$, the common residue of the products $u_i\bmod g$ gives at most $g$ choices. At a fixed common residue, the cofactor $v_i$ lies in one class modulo $g$, determined by the actual $m_i$ (a unit modulo $rd_i$ on an admissible term). Completing both $v_i$ sums as before gives amplitudes $O(V/(g C_0))$ and nonzero indices $0<|j_i|\ll J_0$, where $J_0=N^{O(\kappa+\gamma)}A/V$. The local complete sums have first argument $j_i\bar g$ and second argument $p\Theta\overline{g c_{3-i}m_i}$ modulo $c_i$. The original cofactor and label phases remain unchanged. Both complete sums have Weil bounds $N^{o(1)}\sqrt{c_i}$ because their second arguments are units.
+
+Where both $m_i$ are units modulo $c_1c_2$, scaling the two Kloosterman arguments by inverse factors and applying CRT gives the joint first index
+~~~math
+        \bar g\, (j_1c_2m_2+j_2c_1m_1)\,\overline{m_1m_2}
+                                  \pmod{c_1c_2},
+~~~
+and joint second index $p\Theta\bar g$. No such mutual unit requirement is needed for the estimate below, which can use the two local Weil bounds. Define the literal integer determinant $\Delta=j_1c_2m_2+j_2c_1m_1$. Then the full range $|\Delta|\le T$ in this nonzero-$j_i$ unit band contributes, relative to $(BV)^2$, at most
+~~~math
+                  N^{O(\kappa+\gamma)+o(1)}\,\frac{A T}{\Theta}.
+~~~
+This holds throughout the stated shorter-factor sizes, and $T=N^{.390}$ in particular saves a power. Neither the outer $n$ signs nor the residual wide determinant sums can be recovered from this estimate alone.
+
+Here the important point is to count the determinant as a lattice equation rather than freezing one modulus and paying an unconditional added $1$. Put $a=j_1m_2$, $b=j_2m_1$ and $d_0=(a,b)$ in absolute value. The zero value $\Delta=0$ is impossible: since $(c_1,c_2)=1$, it would force $r_1\mid j_1m_2$, but each factor is strictly smaller than $r_1$ by a power. For each nonzero multiple of $d_0$ of magnitude at most $T$, the line $a c_2+b c_1=\Delta$ has at most $O(1+C_0 d_0/\max(|a|,|b|))$ points on the modulus box, from the exact integer step along that line. Since $\max(|a|,|b|)\ll M J_0<C_0$ by a power for small $G$, the $1$ is absorbed. There are $O(T/d_0)$ nonzero multiples, or none. Hence for fixed $m_1,m_2,j_1,j_2$ the modulus count is
+~~~math
+                O\!\left(\frac{C_0 T}{M\max(|j_1|,|j_2|)}\right).
+~~~
+Summing the two $j$ indices and the $O(M^2)$ shorter-factor pairs gives $O(M C_0 J_0 T)$ tuples, up to divisor-bounded label multiplicities. This does not trust independence of those factors or discard their unit restrictions in any lower estimate.
+
+Finally take the absolute bound on this support only: multiply the tuple count by $g$ residues, $P_g$ frequencies, the two cofactor amplitudes, the Cauchy and Poisson factor, and the joint square-root modulus $O(C_0 N^{o(1)})$. Division by $(BV)^2\asymp(M L V)^2$ gives $N^{o(1)}P_g J_0 T/(M g^2 C_0^2)$ for fixed $g$. Substituting $P_g,J_0,C_0$ and $MLV\asymp\Theta$, then summing $g$ harmonically, proves the asserted bound. The zero cofactor slices, other nonunit sectors, and especially the dense nonresonant primitive joint sum are not settled by this particular deletion.
