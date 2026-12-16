@@ -122,3 +122,38 @@ For $|t|\le (\log x)^K$ with $K$ fixed, one has $C_1(t)\ge-o(S)$ and $C_2(t)\le 
 Since $\sum_{t\ll D}t^{-1}(1+\log(2D/t))^{-1.20}\ll1$ (extend the bounded treatment of $D/t\asymp1$ if the dyad constants require it), the equal-slope diagonal of the smooth **integer**-row extension is now $O(BV)$ instead of $O(BV(\log N)^\alpha)$. Before the final Cauchy on the outer coefficient, this gives $O(BV^2/\log R)$ from occupancy. It is a strengthening of the calculation, still not a net gain over the elementary dyadic pairing benchmark.
 
 One can save a further prime-density factor up to $\log\log N$ by choosing the nonnegative extension on the integer rows with a small Selberg upper-sieve weight $\nu(r)=(\sum_{d\mid r,\ d\le z}\lambda_d)^2$. Support its squarefree coefficients on $(d,\Theta)=1$, take $z=N^{\eta}$ for a sufficiently small fixed $\eta>0$, and take $\lambda_1=1$. It equals one on the genuine large prime rows. The usual finite quadratic minimization gives main mean $1/G(z)$ with $G(z)=\sum_{j\le z,(j,\Theta)=1}\mu^2(j)/\varphi(j)\gg \log z\cdot\varphi(\Theta)/\Theta$, by squarefree inclusion and partial summation over $j\ge\sqrt z$. The error in summing this weight on the smooth row dyad costs $z^{O(1)}/R$ after dividing by $r$; for example the crude $|\lambda_d|\le d$ suffices. Hence the equal-slope contribution multiplied by occupancy is $O(BV^2\log\log N/(\log N)^2)$. For unequal slopes, expand the short Selberg weight after opening the square and substitute $r=[d,e]r'$ in each term. The fixed spectral level becomes $h[d,e]$, which is still coprime to $\Theta$; the total modulus, Bessel scale and numerator scales are unchanged, and the two large-sieve length ratios do not increase. The cost $z^{O(1)}$ is absorbed by taking $\eta$ inside the strict spectral power margin. Thus the final bounded-coefficient dyadic pairing is $O(BV\sqrt{\log\log N}/\log N)$ by this variant. It **still does not improve** $O(BV/\log R)$ from absolute counting. Its role is to isolate the remaining diagonal loss accurately, not to book a deletion against the full far term.
+
+
+## A prime-dilation test of the remaining outer Möbius correlation
+
+It is possible to introduce the actual outer $\mu(b)$ by a prime-dilation identity with a rigorously small error on the **physical incidence measure**. But if the subsequent estimate uses only same-row covariances, it encounters a new diagonal at the natural scale. In particular the existing unequal-slope spectral saving is not enough for this use of prime dilations.
+
+Let $a_b^+$ denote the positive physical incidence on a fixed enclosing smooth rectangle, obtained by replacing the inner and row weights by nonnegative bounded majorants. Its total mass is $O(S_0)$ for $S_0=BV/\log R$ by the original progression count. Take a wide subpower prime set $\mathcal P$ in
+~~~math
+       \exp((\log\log N)^K)\le p\le
+                              \exp((\log\log N)^{2K})
+~~~
+with fixed $K>1$, omitting $p\mid N$, and set $\omega(b)=\sum_{p\in\mathcal P,\ p\mid b}1$ and $\lambda=\sum_{p\in\mathcal P}1/p$. Then $\lambda\to\infty$ by the prime harmonic sum; removing the primes of $N$ costs $o(1)$ by their size.
+
+For $s=1,p,p^2$ or $pq$ from this prime set, count the progression $s\mid b$ against $a_b^+$. For a label modulus $c=rd$ coprime to $s$, put $b=s z$ and complete $z$ on its class modulo $c$. The zero main term is $B\widehat W_b(0)/(s c)$ times the cofactor unit mass, precisely $1/s$ times the corresponding mass for $s=1$. A label with $(s,c)>1$ contributes nothing because $\Theta$ is a unit modulo $c$. The mass omitted in the main coefficient before dividing by $s$ is $O(S_0\sum_{p\mid s}1/p)$: such a $p$ is smaller than the literal row primes, so it divides $d$ and costs $O(D/p)$ labels. For the nonzero dual terms use the incomplete inverse bound $N^{o(1)}\sqrt c\sqrt{(j,c)}$ in the $v$ sum. The $z$ weight has coefficient $O((1/s)(1+|j|/s)^{-C})$ on this rectangle. Summing the gcd factors over nonzero multiples gives $O(s N^{o(1)})$ before $1/s$, hence a total error $O(N^{.90+o(1)})$ over all labels for each $s$. The same argument covers the case $s=1$ and exact cofactor unit masks.
+
+Expanding the variance and using these local densities now gives
+~~~math
+        \sum_b a_b^+(\omega(b)-\lambda)^2
+                         \ll S_0\lambda+N^{.90+o(1)} .
+~~~
+In fact the common leading mass has exactly the independent Bernoulli variance $\lambda-\sum_{p}p^{-2}$. Unit-sector omissions contribute at most $O(S_0(1+\lambda)\sum_p p^{-2})$; summing the completion errors over the subpower number of prime pairs remains $N^{.90+o(1)}$. The same progression count shows that the total positive mass weighted by $\sum_p1_{p^2\mid b}$ is $O(S_0\sum_p p^{-2}+N^{.90+o(1)})$.
+
+Let $F(b)$ be the actual signed row aggregate, so $|F(b)|\le a_b^+$ after choosing the enclosing weights. Weighted Cauchy replaces $\lambda\sum_b\mu(b)F(b)$ by $\sum_b\omega(b)\mu(b)F(b)$ with error $O(S_0\sqrt{\lambda})+o(S_0)$, and the square-divisibility bound permits the exact prime identity $\mu(pn)=-\mu(n)$ apart from negligible terms. Thus the remaining question is to obtain $o(S_0\lambda)$ for
+~~~math
+                          \sum_{p\in\mathcal P}\sum_n
+                                              \mu(n) F(pn) .
+~~~
+This derivation uses the true signed outer weight; it has not invoked an unweighted orthogonality criterion for bounded sequences after rescaling them by a divisor bound.
+
+At fixed literal row $r$, the same-row covariance of $P_r(pn)$ and $P_r(qn)$ with distinct subpower $p,q$ forces $p v_1=q v_2$ on unit incidences, since the two sides are below $r$ by a fixed power. Hence $v_1=q w,v_2=p w$, and the two congruences act on the same actual $\Theta-pqnw$. By contrast the $p=q$ term retains the full length $V$ of a single cofactor, not $V/p$. This distinction creates the following obstruction to using only same-row covariances. For comparable primes $p,q\asymp P$, the variable $n$ has length $O(B/P)$ and the union of occupied rows has the available upper scale $(P/\log P)V/\log R$. Even if the same-row off-diagonal covariance were negligible, its diagonal has the natural budget
+~~~math
+               \sum_{p\asymp P}\sum_{r,n}|P_r(pn)|^2
+                        \ \lesssim\ \frac{BV}{\log R\log P}
+~~~
+at the scale needed here, not an additional factor $1/\log P$ smaller. Combining this budget with the length and union occupation in Cauchy gives $BV/(\log R\log P)$ for the block, exactly its harmonic share of $S_0\lambda$. Thus a bound of this quality supplies no saving for the requested signed sum. One cannot charge the diagonal only its individual occupation after Cauchy on the whole union: vectors with disjoint supports for different $p$ can have zero same-row cross covariance while their scalar products with one common row sign vector all align. This is a limitation of that proposed comparison, not a lower bound on the true Möbius correlation. The next requirement is either a distinct-row and distinct-prime estimate with the actual signs or a different way of avoiding this diagonal.
