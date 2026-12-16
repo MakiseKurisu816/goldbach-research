@@ -6,7 +6,7 @@ In the genuine balanced Type II lattice one can take the absolute row norm by du
 
 ## Actual input and the original center
 
-Use the [original completion](balanced-type-ii-completed-nonzero-modes.md) in the two logarithm branches $e=f=1$, with genuine primes $r\asymp R=N^{.41}$ and $d\asymp D=N^{.19}$ on the left, and $b\asymp B=N^{.60}$ on the right. Write $A=RD$. Fix the primitive index $h\mid N$, $h\le N^\gamma$ with small $\gamma>0$, and put $\Theta=N/h$, $V=\Theta/B$. The primitive lattice $rdh z+bv'=N$ gives $h\mid v'$ because $(b,N)=1$. Hence the physical equation is
+Use the [original completion](balanced-type-ii-completed-nonzero-modes.md) in the two logarithm branches $e=f=1$, with genuine primes $r\asymp R=N^{.41}$ and signed integers $d\asymp D=N^{.19}$ on the left, and $b\asymp B=N^{.60}$ on the right. Write $A=RD$. Fix the primitive index $h\mid N$, $h\le N^\gamma$ with small $\gamma>0$, and put $\Theta=N/h$, $V=\Theta/B$. The primitive lattice $rdh z+bv'=N$ gives $h\mid v'$ because $(b,N)=1$. Hence the physical equation is
 ~~~math
                         rd z+bv=\Theta,\qquad v\asymp V.
 ~~~
@@ -107,3 +107,30 @@ Use Cauchy over $n,t_1,t_2$, and then sum the $O(g)$ common residue classes. The
                 \ll N^{o(1)}\frac{B^2 M_g V}{g(k_1k_2)^2}.
 ~~~
 Here $t_i$ determines the original label $c_i$ once $k_i$ is fixed and the number of allowed factorizations is divisor-bounded. The sum of $(k_1k_2)^{-2}$ over $k_1k_2\ge J$ is $O((1+\log J)/J)$. Hence the entire high-gcd subtotal costs, relative to $(BV)^2$, at most $N^{\kappa+o(1)} A^2/(\Theta J)$ after summing $g$. At $J=N^{.210}$ this is a power saving for small $\gamma,\kappa$. The part left by this comparison is therefore distinct-row, small common left gcd, high-frequency, and has $k_1k_2<N^{.210}$ after the row-prime deletions. Nothing here bounds the common case $k_1=k_2=1$.
+
+## Separate frequency norms lose a power even on full units
+
+The previous deletions do not make separate frequency Cauchy–Schwarz effective. On a legitimate family of the remaining label pairs, that particular upper majorant has size at least
+~~~math
+                         (BV)^2 N^{.20}(\log N)^{-C}
+~~~
+for a fixed $C$. This is a lower bound on the **majorant**, not the signed cross-row sum and not a counterexample to Goldbach.
+
+Take $h=g=1$ on the displayed scales. On each side choose genuine distinct primes $r_i\asymp R$, $d_i\asymp D$, all not dividing $N$, so that $c_i=r_i d_i$ and the two moduli are coprime. There are $\gg A^2/(\log N)^C$ such ordered label pairs in fixed interior subintervals, by the prime number theorem. These choices use $\mu(d_i)=-1$, so they are present with their actual nonzero coefficients. Take a separated subbox with nonnegative smooth weights positive on fixed interiors, and $|\varepsilon_r|=1$. The first $b$-Cauchy scalar is $\gg B/(\log N)^C$ even counting only prime $b$ in an interior. Use an enclosing $b$-weight supported in a sufficiently narrow fixed-width interval about $b/B=1$. Its transform has magnitude bounded below at all $mB/(c_1c_2)$ for $1\le m\le\max(c_1,c_2)$: multiplying by the unit phase corresponding to the midpoint, its real part is bounded below by a fixed multiple of the integral of that weight. All these frequencies lie in the allowed completion range after the usual small upper reserve.
+
+For $j\ne i$ let
+~~~math
+        S_i(m)=\sum_{v\asymp V,\ (v,c_i)=1}
+               W_v(v/V)e_{c_i}(mN\overline{v c_j}) .
+~~~
+On a complete period in $m$ modulo $c_i$, Parseval gives $c_i\sum_{(v,c_i)=1}|W_v(v/V)|^2\gg A V$. The $v$-inverses are distinct as $V<c_i$, and removing the two prime divisors of $c_i$ costs only a small fraction of the $v$-interval. To discard multiples of a prime $\ell\mid c_i$ from this moment, use Parseval modulo $c_i/\ell$, with at most $O(1+V/(c_i/\ell))$ collisions in the $v$-residues. The loss is $O((c_i/\ell+V)V)=o(AV)$. On the remaining own-unit frequencies the [incomplete Weil estimate](https://pmc.ncbi.nlm.nih.gov/articles/PMC1079093/) gives $|S_i(m)|^2\ll A N^{o(1)}$. Frequencies up to $N^{.390}$ and multiples of the other row prime $r_j$ therefore each remove $o(AV)$ from a period.
+
+The other short prime $d_j$ can also be excluded for almost all pairs. Write $m=d_j n$, $n\ll R$, so its phase in $S_i$ is $e_{c_i}(nN\overline{r_j v})$. At fixed $c_i,d_j$ sum these squared values over $r_j\asymp R$, $n\ll R$ with $(n,c_i)=1$; enlarge the $r_j$ range to integers coprime to $c_i$ for the upper bound. The ratio argument of the preceding section, with both ratio lengths $O(R)$ and modulus $c_i$, gives $O(N^{o(1)}(R^2V+A^2))=O(N^{o(1)}R^2 V)$. In detail, ordinary ratio residues have multiplicity $O(R^2/c_i)$ and are bounded by Parseval, while the exceptional slopes give $O(c_i)$ pairs and the same Weil bound as above. Compared with the total scale $(R/\log N)AV$ over the actual opposite prime rows, this is a saving of $N^{-.19+o(1)}$. Markov's inequality in both orientations leaves a proportion tending to one of the genuine label pairs for which removing opposite short-prime divisibility costs $o(AV)$ on both legs.
+
+Thus on the common set $N^{.390}<m\le\max(c_1,c_2)$, $(m,c_1c_2)=1$, **each separate** second moment is $\gg AV$. This set survives the previous low and high-gcd deletions. Applying Cauchy in $m$ on a fixed label pair with the absolute transform weight, then summing the resulting nonnegative majorants over pairs, has size at least
+~~~math
+        \frac{B^2}{A^2(\log N)^C}\,
+                    \frac{A^2}{(\log N)^C}\, AV
+                    \gg (BV)^2 N^{.20}(\log N)^{-2C}.
+~~~
+The two separate norms need not be large on the same frequency, and the argument places no restriction on the relative phases of their summands. It pinpoints the missing ingredient: a joint estimate in the frequency and label pair, or cancellation across pairs, rather than another estimate of either separate norm.
