@@ -81,3 +81,16 @@ The same sieve can evaluate the analogous centered sum over **unrestricted** rou
 ## 4. A shorter combined-parity construction of the zero-core projector
 
 There is also a direct sharp-cutoff route to the same zero-core centered target, with a **different** sharp cutoff $T_*=N^{1/2+V^{-1/2}}$. Insert $z$-roughness on the left before the exact long/short split; this leaves every central genuine prime unchanged. In the projected long term both factors $v,w$ of $k$ are $z$-rough and $v\le k/T_*$. For fixed $v$ insert the same upper/lower sieve only on $w$, at level $N^{V^{-1/2}/3}$, so the combined modulus stays below $N^{1/2-V^{-1/2}/2}$. There is no intermediate core to enumerate. The same absolute product BV and the signed rough harmonic scalar (including its unit atom) give negligible actual and model long moments. The original unprojected center is unchanged on the true prime source; this proves the combined-parity projector directly. It is an alternative proof of the reduction, not permission to sum earlier sharp-cutoff even deletions into the new ledger.
+
+## 5. Raising the rough floor in the same average
+
+The zero-core projector is not limited to the first chosen $\beta$. Keep the **same** averaged cutoff and set
+~~~math
+ \nu=\frac{\Delta}{(\log V)^{3/2}},\qquad z_*=N^\nu,\qquad
+ \epsilon_*=\frac{\Delta}{(\log V)^{3/8}} .
+~~~
+Insert $z_*$-roughness directly on the left before the exact long/short split. This leaves every central genuine prime unchanged. The signed long moments of this projected statistic are again $o(\mathcal H_N)$ both for actual $A$ and for its physical model. Thus in the combined-parity centered statistic the older floor $z$ may be replaced by $z_*$, without any debit, even though $\nu/\beta\longrightarrow\infty$. One need not count the intervening core primes and no absolute bound on their contribution is implied.
+
+Indeed the bump mass below $\epsilon_*$ is $\ll\exp(-c(\log V)^{3/2})$, which wins against the $V$-power costs from the same positive two-form count. Above it the long-divisor variable $v$ is at most $N^{.5-\epsilon_*}$; the one-dimensional rough upper/lower replacement on $w$ at level $N^{\epsilon_*/3}$ stays within the old absolute product BV range, while its sieve parameter is $\gg(\log V)^{9/8}$. The exponentially small relative gap again beats every fixed power of $V$. For the model, first use largest-prime weighted BV to scalarize $R_Y$ and then apply the ordinary integer rough sieve in $w$. The common scalar moments in both cases have the $\mu_{z_*}(v)/v$ cumulative Dickman factor; at polynomial scales $1/\nu\gg V^{1/4}$, and the factorial decay beats all remaining $V$-power factors. All weight and unit arguments are as in sections 1–3. Comparing with the earlier projected statistic is legitimate by comparing their negligible long moments against the **same unchanged prime source**, not by adding their sharp-cutoff sector charges.
+
+After this change the same prime-exclusion obstruction persists, now for $z_*$-rough composite left integers. Raising the roughness floor does not by itself bound their centered contribution.
