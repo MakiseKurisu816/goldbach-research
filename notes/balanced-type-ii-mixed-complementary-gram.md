@@ -114,3 +114,65 @@ $\sqrt{(UF_1)(VF_2)}\ll A N^{O(\gamma+\kappa)}$ at the natural cutoffs. With the
               \frac{N A C K}{\ell} N^{o(1)+O(\gamma+\kappa)}
 ~~~
 before summing the small primitive divisors and the divisor mask. With $A=N^{.60}$, $C=N^{.35}$ and $K=N^{.04}$, the exponent is $1.99$ up to those reserves. The proof permits arbitrary untranslated or translated packets of that cardinality and either full primitive-conductor regime. If one requires $r\nmid T$, the terms with $r\mid T$ in the corresponding packet can be subtracted using the absolute deletion in §3; likewise remove $T=0$ by §2. No multiplication by the count of all possible packets is justified; at the natural $c'$ cutoff, the full frequency length may have exponent $.44$, and remains uncontrolled.
+
+## 6. Conditional Parseval extends the packet width to exponent .10
+
+The previous estimate pays for every frequency of a selected packet in absolute value. A second mean square, conditional on the residue at the literal row prime, makes the cost proportional to the square root of the packet size for the remaining frequency factors. At the parameters of §2 one may remove any packet of cardinality
+~~~math
+                        K\le \ell N^{.10-\delta}
+~~~
+for fixed $\delta>0$, with a power saving (take the divisor and smoothing reserves sufficiently small). The packet may still depend on $(r,d_1,d_2,h_1,h_2,\ell)$, but not on $Q,y,n_1,n_2$. This is not a bound for the whole $.44$ frequency range.
+
+### Conditional norm for each smooth frequency factor
+
+Use the notation $B_{rd}$ of §5. Write $F=N^{f-t}$ up to arbitrarily small reserves, with natural $f=.20$ and $Q=N^{.25}$ on the first side, or $f=.35$ and $Q=N^{.40}$ on the second. For now assume $0\le t<.11$. Put $V_0=N^{.125-t}$ and restrict the smooth $n$ sum to $(n,d)\le V_0$. Since $|n|<r$, this is also $(n,rd)\le V_0$. Denote the restricted factor by $B_{rd,\mathrm{good}}$. For each fixed $r$ and each nonzero $z_0\bmod r$ we claim
+~~~math
+       \sum_{d\asymp D}\frac1d
+            \sum_{\substack{z\bmod rd\\z\equiv z_0\bmod r}}
+                      |B_{rd,\mathrm{good}}(z)|^2
+                       \ll N^{o(1)+O(\kappa+\gamma)} D F Q .
+~~~
+Here and below $\kappa,\gamma$ account for small reserves and retain strict power margins. It is enough to prove the estimate for each separated component with a smooth scaled $n$ weight; this is how the original completion amplitudes occur, even though the restriction $(n,d)\le V_0$ is not smooth.
+
+To prove the claim, take the full smooth $n$ sum first and write $z=z_0+rj$, $0<z_0<r$. Poisson summation in $n$ expresses the full factor as a sum with scalar $F$ over $q\sim Q$ and $y$ with $q y\equiv -z_0\bmod r$, and remaining condition
+~~~math
+       j+\frac{q y+z_0}{r}\equiv0\bmod d .
+~~~
+The smooth weight is the transformed $n$ weight at $y F/(rd)$ (a harmless choice of Fourier sign fixes the sign of $y$). Truncate $|y|\ll N^\kappa rD/F$. The integer $s=(q y+z_0)/r$ then has size $O(H_0)$, $H_0\asymp N^\kappa QD/F$. The Fourier projection in $j\bmod d$ to indices with gcd at most $V_0$ selects exactly the desired $n$ labels, since $q$ is a unit modulo $d$. This projection is applied after Poisson to their full smooth sequence.
+
+Expand $(q,d)=1$ by divisors $k\mid d,q$, and use divisor Cauchy over $k\mid d$. The remaining masks such as $(q,N)=1$ are allowed. The dependence of the smooth transform on $d$ can be separated by Fourier expansion in the scaled dyads, with only reserve losses. For each fixed $k$, the resulting sequence $w_k(s)$ is supported on a single residue class modulo $k$ because $q y=rs-z_0$ and $r>2D$. This integer product never vanishes. There are at most divisor-bounded many pairs $q,y$ at an actual $s$, so
+~~~math
+                         \sum_s |w_k(s)|^2\ll N^{o(1)} H_0/k ;
+~~~
+we used $H_0>2D$ by a power here. All additional weights from the separated smooth functions obey this same bound with the reserves.
+
+Normalized Parseval in $j$ gives the factor $F^2/d^2$. Group the kept additive indices by their gcd $v_0\le V_0$ with $d$, producing reduced frequencies of denominator $d/v_0\asymp D/v_0$. For fixed $k,v_0$, one can drop $k\mid d$ in the nonnegative large-sieve sum. The additive large sieve at that denominator scale gives $O(H_0+D^2/v_0^2)$ times $\sum_s|w_k(s)|^2$. Summing $v_0$ costs $O(D^2)$ because
+~~~math
+        H_0 V_0\ll N^{.365+O(\kappa+\gamma)}<D^2=N^{.38}.
+~~~
+Summing $k$ harmonically now gives the claimed bound $F^2 H_0 N^{o(1)}\ll D F Q N^{o(1)+O(\kappa+\gamma)}$. This argument averages in the complementary divisor, not the target.
+
+### Apply it jointly to the selected dual frequencies
+
+First discard the full pairs with $g>G=N^{\delta/4}$ using §4. For either factor with $t\ge.11$, the global mean square in §5, compared with the natural scale, gains $N^{-.11+o(1)}$ in that squared norm. In a dyad with $t<.11$, the complementary part $(n,d)>V_0$ has global mean square
+~~~math
+             \ll N^{o(1)}
+                  (A^2 QF/V_0+(QF)^2).
+~~~
+This follows from the $v$ sum in §5 restricted to $v>V_0$. Compared with $A^2 Q N^f$, it saves at least $N^{-.125+o(1)}$ up to reserves, because $F/V_0=N^{f-.125}$ and the second term has more slack. For any such short dyad or large-gcd component on at least one side, the original $K$-linear estimate consequently makes the packet negligible (the square root gains at least $.055$ against the exponent $2.05$).
+
+For the remaining two good factors, use Cauchy and normalized additive Parseval across the actual packet of $m$ before taking absolute values of the $x$ summands in the Kloosterman expansion. Since the natural range $|m|\ll \ell L N^\kappa/C$ has only $N^{O(\kappa)}$ representatives of each residue modulo $L$ ($\ell\ll C$), the normalized $m$ sum costs at most
+~~~math
+       N^{O(\kappa)}\sqrt K
+        \left(\frac1L\sum_{x\bmod L}^{*}
+                   |B_{r d_1,\mathrm{good}}(\lambda_1 \bar x)
+                     B_{r d_2,\mathrm{good}}(\lambda_2 \bar x)|^2\right)^{1/2},
+~~~
+where $\lambda_i=(N/h_i)\bar\ell$ is a unit. Separate the smooth amplitudes as in §5 before this step, so that the two factors inside the last sum are independent of $m$ in each component. Conditioning on $x\bmod r$, the two inverse arguments occupy their fixed nonzero classes modulo $r$; their class labels are independent of $d_i$ when $r,h_i,\ell$ and that residue of $x$ are fixed. The CRT lift into the pair of moduli $rd_1,rd_2$ is injective on the compatible pairs. Enlarging the normalized nonnegative sum to all pairs in the two fixed classes costs a factor of at most $g$ in the squared norm, since $L=r d_1d_2/g$.
+
+Now sum the square roots over the left divisor pairs by Cauchy, use $g\le G$, and use the conditional estimate on both sides. For each $r$ the cost before the $\sqrt K$ is
+~~~math
+                   \ll N^{o(1)+O(\gamma+\kappa)}
+                          D^2\sqrt G\,\sqrt{F_1 U F_2 V}.
+~~~
+The prefactor of §5 then gives $NAC\sqrt{GK}/\ell$ up to those reserves. At $K\le\ell N^{.10-\delta}$ and $G=N^{\delta/4}$, this is at most $N^{2-3\delta/8+o(1)+O(\gamma+\kappa)}/\sqrt{\ell}$, apart from fixed log-power costs. Choose the reserves smaller than the available margin and sum the divisor indices. The deletions of §2 and §3 allow the same packet to be restricted to both indices nonzero and units at $r$, using their absolute bounds on the excluded indices. The gain does not cover a union of arbitrary many such packets.
