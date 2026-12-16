@@ -205,3 +205,38 @@ On $0<|n|\le H$ in each surviving mask-expansion term, the composite [Estermann 
           \ll N^{O(\kappa)+o(1)}R^2(V/A)^2 D^2 B J_0^2 H.
 ~~~
 Here $\sum_{s_1,s_2\ll B}[s_1,s_2]^{-1/2}\ll B$ follows by gcd decomposition, $\sum_{x\le X}x^{-1/2}\ll\sqrt X$, and $\sum_g g^{-3/2}<\infty$. This proves a corrected short range $H=N^{.19}$ for small reserves. It does not imply the former $.38$ cutoff, and the earlier joint-gcd cutoff is not asserted. For typical $s_i\asymp B$ with small common divisor and $l=1$, the main dual scale is $B^2/R\asymp N^{.79}$. Nonzero frequencies there, with the actual numerators $-(j_i\Theta/k_{0,i})\bar d_i$, still need a signed joint estimate. The corrected reductions do not yield a net dyadic pairing saving or the global Goldbach bound.
+
+
+## What the true outer signs become on the reduced moduli
+
+There is an exact signed regrouping of the corrected reciprocal series that keeps the full $j$ range. It distinguishes genuine cancellations in the coefficient of a reduced fraction from a bound for the remaining sum over different reduced denominators.
+
+For each nonzero $j$ and squarefree outer $b$, put $b=s k_0$, $k_0=(b,j\Theta)$ as in the corrected formula. Split $k_0=h\ell$ with $h=(k_0,\Theta)$, and write $j=\ell u$. Then $h\mid\Theta$, $\ell$ is squarefree and coprime to $\Theta$, and $(s,\Theta u)=1$. The reciprocal phase and its correction are
+~~~math
+           e_s\!\left(-u(\Theta/h)\overline{dr}\right)
+               \,e\!\left(\frac{\Theta u}{r d s h}\right);
+~~~
+both are independent of $\ell$. Also $\mu(b)=\mu(s)\mu(h)\mu(\ell)$, exactly. The remaining $\ell$ factors of a term in a fixed smooth $j$ window occur only in the actual smooth weights
+~~~math
+                W_b(s h\ell/B),\qquad
+                \widehat W_v(\ell u V/(rd)),
+~~~
+a possible smooth cutoff in $j=\ell u$, and the unit restriction $(\ell,\Theta s d r)=1$. The other fixed unit restrictions remain in the corresponding $(s,h,u,d,r)$ summand. In particular one has not replaced a varying phase by its average: after grouping, there is no $\ell$-dependent phase at all. This follows from $j\Theta/k_0=u\Theta/h$ and the exact squarefree splitting. Conversely, imposing the displayed unit conditions, and the fixed constraints $(h,sdr)=1$, $(s,dr)=1$, $(u,s)=1$, reconstructs the same phase and the original value of $k_0$ for every nonzero term (squarefreeness of the factors is enforced by their Möbius coefficients).
+
+At fixed $(s,h,u,d,r)$, this gives a true smooth coprime Möbius sum of length $\asymp B/(s h)$. On a fixed rescaled main-frequency dyad its derivatives are uniformly bounded. Consequently when this length is at least $N^\delta$ for fixed $\delta>0$, the coefficient has arbitrary logarithmic cancellation relative to the length, by the usual coprime zero-free estimate. This statement is about the coefficient of a fixed reciprocal phase; it does not assert that summing all these coefficient estimates suffices for the operator. In particular $\ell=1$ can be a genuine contribution, so this collapse does not remove the main reduced-denominator family. The remaining phase has the true outer factor $\mu(s)$, rather than an arbitrary unrelated sign at each reciprocal frequency.
+
+### A full-height locally ramified deletion in the corrected dual comparison
+
+There is also a power-saving full-height sector of the **corrected** comparison, independent of the short $n$ range. At a pair of reduced denominators $s_i$ put $g=(s_1,s_2)$ and $Q=[s_1,s_2]$ as above. The exclusive-prime part of $Q$ is $E=(s_1/g)(s_2/g)$. On the support
+~~~math
+                              (n,E)\ge X
+~~~
+with $n\ne0$, the squared budget is at most
+~~~math
+      N^{O(\kappa)+o(1)}R(V/A)^2D^2 B^3J_0^2 X^{-3/2},
+~~~
+uniformly through the original full natural dual range in each unit-mask expansion. In particular $X=N^{.40}$ gives a power saving on the representative scales against $(BV)^2$ (the nominal exponent before the saving is $2.590$).
+
+To prove it, at every prime $p\mid E$ the combined second argument $a_*\bar l$ is a unit, as noted above. Hence $p\mid n$ makes its local Kloosterman sum a Ramanujan sum of modulus one, gaining $p^{-1/2}$ relative to the square-root prime bound. The number of nonzero $n$ divisible by the specified factor also gains its reciprocal, without an endpoint term in the centered range. At the common primes of the two denominators use the worst possible local value, paying at most $\sqrt g$ against the ordinary $\sqrt Q$ bound. At fixed exact divisor $(n,E)$ this gives its $-3/2$ power; summing over the divisor-bounded number of choices loses only $N^{o(1)}$. The total natural frequency length $O(N^{O(\kappa)}Ql/R)$ cancels the Poisson scalar $R/(lQ)$, leaving $\sqrt Q\sqrt g=\sqrt{s_1s_2}\ll B$. The original Möbius expansion of the row unit condition adds only divisor-bounded costs, even though this estimate has spent the $1/l$ gain. Finally use at most $O(D^2)$ inner label pairs, at most $(BJ_0)^2$ actual $(b_i,j_i)$ pairs, and the outer row-count factor and cofactor amplitudes. This proves the asserted bound with the real $b$, not $bd$, reciprocity modulus.
+
+Ordinary unit dual indices do not have this local degeneracy. For them, gaining from the reduced-denominator signs and the short $d$ coefficients remains a joint problem; the exact coefficient formula above supplies no additional cancellation there by itself.
