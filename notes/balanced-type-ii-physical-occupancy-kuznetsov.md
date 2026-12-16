@@ -157,3 +157,36 @@ At fixed literal row $r$, the same-row covariance of $P_r(pn)$ and $P_r(qn)$ wit
                         \ \lesssim\ \frac{BV}{\log R\log P}
 ~~~
 at the scale needed here, not an additional factor $1/\log P$ smaller. Combining this budget with the length and union occupation in Cauchy gives $BV/(\log R\log P)$ for the block, exactly its harmonic share of $S_0\lambda$. Thus a bound of this quality supplies no saving for the requested signed sum. One cannot charge the diagonal only its individual occupation after Cauchy on the whole union: vectors with disjoint supports for different $p$ can have zero same-row cross covariance while their scalar products with one common row sign vector all align. This is a limitation of that proposed comparison, not a lower bound on the true Möbius correlation. The next requirement is either a distinct-row and distinct-prime estimate with the actual signs or a different way of avoiding this diagonal.
+
+
+## Preserve the outer signs before squaring: the enlarged slope diagonal is small
+
+There is a different ordering that keeps the true $\mu(b)$ **inside** the row square. Its equal-slope diagonal is much smaller than the one above. Its zero dual frequency is also power-small. It leaves a sharply different nonzero dual problem at much larger moduli; no bound for that problem is claimed here.
+
+Consider the same smooth physical rectangle, now with the actual $\mu(b)$ and smooth multipliers, and write its row sum as $S=\sum_b \mu(b)W_b(b/B)\sum_r\varepsilon_r P_r(b)$. We may first discard $b$ with $(b,\Theta)>N^\eta$, for any sufficiently small fixed $\eta>0$. Indeed there are $O(B N^{-\eta+o(1)})$ such $b$, by summing over divisors of $\Theta$ (each such divisor that occurs is at most $O(B)$); at fixed $b$ the absolute incidence summed over $v$ and the genuine labels is at most $V N^{o(1)}$ by divisor counting on the positive nonzero $\Theta-bv$. This omission is power-small even relative to $BV/\log R$.
+
+Complete $v$ as before and remove its harmonic zero mode. Truncate nonzero $j$ smoothly at $J_0=N^\kappa A/V$ with a small reserve. **Before summing over $b$ take no absolute values in $b$.** Instead use Cauchy once in the literal row to bound $|S|^2$ by a row-count factor times the sum over $r$ of the squared $b,d,j$ sum. Now the nonnegative row sum can again be enlarged to smooth integer $r\asymp R$, retaining the individual unit masks. Reciprocity in each $b,d,j$ term gives $e_{bd}(-\Theta j\bar r)$ times a smooth archimedean factor. This factor and the cofactor transform have uniformly controlled rescaled $r$ derivatives, up to small reserves, since $\Theta J_0/(A B)\ll N^\kappa$. The outer $\mu(b)$ is still in the coefficient of every term.
+
+Write $T=BD$ for the size of the new individual slope denominator $t=bd$. Every such $t$ is squarefree because the two Möbius factors are nonzero only on squarefree $b,d$ and the original unit condition forces $(b,d)=1$. The multiplicity and size of its coefficients for fixed $j$ are divisor-bounded, with the factor $V/A$ separated from the smooth weights. After opening the row square, the equal slopes are now
+~~~math
+                              j_1/(b_1d_1)=j_2/(b_2d_2),
+~~~
+not just $j_1/d_1=j_2/d_2$ at a fixed outer $b$. Their number is at most $T J_0 N^{o(1)}$ by counting the equal reduced fractions as in the earlier slope argument. Bound each $r$ sum absolutely by $O(R)$. With the outer row-count factor and the cofactor amplitudes, the total equal-slope budget is
+~~~math
+                       N^{o(1)} R^2(V/A)^2 T J_0 .
+~~~
+Its nominal exponent is $1.410$, whereas the elementary squared pairing benchmark here has exponent $2$ (apart from logarithms). Thus this ordering does not reintroduce the problematic diagonal of the previous, pointwise-in-$b$ row square.
+
+For unequal slopes put $g=(t_1,t_2)$, $Q=[t_1,t_2]$ and $a=j_1(t_2/g)-j_2(t_1/g)\ne0$. The remaining $r$ phase is the combined inverse $e_Q(-\Theta a\bar r)$ with $(r,Q)=1$. Poisson in the smooth integer $r$ produces Kloosterman sums $S(n,-\Theta a;Q)$ with coefficient of size $O(N^{O(\kappa)}R/Q)$ and effective $n$ length at most $N^{O(\kappa)}Q/R$. For $n=0$ the Ramanujan bound is
+~~~math
+          (Q,\Theta a)
+                    \le N^{2\eta}\,g\,(t_1/g,j_1)(t_2/g,j_2).
+~~~
+Here $(t_i,\Theta)\le N^\eta$ by the discarded sector and the actual units of $d_i$ at $N$. The remaining gcd inequality uses the pairwise coprime parts of squarefree $t_1,t_2$. For each fixed $g$ the $O(T^2/g^2)$ pairs, the weighted divisor bound in the two $j$ ranges, and $Q\asymp T^2/g$ give at most $N^{2\eta+O(\kappa)+o(1)} R J_0^2$ before the common outer row-count and cofactor factors. Summing $g\ll T$ gives normalized cost controlled by the squared budget
+~~~math
+                N^{2\eta+O(\kappa)+o(1)}
+                                    R^2(V/A)^2 T J_0^2 ,
+~~~
+with nominal exponent $1.610<2$. Hence the equal slopes and the zero dual frequency are both negligible while retaining the genuine outer signs.
+
+The remaining nonzero-$n$ problem is not the fixed-level family from the positive physical square. Its typical modulus is now $Q\asymp (BD)^2=N^{1.58}$ at small mutual gcd, with true signed weights from **both** $\mu(b_i)$ and $\mu(d_i)$, and with $a$ depending on both modulus labels. Applying individual completion bounds on that family does not give the required savings. This ordering avoids the earlier diagonal loss but leaves the nonzero doubled-modulus covariance; it does not establish a new total pairing bound.
