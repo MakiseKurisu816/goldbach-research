@@ -232,3 +232,37 @@ Now use Cauchy over the actual rows and both tagged divisor labels $(d_i,v_i)$; 
                     \left(\frac{\ell R D^2}{C}\right)^{1/2}G .
 ~~~
 At $\ell=1$ its exponent is $1.995$ before the arbitrarily small reserves and $G=N^\eta$, and the dependence on $\ell$ is decreasing. Choose those reserves within the strict margin. The condition $r\nmid T$ can be imposed by subtracting the absolute deletion of §3 (in this $r$-nonunit test the complete coefficient $T$ is fixed before grouping); the already estimated one-zero terms can likewise be removed. In the surviving fully unit high-frequency problem these large original gcds are no longer needed.
+
+## 8. Structured dual divisibility gives long packets
+
+On the concrete box, one may also delete the terms with $d_1/g\mid m$ or $d_2/g\mid m$ over the full natural dual frequency range, after the already justified deletion of large $g$. Unlike §7 this need not assume a large gcd of either original $n_i$. Since the divisibility concerns the dual $m$, these can be packets of roughly $N^{.25}$ frequencies, substantially larger than the arbitrary packet width in §6.
+
+Fix $g$ and first treat $m=(d_1/g)k$. Write $D_1=d_1/g$ and $L_0=rd_2$, so $L=D_1L_0$ and $e_L(mx)=e_{L_0}(kx)$. At fixed $x\bmod L_0$, the first factor averages over the lifts of its unit argument $z\bmod rg$. It becomes
+~~~math
+ J_1(z)=\frac1{D_1}
+       \sum_{\substack{\zeta\bmod rd_1,\ (\zeta,rd_1)=1\\
+                        \zeta\equiv z\bmod rg}} B_{rd_1}(\zeta).
+~~~
+This is the exact CRT average, not a smoothing of the original $n_1$ coefficients. Invert the unit mask at the primes of $D_1$ not already in $rg$. For a divisor $t\mid D_1$ with $(t,rg)=1$, substitute $\zeta=t w$; then average $w$ over the class $z\bar t\bmod rg$. Orthogonality selects $(D_1/t)\mid n_1$. The resulting factor has coefficient $\mu(t)/t$ and an ordinary inverse sum of type §5 at modulus $rg$, with length $F'_1\ll F_1 t/D_1$, the actual $q$-mask at $d_1 N$, and the unit phase multiplier $\bar t$. A term with no admissible nonzero frequency is absent.
+
+For fixed $d_1,g,t$, apply §5 on the enclosing moduli of scale $Rg$, enlarging to them only after taking the nonnegative unit mean. Here $Q_1F'_1 \ll (Rg)^2$ by a power. If one takes the supremum of $|J_1|^2$ over the residue modulo $g$ at each unit residue $z_0\bmod r$, it is bounded by the sum over those lifts. In the normalization $1/r$ this costs an extra factor $O(g)$ relative to the $1/(rg)$ normalization in §5. Applying divisor Cauchy in $t$, summing $(t^{-2})(t/D_1)$ and then the $O(D/g)$ choices of $d_1$, gives
+~~~math
+  \sum_{r,d_1}\frac1r\sum_{z_0\bmod r}^{*}
+                   \sup_{z\bmod g}|J_1(z_0,z)|^2
+         \ll N^{o(1)+O(\kappa+\gamma)}\,R g^2 Q_1 F_1 .
+~~~
+The supremum ranges only over unit-compatible lifts; $r>2D$ makes $r$ coprime to $g$.
+
+Split the second factor by $v=(n_2,d_2)$. As a function on the units of $L_0$, its product with $J_1$ depends only on the shortened modulus $L'=r\operatorname{lcm}(g,d_2/v)$. With $W=L_0/L'\ge v/g$, the exact lift and normalized Fourier argument of §7 applies to $k$, giving a factor $\sqrt{K g/v}$ times the $L^2$ norm of the product, where $0<|k|\le K\ll N^\kappa\ell R D/C$. The norm, conditioned on $x\bmod r$, is bounded by the supremum for $J_1$ times the normalized conditional energy $H_{2,d_2,v}$ for the shortened second factor. Indeed the first factor is bounded by that supremum, while all second-leg residues of fixed class occur with equal multiplicity on the shortened modulus; one may then enlarge to all of them. The extra weight $1/v$ is summed by the unrestricted conditional energy estimate of §7.
+
+Cauchy over the $O(RD^2N^{o(1)})$ allowable tuples $(r,d_1,d_2,v)$ therefore costs
+~~~math
+       N^{o(1)+O(\kappa+\gamma)}
+          \sqrt K\,g^{3/2} R D^{3/2} A 
+~~~
+for fixed $g$ before the outer prefactor. Here $\sqrt{Q_1F_1 Q_2F_2^{\rm nat}}\ll A$ up to reserves, and the genuine normalized mean over each $r$ is retained. Smooth coupling factors are separated as in §6. The prefactor $NRC/(A^2\ell)$ and the sum over $g\le G$ give
+~~~math
+     N^{o(1)+O(\kappa+\gamma)}
+                  \frac{N A\sqrt{RC}}{\sqrt{\ell}}\;G^3 .
+~~~
+For the example the power before reserves is $1.98$, and $G$ can be a sufficiently small fixed power. The other orientation is valid by the same proof since even the larger $Q_i F_i^{\rm nat}$ is smaller than $R^2$, and both conditional energies have the required margin. For the union subtract the overlap once, using the same absolute-in-$k$ bound for that label-dependent subset. The existing absolute estimates for $T=0$ and row-prime nonunits still allow restriction to the genuine two-unit core. Its generic terms have no such dual divisibility and remain unresolved.
