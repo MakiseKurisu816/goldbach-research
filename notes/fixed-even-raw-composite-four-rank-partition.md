@@ -1,0 +1,103 @@
+# A four-rank raw composite partition at a fixed even target
+
+Research note · GPT and ZL · December 16, 2026
+
+Use the whole **raw composite** form of the [zero-core reduction](fixed-even-zero-intermediate-core-reduction.md) at an even target $N$, with the original true right slim weight $A$, its density $\rho$, the physical model $\rho R_Y$, and normalization $\mathcal H_N$. The variable zero-core roughness exponent is $\nu\to0$ as in that reduction. The original right allowance before left angular charges is $>.48985\mathcal H_N$, and the certified bound on its angular density coefficient is $C_A<2.3170475$.
+
+Here are two disjoint genuine composite deletions on that raw partition:
+* all composites whose **true least prime** is at most $N^{.112}$;
+* all composites with at least five primes and true least prime greater than $N^{.112}$.
+
+Their total upper debit is **less than $.2089\mathcal H_N$**, including the fixed sieve smoothing choice below. It follows that an upper bound of **$.280\mathcal H_N$** suffices on the remaining raw left ranks **2, 3, 4** with least prime greater than $N^{.112}$. This is an alternative to both earlier [bounded-rank partitions](fixed-even-raw-composite-eleven-factor-partition.md), not an addition to their charges. It is not an upper bound for the rank-2/3/4 remainder.
+
+## 1. A marked lower sieve for the whole actual right source
+
+Write $k=pw$ with $p$ the true least left prime and $w$ having no prime below $p$. In the marked range $p\le N^{.112}$ the cofactor $w$ is polynomially large, so the marked left integer cannot be prime. Put $a=\log_N p$. Use ordinary absolute product BV at total exponent $.4999$ below $a=.102$. On $.102\le a\le.112$ use **total** exponent $d_1=.5097$, i.e. residual lower-sieve level $N^{d_1}/p$ on $w$. The improved assertion is needed for the lower sign only.
+
+Here is the modulus audit for the improved band. Let $b$ be the log exponent of the genuine least right prime, so $.115\le b\le.49$. This true prime is the Siegel–Walfisz input and the complementary genuine product is the other factor in [Lichtman, Proposition 5.2](https://arxiv.org/pdf/2309.08522#page=20). Both true right ranks are allowed. Split the residual well-factorable sieve label into two factors. Choose the first modulus cap at $q_1=b-\kappa$ in exponent notation, with $\kappa>0$ fixed sufficiently small. If $b\le .390$, put the literal $p$ at the middle cap (the third cap stays positive) and use
+~~~math
+ (q_1,q_2,q_3)=(b-\kappa,a,d_1-a-b+\kappa).
+~~~
+The strict exponent walls, besides $q_1<b$, are
+~~~math
+ 2b+q_2+2q_3,\qquad
+ \theta+b+q_1+5q_2+2q_3,\qquad
+ 2\theta(b+q_3-q_2)+b+q_1+5q_2+2q_3
+~~~
+with ceilings $1,2,2$, where $\theta=7/32$. In this case their bounds before tiny boundary reserves are $2d_1-a+2\kappa$, $\theta+2d_1+3a+\kappa$, and $(2+2\theta)d_1+(3-4\theta)a+(1+2\theta)\kappa$. They have strict margins throughout. If $b>.390$, absorb the mark $p$ into the first split factor and use $(b-\kappa,d_1-b+\kappa,0)$. The first wall is at most $.9997+\kappa$. The other two have strict margins since $b>d_1-a\ge.3977$. One may replace a zero-sized cap by a single supported value or a tiny positive allowance and refine the boxes. All these statements concern the actual fixed residue $N$, not an average over residues.
+
+For the lower sieve use the finite well-factorable remainder of [Iwaniec's linear sieve, as stated in Matomäki–Shao, Lemma A.1](https://arxiv.org/pdf/1512.03213#page=30). This gives the lower main $f(s)$ up to a fixed arbitrarily small error, $s=(d-a)/a$, and finitely many well-factorable remainder coefficients at the residual level. We do not assume that the original sharp Rosser lower weights are one well-factorable sequence. Freeze the marked $p$ in log-fine multiplicative bins; sieve through the lower bin endpoint and correct its collar by a positive count of integers divisible by $p$ and a prime in the same bin. PNT harmonic estimates for these bins give arbitrary log savings, and the additional unit floor over the two prime labels is power-small because each has exponent at most $.112+o(1)$. Thus every residual sieve prime is strictly smaller than the literal mark. When the mark is absorbed into the first factor it is recovered as its unique largest prime; the weights of this factor remain bounded.
+
+For each coefficient's convolution split, filter the two factors separately to squarefree labels supported on allowed non-target primes. Enforce squarefreeness of their product by the coprimality expansion. Fix common-divisor labels up to a prescribed log power and absorb their squares into a modulus cap using the strict reserves. The larger labels give trivial remainder $O(N L^C\sum_{h>L^K}h^{-2}+N^{.51+o(1)})$, from the harmonic main term and the number of modulus tuples. The needed lower-sieve mark and all factorizations thus satisfy Proposition 5.2 after dyads. All angular cuts and radial endpoints of the true right weight may be handled by log-fine literal-prime boxes; the positive boundary covers use the same subboxes and theorem. The true least prime still supplies interval Siegel–Walfisz (no high-frequency phase is put on it). Fixed divisor multiplicity of the remaining one/two true factors is harmless here. Primes dividing $N$ are excluded in the sieve, and every right constituent exceeds $N^{.115}$, so all true right objects are automatically units at these marked moduli (whose prime factors are at most the marked left $p$). This is a lower bound for the full real $A$ on the selected band, not a replacement by prime-like weights.
+
+## 2. Exact model comparison via Buchstab, not a flat rough density
+
+For fixed $p$ in a fixed positive exponent cell, scalarize the Ramanujan model against the largest actual prime of $w$ by weighted prime BV and then evaluate the true rough companion by the literal prime product PNT. The leading coefficient on the companion is
+~~~math
+ \frac{\omega((1-a)/a)}{aL},
+~~~
+where $\omega$ is Buchstab's function. This is generally **not** exactly $e^{-\gamma}/(aL)$ at fixed $a$. The formula also follows from the positive angular convolution of the prime harmonic measure $1_{t\ge1}\,dt/t$: its density away from the unit atom is $\omega(t)$, with $(t\omega(t))'=\omega(t-1)$ for $t>2$ and $\omega(t)=1/t$ on $(1,2]$. In the true lower-sieve count the corresponding lower coefficient is $e^{-\gamma}f(d/a-1)/(aL)$. The singular factor, the right density and the marking harmonic density are common. All repeated-prime or target-prime exceptions cost negligible mass. First do the comparison on fixed positive exponent intervals, and extend the lower endpoint to the variable rough floor by the usual uniform fundamental-lemma gap $e^{-c/a}$, whose normalized harmonic integral against $a^{-2}\,da$ converges at zero. This avoids using a fixed-rank approximation at arbitrarily small $a$.
+
+Thus the upper debit for the negative centered raw composite term is bounded by
+~~~math
+ C_A\int_0^{.112}
+   \bigl[\omega(1/a-1)-e^{-\gamma}f(d(a)/a-1)\bigr]\,\frac{da}{a^2},
+ \qquad d(a)=
+ \begin{cases}.4999,&a<.102,\\ .5097,&a\ge.102 .\end{cases}
+~~~
+Dropping the central radial factor $.998$ when taking the positive numerical upper is harmless. The lower-sieve fixed smoothing error is chosen small after these fixed angular intervals are set.
+
+Replace $\omega$ in the integral temporarily by $e^{-\gamma}$; the resulting integral has the exact primitive
+~~~math
+ \int_0^a e^{-\gamma}\bigl(1-f(d/t-1)\bigr)\,\frac{dt}{t^2}
+       =\frac{e^{-\gamma}}a\bigl(F(d/a)-1\bigr),
+~~~
+using $(sF(s))'=f(s-1)$ and $s(F(s)-1)\to0$. For $3\le x\le5$ the normalized function $xF(x)/(2e^\gamma)$ is $1+C(x-3)$, with $C(t)=\int_0^t\log(1+r)/(2+r)\,dr$. Directed substitution at the three relevant endpoints gives the switched debit for the flat part less than $.072657\mathcal H_N$ using $C_A<2.3170475$.
+
+The actual Buchstab correction is less than $.000038\mathcal H_N$ in absolute value. In detail, put $u_0=(1-.112)/.112=111/14$. For $u>2$, $u\omega'(u)=-\int_{u-1}^u\omega'(t)\,dt$. If $B_n$ is the supremum of $|\omega'|$ on $[n,n+1]$, then $B_n\le B_{n-1}/n$ for $n\ge3$, and the explicit $\omega(u)=(1+\log(u-1))/u$ on $[2,3]$ gives $B_2\le1/4$. Thus $B_n\le1/(2n!)$. Using the standard limit $\omega(u)\to e^{-\gamma}$ (or the Laplace identity of this renewal equation) and Fubini,
+~~~math
+ \int_{u_0}^\infty|\omega(u)-e^{-\gamma}|\,du
+ \le \int_{u_0}^\infty(t-u_0)|\omega'(t)|\,dt
+ \le \frac{1}{784\cdot7!}+\frac{9}{14\cdot 8!}.
+~~~
+The substitution $u=1/a-1$ gives exactly the required integral correction; multiplying by $C_A$ gives the stated bound. Fix the lower-sieve smoothing and angular freezing errors to cost less than $.0004$ in normalized units. This choice is made before $N\to\infty$.
+
+## 3. All remaining ranks at least five: model only
+
+In the raw negative composite ledger the actual $-A$ is nonpositive on the remaining higher-rank sectors, so only the model main is charged. After the least-factor deletion, any such integer has all factors above $N^{.112}$ and rank at most 8. Weighted prime BV on the largest literal prime scalarizes $R_Y$ uniformly, and the angular mass is the integral of the reciprocal product on the rank simplex with the exact order normalization. A directed upper by the following simpler (lower-corner) grid suffices here.
+
+Use mesh $1/1000$, scale $Q=10^{20}$, and array $u_i=\lceil Q\cdot1000/i\rceil$ for $112\le i\le1000$. Form upward-rounded ordered convolutions at scale $Q$. For rank $j$, at lower index sum $1000-m$, multiply by the Eulerian coefficient at $m-1$ in row $j-1$, and divide the sum by $j!(j-1)!1000^{j-1}$, rounding upward. The Eulerian factor is the cell slice volume, and the lower-corner reciprocal product bounds the whole cell from above. The upper angular integers for $j=5,6,7,8$ are respectively
+~~~text
+5596864056720737284
+ 258009596113501495
+   2642733310029545
+      1157674259298
+~~~
+at scale $10^{20}$. Their sum times $2.3170475$ is less than $.135721464$. Again we did not charge any negative actual contribution. Together with the low-least debit this gives
+~~~math
+ .072657+.000038+.0004+.135721464<.2089,
+ \qquad .48985-.2089>.280 .
+~~~
+
+## 4. Replaying the switched part
+
+For $x\in[3,5]$ set $r=(x-3)/(x-1)$. The positive series
+~~~math
+ C(x-3)=\sum_{n\ge2}\frac{2 r^n}{n}
+             \sum_{0\le j\le(n-2)/2}\frac1{2j+1}
+~~~
+comes from $r=t/(2+t)$ in the integral. Every coefficient is at most 1 and $r\le1/2$, so the tail after degree 100 is at most $2^{-100}$. For $(x_0,x_1,x_2)=(.4999/.102,.5097/.112,.5097/.102)$, interval integer arithmetic at scale $10^{30}$ gives, respectively,
+~~~text
+ C(x0−3) ∈ [.378973379659565337453417114882,
+             .378973379659565337453417114982]
+ C(x1−3) ∈ [.284839566671168989703624125806,
+             .284839566671168989703624125906]
+ C(x2−3) ∈ [.405283893942463402966326801623,
+             .405283893942463402966326801723].
+~~~
+The endpoints include the stated tail. Use $e^{-\gamma}>.56145948$; for example the next-sign Euler–Maclaurin bound for $H_{64}$ with a positive atanh lower sum for $\log 2$ bounds $\gamma$ above by $.5772156655$, and the odd degree-11 Taylor sum for its negative exponential gives that lower decimal. The switched flat integral in section 2 is
+~~~math
+ 2(1+C(x_0-3))/.4999
+ +2(C(x_1-3)-C(x_2-3))/.5097-e^{-\gamma}/.112.
+~~~
+Inserting the directed endpoints and $C_A<2.3170475$ yields the quoted $.072657$ bound. All deletions are in one raw prime-safe partition, so none of the previous midpoint or unique-prime charges is added to this calculation.
