@@ -283,3 +283,36 @@ Let $\mathcal K$ be any set of at most $K$ nonzero integers of polynomial size. 
 Indeed, for every fixed $k$ and every $v$ in the smooth support with $\Theta-kv\ne0$, the relation $c\mid \Theta-kv$ permits only $N^{o(1)}$ labels by divisor counting. Their total absolute incidence at that $k$ is $V N^{o(1)}$. There can also be one $v=\Theta/k$ with $\Theta-kv=0$, allowed on the switched side even when the original physical support would exclude it. Its incidence is at most $A N^{o(1)}$, and it occurs for only $N^{o(1)}$ signed divisors $k$ of $\Theta$. Squaring the two incidence bounds using $(x+y)^2\le2(x^2+y^2)$ and summing gives the displayed estimate with the first prefactor and no cancellation assumptions. It saves a power for, say, $K\le N^{.59}$ on the representative scales and sufficiently small reserves. The exceptional exact divisors contribute a separate power saving, not an assumed zero.
 
 For an entire main switched shell this allows $K\asymp A$, and the first term is then of order one. The identity clarifies the scope of the switch: after summation of all retained shorter variables, it brings back the same coupled divisibility problem with a changed outer weight. It supplies neither cancellation in the dense signed part nor the desired far-variance bound.
+
+
+## Center both incidences across a dense switched shell
+
+The preceding exact reciprocal switch does permit one further reduction on the large-prime-factor $g=1$ subbox: both physical incidence functions can be centered, with a power-saving error over the **entire** switched shell, not only a sparse packet. Take the smooth compact nonzero $m$ shell $U$ from above, including its original weight, so that $U(0)=0$, $|U|\ll1$, and $\operatorname{supp}U\subset[-O(M),O(M)]$. At fixed labels write
+~~~math
+ \Psi(x)=\widehat U(-x/q),\qquad
+ \rho_i=\frac{\sum_{(v,c_i)=1}W_i(v/V)}{\varphi(c_i)}
+             \ll N^{o(1)} V/A.
+~~~
+Here $\rho_i$ is the exact mean of $F_{c_i}$ across its own unit classes. The Fourier transform of $\Psi$ is $qU(q\xi)$, hence it vanishes at zero. On the switched side, replacing $F_{c_1}(k)F_{c_2}(k)$ on $(k,q)=1$ by
+~~~math
+                   (F_{c_1}(k)-\rho_1)(F_{c_2}(k)-\rho_2)
+~~~
+costs at most
+~~~math
+   N^{o(1)}\left(\frac{M}{V\sqrt A}+\frac{M}{A^2}\right)
+                  \quad\hbox{relative to }(BV)^2 ,
+~~~
+uniformly for each target and after summing the actual signed labels. The first term has nominal exponent $-.10$ on the main scales.
+
+First, $\sum_{(k,q)=1}\Psi(k)\ll N^{o(1)}M$. To see this, expand the unit condition over $d\mid q$ and apply Poisson on $k=d n$. For fixed $d$ there is no zero term and at most $O(Md/q)$ nonzero Fourier indices, each with weight at most $O(q/d)$. This estimate is valid also when the range contains no nonzero integer.
+
+Next, $\sum_{(k,q)=1}\Psi(k)F_{c_i}(k)\ll N^{o(1)} M\sqrt{c_i}$. Extend $F_{c_i}$ by zero for nonunits of $c_i$, and expand the remaining unit condition over $d\mid c_{3-i}$. Since $d$ is invertible modulo $c_i$, the allowed $k=d n$ at each unit cofactor $v$ satisfy exactly $n\equiv\Theta\overline{dv}\pmod{c_i}$. Poisson on $n$ in this progression gives
+~~~math
+  \frac{q}{d c_i}\sum_{h\ne0}
+     U(qh/(dc_i))
+       \sum_{(v,c_i)=1}W_i(v/V)e_{c_i}(h\Theta\overline{dv}).
+~~~
+Up to a harmless reversal of the convention for $h$, this is the usual progression transform; the displayed signs use the Fourier convention above. The inverse sum is $O(N^{o(1)}\sqrt{c_i}\sqrt{(h,c_i)})$ by smooth completion in $v$ and the [prime Weil bound](https://doi.org/10.1073/pnas.34.5.204), with exact Ramanujan values when an argument vanishes. For any $H>0$,
+$\sum_{0<|h|\le H}\sqrt{(h,c_i)}\ll HN^{o(1)}$, by summing $\sqrt t$ over divisors $t\mid c_i$ with $t\mid h$ and counting nonzero multiples. Taking $H=O(M d c_i/q)$ proves the single-incidence estimate, including the case $H<1$.
+
+Finally expand the two centered factors. The two single-incidence terms cost $N^{o(1)}(V/A)M\sqrt A$ per label pair, and the constant term costs $N^{o(1)}(V/A)^2M$. Include the outer factor $O(B^2/A^2)$ and $A^2N^{o(1)}$ label pairs and divide by $(BV)^2$. No averaging in $N$, assumed independence of the incidences, or restriction on the row signs is used. The remaining dense term is a genuine joint correlation of **two centered** progressions in the same $k$, including the exact label-dependent smooth kernel. Neither single-incidence estimate bounds it.
