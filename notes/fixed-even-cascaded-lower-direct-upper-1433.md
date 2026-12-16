@@ -39,7 +39,7 @@ There is a **separate true-source improvement**: when the actual literal short p
 
 ## 3. Reprice the ledger, once
 
-The [directed replay](verify-cascaded-lower-direct-1433.js) gives the uniform lower coefficient $4.111132809694295838013976$, and $4.111733134663726937649292$ on the two qualifying literal-source bands. It starts at the already-proved $.57135$ ordinary support and does not also pay the coarse $.575$ losses of B. Rebuild the original angular ledger with the known sharper $C_A$ lower: retain a previously available local coefficient only where it is higher, and on the new bands take the maximum of it and the actual-source conditional coefficient. The exact rough lower is $9.508190126858579765633426$.
+The [directed replay](verify-cascaded-lower-direct-1433.js) gives the uniform lower coefficient $4.111132809694295838013976$, and $4.111733134663726937649292$ on the two qualifying literal-source bands. It starts at the already-proved $.57135$ ordinary support and does not also pay the coarse $.575$ losses of B. Rebuild the original angular ledger with the known sharper $C_A$ lower: retain a previously available local coefficient only where it is higher, and on the new bands take the maximum of it and the actual-source conditional coefficient. The exact rough lower is $9.508190124858579765633426$.
 
 By $e+G=m_0-[R_\alpha,A]+[J_\alpha,A]+S$, the outward sum is $1.432942305278801860464629$; omitting the high-rank debit **only for** $e_C=e-[J_\alpha,A]$ gives $1.378018875141420234366574$. No previous local credit is added on top of these replacements. Neither estimate reaches the sufficient criterion or shows $G>0$.
 
