@@ -99,3 +99,5 @@ assert cert(547,101,429) == (228879594253165923,9408459659671056)
 ## What this does not establish
 
 The estimate does not separate primes from semiprimes among the reflected terms. It does not bound the full fixed-target high-conductor signed covariance or establish the $.539$ variance criterion. Passing to almost all balanced rows would also require a rowwise estimate, not simply inserting arbitrary signs into the prime input of Proposition 5.2.
+
+For the later rowwise dispersion argument and the extension through row exponent $.455$, see [conditional centering in balanced prime-row dispersion](fixed-target-balanced-row-conditional-dispersion.md). For the separate true $1+1$ criterion with a composite-only signed target, see [the fourth-root phase note](fixed-even-goldbach-fourth-root-phase-criterion.md).
