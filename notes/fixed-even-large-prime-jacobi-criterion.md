@@ -83,6 +83,42 @@ $$
 $$
 with input coordinates $\tau_q(\bar\chi)\sum_m P(m)\chi(m)/\sqrt{\varphi(q)}$ and similarly on the other arm. The principal input axes have normalized squared energy $O_C(L^{2C})$ and hence mixed contribution $o(H)$ by (4). The $\chi\psi=1$ axis has operator norm $1/\varphi(q)$ and is also negligible. A sparse restriction of the remaining graph of degree $K$ in both directions has norm $O(K/\sqrt Q)$ by the absolute Gauss magnitude and Schur. This removes, for instance, product characters in a set of bounded cardinality. It does not cover the dense nonprincipal phase.
 
+## 4. Removing the sampled classical major arcs
+
+The fixed-$C$ correction in (3) is accounted for by the grid points inherited from the ordinary circle-method major arcs. Fix $A>0$ and $D_0>C$. At each $q$ remove all reduced grid points with
+$$
+        \left|b/q-b_0/d\right|\le L^A/N
+        \quad(d\le L^{D_0},\ (b_0,d)=1),
+$$
+understood modulo $1$. Let $Z_N^{\rm min}$ denote the restricted sum over the remaining grid. Then
+$$
+ Z_N^{\rm min}=C_{P,F}(N)-\Gamma(N)\mathfrak S(N)
+                   +O(e^{-D_0}H)+o_{C,A,D_0}(H).            \tag{5}
+$$
+The constant in the exponential tail can be chosen independent of the fixed cutoffs. Here is the cancellation of the correction, not just a second bound for it.
+
+The averaged singular factor has the Ramanujan expansion
+$$
+ B_N(t)=\sum_{d\ge1} a_N(d)c_d(t),\qquad
+ a_N(d)=\frac{\mu^2(d)c_d(N)}{\varphi(d)^3}.
+$$
+Indeed the reduced average of $c_d(N+tx)$ over $x\bmod d$ is $c_d(N)c_d(t)/\varphi(d)$, by opening the Ramanujan sum; at each prime this gives the local factors of §2. Set $K(\beta)=\int\Gamma(N+x)e(\beta x)\,dx$, so $|K(\beta)|\ll (N^2/L^2)(1+N|\beta|)^{-2}$. Poisson on each term gives exactly
+$$
+ u\sum_t\Gamma(N+ut)B_N(t)-\int\Gamma
+       =\sum_{d\ge1}a_N(d)
+          \sum_{\substack{h\ne0\\(h,d)=1}}K(h/(du)).
+$$
+The absolute summation follows from the stated decay and the moment bound below. This identity describes the exact fixed-$C$ correction after taking its mean against $du/(W\log u)$.
+
+For a removed grid point write $b/q=b_0/d+h/(dq)$, with $h\ne0$, $(h,d)=1$, $b_0\equiv-h\bar q\bmod d$. The representation is unique by the spacing of the small centers; $d=1$ at the wrap is counted using both signs of $h$. The ordinary source major-arc expansion on each arm gives the summand
+$$
+       \frac{\mu^2(d)}{\varphi(d)^2}
+                  e(Nh\bar q/d)\,K(h/(dq)).
+$$
+For fixed $d,h$ the arc-width condition is one lower bound on $q$, independent of its residue. There are only polylogarithmically many $d,h$. Siegel–Walfisz in $q$ mod $d$ with partial summation averages the phase to $c_d(Nh)/\varphi(d)=c_d(N)/\varphi(d)$. The two major-arc errors and the progression error are $o(H)$ after choosing their log-saving powers after $A,D_0,C$. For example $K$ has derivative at most $O(N^3/L^2)$ and the argument $h/(dq)$ varies by $O(L^A/N)$ on the admitted interval, so its variation costs only a log power.
+
+For the tails put $w(d)=\mu^2(d)|c_d(N)|d^2/\varphi(d)^3$. The same Euler splitting at $L$ as in §2 gives $\sum_d w(d)d^{-1+1/T}\ll\mathfrak S(N)$. For each $d$, the bound on $K$ and $\sum_{h\ne0}(1+N|h|/(du))^{-2}\ll du/N$ give an integrated error majorant $O((N/L^2)w(d)/d)$. The $d>L^{D_0}$ tail is thus $O(e^{-D_0}H)$. Imposing $N|h|/(du)>L^A$ gains a further $O(L^{-A})$ by the same summation, including when the first lattice point exceeds the cutoff. The sampled major arcs therefore reproduce the lattice correction up to $O(e^{-D_0}H)+o(H)$, proving (5). This reduction leaves genuinely joint signed minor-grid cancellation as the missing estimate.
+
 [debit]: https://github.com/MakiseKurisu816/goldbach-research/blob/fb7032cb0a7b31005d8d48bbe0d782e07b6a4ae0/notes/fixed-even-reverse-rank315-and-square-ceiling.md
 [cal]: https://github.com/MakiseKurisu816/goldbach-research/blob/fe956bb70f1771e871c9a56614c25cc999363617/notes/fixed-even-calibrated-parity-comparator.md#2-the-rough-tests-also-agree-in-summed-absolute-error
 [vaughan]: https://personal.science.psu.edu/rcv4/personal/Publications/on_the_distribution_of_p_modulo_1.pdf
