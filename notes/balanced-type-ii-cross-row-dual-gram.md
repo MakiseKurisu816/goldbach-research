@@ -410,3 +410,48 @@ Let $E_J$ be the span of eigenvectors for the largest $J$ eigenvalues of $T^*T$,
 This follows by bounding the next eigenvalue by the trace divided by $J+1$. The bound refers to a **single** subspace for the full integrated $(k,u)$ statistic at that target, not a separately chosen subspace for each frequency. In particular, for $|\varepsilon_r|\le1$, the complement contributes at most $N^{o(1)}R/(V(J+1))$, a power saving for $J=\lceil N^{.02}\rceil$ when the $h$ reserve is sufficiently small. For two legs take the sum of the two exceptional subspaces. Projecting an arbitrary row vector onto their common orthogonal complement retains its $\ell^2$ bound, whether or not the projected vector still has bounded individual entries.
 
 There is also a delocalization constraint: for a unit eigenvector with eigenvalue $\lambda\ge BV^2/R$, the diagonal estimate gives $|\varepsilon_r|^2\le N^{o(1)}/V$ on every row, since $(T^*T)_{rr}\ge\lambda|\varepsilon_r|^2$. Thus a large direction cannot arise from a few individual rows. Neither this constraint nor the dimension bound excludes large coherent directions, which are still allowed by the dual row norm. It remains necessary to control them at each true target; no averaging in the even target has been taken.
+
+
+## Two-row overlap sharpens the exceptional spectrum
+
+In the same fixed-target two-prime subbox the fourth moment of singular values satisfies
+~~~math
+                \operatorname{tr}((T^*T)^2)
+                         \ll N^{o(1)}(BV^2/R)^2 .
+~~~
+In particular only $N^{o(1)}$ eigenvalues can exceed $BV^2/R$. Removing the largest $J$ eigenvectors gives $\|T\varepsilon\|^2/(BV^2)\ll N^{o(1)}/\sqrt{J+1}$ on their orthogonal complement for $\|\varepsilon\|_2^2\ll R$; now **any fixed positive power** for $J$ suffices. The largest directions themselves are not bounded by a power saving here.
+
+For a literal prime $r$ let $I_r(k)$ indicate a unit $k\bmod r$ with $\Theta\bar k\bmod r$ in the cofactor support interval, of length $O(V)$. At ordinary polynomially bounded $k$, the row primitive term is bounded by
+~~~math
+                        |T_r(k,u)|\ll N^{o(1)}(I_r(k)+V/R).
+~~~
+For the incidence this follows from uniqueness of $v$ in the row and divisor-boundedness at nonzero $\Theta-kv$. The $r$ projection is bounded in the same way by its formula with factor $1/d$, and the $d$ projection is negligible. The density term has total size $O(N^{o(1)}V/R)$ on one row. At exceptional signed divisors $k$ giving $\Theta-kv=0$, an additional bound $O(N^{o(1)}D)$ suffices per row.
+
+For distinct $r,s$ consider a block of $k$ of length $B$. Expand the two interval indicators in additive Fourier series at their respective primes, with normalized coefficient $\ell^1$ norms $O(\log N)$. Both nonzero Fourier indices combine by CRT to a unit inverse phase modulo $rs$. Completion on the $k$ interval and the prime [Weil bound](https://doi.org/10.1073/pnas.34.5.204) give $O(N^{o(1)}R)$ for this part, since $B<rs$ by a power. A one-zero frequency costs at most $O(N^{o(1)}(\sqrt R+B/R+1))$ before summing the normalized coefficients: use the inverse sum modulo the nonzero side and remove multiples of the other prime by counting them. The zero-zero term is at most $O(BV^2/R^2)$. The individual support counts are $O(V(1+B/R))$ by counting residues modulo $r$ or $s$. The weighted overlap over all $k$ follows by successive blocks with summable weights, adding $O(N^{o(1)}D^2)$ for exceptional signed divisors and negligible polynomial tails. Thus the Gram $G=T^*T$ has
+~~~math
+         |G_{rs}|\ll N^{o(1)}(BV^2/R^2+R+B/R+D^2)
+                    \ll N^{o(1)}BV^2/R^2,\qquad r\ne s.
+~~~
+Together with $G_{rr}\ll N^{o(1)}BV/R$ this gives the fourth-moment bound: the diagonal sum of squares is $O(N^{o(1)}B^2V^2/R)$, which is smaller than $(BV^2/R)^2$ by a power because $R<V^2$. The eigenvalue and complement claims follow by ordering the nonnegative eigenvalues. Also, a unit eigenvector of eigenvalue at least $BV^2/R$ satisfies $|\varepsilon_r|\ll N^{o(1)}/\sqrt R$ for every row: the eigen-equation, the off-diagonal bound, and $\|\varepsilon\|_1\ll\sqrt R$ give this after absorbing the smaller diagonal. This constrains the geometry of the exceptional directions rather than excluding them.
+
+## Uniform logarithmic norm bound with bounded prime-box weights
+
+For uniformly bounded local label weights and fixed smooth supports the prime-$d$ subbox also admits a direct logarithmic saving for **all** row directions. This refinement measures the operator defined above; any logarithmic costs from earlier reductions outside this bounded-weight box must still be paid.
+
+Outside the exceptional signed divisors and for polynomially bounded $k$,
+~~~math
+              \sum_r |T_r(k,u)|\ll V/\log N .
+~~~
+For the uncentered incidence sum reverse $d,v$: for each prime $d$ with unit $k\bmod d$, $v$ runs through a single class and contributes $O(V/d)$ since $V>D$. For each such $v$ with $\Theta-kv\ne0$ there are only $O(1)$ prime divisors $r\asymp R$, with the constant depending on the polynomial cutoff. The prime harmonic sum over $d\asymp D$ is $O(1/\log N)$. The center is bounded in the same order using $\#\{r\asymp R\}\ll R/\log N$ and the row bound $O(V/(R\log N))$. For the $r$ Fourier projection the absolute bound improves to $O((I_r(k)+V/R)/\log N)$ by summing $1/d$ over the prime labels. Also $\sum_r I_r(k)\ll V$ at ordinary $k$ by the same divisor count on each $v$. The $d$ projection is negligible.
+
+On a fixed row the integrated absolute bound over the regular output is
+~~~math
+   \int_{\mathbb R}\sum_k
+        |T_r(k,u)|(1+|k|/B)^{-2}(1+|u|)^{-P}\,du
+                    \ll BV/(R\log N).
+~~~
+Indeed each $d,v$ yields one residue class modulo $rd\asymp B$ and so has weighted count $O(1)$; the number of prime $d$ is $O(D/\log N)$. The centers and the two projections fit the same estimate, using the weighted count $O(BV/R)$ for $I_r(k)$. Applying weighted Cauchy pointwise with the output absolute row sum and then integrating gives the squared operator norm
+~~~math
+                \|T\|^2\ll \frac{BV^2}{R(\log N)^2}.
+~~~
+The exceptional divisors contribute at most $N^{o(1)}RD^2$ to the squared Hilbert–Schmidt norm, which is smaller by a power than the displayed bound; tails are negligible. Finally a bounded row vector has squared norm $O(R/\log N)$ because the rows themselves are prime. Hence $\|T\varepsilon\|^2/(BV^2)\ll(\log N)^{-3}$ for $|\varepsilon_r|\le1$ in this bounded box. Prime sparsity in each application is accounted for separately; in particular the row count is used only once after the operator norm bound. This is a logarithmic local upper, not a power saving for arbitrary coherent directions or an estimate of the full far variance.
