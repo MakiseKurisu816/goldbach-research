@@ -24,6 +24,9 @@ For bounded row phases $\varepsilon_r$, and for a bounded smooth row weight abso
 ~~~
 Here $W_b$ is a fixed nonnegative enclosing smooth weight. In particular the physical pairing with any bounded outer coefficient, including the original signed $\mu(b)$ on this rectangle, is $o(BV)$ by Cauchy in $b$. The argument uses the fixed target throughout. It does not cover the full balanced region or give the global $.539$ bound.
 
+
+**Benchmark for this single box.** The total bound stated here is weaker than elementary absolute counting for a bounded outer coefficient. For each fixed genuine $r,d$ and $v$, at most $O(1+B/(rd))=O(1)$ integers $b$ lie in the required class on this dyad. There are $O(V)$ choices of $v$, $O(D)$ labels and $O(R/\log R)$ prime rows. Thus the original pairing is already $O(BV/\log R)$ by absolute counting, compared with the log saving $(\log N)^{(\alpha-1)/2}$ which this note obtains after taking the square root. The new part here is the fixed-target **power saving in the spectral unequal-slope contribution**, not a stronger total pairing bound or a deletion that may be booked against the global far-variance target. To turn this proof into a net numerical gain one would need a better bound for the equal slopes, or an aggregation over a larger region in which the diagonal is controlled with its normalization. Do not treat this single box as closed for the global argument.
+
 ## 1. Occupancy before extending the rows
 
 For an original prime row an incidence forces $b$ to be a unit at $r$, and at most one cofactor in the enclosing interval of length $O(V)<r$ can lie in the required class $\Theta\bar b\bmod r$. Let $I_r(b)$ be that reciprocal-interval indicator and let $J(b)=\sum_r I_r(b)$. The interval of cofactors can be taken to be a fixed positive enlargement of the rescaled support. Over the enclosing $b$ dyad,
