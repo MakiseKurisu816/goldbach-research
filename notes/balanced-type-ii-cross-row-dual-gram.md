@@ -259,3 +259,27 @@ On this subbox choose a smooth cut to the high $m$ band, including its actual ou
 In fact the finite $m$-Fourier transform with sign $e_q(-km)$ is $q e_q(ab\bar k)$ for unit $k$ and zero otherwise: summing over $m$ first forces $b\bar x=k$ in the defining unit sum over $x$, which has exactly one solution for unit $k$. Fourier inversion followed by Poisson gives the displayed formula, with no residual zero mode. The target $b$ and the coupled first argument $a$ are unchanged.
 
 For a smooth shell of length comparable to $M_g$, the switched variable has natural length $q/M_g$, up to smooth reserves and a possible shift from an additive phase of $U$. Here the phase modulo $g$ is constant on a fixed residue $s$ apart from an additive modulation in $m$, which shifts that center but does not change the shell length. Taking absolute values gives $O(q)$ on such a shell with uniformly bounded rescaled derivatives after extracting the modulation, the same main-shell scale as $M_g\sqrt q$ in the box $M_g\asymp\sqrt q$. Thus completing $m$ alone supplies a reciprocal representation with a negligible mask error on the indicated subbox, not the required cancellation. That cancellation must involve the reciprocal frequency and the original signed labels, or another genuinely joint estimate.
+
+
+## Resumming both shorter frequencies gives a physical packet bound
+
+For the $g=1$ large-prime-factor subbox just described, ordinary reciprocal completion has one further exact consequence. It gives a power-saving bound for packets of sparse **switched** frequencies even when the packets depend on the two true labels. It also shows why completing all three frequencies without another input does not change the generic problem.
+
+Fix a smooth nonzero $m$ shell with $|m|\ll M$ and weights uniformly bounded, on the main scale $M\asymp A^2/B$ (logarithmic or arbitrarily small fixed power reserves are harmless). In this paragraph a frequency selector used before completion must be independent of $j_1,j_2$; in particular no joint-determinant cut is imposed. Restore the full $j_1,j_2$ sums and drop the $m$-unit mask on the large-prime-factor subbox. For nonzero $j_i$ the error is covered by the preceding joint divisibility estimate, since at least one new nonunit floor forces $L\ge N^{.14}$. Here and below the truncated Fourier tails are negligible by smoothness. To check the restored zero slices even for the added nonunit $m$, put $k_i'=(m,c_i)$. A zero $j_i$ costs at most $k_i'$ for its local complete sum, by the exact Ramanujan formula; on the other leg use the bound $N^{o(1)}\sqrt{A k_{3-i}'}$. Counting the nonzero $m$ with given $k_i'$ costs $O(M/(k_1'k_2'))$. Summing over the divisor-bounded choices, one zero slice therefore costs at most $N^{o(1)}MJ/A^{3/2}$ relative to $(BV)^2$, and the two-zero slice at most $N^{o(1)}M/A^2$. The nominal first exponent is $-.10$; in particular the restoration is valid without overlooking simultaneous local zeros.
+
+At $g=1$ there are no common-residue translation factors. After $m$ completion, resumming each full cofactor transform explicitly gives, for unit switched index $k$,
+~~~math
+ \frac{V}{c_i}\sum_{j\in\mathbb Z}
+         \widehat W_i(jV/c_i)e_{c_i}(j\Theta\bar k)
+       =F_{c_i}(k),\qquad
+ F_c(k):=\sum_{v\equiv\Theta\bar k\ (c)}W_i(v/V).
+~~~
+The two factors refer to their respective $W_i$. This is Poisson in a progression, not an inequality. Thus the switched sum on the shell is a weighted sum of the original two congruence incidences with the **same** physical $k$, with outer weight $\widehat U(-k/(c_1c_2))$ and prefactor $O(B^2/A^2)$ up to logs. The original label coefficients remain attached. It is not a product of independent reciprocal averages.
+
+Let $\mathcal K$ be any set of at most $K$ nonzero integers of polynomial size. At every genuine label pair a further packet inside this common set is allowed to be arbitrary, as long as it is imposed on the switched side and is independent of the resummed $j_i$. With $|\widehat U|\ll M$, the contribution of these packets on the switched side, relative to $(BV)^2$, is bounded by
+~~~math
+                N^{o(1)}\left(\frac{MK}{A^2}+\frac{M}{V^2}\right).
+~~~
+Indeed, for every fixed $k$ and every $v$ in the smooth support with $\Theta-kv\ne0$, the relation $c\mid \Theta-kv$ permits only $N^{o(1)}$ labels by divisor counting. Their total absolute incidence at that $k$ is $V N^{o(1)}$. There can also be one $v=\Theta/k$ with $\Theta-kv=0$, allowed on the switched side even when the original physical support would exclude it. Its incidence is at most $A N^{o(1)}$, and it occurs for only $N^{o(1)}$ signed divisors $k$ of $\Theta$. Squaring the two incidence bounds using $(x+y)^2\le2(x^2+y^2)$ and summing gives the displayed estimate with the first prefactor and no cancellation assumptions. It saves a power for, say, $K\le N^{.59}$ on the representative scales and sufficiently small reserves. The exceptional exact divisors contribute a separate power saving, not an assumed zero.
+
+For an entire main switched shell this allows $K\asymp A$, and the first term is then of order one. The identity clarifies the scope of the switch: after summation of all retained shorter variables, it brings back the same coupled divisibility problem with a changed outer weight. It supplies neither cancellation in the dense signed part nor the desired far-variance bound.
