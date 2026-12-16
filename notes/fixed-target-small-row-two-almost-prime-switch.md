@@ -122,3 +122,32 @@ For this weight take $D_s=N^{.4999}/(2R)$ on each true-row dyad and $z_s=D_s N^{
 whereas $.998(1.6598)=1.6564804$. At $\rho\le.10$ the upper coefficient is less than $1.650907$. These comparisons give the strict rounded-down constants above via the same product-distribution theorem with fixed reserve $.0001$.
 
 Finally this also diagnoses why merely changing the weights in this computation does not reach the $.41$–$.42$ rows. If $\theta$ is the total exponent available for the switched product in moduli $rd$, this calculation asks for upper coefficient $2(1-\rho)I/(\theta-\rho)$, where $I$ is the true angular integral. Even the **lower** enclosure of $I$ paired with the **upper** enclosure of the original weighted coefficient forces $\theta>.6697$ at $\rho=.41$ and $\theta>.6753$ at $\rho=.42$ for this comparison to be positive. Conversely a suitable estimate to total level $.677$ would suffice with these fixed weights (assuming the same uniform main term and an arbitrarily small fixed reserve). Even a hypothetical total level $2/3$ would not make this particular certificate positive. This is a limitation of the stated comparison, not a lower bound on the actual switched count or an impossibility for other weights. Distribution estimates that require freely factorable modulus weights do not automatically apply to a literal modulus carrying the row prime $r$.
+
+
+## 5. A step weight reaches rows through exponent .218
+
+The numerical limitation in §4 applies only to its logarithmic Richert weight. A different weight gives a substantially stronger result. Set $a=189/2000$ and $b=53/150$, sieve below $N^a$, and on the rough points use
+~~~math
+                 W(m)=1-\frac12\#\{p\mid m:N^a\le p<N^b\}.
+~~~
+On a squarefree point with at least four prime factors, at least two must be below $N^b$, since $a+3b>1$. The weight is therefore nonpositive. For a triple, at least one prime is below $N^b$ since $3b>1$; the only positive triple weight is $1/2$ on the sector where the two remaining primes are at least $N^b$. The switched integral consequently collapses to
+~~~math
+            I_{\rm step}=\frac12\int_a^{1-2b}
+                        \frac{\log((1-x-b)/b)}{x(1-x)}\,dx<.1873 .
+~~~
+This identity integrates the larger two sorted prime exponents explicitly. As in the previous sections the integral bounds the switched coefficient by fixed angular rectangles and the product-of-distinct-primes progression theorem; by a fixed sufficiently fine partition their upper sums can be made less than $.1873$. The strict inequality below gives the needed reserve.
+
+The unmarked lower sieve and the marked upper sieve now give a coefficient greater than $1.0435$ before the width factor $.998$. To check it with the same linear-sieve functions, keep $C(t)$ from §4 and write $s_0=.5/a$. The coefficient is
+~~~math
+           4\left(\log(s_0-1)+\int_0^{s_0-4}\frac{C(t)}{3+t}\,dt\right)
+                  -\int_a^b\frac{1+C((.5-u)/a-3)}{u(.5-u)}\,du.
+~~~
+Here $s_0<5.30$ and the marked parameters lie in $(1,4.30)$, so these are within the same first delay intervals for $f,F$. For reproducible directed enclosures, form lower and upper values of $C$ at the grid $i/8192$ by left and right sums of its increasing integrand. In integrals of $C$, use the grid floor for lower and the grid ceiling for upper. Use $8192$ equal intervals for each outer integral: $C(t)/(3+t)$ is increasing, and for the marked integral bound the inverse quadratic by its endpoint extrema (also test $u=1/4$ for the minimum), and the $C$ factor by monotonicity. The integrand of $I_{\rm step}$ is decreasing, so use its two endpoint sums. For each log one may use the first 24 terms of the atanh series and its geometric tail; no log argument here exceeds $4.30$. These enclosures give a lower coefficient greater than $1.04360$ and an upper $I_{\rm step}<.187258$; the bounds $1.0435$ and $.1873$ used here leave explicit slack.
+
+With the same $D_s=N^{.4999}/(2R)$, on $N^{.03}\le r\le N^{.218}$ the switched coefficient is at most
+~~~math
+               \frac{2(.782)}{.4999-.218}\,.1873<1.039153 .
+~~~
+The original lower coefficient is greater than $.998(1.0435)=1.041413$. Thus the main receipt of this note holds with coefficient $.002$ on the whole $.03$–$.218$ band, and with $.02$ through $.21$. This includes part of the exponent range above $.16$. It is a two-almost-prime count on the reflected side, not a prime count.
+
+With these weights, a suitable distribution estimate for the switched triple products at total modulus exponent $.629$ would suffice in the $.41$–$.42$ band, since at its upper end the threshold given by these certified bounds is less than $.62863$. This replaces the $.677$ comparison in §4 for this alternative weight; no such distribution input on the literal balanced moduli is proved here.
