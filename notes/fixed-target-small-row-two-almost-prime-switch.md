@@ -180,3 +180,41 @@ The same calculation gives the general comparison
                     -\frac{2\, .1873}{.4999}
 ~~~
 for any fixed $1/6<\alpha<\beta<1/2$ for which a cutoff $N^z$ with $.4999/3<z<\alpha$ is chosen in the aggregated upper bound. A positive value gives the corresponding aggregate receipt. In particular it does not give a positive coefficient with $\alpha=.41,\beta=.42$.
+
+
+## 7. A factorable switched estimate raises the per-row result to .240
+
+There is an unconditional further extension of the per-row P2 receipt to $N^{.03}\le r\le N^{.240}$, with coefficient $.001$ and the same dyadic exceptional-row convention. Keep the step weight of §5. Apply different switched sieve levels on different angular sectors, rather than using the ordinary half-level for every triple. Write $z$ for the exponent of its largest prime in this paragraph.
+
+On the full positive angular domain the total modulus exponent $\theta_0=.4999$ is available as before. On $z\ge .439$ one may use $\theta_1=.515$; on the contained interval $.4555\le z\le .5445$ one may use $\theta_2=.522$. The latter two statements are about the **upper-sieve remainder** with its actual well-factorable weights. They do not assert arbitrary-weight distribution to those levels.
+
+Here are the two distribution inputs. Use the well-factorable remainder form of the Rosser–Iwaniec upper sieve, for example [Wu, Lemma 2.2](https://www.impan.pl/shop/publication/transaction/download/product/82961#page=6), and take the upper-sieve parameter $s=2.1$. The limiting main coefficient is still $2e^\gamma/s$; the auxiliary fixed error parameter can be chosen arbitrarily small. On a row dyad $R\le r<2R$, in tier 1 factor the residual sieve modulus as $d=d_1d_2$ with capacities $d_1\le N^{.437}/(2R)$, $d_2\le N^{.078}$. In tier 2 use $d_1\le N^{.454}/(2R)$, $d_2\le N^{.068}$. These are factorizations of the remainder weight supplied by that upper sieve; the unmodified cutoff coefficients are not assumed well factorable. Fixed bounded factors in the remainder formulation can be absorbed using the strict exponent reserves. Put $q_1=rd_1$, $q_2=d_2$.
+
+Now apply [Maynard, *Primes in arithmetic progressions to large moduli III*, Proposition 5.3](https://arxiv.org/abs/2006.08250) for the two groupings of the prime product. Its residue condition holds literally: choose $a=b=N$ in the notation of that proposition. For the top dyads, its first inequalities have exponents $7(.437)+12(.078)=3.995<4$ and $7(.454)+12(.068)=3.994<4$. The respective intervals for the exponent of the Siegel–Walfisz factor, before fixed reserves, are $(.467,.563)$ and $(.498,.546)$. In tier 1 take $p_3$ if $z\ge .49$, and $p_1p_2$ otherwise; this gives exponents between $.49$ and $.561+o(1)$. In tier 2 take the larger of those two lengths, giving exponents between $.5+o(1)$ and $.5445+o(1)$. Both checks have strict reserves. Smaller modulus dyads above the ordinary Bombieri–Vinogradov level only relax the inequalities. The single prime interval is Siegel–Walfisz; the two-prime product is also Siegel–Walfisz in the required divisor-uniform form, by freezing one prime and applying Siegel–Walfisz to the other, with the primes dividing the excluded divisor omitted. Each of the prime lengths is polynomial. The finitely many logarithmic factors and the divisor multiplicity of $q_1=rd_1$ are absorbed in the arbitrary log savings of the proposition.
+
+For this upper bound one can use independent prime boxes of relative width $1+L^{-M}$ for fixed $M$, and count the whole enclosing boxes in each angular sector. Use smaller angular sectors with fixed arbitrarily small reserves at the displayed walls, then take these reserves to zero after the large-$N$ limit. Product and endpoint enlargements change the main-term upper count only by $o(N/L)$; no rapidly varying Fourier twist of a Siegel–Walfisz prime weight is necessary. Lower modulus dyads use product Bombieri–Vinogradov. Unit deletions and the exceptional-row bound follow just as in §2. In particular all estimates use the actual single even target.
+
+For a check on the margins let $J$ be the full weighted angular integral of §5, and let $G_1,G_2$ be its parts on the tier-1 and tier-2 sectors, respectively. Directed bounds are
+~~~math
+             J<.1873,\qquad G_1>.1296,\qquad G_2>.0998.
+~~~
+For example the integral for $z\ge c$ is obtained on $x\in[a,1-2b]$ by putting $u=\min((1-x)/2,1-x-c)$: the integrand is zero if $u\le b$, and otherwise is
+~~~math
+            \frac{1}{2x(1-x)}
+                  \log\frac{u(1-x-b)}{b(1-x-u)} .
+~~~
+This is decreasing. Left and right Riemann sums on $8192$ equal intervals, with logarithms bounded by the first 32 odd terms of the atanh series and its geometric upper tail, give respectively the following lower and upper enclosures:
+~~~text
+c = .439  : .129627278134732261, .129690593654787330
+c = .4555 : .100590292032929652, .100651884658969954
+c = .5445 : .000775371088850871, .000780398464621217
+~~~
+Subtract the last upper enclosure from the middle lower one for $G_2$. Equivalently the switched coefficient is $2(1-\rho)$ times the angular integral of $1/(\theta(z)-\rho)$. It is increasing in $\rho$, as each $\theta(z)<1$. At $\rho=.240$ its certified upper bound, using the stated total upper and tier lower enclosures, is
+~~~math
+  2(.760)\left[
+    \frac{.1873}{.4999-.240}
+    -.1296\left(\frac1{.4999-.240}-\frac1{.515-.240}\right)
+    -.0998\left(\frac1{.515-.240}-\frac1{.522-.240}\right)
+  \right]<1.04011 .
+~~~
+The original lower coefficient is greater than $1.041413$. This leaves the claimed $.001$ on the stated small-row scale, after taking the fixed approximation parameters sufficiently small. The tier levels do not deliver the much larger switched level needed in the balanced $.41$–$.42$ rows.
