@@ -102,3 +102,23 @@ Indeed $\sqrt{A_* K_*}(1+J_0 g/D)\ll N^{O(\kappa+\gamma)}J_0^{3/2}$ and $A_*/h\l
                   =1.394375<1.400 .
 ~~~
 The preceding lower-dyad, zero-mode, and tail estimates fit inside this margin for sufficiently small reserves. Together with the separately signed equal-slope diagonal this proves the asserted bound for the specified physical rectangle. Its logarithmic saving is used only against a bounded outer coefficient (or one with squared norm $O(B)$), not against an arbitrary divisor-power loss. Extending the box exponents, treating other genuine branches, and connecting this to the global signed far-variance bound are separate steps.
+
+
+## Refinement of the equal-slope bound, still short of a net dyadic saving
+
+The loss $(\log N)^\alpha$ in the equal-slope sum can be removed uniformly, without making any assertion about how many primes divide the local coprimality masks. For every $x\ge2$ and integer mask $Q$, the smooth dyadic harmonic sum satisfies
+~~~math
+      \sum_{(u,Q)=1}\frac{\mu(u)}u W(u/x)
+                           \ll_W (1+\log x)^{-.60}.
+~~~
+Here $W$ has fixed smooth norms and compact support away from zero. One proof uses [Halász's theorem in the bounded multiplicative form](https://arxiv.org/abs/1706.03755). Put $S=\sum_{p\le x}1/p$ and $C_j(t)=\sum_{p\le x}\cos(jt\log p)/p$. The prime values of $\mu 1_{(\cdot,Q)=1}$ are either $-1$ or $0$, so for every real $t$ the squared pretentious distance is at least
+~~~math
+       S+\tfrac12 C_1(t)-\tfrac12\sum_{p\le x}\frac{|\cos(t\log p)|}{p}
+       \ \ge\ S+\tfrac12 C_1(t)
+                     -\tfrac12\sqrt{S(S+C_2(t))/2}.
+~~~
+For $|t|\le (\log x)^K$ with $K$ fixed, one has $C_1(t)\ge-o(S)$ and $C_2(t)\le C_1(t)+o(S)$ uniformly: the truncated cosine sums equal $\log|\zeta(1+1/\log x+ijt)|+O(1)$ by the Euler product and the prime harmonic bounds. Near the pole use its Laurent expansion and $|1/\log x+2it|\ge |1/\log x+it|$; away from a fixed neighborhood of zero the usual upper and reciprocal zeta bounds at $\Re s\ge1$ give $O(\log\log(3+|t|))=o(S)$ in this height range. It follows that the distance is at least $(1-1/(2\sqrt2)-o(1))S$: after substituting $C_2\le C_1+o(S)$ the right side is increasing as a function of $C_1/S\ge-o(1)$. Apply Halász with sufficiently large $K$, and use partial summation on the dyad. The smaller exponent $.60$ absorbs its logarithmic prefactor. No bound on $Q$ is needed for this argument.
+
+Since $\sum_{t\ll D}t^{-1}(1+\log(2D/t))^{-1.20}\ll1$ (extend the bounded treatment of $D/t\asymp1$ if the dyad constants require it), the equal-slope diagonal of the smooth **integer**-row extension is now $O(BV)$ instead of $O(BV(\log N)^\alpha)$. Before the final Cauchy on the outer coefficient, this gives $O(BV^2/\log R)$ from occupancy. It is a strengthening of the calculation, still not a net gain over the elementary dyadic pairing benchmark.
+
+One can save a further prime-density factor up to $\log\log N$ by choosing the nonnegative extension on the integer rows with a small Selberg upper-sieve weight $\nu(r)=(\sum_{d\mid r,\ d\le z}\lambda_d)^2$. Support its squarefree coefficients on $(d,\Theta)=1$, take $z=N^{\eta}$ for a sufficiently small fixed $\eta>0$, and take $\lambda_1=1$. It equals one on the genuine large prime rows. The usual finite quadratic minimization gives main mean $1/G(z)$ with $G(z)=\sum_{j\le z,(j,\Theta)=1}\mu^2(j)/\varphi(j)\gg \log z\cdot\varphi(\Theta)/\Theta$, by squarefree inclusion and partial summation over $j\ge\sqrt z$. The error in summing this weight on the smooth row dyad costs $z^{O(1)}/R$ after dividing by $r$; for example the crude $|\lambda_d|\le d$ suffices. Hence the equal-slope contribution multiplied by occupancy is $O(BV^2\log\log N/(\log N)^2)$. For unequal slopes, expand the short Selberg weight after opening the square and substitute $r=[d,e]r'$ in each term. The fixed spectral level becomes $h[d,e]$, which is still coprime to $\Theta$; the total modulus, Bessel scale and numerator scales are unchanged, and the two large-sieve length ratios do not increase. The cost $z^{O(1)}$ is absorbed by taking $\eta$ inside the strict spectral power margin. Thus the final bounded-coefficient dyadic pairing is $O(BV\sqrt{\log\log N}/\log N)$ by this variant. It **still does not improve** $O(BV/\log R)$ from absolute counting. Its role is to isolate the remaining diagonal loss accurately, not to book a deletion against the full far term.
