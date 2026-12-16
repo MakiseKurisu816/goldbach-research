@@ -510,3 +510,38 @@ At each $b$ the sum over rows is at most a constant times $\sum_v\tau(\Theta-bv)
 The last step uses the weighted arithmetic-geometric mean to majorize the summand by $(\tau(m)^5+4\tau(\Theta-m)^5)/5$, and the elementary bounds $\tau(n)^5\le\tau_{32}(n)$ and $\sum_{n\le x}\tau_{32}(n)\le x(1+\log x)^{31}$. For the divisor-function inequality at a prime power, a choice of five exponents in $\{0,\ldots,e\}$ can be injected into the weak compositions of $e$ into $2^5$ cells by counting the subsets that occur in the nested chain of their five threshold indicators as the threshold ranges from $1$ through $e$. Multiplication proves the inequality at every integer. The summatory bound follows by removing the last factor in the ordered factorizations and summing the remaining reciprocal factors. Using $BV=\Theta$ proves the claimed off-diagonal bound. On the diagonal, the number of $b$ for each true $d,v$ progression is $O(1)$ since $rd\asymp B$, and its multiplicity inside any fixed row is divisor-bounded. This yields $(G_{\rm phys})_{rr}\ll N^{o(1)}DV$; the sum of their squares is smaller than $(BV^2/R)^2$ by a power.
 
 Consequently at any threshold $\Lambda=BV^2/(R(1+\log N)^a)$ for fixed $a\ge0$, the number of eigenvalues at least $\Lambda$ is $O((1+\log N)^{31+2a})$. On the orthogonal complement of their row eigenspace, the normalized square is bounded by $O((1+\log N)^{-a})$ for row vectors of squared norm $O(R)$. This statement covers the **whole genuine $d$ range in this physical rectangle**, not the entirety of the far term. It does not bound the largest directions or use signs to infer a positive prime-pair count.
+
+
+## Remove horizontal Fourier strips with arbitrary cofactor profiles
+
+On the prime-$d$ switched box one can discard a stronger family than common sparse Fourier modes of the output. On each literal row, fix the cofactor $v$ and parameterize its integer solutions to the row congruence as
+~~~math
+       k=k_0(v)+rt,\qquad k_0(v)\in[0,r),\qquad
+                         k_0(v)\equiv\Theta\bar v\bmod r .
+~~~
+This is injective in $(v,t)$ on the cofactor support, since the latter lies in $(0,r)$. Split $t$ on each row into blocks of length $L_r\asymp B/r\asymp D$. On any such block choose up to $K$ normalized horizontal DFT modes. They may differ by row, block, and Mellin parameter $u$, but the chosen set on a given block must be common across its cofactors $v$. The Fourier coefficients in these modes may depend **arbitrarily** on $v$. The aggregate of those projected parts of the primitive row output has normalized squared norm at most
+~~~math
+       N^{o(1)} K\left(\frac1D+\frac{D\sqrt R}{V}\right)
+                      +N^{o(1)}\frac{K^2 A^2}{BV^2}.
+~~~
+For instance $K\le N^{.004}$ is a power saving when the fixed primitive reserve is sufficiently small: $D\sqrt R/V$ has nominal exponent $-.005$. In the last term the power is much smaller still. This removes a part of the dense correlation, but not all horizontal modes.
+
+To prove it one can replace the primitive $X^*_{rd}$ by $Y_{rd}=F_{rd}-\operatorname{Av}_r F_{rd}$ before projecting. Indeed the discrepancy besides $\operatorname{Av}_d X_{rd}$, already rapidly decreasing, is
+~~~math
+  -\rho_{rd}1_{(k,r)=1}\big(1_{(k,d)=1}-(d-1)/d\big).
+~~~
+For every polynomially bounded $k\ne0$ its row sum in absolute value is $N^{o(1)}V/(RD)$: only $O(1)$ primes $d\asymp D$ divide $k$, and $\sum_{d\asymp D}1/d\ll1$. The rows vanish at $k=0$. The sum of these squared norms over the rows is at most $N^{o(1)}BV^2/(RD^2)$. If projecting the difference on the active cofactor lattice, the row $\ell^2$ contraction and Cauchy over at most $R$ rows suffice: the aggregate error in normalized square is at most $N^{o(1)}/D^2$. The block weights can be taken constant on each block, comparable to the original output weight because $rL_r\asymp B$. Tails beyond polynomial $k$ are harmless by the decay of the block weights and elementary label bounds. Remove this negligible density discrepancy in the correlation by Cauchy.
+
+On the active lattice the signed $Y$ row is exactly
+~~~math
+ W(v/V)\sum_{\substack{d\asymp D\ {\rm prime}\\d\nmid v}}
+     w_{r,d}(u)
+       \left(1_{t\equiv(\Theta\bar v-k_0(v))\bar r\ (d)}-\frac1d\right).
+~~~
+For a real horizontal twist $\alpha$ on a block, take the $t$ sum against $e(\alpha t)$ and square it over all $v$. The diagonal pair $d=e$ costs $O(N^{o(1)}DV)$, since the single centered progression sum has absolute value $O(1)$ on a block of length $O(D)$. For distinct primes $d,e$, expand the two centered progressions with nonzero Fourier indices modulo their primes. The $\ell^1$ norm in those indices, including the normalized $t$ geometric sums, is $O(\log N)$ on each leg, uniformly in $\alpha$. At any pair of indices the $v$ sum has unit inverse coefficients modulo both $d$ and $e$. Its remaining factor is an exponential of a real multiple of $k_0(v)\bmod r$; on the $r$ residues this factor has Fourier $\ell^1$ norm $O(\log r)$ by the geometric sum formula even for nonintegral twist. Each nonzero $r$ Fourier index gives a unit inverse phase modulo $rde$. Completing the smooth $v$ sum and applying the prime [Weil bound](https://doi.org/10.1073/pnas.34.5.204) costs $N^{o(1)}\sqrt{rde}$. When the $r$ index is zero, use modulus $de$ instead, giving $N^{o(1)}(1+V/(de))\sqrt{de}$, smaller on the displayed scales. The cofactor is supported in $(0,r)$, so there is no extra $r$-unit mask in this last completion. Thus one horizontal twist has squared unnormalized mass over cofactors at most
+~~~math
+                 N^{o(1)}(DV+D^2\sqrt R D).
+~~~
+Dividing by $L_r$ and allowing $K$ modes costs $N^{o(1)}K(V+D^2\sqrt R)$ per row block.
+
+For ordinary $k$ only $N^{o(1)}V$ rows are active, because for each $v$ the nonzero integer $\Theta-kv$ has divisor-boundedly many literal row primes. The projected term stays on this active lattice. Therefore Cauchy across the **active rows at that $k$**, followed by the weighted row-block estimates, proves the first term of the normalized square bound. The weights of the successive $t$ blocks are summable uniformly in $r$. At exceptional divisors $k$ with $\Theta-kv=0$, the unnormalized horizontal transform of each row is bounded by $O(N^{o(1)}D)$, just by the centered single-progression estimate. Taking the reconstructed value at an exceptional $k$ costs at most $O(N^{o(1)}KD)$ per row even without using the inverse DFT normalization. There are $N^{o(1)}$ such integers, which gives the separate last term in the bound. This argument does not impose any affine approximation or smoothness on how the projected coefficients depend on the active cofactor.
