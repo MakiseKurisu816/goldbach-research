@@ -159,60 +159,49 @@ At fixed literal row $r$, the same-row covariance of $P_r(pn)$ and $P_r(qn)$ wit
 at the scale needed here, not an additional factor $1/\log P$ smaller. Combining this budget with the length and union occupation in Cauchy gives $BV/(\log R\log P)$ for the block, exactly its harmonic share of $S_0\lambda$. Thus a bound of this quality supplies no saving for the requested signed sum. One cannot charge the diagonal only its individual occupation after Cauchy on the whole union: vectors with disjoint supports for different $p$ can have zero same-row cross covariance while their scalar products with one common row sign vector all align. This is a limitation of that proposed comparison, not a lower bound on the true Möbius correlation. The next requirement is either a distinct-row and distinct-prime estimate with the actual signs or a different way of avoiding this diagonal.
 
 
-## Preserve the outer signs before squaring: the enlarged slope diagonal is small
 
-There is a different ordering that keeps the true $\mu(b)$ **inside** the row square. Its equal-slope diagonal is much smaller than the one above. Its zero dual frequency is also power-small. It leaves a sharply different nonzero dual problem at much larger moduli; no bound for that problem is claimed here.
+## Preserve the outer signs before squaring: corrected reciprocity
 
-Consider the same smooth physical rectangle, now with the actual $\mu(b)$ and smooth multipliers, and write its row sum as $S=\sum_b \mu(b)W_b(b/B)\sum_r\varepsilon_r P_r(b)$. We may first discard $b$ with $(b,\Theta)>N^\eta$, for any sufficiently small fixed $\eta>0$. Indeed there are $O(B N^{-\eta+o(1)})$ such $b$, by summing over divisors of $\Theta$ (each such divisor that occurs is at most $O(B)$); at fixed $b$ the absolute incidence summed over $v$ and the genuine labels is at most $V N^{o(1)}$ by divisor counting on the positive nonzero $\Theta-bv$. This omission is power-small even relative to $BV/\log R$.
-
-Complete $v$ as before and remove its harmonic zero mode. Truncate nonzero $j$ smoothly at $J_0=N^\kappa A/V$ with a small reserve. **Before summing over $b$ take no absolute values in $b$.** Instead use Cauchy once in the literal row to bound $|S|^2$ by a row-count factor times the sum over $r$ of the squared $b,d,j$ sum. Now the nonnegative row sum can again be enlarged to smooth integer $r\asymp R$, retaining the individual unit masks. Reciprocity in each $b,d,j$ term gives $e_{bd}(-\Theta j\bar r)$ times a smooth archimedean factor. This factor and the cofactor transform have uniformly controlled rescaled $r$ derivatives, up to small reserves, since $\Theta J_0/(A B)\ll N^\kappa$. The outer $\mu(b)$ is still in the coefficient of every term.
-
-Write $T=BD$ for the size of the new individual slope denominator $t=bd$. Every such $t$ is squarefree because the two Möbius factors are nonzero only on squarefree $b,d$ and the original unit condition forces $(b,d)=1$. The multiplicity and size of its coefficients for fixed $j$ are divisor-bounded, with the factor $V/A$ separated from the smooth weights. After opening the row square, the equal slopes are now
+This section supersedes the incorrect $bd$-modulus calculation in earlier versions of this note. The actual exchange is
 ~~~math
-                              j_1/(b_1d_1)=j_2/(b_2d_2),
+       e_{rd}(j\Theta\bar b)
+          =e_b(-j\Theta\bar d\,\bar r)\,
+                               e\!\left(\frac{j\Theta}{brd}\right),
+                        \qquad (b,rd)=1 .
 ~~~
-not just $j_1/d_1=j_2/d_2$ at a fixed outer $b$. Their number is at most $T J_0 N^{o(1)}$ by counting the equal reduced fractions as in the earlier slope argument. Bound each $r$ sum absolutely by $O(R)$. With the outer row-count factor and the cofactor amplitudes, the total equal-slope budget is
+The inverse of $r$ has modulus **$b$, not $bd$**. The previous nonzero frequency thresholds based on $bd$ are withdrawn. The earlier fixed-level unequal-slope estimate completes $b$ directly and is unaffected.
+
+Complete $v$ in the exact physical pairing with $\mu(b)$, subtract its harmonic zero mode, and make the usual smooth cutoff $0<|j|\le J_0=N^\kappa A/V$. Restrict to $(b,\Theta)\le N^\eta$: the number of excluded $b$ is $O(BN^{-\eta+o(1)})$ by counting multiples of divisors of $\Theta$, and at each $b$ the actual absolute incidence is $O(VN^{o(1)})$ by counting labels dividing the positive, nonzero $\Theta-bv$. Apply Cauchy on the literal row, keeping the sum over signed $b$ **inside** its row square. Enlarge this positive row square to smooth integer $r$ before opening. Retain $(r,b)=1$; $(r,d)=1$ held on the original prime rows, and no additional $r,d$ mask is needed on the artificial rows. The displayed reciprocity phase is well-defined because $(b,d)=1$ on actual incidences. The archimedean factor and the cofactor transform have controlled rescaled $r$ derivatives up to the small frequency reserve.
+
+For each term put
 ~~~math
-                       N^{o(1)} R^2(V/A)^2 T J_0 .
+       k_0=(b,j\Theta),\qquad s=b/k_0,\qquad
+              a\equiv -(j\Theta/k_0)\bar d\bmod s .
 ~~~
-Its nominal exponent is $1.410$, whereas the elementary squared pairing benchmark here has exponent $2$ (apart from logarithms). Thus this ordering does not reintroduce the problematic diagonal of the previous, pointwise-in-$b$ row square.
+Thus $s$ is squarefree because $\mu(b)\ne0$, $(a,s)=1$, and the reciprocal phase is $e_s(a\bar r)$. Also $s\gg B/(J_0N^\eta)\gg D$ by a fixed power. Let $w(s)$ count the original $(b,j)$ pairs giving this $s$. We have $w(s)\ll J_0N^{o(1)}$ and $\sum_s w(s)\ll BJ_0$: for fixed $s,j$ the integer $b=s k_0$ is specified by a divisor $k_0\mid j\Theta$.
 
-For unequal slopes put $g=(t_1,t_2)$, $Q=[t_1,t_2]$ and $a=j_1(t_2/g)-j_2(t_1/g)\ne0$. The remaining $r$ phase is the combined inverse $e_Q(-\Theta a\bar r)$ with $(r,Q)=1$. Poisson in the smooth integer $r$ produces Kloosterman sums $S(n,-\Theta a;Q)$ with coefficient of size $O(N^{O(\kappa)}R/Q)$ and effective $n$ length at most $N^{O(\kappa)}Q/R$. For $n=0$ the Ramanujan bound is
+Equal reduced fractions must have the same $s$ and the same numerator residue. For fixed $(b_1,j_1),(b_2,j_2),d_1$ with the same $s$, this prescribes $d_2$ modulo $s$, allowing $O(1)$ choices. There are therefore at most $N^{o(1)}D B J_0^2$ such pairs. Bounding the $r$ sum trivially and including row Cauchy and both cofactor amplitudes gives the squared budget
 ~~~math
-          (Q,\Theta a)
-                    \le N^{2\eta}\,g\,(t_1/g,j_1)(t_2/g,j_2).
+                         N^{O(\kappa)+o(1)}
+                                     R^2(V/A)^2 D B J_0^2.
 ~~~
-Here $(t_i,\Theta)\le N^\eta$ by the discarded sector and the actual units of $d_i$ at $N$. The remaining gcd inequality uses the pairwise coprime parts of squarefree $t_1,t_2$. For each fixed $g$ the $O(T^2/g^2)$ pairs, the weighted divisor bound in the two $j$ ranges, and $Q\asymp T^2/g$ give at most $N^{2\eta+O(\kappa)+o(1)} R J_0^2$ before the common outer row-count and cofactor factors. Summing $g\ll T$ gives normalized cost controlled by the squared budget
+Its nominal exponent is $1.610<2$, so the corrected diagonal is still power-small on the elementary squared pairing scale.
+
+For unequal fractions write $Q=[s_1,s_2]$ and $a_*=a_1(Q/s_1)-a_2(Q/s_2)$. The phase is $e_Q(a_*\bar r)$ with $(Q,a_*)\le(s_1,s_2)$: at any prime appearing in just one denominator, exactly one summand is nonzero. Keep $(r,Q)=1$ and expand the extra unit mask at $k_{0,1}k_{0,2}$ by Möbius inversion. A surviving term restricts $r=l u$ with $l\mid k_{0,1}k_{0,2}$ and $(l,Q)=1$. Poisson in $u$ gives $S(n,a_*\bar l;Q)$ with coefficient of size $O(N^{O(\kappa)}R/(lQ))$ and natural length $N^{O(\kappa)}Ql/R$. The remaining smooth factors are absorbed into the Poisson weight. Multiplication by $\bar l$ does not change the gcd bound, and the sum of $1/l$ costs only $N^{o(1)}$.
+
+For $n=0$ use the exact Ramanujan bound $(Q,a_*)$. The squared budget, including the outer factors, is at most
 ~~~math
-                N^{2\eta+O(\kappa)+o(1)}
-                                    R^2(V/A)^2 T J_0^2 ,
+ N^{O(\kappa)+o(1)}R^2(V/A)^2 D^2
+        \sum_{s_1,s_2\ll B}w(s_1)w(s_2)
+                   \frac{(s_1,s_2)^2}{s_1s_2}
+          \ll N^{O(\kappa)+o(1)}R^2(V/A)^2 D^2 B J_0^2 .
 ~~~
-with nominal exponent $1.610<2$. Hence the equal slopes and the zero dual frequency are both negligible while retaining the genuine outer signs.
+The last step uses $\sum_{s_1,s_2\ll B}(s_1,s_2)^2/(s_1s_2)\ll B$, by writing $s_i=g x_i$ and summing two harmonic sums up to $O(B/g)$. Its nominal exponent is $1.800$, so the zero dual still saves a power.
 
-The remaining nonzero-$n$ problem is not the fixed-level family from the positive physical square. Its typical modulus is now $Q\asymp (BD)^2=N^{1.58}$ at small mutual gcd, with true signed weights from **both** $\mu(b_i)$ and $\mu(d_i)$, and with $a$ depending on both modulus labels. Applying individual completion bounds on that family does not give the required savings. This ordering avoids the earlier diagonal loss but leaves the nonzero doubled-modulus covariance; it does not establish a new total pairing bound.
-
-
-## Two bounds inside the enlarged-modulus nonzero family
-
-The signed-outer ordering above can dispose of two parts of its nonzero dual terms without any further replacement of the actual weights. For clarity let $T=BD$, $J_0=N^\kappa A/V$, $t_i=b_i d_i$, $g=(t_1,t_2)$ and $Q=[t_1,t_2]$. Continue to exclude $b_i$ with $(b_i,\Theta)>N^\eta$ as above. All estimates here concern **parts of the comparison**, taken absolutely only on the stated support.
-
-First, for any fixed dyad $G\le g<2G$, and any $H\ge1$, the subtotal $0<|n|\le H$ has squared comparison cost bounded by
+On $0<|n|\le H$ in each surviving mask-expansion term, the composite [Estermann bound](https://doi.org/10.1112/S0025579300002187) and $\sum_{0<|n|\le H}\sqrt{(n,Q)}\ll H N^{o(1)}$ give
 ~~~math
-     N^{O(\kappa)+o(1)}R^2(V/A)^2\,T J_0^2\,\frac{H}{\sqrt G}.
+ N^{O(\kappa)+o(1)}R^2(V/A)^2 D^2
+        \sum_{s_1,s_2\ll B}w(s_1)w(s_2)\frac{H}{\sqrt{[s_1,s_2]}}
+          \ll N^{O(\kappa)+o(1)}R^2(V/A)^2 D^2 B J_0^2 H.
 ~~~
-For fixed labels the Fourier coefficient in the smooth $r$ completion is at most $N^{O(\kappa)}R/Q$. Use the [Estermann bound](https://doi.org/10.1112/S0025579300002187) in the form $|S(n,-\Theta a;Q)|\ll N^{o(1)}\sqrt{Q}\sqrt{(n,Q)}$. The sum of the gcd factor over nonzero integers $|n|\le H$ is $O(HN^{o(1)})$, by divisor expansion and counting nonzero multiples. Thus this remains uniform even when $H$ is much shorter than a full dual period. There are $O(T^2/g^2)$ denominator pairs for each fixed $g$, up to divisor-bounded splittings of $b_i d_i=t_i$, and $Q\asymp T^2/g$. Sum $J_0^2$ cofactor indices, then sum over the dyad of $g$, and restore the outer row-count factor and cofactor amplitudes. Against the elementary squared pairing benchmark $(BV)^2$ this saves a power whenever $H/\sqrt G\le N^{.38}$ with sufficiently small reserves. This does not reach the typical natural length $Q/R$, which is $N^{1.17}$ when $g$ is bounded.
-
-Second, there is a deletion over the **entire natural dual height** when a joint local degeneracy is large. Write $t_i=g q_i$ and let $q_i'$ be $q_i$ with primes dividing $\Theta$ removed. Put
-~~~math
-                 X_*=(n j_1,q_1')\,(n j_2,q_2').
-~~~
-The contribution from the support $X_*\ge X$ is, relative to $(BV)^2$, at most
-~~~math
-       N^{O(\kappa+\eta)+o(1)}
-            \frac{ R(V/A)^2 T^3 J_0^2}{(BV)^2 X^{3/2}} .
-~~~
-Thus $X=N^{.53}$ saves a power on the representative scales; the nominal exponent before $X^{-3/2}$ is $.78$. The two definitions are genuinely joint: one constrains a short switched dual height, while the other allows the whole height and uses the **actual** cofactor indices at the exclusive denominator factors.
-
-For the second bound note that for $p\mid q_1'$ the Kloosterman numerator $\Theta a$ vanishes locally exactly when $p\mid j_1$; on $q_2'$ the analogous condition is $p\mid j_2$. Relative to $\sqrt p$ in the Weil bound, a local factor with just one zero argument costs $p^{-1/2}$ (the Ramanujan sum has magnitude one), and one with two zeros costs at most $p^{1/2}$. At fixed exact gcd choices, the count of $n,j_i$ supplies $p^{-1}$ for a single divisibility and $p^{-2}$ for two. Thus including the count costs $p^{-3/2}$ either way, for each prime included in $X_*$. This uses counts of nonzero multiples in the centered ranges, with no added constant. Sum over the divisor-bounded choices of these conditions. The primes not included in the two exclusive good-prime factors can be bounded by the general Weil bound with a worst extra factor $N^\eta\sqrt g$: the shared part divides $g$, and the part dividing $\Theta$ divides $(t_1,\Theta)(t_2,\Theta)$, at most $N^{2\eta}$ because the inner $d_i$ are units there. Hence $\sqrt Q\,\sqrt g\asymp T$ is a valid baseline factor. The number of admissible nonzero $n$ in the enclosing range is $O(N^{O(\kappa)}Q/R)$, canceling the completion amplitude $R/Q$. Finally sum $T^2/g^2$ denominator pairs at each $g$, the $J_0^2$ cofactor selectors, and the row prefactor $R(V/A)^2$, which proves the stated cost. Smooth tails can be discarded before selecting the supported tuples.
-
-These bounds still leave most of the window $|n|\asymp Q/R$ when the two arguments have small gcds at their exclusive local factors. There is no savings for that generic range from the absolute Kloosterman bound used here. To reach the required signed norm requires using its correlations with the true outer weights, not extrapolating the two deletions.
+Here $\sum_{s_1,s_2\ll B}[s_1,s_2]^{-1/2}\ll B$ follows by gcd decomposition, $\sum_{x\le X}x^{-1/2}\ll\sqrt X$, and $\sum_g g^{-3/2}<\infty$. This proves a corrected short range $H=N^{.19}$ for small reserves. It does not imply the former $.38$ cutoff, and the earlier joint-gcd cutoff is not asserted. For typical $s_i\asymp B$ with small common divisor and $l=1$, the main dual scale is $B^2/R\asymp N^{.79}$. Nonzero frequencies there, with the actual numerators $-(j_i\Theta/k_{0,i})\bar d_i$, still need a signed joint estimate. The corrected reductions do not yield a net dyadic pairing saving or the global Goldbach bound.
