@@ -41,3 +41,26 @@ There is a simpler variant on the **different** left floor $P^-(k)>N^{1/4}$. Use
          =\log 2-\frac23\log 3 <0 .
 ~~~
 The right angular coefficient is $C_A>2.3111903$ by the [verified whole-rank calculation](fixed-even-whole-low-rank-lower-bound.md), with the common central radial factor .998. Hence the model contribution is below $-.0905\mathcal H_N$ for sufficiently large even $N$. A signed centered bound of $.090\mathcal H_N$ on the true short-divisor sum with $A-M$ would therefore give a balanced-semiprime weight greater than $.003\mathcal H_N$ at each such $N$, since its negative coefficient is at most $1/6$ in magnitude. This bound remains unproved and is a semiprime criterion, not a sufficient criterion for binary Goldbach.
+
+
+### An alternative short profile with more centered allowance
+
+On the same quarter-floor, replace the affine profile by the clipped, normalized one
+~~~math
+ P_c(t)=\frac{\min(t-1/3,c)}{6c},\qquad c=1/10 .
+~~~
+Use the same definition of the short, unit-excluding sum, now $J_c$. On primes the sum is zero. All three single-prime divisors of a rank-three integer are short, and concavity of $P_c$ gives $\sum_i P_c(a_i)\le3P_c(1/3)=0$. Thus the rank-three sign is nonnegative, not identically zero. The only negative contributors remain balanced genuine semiprimes, with $-J_c\le1/6$.
+
+Let $t_0=13/30$. Relative to the unnormalized affine model of the previous section, the two positive clipping debits (rank two and rank three) add exactly to
+~~~math
+ U=\int_{t_0}^{1/2}
+           \frac{(t-t_0)\,[1+\log(3-4t)]}{t(1-t)}\,dt .
+~~~
+For rank two the additional weight is $t-t_0$ on its least angle $t>t_0$. For rank three symmetry lets us select any one large angle; integrate its two companions $u,1-t-u$ over $1/4<u<3/4-t$, giving $2\log(3-4t)/(1-t)$, with factor $3/3!$ from the marked angle and unordered normalization. Therefore the physical model after normalization is $C_A(.998)\,[\log 2-(2/3)\log 3+U]/(6c)$ in $\mathcal H_N$ units.
+
+Writing $\Delta=1/2-t_0=1/15$, the inequality $\log(3-4t)\le 4(1/2-t)$ and $t(1-t)\ge t_0(1-t_0)$ give the exact rational upper
+~~~math
+ U\le\frac{\Delta^2/2+2\Delta^3/3}{t_0(1-t_0)}
+     =\frac{98}{9945}.
+~~~
+The positive atanh series for $\log 2,\log 3$ and $C_A>2.3111903$ then bound the model strictly below $-.113048\,\mathcal H_N$. Allowing the limiting scalar error still gives $-.11304\,\mathcal H_N$ for all sufficiently large $N$. Thus a bound of $.1124\,\mathcal H_N$ on the centered correlation would suffice for balanced-semiprime weight greater than $.0038\,\mathcal H_N$. This is a different test from the affine one; the two allowances are not additive, neither centered upper bound has been proved, and neither criterion gives binary Goldbach.
