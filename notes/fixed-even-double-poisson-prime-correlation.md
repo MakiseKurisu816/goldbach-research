@@ -99,3 +99,28 @@ Write a typical unnormalized Irving bound at the original lengths as $\sqrt Q\,H
 It is at most 1 in all four cases, since $f\le g$ (in the last case the sole increasing factor is $g_0^{1/8}$). The divisor choices for $g,f$ cost $N^{o(1)}$. All shifts of the shorter Fourier weight are handled by ordinary partial summation on the same interval. This proves the same exponent estimates of section 4 uniformly over arbitrary squarefree $s$ in those boxes, even with many small prime factors.
 
 For example, at modulus exponent $.6365$, a real Möbius label with two distinct prime exponents $.060,.076$ (coefficient $+1$) is included, as are other squarefree decompositions. The aggregate exponent is still $.999625$ at the base parameters. The bound is on this specified expansion term with its own mean, not on the full literal chamber or a general distribution exponent. No conclusion about additional rough/square-divisor masks on $E$ is needed here.
+
+## 6. Four-factor Irving partition on an actual selected branch
+
+The same frequency argument works for Irving's finite number of differencing stages. For squarefree $Q=q_0q_1\cdots q_l$, the normalized interval terms in Lemma 4.1 are $H^{1-2^{-r}}q_{l-r+1}^{2^{-r}}$ ($1\le r\le l$), $H^{1-2^{-l}}q_0^{2^{-(l+1)}}$, and $Hq_0^{-2^{-(l+1)}}$. On the nonzero axes or when $g=(j,Q)>1$, use the same Ramanujan decomposition from section 5. In the unnormalized version the $f/g$ factor from opening Ramanujan and counting $j$ multiples, times the quotient of the $\sqrt Q$ factors, is $f/g^{3/2}$. Each $H^a\prod q_i^{b_i}$ then gains $f^{-a}\prod g_i^{-b_i}$. All products are at most 1, including the sole negative exponent on $q_0$, since $f\le g$. Thus the same interval bounds control the aggregate without a minimum prime size. The condition $HJ<Q$ and the trivial fallback when a differencing block exceeds the shortened interval work as in section 5.
+
+There is a real selected branch with left actual prime exponents $(p,d,e)=(.1583,.3701,.4716)$. Expand both $d=x\,y'$ and $e=sE$ by $\Lambda=\mu*\log$. Take the exponent choices
+~~~text
+ p       x       y'       s       E
+ .1583   .1433   .2268    .1134   .3582
+~~~
+with signed squarefree Möbius labels $x,s$ and the integer divisor companion $y'$ fixed in the modulus. Here restrict to the squarefree core, i.e. $p,x,s,y'$ pairwise coprime with $y'$ squarefree. Such a restriction is applied to this selected expansion term and its own mean, not to all companions. In particular $x,s$ need not be primes. Their sum of exponents with $p,y'$ is $.6418$. The right true semiprime has exponents $(.469,.531)$ and the right selected divisor placement is
+~~~text
+ a       b       u       v
+ .00051  .46849  .04401  .48699 .
+~~~
+Use $q_0=y',q_1=s,q_2=x,q_3=p$, with left free $E$. At the displayed base sizes $H,J$ have exponents $.17331,.15481$, and the raw aggregate is $N^{1.00722}$ before differencing. The five savings from the three-stage estimate are
+~~~math
+ (.17331-.1583)/2,\quad
+ (.17331-.1433)/4,\quad
+ (.17331-.1134)/8,\quad
+ (2\cdot.17331-.2268)/16,\quad .2268/16.
+~~~
+Their minimum is $.00748875$, so the summed exponent is $.99973125$. The squarefree and residue conditions, and unit-truncation and Fourier losses, are preserved under sufficiently small fixed width (for this example exponent errors much smaller than $10^{-6}$ suffice). The two original right factors are still on the doubly short placement, and the original left midpoint phase is $+2$. Calibration uses the same padded center and the exact AP mean of this very branch. This is not a uniform $.6418$ modulus theorem.
+
+For orientation only, the corresponding two-stage method also reaches a concrete $.639$ placement if both left large prime flags are split: the left actual exponents are $(.1582,.3423,.4995)$, keep $x=.1643$, $y'=.1780$, $s=.1385$, $E=.3610$, and group $(q_0,q_1,q_2)=(y's,p,x)$ squarefree and pairwise coprime. With the same right placement the shortest relevant saving is $.003065$, giving $.999955$ at the base point. This narrower comparison requires correspondingly smaller fixed margins. Both examples concern specifically displayed branches and do not close the true fixed-even remainder.
