@@ -349,3 +349,32 @@ Now multiply $\mathcal K$ by a fixed smooth cutoff in $z$ equal to one throughou
 The second weight $w_2$ includes the original conjugations where applicable. No assertion that this complex product is a nonnegative square is needed.
 
 This reduction moves Cauchy, if used, **after the full signed label sum**. For example it would suffice on the subbox to prove a power saving in the weighted mean square of each $B_i$, summed over $k$ with weight $(1+|k|/B)^{-2}$ and integrated over $u$ with any sufficiently rapidly decreasing fixed weight as above, relative to $BV^2$. Applying Cauchy separately to each label pair does not give this estimate. The reduction neither proves that signed mean square bound nor extends the prime-only subbox to all composite labels.
+
+
+## Remove proper Fourier conductors in the signed mean square
+
+On the dense switched subbox, a genuine mean-square saving is available when the additive denominator sees only one of the two primes. The reason is to group **equal reduced denominators across all labels before applying the large sieve**, while keeping the original row and Möbius coefficients inside the group.
+
+In fact the following projection calculation also holds for a general squarefree $d\asymp D$, coprime to its literal prime $r\asymp R$; using that extension in the preceding switched comparison would still require extending its arithmetic hypotheses. Fix one leg and abbreviate its centered function by $X_c$, $c=rd$. Its mean over all $c$ classes is zero. For any $s\mid c$, averaging $X_c$ over the classes modulo $c$ above a fixed residue $k\bmod s$ gives
+~~~math
+ \operatorname{Av}_s X_c(k)=\frac{s}{c}
+     \left(\sum_{\substack{v\equiv\Theta\bar k\ (s)\\(v,c)=1}}W(v/V)
+        -\frac{\sum_{(v,c)=1}W(v/V)}{\varphi(s)}\right)1_{(k,s)=1}.
+~~~
+The first sum is defined as zero when $k$ is not a unit. This formula counts each unit $v$ once at the unique residue $\Theta\bar v\bmod c$; the centered unit mask has $\varphi(c)/\varphi(s)$ lifts above each unit class. The projection contains exactly the additive Fourier denominators dividing $s$. There is no constant term.
+
+For $s=d$ there is pointwise power saving of arbitrary order. In the positive cofactor support, $v<r$ by a power, so $(v,r)=1$ automatically, and each class modulo $d$ has smooth mass $(V/d)\int W$ up to $O_C((V/d)^{-C})$ by Poisson. In a unit class this is already the entire mass with $(v,c)=1$. Averaging over the unit classes shows that the centered difference in the preceding display has the same arbitrarily small error. This disposes of the sum of all denominators not divisible by $r$ in each label, even when $d$ is composite.
+
+For the other proper-denominator pieces, let $s=r\ell$ with $\ell\mid d$ and $\ell\le L_0$. Since $V<r\le s$, each unit class contains at most one cofactor in the fixed smooth support for large $N$. Parseval gives an $\ell^2$ bound for the normalized Fourier coefficients of $\operatorname{Av}_{r\ell}X_c$ of
+~~~math
+              \ll N^{o(1)}\,\frac{\ell}{d}\sqrt{\frac{V}{r\ell}}.
+~~~
+Indeed the uncentered sum before the factor $s/c$ has squared norm at most $O(V)$ over the $s$ classes, and the density subtraction has squared norm $O(V^2/\varphi(s))\ll N^{o(1)} V$. The bound also applies after keeping only the coefficients of exact reduced denominator $r\ell$.
+
+For each $r,\ell$ sum those coefficient vectors over the original $d$ divisible by $\ell$, with weights $w(c)(c/A)^{iu}$. Their norms total at most $N^{o(1)}\sqrt{V/(r\ell)}$, because $\sum_{d\asymp D,\ \ell\mid d}\ell/d\ll1$. This is uniform in $u$ and in the original bounded row phases. A denominator $r\ell$ uniquely identifies $r$ since $\ell\le D<R$ and $r$ is prime; the distinct reduced fractions have spacing $\gg(RL_0)^{-2}$. The dual [additive large sieve](https://doi.org/10.1112/S0025579300004708), applied on successive intervals of length $B$ with the weight $(1+|k|/B)^{-2}$, now gives the weighted square bound
+~~~math
+                 \ll N^{o(1)}(B+(R L_0)^2)V.
+~~~
+Here the squared coefficient norm summed over $r,\ell$ is at most $N^{o(1)}V$ by the harmonic sums. Thus this portion divided by $BV^2$ costs at most $N^{o(1)}(1/V+(R L_0)^2/(BV))$. With $L_0=1$ the nominal saving is $.18$ in the mean square; more generally $L_0=N^{.085}$ saves $.01$ before the small reserves.
+
+For the original prime-$d$ switched box this permits discarding both proper denominators in the **correlation**, not just their standalone squares. The full signed incidence has weighted square at most $N^{o(1)}BV^2$: for ordinary $k$ use divisor counting on nonzero $\Theta-kv$ to bound the absolute aggregate by $N^{o(1)}V$ including centers, while the $N^{o(1)}$ exceptional divisors $k$ can cost at most $N^{o(1)}A$ each. The latter square is smaller than $BV^2$ by a power on the displayed scales. Dyadic tails can be included using the decaying kernel and the same divisor bound on polynomial ranges, with the elementary label bound beyond. Cauchy against this full norm therefore removes all terms with a proper-denominator factor in either leg at a power saving (nominally $.09$ from the $r$ projection). The dense signed correlation of the full primitive denominators $rd$ remains uncontrolled.
