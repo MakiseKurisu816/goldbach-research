@@ -158,3 +158,30 @@ For an example of a packet not specified by its absolute frequency size, remove
                                   |w|\le N^{.185}\,\}.
 ~~~
 For each $w$ the number of possible $u$ is $O(1+M_g/c_1)=O(N^{\kappa+o(1)})$ at $A\asymp B$. Thus its weighted cardinality is at most $N^{.185+\kappa+o(1)}$, and the entire packet is negligible for small fixed reserves. Its location can vary with the actual moduli and extend to the top of the natural range. These deletions concern selected terms of the cross-row comparison only. In particular they do not estimate the common fully unit bulk, where the separate-norm obstruction above still calls for joint cancellation.
+
+## Complete both inverse cofactor sums across the whole unit range
+
+The fully unit high-frequency part has an exact joint Kloosterman presentation after one further completion in **both** cofactors. Its zero terms can be removed uniformly through the entire natural range in $m$. This is a reduction of the dense unit problem, not a new small-frequency restriction on $m$.
+
+Use the notation of the cross-row calculation, with $g\le G$, $c_1,c_2\asymp C_0=A/g$ and $g,c_1,c_2$ pairwise coprime. Fix a common unit residue $s\bmod g$ and keep $(m,c_1c_2)=1$. As before, the separate CRT phase modulo $g$ has modulus one. Write the cofactor on one side as $v_i=s+g u_i$ and complete the smooth sum in $u_i$ modulo $c_i$. At fixed $s$ this gives, with the Fourier convention in the preceding sections,
+~~~math
+ S_i(m)=\frac{V}{g c_i}\sum_{j_i\in\mathbb Z}
+   \widehat W_i\!\left(\frac{j_i V}{g c_i}\right)
+   e\!\left(\frac{j_i s}{g c_i}\right)
+   e_{c_i}(-j_i s\bar g)
+   S\!\left(j_i\bar g,\,m\Theta\overline{g c_{3-i}};\,c_i\right).
+~~~
+Indeed under the change of variable $v_i=s+g u_i$ in the complete sum, $u_i\equiv\bar g(v_i-s)\bmod c_i$. The factor $e(j_i s/(g c_i))$ comes from translating the smooth test in the Fourier transform and is kept. Rapid Fourier decay permits $|j_i|\ll N^\kappa g c_i/V$; on the representative scales these indices have exponent $.20$ up to small reserves, while $m$ still ranges up to $N^\kappa A^2/(Bg)$.
+
+When $j_i=0$ the complete sum is a Ramanujan sum at a unit and has magnitude at most $1$, since $c_i$ is squarefree. Thus the whole zero slice on that leg has size $O(V/(g c_i))$. The other, uncompleted, short cofactor sum is $O(\sqrt{c_{3-i}}N^{o(1)})$ by prime-product Weil and completion, uniformly at the unit $m$. With $O(C_0^2)$ complementary label pairs, $O(g)$ choices of $s$, the natural frequency cutoff $M_g$, and the overall factor $B^2/(g C_0^2)$, the subtotal with at least one $j_i=0$ is
+~~~math
+      \ll N^{O(\kappa+\gamma)+o(1)}
+                  \sum_{g\le G} \frac{B^2 M_g V}{g\sqrt{C_0}} .
+~~~
+The overlap is smaller by the same argument. Relative to $(BV)^2$ this is at most $N^{O(\kappa+\gamma)+o(1)}A^{3/2}/\Theta$, a power saving on the stated box. This verifies the deletion for the entire original unit band in $m$, not just a selected packet.
+
+For $j_1,j_2\ne0$ let $C_*=c_1c_2$. The **product** of the two complete Kloosterman sums is exactly
+~~~math
+ S\!\left(\bar g(j_1 c_2+j_2 c_1),\,m\Theta\bar g;\,C_*\right),
+~~~
+with inverses modulo $C_*$. This follows by the ordinary CRT product rule and uses the original common $m$ and the original target $\Theta$, not independent samples of the two inverse factors. Keep the two translation phases above as well as the phase modulo $g$ and the same signed weights on $r_i,d_i$. Because $|j_i|\ll N^\kappa A/V<r_i$ by a power, each $j_i$ is a unit at its corresponding literal row prime on this nonzero portion. The first joint argument is the structured integer $j_1c_2+j_2c_1$ times a unit, not an arbitrary independent Kloosterman index. A bound for this joint sum over the label pairs and $m$, with its displayed shorter dual variables, is still required. Applying separate absolute bounds to the two factors simply discards the joint oscillation again.
