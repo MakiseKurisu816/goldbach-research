@@ -739,3 +739,47 @@ The zero-frequency terms of this short-factor piece are also negligible. At fixe
        =\sum_{\substack{a,c>Y\\ac\,z=b}}\mu(a)\mu(c).
 ~~~
 It has two genuine nonshort factors. The estimate does not establish distribution for that remaining weight or the desired global far variance.
+
+
+### Average the progression estimates across real moduli to increase the cutoff
+
+The cutoff in the true short-factor split can be increased to $Y=N^{.02}$ on the same rectangle. The improvement comes from a second moment across the actual completed moduli, not a better individual completion bound. It applies to the divisibility progressions $s\mid b$ with $s\le N^{.04}$ needed for that split.
+
+Use $Q_0=RD^2$, and keep $H=sN^\kappa$ as the upper bound for the nonzero $b$ frequencies. For fixed $s$ the amplitudes carry a factor $O(1/s)$ on both legs of the cofactor square. As before, $(s,rd)=1$ is forced on every contributing progression. Write $g=(d,e)$ for a pair of labels in that square and set
+~~~math
+             q=r[d,e]\asymp Q_g:=Q_0/g,\qquad
+                         j=h(e/g)-h'(d/g).
+~~~
+Diagonal determinants $j=0$ contribute at most $N^{O(\kappa)+o(1)}R D V$ to the sum of cofactor squares over $r$: for fixed $h,h'$ there are at most $D N^{o(1)}$ pairs of labels. Pairs with $g>G=N^{.10}$ cost at most $N^{O(\kappa)+o(1)}R D^2 V/G$ there, by counting common divisors and bounding the cofactor sum by $O(V)$. These statements include the same $1/s^2$ amplitude.
+
+For fixed $g\le G$ and $j\ne0$, reciprocity in $q$ and $sv$ gives the cofactor sum, apart from bounded outer coefficients, as
+~~~math
+ \mathcal C_s(q,j)=\sum_{(v,q)=1}|W_v(v/V)|^2\,
+                       e_{sv}(-j\Theta\bar q)e(j\Theta/(qsv)).
+~~~
+The actual $q$ is a unit modulo $s$. For every $0<|j|\ll H D/g$, the enlarged second moment over arbitrary integers $q\asymp Q_g$ that are units modulo $s$ satisfies
+~~~math
+       \sum_{\substack{q\asymp Q_g\\(q,s)=1}}
+          |\mathcal C_s(q,j)|^2
+               \ll N^{O(\kappa)+o(1)}(Q_g V+s V^3).
+~~~
+Indeed after opening the square put $v=\nu x,w=\nu y$, $(x,y)=1$, $l=[v,w]=\nu xy$. The exact mask in the $q$ sum is $(q,sl)=1$, and its inverse phase modulo $sl$ has numerator $C=j\Theta(x-y)$ up to a sign. The archimedean weight has bounded variation with the small reserve, because $|j|\Theta/(Q_g s V)\ll N^\kappa D\Theta/(Q_0 V)\ll N^\kappa$. Complete periods and the incomplete remainder give
+~~~math
+ N^{O(\kappa)+o(1)}
+       \left(Q_g\frac{(sl,C)}{sl}+\sqrt{sl(sl,C)}\right)
+~~~
+by the Ramanujan and [Estermann](https://doi.org/10.1112/S0025579300002187) bounds. Use $(sl,C)\le s\nu(x,j\Theta)(y,j\Theta)$. For fixed $\nu$, summing the first contribution over $x,y\asymp V/\nu$ costs $Q_g N^{o(1)}$, and the second costs $s V(V/\nu)^2 N^{o(1)}$, by the divisor bound for the averages of $(x,j\Theta)$ and $(y,j\Theta)$. Sum $\nu$ to prove the claim.
+
+At fixed $g,q,j$, the divisor-bounded factorization choices fix the row and the ordered $d,e$. The determinant fixes $h,h'$ modulo $d/g,e/g$ respectively. Since $H<D/G$ by a fixed margin for $s\le N^{.04}$, only $O(1)$ choices of the frequencies occur per choice of labels. Thus the actual pairs at fixed $g$ have multiplicity $N^{o(1)}$ in $(q,j)$ and total count $O(R(D/g)^2 H^2)$. Cauchy across those pairs and the enlarged second moment, summed over $|j|\ll H D/g$, bound their contribution after $1/s^2$ weighting by
+~~~math
+        N^{O(\kappa)+o(1)}
+           \frac{\sqrt{Q_g D(Q_g V+s V^3)}}{g\sqrt s}.
+~~~
+The enlargement to arbitrary $q$ is only in the nonnegative second moment; the actual pair count on the first Cauchy factor is not enlarged. Substitute $Q_g=Q_0/g$ and sum $g$, using convergent powers $g^{-2}$ and $g^{-3/2}$. Combining this with the diagonal and large-gcd terms and applying Cauchy over rows and cofactors proves
+~~~math
+ \frac{\sum_r |E_{r,s}^{\rm centered}|}{BV}
+ \ll N^{O(\kappa+\gamma)+o(1)}
+       \left(\frac1D+\frac1G+
+                         \sqrt{\frac{D}{sV}+\frac{DV}{Q_0}}\right)^{1/2}.
+~~~
+The nominal saving is at least $.05$ before the small reserves. Summing over the ordered $(a,c)$ with $a,c\le Y=N^{.02}$ costs at most $N^{.04}$ for the actual short-factor piece. Its exact centers still use the harmonic Möbius estimate and only the reciprocal $(ac)^{-1}$ sum. Consequently both factors in the surviving $M_1*M_1*\mathbf1$ term may now be required to exceed $N^{.02}$, with a power-saving error for the physical centered estimate and negligible centers. The residual bilinear arithmetic weight remains unresolved.
