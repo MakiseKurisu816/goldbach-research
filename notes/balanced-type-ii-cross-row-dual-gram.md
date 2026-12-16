@@ -604,3 +604,18 @@ Cauchy across the actual labels and index pairs, of total count at most $Q N^{O(
                        \sqrt{D V+D V^3/Q}.
 ~~~
 This controls the sum of squared horizontal energies across all rows, not merely a typical row. The equal-$d$ contribution remains $O(R D V N^{o(1)})$. Divide by the horizontal block length $\asymp D$, multiply by $K$, and use the active-row Cauchy bound and exceptional-divisor treatment from the preceding proof. After normalization by $BV^2$ this gives the displayed estimate (the offset error and diagonal fit the $1/D$ term). The two terms under the square root have nominal exponents $-.21$ and $-.20$. The proof retains the true cofactor and all actual sign factors, using no averaging in the target. It does not control the entire horizontal range of length $\asymp N^{.19}$.
+
+
+### Distinct modes pay a square root, not their full count
+
+If the at most $K$ chosen modes are distinct bins of the row block's exact DFT grid, the preceding estimate improves to
+~~~math
+          N^{o(1)}\left(\frac K D+
+                 \sqrt{K\left(\frac D V+\frac{D V}{Q}\right)}
+                 +\frac{K^2R^2}{BV^2}\right).
+~~~
+Thus $K=N^{.18}$ is permitted, with nominal saving about $N^{-.01}$ before the small reserves. This argument pays for the equal-short-prime part in full; it does not claim that all $D$ modes are negligible.
+
+In the sharp-to-smooth reduction, apply triangle in the joint $\ell^2$ norm over the cofactors and the selected DFT bins. The Fourier inversion shifts all the bins by the same real number on a given row, so they remain on a common translated grid with spacing $1/L_r\asymp1/D$. When taking the supremum over this common shift it can again be selected independently on each row and block. For fixed $q,j$ and its ordered factorization, the congruences fixing $h\bmod d$ and $h'\bmod e$ are unchanged. Only $O(N^\epsilon)$ shifted bins can lie in the retained interval of radius $O(N^\epsilon/D)$ about either specified rational frequency. Thus the multiplicity of $(q,j)$ is still $N^{O(\epsilon)+o(1)}$, **independently of $K$**. The total actual count including bins is now at most $QK N^{O(\epsilon)+o(1)}$. Cauchy against the same enlarged second moment in $(q,j)$ therefore replaces the earlier factor $K$ in the distinct-prime part by $\sqrt K$. The exact same-prime diagonal and the absolute archimedean offset error retain their factor $K$ and contribute at most $N^{o(1)}K/D$ on normalization.
+
+For exceptional signed divisors $k$ with $\Theta-kv=0$, use the inverse DFT normalization rather than the unnormalized estimate previously sufficient for small $K$. Each selected mode has unnormalized row coefficient $O(N^{o(1)}D)$; restoring its value at $k$ divides by $L_r\asymp D$. This gives $O(N^{o(1)}K)$ per row at an exception, and hence the last displayed term after summing over all rows and the divisor-bounded exceptional set. The already bounded proper-density correction also remains negligible by contraction. This establishes the estimate for any block-adaptive choice of distinct grid bins on each row, common across the cofactors on that block. It does not handle a densely filled horizontal grid or the separate arithmetic rectangles outside this prime-factor box.
