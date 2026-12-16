@@ -190,3 +190,29 @@ Here $(t_i,\Theta)\le N^\eta$ by the discarded sector and the actual units of $d
 with nominal exponent $1.610<2$. Hence the equal slopes and the zero dual frequency are both negligible while retaining the genuine outer signs.
 
 The remaining nonzero-$n$ problem is not the fixed-level family from the positive physical square. Its typical modulus is now $Q\asymp (BD)^2=N^{1.58}$ at small mutual gcd, with true signed weights from **both** $\mu(b_i)$ and $\mu(d_i)$, and with $a$ depending on both modulus labels. Applying individual completion bounds on that family does not give the required savings. This ordering avoids the earlier diagonal loss but leaves the nonzero doubled-modulus covariance; it does not establish a new total pairing bound.
+
+
+## Two bounds inside the enlarged-modulus nonzero family
+
+The signed-outer ordering above can dispose of two parts of its nonzero dual terms without any further replacement of the actual weights. For clarity let $T=BD$, $J_0=N^\kappa A/V$, $t_i=b_i d_i$, $g=(t_1,t_2)$ and $Q=[t_1,t_2]$. Continue to exclude $b_i$ with $(b_i,\Theta)>N^\eta$ as above. All estimates here concern **parts of the comparison**, taken absolutely only on the stated support.
+
+First, for any fixed dyad $G\le g<2G$, and any $H\ge1$, the subtotal $0<|n|\le H$ has squared comparison cost bounded by
+~~~math
+     N^{O(\kappa)+o(1)}R^2(V/A)^2\,T J_0^2\,\frac{H}{\sqrt G}.
+~~~
+For fixed labels the Fourier coefficient in the smooth $r$ completion is at most $N^{O(\kappa)}R/Q$. Use the [Estermann bound](https://doi.org/10.1112/S0025579300002187) in the form $|S(n,-\Theta a;Q)|\ll N^{o(1)}\sqrt{Q}\sqrt{(n,Q)}$. The sum of the gcd factor over nonzero integers $|n|\le H$ is $O(HN^{o(1)})$, by divisor expansion and counting nonzero multiples. Thus this remains uniform even when $H$ is much shorter than a full dual period. There are $O(T^2/g^2)$ denominator pairs for each fixed $g$, up to divisor-bounded splittings of $b_i d_i=t_i$, and $Q\asymp T^2/g$. Sum $J_0^2$ cofactor indices, then sum over the dyad of $g$, and restore the outer row-count factor and cofactor amplitudes. Against the elementary squared pairing benchmark $(BV)^2$ this saves a power whenever $H/\sqrt G\le N^{.38}$ with sufficiently small reserves. This does not reach the typical natural length $Q/R$, which is $N^{1.17}$ when $g$ is bounded.
+
+Second, there is a deletion over the **entire natural dual height** when a joint local degeneracy is large. Write $t_i=g q_i$ and let $q_i'$ be $q_i$ with primes dividing $\Theta$ removed. Put
+~~~math
+                 X_*=(n j_1,q_1')\,(n j_2,q_2').
+~~~
+The contribution from the support $X_*\ge X$ is, relative to $(BV)^2$, at most
+~~~math
+       N^{O(\kappa+\eta)+o(1)}
+            \frac{ R(V/A)^2 T^3 J_0^2}{(BV)^2 X^{3/2}} .
+~~~
+Thus $X=N^{.53}$ saves a power on the representative scales; the nominal exponent before $X^{-3/2}$ is $.78$. The two definitions are genuinely joint: one constrains a short switched dual height, while the other allows the whole height and uses the **actual** cofactor indices at the exclusive denominator factors.
+
+For the second bound note that for $p\mid q_1'$ the Kloosterman numerator $\Theta a$ vanishes locally exactly when $p\mid j_1$; on $q_2'$ the analogous condition is $p\mid j_2$. Relative to $\sqrt p$ in the Weil bound, a local factor with just one zero argument costs $p^{-1/2}$ (the Ramanujan sum has magnitude one), and one with two zeros costs at most $p^{1/2}$. At fixed exact gcd choices, the count of $n,j_i$ supplies $p^{-1}$ for a single divisibility and $p^{-2}$ for two. Thus including the count costs $p^{-3/2}$ either way, for each prime included in $X_*$. This uses counts of nonzero multiples in the centered ranges, with no added constant. Sum over the divisor-bounded choices of these conditions. The primes not included in the two exclusive good-prime factors can be bounded by the general Weil bound with a worst extra factor $N^\eta\sqrt g$: the shared part divides $g$, and the part dividing $\Theta$ divides $(t_1,\Theta)(t_2,\Theta)$, at most $N^{2\eta}$ because the inner $d_i$ are units there. Hence $\sqrt Q\,\sqrt g\asymp T$ is a valid baseline factor. The number of admissible nonzero $n$ in the enclosing range is $O(N^{O(\kappa)}Q/R)$, canceling the completion amplitude $R/Q$. Finally sum $T^2/g^2$ denominator pairs at each $g$, the $J_0^2$ cofactor selectors, and the row prefactor $R(V/A)^2$, which proves the stated cost. Smooth tails can be discarded before selecting the supported tuples.
+
+These bounds still leave most of the window $|n|\asymp Q/R$ when the two arguments have small gcds at their exclusive local factors. There is no savings for that generic range from the absolute Kloosterman bound used here. To reach the required signed norm requires using its correlations with the true outer weights, not extrapolating the two deletions.
