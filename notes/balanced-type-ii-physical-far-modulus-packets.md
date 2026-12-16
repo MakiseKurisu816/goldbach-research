@@ -190,3 +190,32 @@ By Dirichlet approximation choose $q\le N^{1.10}$ and $\delta=\alpha-a/q$ with $
 For a modulus in interval $i$ write $b=B+B(i+x)/M$ with $0\le x<1$; a dyad with comparable endpoints gives identical constants. Peel the constant and one-variable phases from $\delta b_1b_2$ and separate the terms with a fractional part by the exponential series. The separated weights have bounded total coefficient mass since $|\delta|B^2/M\le1/16$. More explicitly use the three products $(i/M)x'$, $x(i'/M)$ and $xx'/M$, each with coefficient at most $1/16$ before expanding the exponential. What remains on the cell indices is the tensor product of the matrix $e(a z z'/q)$, $z,z'\bmod q$, and $e(\delta B^2 i i'/M^2)$, $i,i'<M$. The first has norm $\sqrt q$. For $H_*>1$, the row Gram of the second has entries bounded in absolute value by $O(\min(M,M^2/(H_*|i-j|)))$ away from the diagonal, from a geometric series with argument of absolute value below $1/16$. By its row sums the norm is $\ll M H_*^{-1/2}(\log(2M))^{1/2}$. For $H_*=1$ the trivial norm $M$ suffices.
 
 The cell vector on each side has squared norm $\ll X^2N^{o(1)}/(qM)$, by the cell total variation bound and the total mass $XN^{o(1)}$. This remains true after each fractional-part factor and each separated far phase of §8. Combining the operators proves a relative bound $N^{o(1)}/\sqrt{qH_*}$, absorbing the logarithms and the center rounding error. Outside the stated arcs $qH_*\ge N^\epsilon/2$. Thus all nonconstant high-height twists save, including many arbitrarily close to rationals of bounded denominator. The unresolved principal component is confined to genuinely low-height arcs in this auxiliary product test; this does not identify those arcs with, or supply a bound for, the original unweighted variance.
+
+## 12. Arbitrary common residue tests mix after summing the genuine rows
+
+The estimates for additive intervals are pointwise in the row. There is also a mixing statement for **arbitrary** bounded integer tests, with no Fourier smoothness, provided the same sequence is used across the genuine prime rows. Fix a row dyad $r\asymp R$, and let $\beta(n)$ be any sequence supported in $1\le n\le 2R$ with $|\beta(n)|\le1$ and $U=\sum_n|\beta(n)|^2$. On the unit residues of each row use $K_r(c)=\beta(c)$ for the least positive representative $1\le c<r$. Write $F_r(K_r)$ for the actual signed far covariance with this test on the product of the two modulus residues, or on their ratio. Let $\bar K_r$ be the mean over the units. Then
+~~~math
+ \sum_r r\,|F_r(K_r)-\bar K_r F_r(1)|
+       \ll N^{2+o(1)}\,\frac{R^{1/4}\sqrt U}{V}
+                   +N^{1+o(1)}R .
+~~~
+For dense tests at $R=N^{.410},V=N^{.400}$ the first term saves $N^{-.0925+o(1)}$ relative to $N^2$. This uses only the actual row primes of a single target; it does not average in $N$.
+
+The character-kernel operator norm after removal of the constant is $\max_{\chi\ne1}|S_r(\chi)|$ as in §9, where
+~~~math
+ S_r(\chi)=\sum_{1\le n<r}\beta(n)\overline{\chi(n)} .
+~~~
+Write $M_r$ for this maximum. The same binned far mask and unit vector bound show that the difference in a single row costs $N^{o(1)}(X^2 M_r/V+X)$. The $X$ term is the center rounding error with both original matrices uniformly bounded. To control the maxima, decompose each prefix $[1,r)$ into at most $O(\log R)$ dyadic intervals from a fixed binary partition on $[1,2R]$; allow the final outer interval to be padded by zeros. For such an interval $I$, let $U_I=\sum_{n\in I}|\beta(n)|^2$. The square of its character sum is a character sum with multiplicative-convolution coefficients $a_I=(\beta 1_I)*(\beta 1_I)$, supported up to $4R^2$. By Cauchy in the number of divisors,
+~~~math
+                       \sum_m |a_I(m)|^2\le R^{o(1)}U_I^2 .
+~~~
+The character large sieve here can be seen directly. At a prime $r$, the Gauss expansion and orthogonality bound the sum of squares over nonprincipal characters by the sum of $|\sum_m a_I(m)e(jm/r)|^2$ over $1\le j<r$. The reduced fractions $j/r$ over these primes are spaced at least $1/(4R^2)$ apart. Integrating the squared trigonometric polynomial on disjoint intervals of comparable length, plus its variation on those intervals, bounds this sum by $O(R^2\sum|a_I|^2)$: the variation is at most twice the product of the polynomial's $L^2$ norm and its derivative's $L^2$ norm, and the frequency length is at most $4R^2$.
+
+Take the maximum over $\chi$ by the sum of their fourth powers and apply Cauchy or Hölder over the binary prefix pieces. This costs only fixed logarithmic factors. Since $\sum_I U_I^2\le O(\log R)U^2$ by summing over the levels of the partition, we obtain
+~~~math
+                 \sum_{r\asymp R,\ r\ {\rm prime}} M_r^4
+                       \ll R^{2+o(1)}U^2 .
+~~~
+Hölder now gives $\sum_r M_r\ll R^{5/4+o(1)}\sqrt U$. Use $rX^2\asymp N^2/R$ and $rX=N$ in the row bound to prove the claim. Previously controlled packets can again be excluded with their absolute errors.
+
+The condition of a common test is material: arbitrary unrelated tests at each row can select large row-specific character coefficients. And for any common test, the density-weighted term $\bar K_r F_r(1)$ remains. Thus this goes beyond interval tests and retains the exact signed centers, but does not estimate the constant component of the generic covariance.
