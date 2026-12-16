@@ -236,3 +236,26 @@ Here the last step uses only the divisor bound, so no distribution of the labels
 Include at most $N^{o(1)}C_0^2$ label pairs and $O(g)$ residues $s$, the first Cauchy and completion scalar $O(B^2/(g C_0^2))$, the two cofactor transforms $O(V^2/(g^2 C_0^2))$, and the $O(M_g)$ possible $m$. After dividing by $(BV)^2$, this is $N^{o(1)}M_gJ^2/(g^2 C_0 T^{3/2})$ for fixed $g$. Since $M_g\ll N^\kappa A^2/(Bg)$ and $J=N^{O(\kappa+\gamma)}A/V$, summation of $g^{-2}$ yields the bound above. The nominal exponent is $.20-1.5(.14)=-.01$ before the small reserves. For example this entire estimate applies when $d_i/g\mid j_i$ on one side and $d_i/g\ge N^{.14}$, even if the other side is fully unit.
 
 This may overlap the earlier near-determinant deletion; one may take their union by using the present estimate on the complement of that earlier support. It gives no cancellation on the generic range $t_1=t_2=1$, and does not give the full far-variance bound.
+
+
+## Joint divisibility and a reciprocal form of the unit problem
+
+The preceding argument extends to simultaneous divisibility of $m,j_1,j_2$; this lets us remove the $m$-unit mask on a genuine large-prime-factor subbox, then complete $m$ in the joint sum. Write $q=c_1c_2$, $a=\bar g(j_1c_2+j_2c_1)$ and $b=\Theta\bar g$, a unit modulo $q$. This letter $b$ in the Kloosterman argument is not the original physical variable. In this section $m$ and both $j_i$ are nonzero, and $|m|\ll M_g$, $|j_i|\ll J$. Put
+~~~math
+                    L=\gcd(m(j_1c_2+j_2c_1),q).
+~~~
+The contribution from $L\ge T$ costs at most $N^{O(\kappa+\gamma)+o(1)}A^3/(BV^2T^{3/2})$, also when the $m$-unit restriction is lifted.
+
+Indeed, for each prime $p\mid q$, the first argument vanishes precisely when $p\mid j_i$ on its leg, and the second vanishes precisely when $p\mid m$. Relative to $\sqrt p$, the complete local sum is bounded by $2$ if neither vanishes, $p^{-1/2}$ if exactly one vanishes, and $p^{1/2}$ if both vanish. In the last two cases the complete sums are respectively $-1$ and $p-1$. At fixed exact gcds $k_i=(m,c_i)$ and $t_i=(j_i,c_i)$, the count of nonzero triples is $O(M_gJ^2/(k_1k_2t_1t_2))$. In particular no additive $+1$ is needed in counting multiples in intervals contained in the indicated symmetric ranges. For a prime dividing just one argument the counting cost supplies another $p^{-1}$, and for a prime dividing both it supplies $p^{-2}$. Thus in either case the combined relative factor is at most $p^{-3/2}$. Sum over the divisor-bounded choices of the four gcds and apply the same outer normalization as in the preceding section. This treats the original signed sum term by term only on the stated support; it does not assume any cancellation among the signs.
+
+For example, restrict to genuine labels for which every prime factor of $q$ is at least $N^{.14}$. This includes the fixed subbox with both $d_i$ prime (and distinct, so $g=1$). For unit $j_i$ the $m$-unit mask can then be dropped in the nonzero high band with a power-saving total error, because every newly inserted nonunit $m$ has $L\ge N^{.14}$. This example need not account for all labels, so the conclusion is not claimed for unrestricted $d_i$.
+
+On this subbox choose a smooth cut to the high $m$ band, including its actual outer weight, and denote that weight at fixed labels and common residue by $U(m)$, with $U(0)=0$. All phases that depend on $m$ remain in $U$. Let $\widehat U(y)=\int_{\mathbb R}U(x)e(-xy)\,dx$. For the now unrestricted integer sum the following identity is exact:
+~~~math
+   \sum_{m\in\mathbb Z}U(m)S(a,bm;q)
+       =\sum_{\substack{k\in\mathbb Z\\(k,q)=1}}
+              \widehat U(-k/q)e_q(ab\bar k).
+~~~
+In fact the finite $m$-Fourier transform with sign $e_q(-km)$ is $q e_q(ab\bar k)$ for unit $k$ and zero otherwise: summing over $m$ first forces $b\bar x=k$ in the defining unit sum over $x$, which has exactly one solution for unit $k$. Fourier inversion followed by Poisson gives the displayed formula, with no residual zero mode. The target $b$ and the coupled first argument $a$ are unchanged.
+
+For a smooth shell of length comparable to $M_g$, the switched variable has natural length $q/M_g$, up to smooth reserves and a possible shift from an additive phase of $U$. Here the phase modulo $g$ is constant on a fixed residue $s$ apart from an additive modulation in $m$, which shifts that center but does not change the shell length. Taking absolute values gives $O(q)$ on such a shell with uniformly bounded rescaled derivatives after extracting the modulation, the same main-shell scale as $M_g\sqrt q$ in the box $M_g\asymp\sqrt q$. Thus completing $m$ alone supplies a reciprocal representation with a negligible mask error on the indicated subbox, not the required cancellation. That cancellation must involve the reciprocal frequency and the original signed labels, or another genuinely joint estimate.
