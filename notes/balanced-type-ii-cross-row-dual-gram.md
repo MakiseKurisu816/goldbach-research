@@ -708,3 +708,34 @@ A zero determinant gives $O(V)$ per pair and only $D_0 N^{o(1)}$ label pairs per
 Use $D_0\le D$, $D_0 H_s\le D s N^\kappa$, sum the row bounds and the divisor-bounded choices of $g\mid s$, and then sum the $s$ classes. This proves the stated estimate without discarding the common-prime sectors. In particular the conditional center generally depends on the small residue class and its compatibility; no independence across it has been assumed.
 
 This does not approximate the full Möbius weight by short periodic weights with a controlled remainder. It isolates one more set of genuinely structured outer components that cannot be responsible for the missing centered covariance.
+
+
+## Remove the true short-factor piece of the outer Möbius weight
+
+One portion of the arithmetic weight itself can now be removed. On the same physical rectangle with the actual $\mu(d)$ on the inside, split the outer $\mu(b)$ by an exact convolution identity with $Y=N^{.001}$. Its entire short-factor piece on the $b\asymp B$ dyad is negligible in the absolute row norm. This is not a replacement of $\mu(b)$ by a smooth or periodic approximation.
+
+First consider an individual outer progression $s\mid b$, $s\le N^{.02}$, weighted by the same smooth $b$ test. If $(s,rd)>1$ there is no admissible incidence, since the divisor of $rd$ would divide $\Theta$, whereas $(rd,N)=1$. Otherwise the joint progression is modulo $srd$, with center $B\widehat W_b(0)/(srd)$. In the nonzero modes $|h|\ll H_s=sN^\kappa$ the amplitude is $O(1/s)$, and in the $v$ square the determinants for two labels $d,e$ are as in the smooth calculation but with inverse coefficient multiplied by the unit $\bar s$ modulo $q=r[d,e]$. In particular a nonzero determinant is a unit at $r$ by $H_s D<r$ with a fixed margin. In the bound for the inverse sum, keep the individual gcd factors rather than bounding them by $H_s$:
+~~~math
+        N^{o(1)}\sqrt R D\,\sqrt{(d',h)}\sqrt{(e',h')},
+           \qquad d'=d/(d,e),\quad e'=e/(d,e).
+~~~
+For every $d'$, summing $\sqrt{(d',h)}$ over nonzero $|h|\ll H_s$ costs $H_sN^{o(1)}$, by expanding over divisors and counting nonzero multiples. Thus the two frequency sums absorb the squared amplitude $1/s^2$ without losing any power of $s$. In the zero-determinant terms the divisor count for fixed $h,h'$ still gives $D N^{o(1)}$ actual label pairs. The same proof as for the smooth test therefore gives, **uniformly for these divisibility progressions**, the bound
+~~~math
+     \frac{\sum_r |E_{r,s}^{\rm centered}|}{BV}
+      \ll N^{O(\kappa+\gamma)+o(1)}
+                     \left(\frac1D+\frac{D\sqrt R}{V}\right)^{1/2}.
+~~~
+This improvement is for the progression $s\mid b$ needed below; no sector with a nontrivial common prime remains when its residue is zero.
+
+Let $M_0(n)=\mu(n)1_{n\le Y}$ and $M_1=\mu-M_0$, with $*$ denoting Dirichlet convolution and $\mathbf 1$ the constant-one arithmetic function. Since $\mu*\mathbf1$ is the convolution identity,
+~~~math
+             \mu=2M_0-M_0*M_0*\mathbf1+M_1*M_1*\mathbf1.
+~~~
+The first term vanishes on $b\asymp B$. The second is exactly the signed sum over $a,c\le Y$ of $\mu(a)\mu(c)1_{ac\mid b}$. Apply the uniform centered estimate with $s=ac$ and sum over the $O(Y^2)$ ordered pairs. The nominal exponent from the preceding root is $-.0025$, and the loss $Y^2=N^{.002}$ leaves a power saving for sufficiently small reserves. This does not count any one of the terms as a model for the entire $\mu$.
+
+The zero-frequency terms of this short-factor piece are also negligible. At fixed $r,v,a,c$ they contain the smooth harmonic signed sum of $\mu(d)/d$ with $(d,Nvac)=1$, of precisely the coprime type used in the original completion. The finitely many additional polynomial-size factors $ac$ are included in that unit condition. The remaining factor $1/(ac)$ makes the total over $a,c\le Y$ cost only logarithms, not $Y^2$, for the centers. The stated arbitrary logarithmic savings of the harmonic sum therefore suffice for them, with all original weights kept. The remaining true outer weight is
+~~~math
+  (M_1*M_1*\mathbf1)(b)
+       =\sum_{\substack{a,c>Y\\ac\,z=b}}\mu(a)\mu(c).
+~~~
+It has two genuine nonshort factors. The estimate does not establish distribution for that remaining weight or the desired global far variance.
