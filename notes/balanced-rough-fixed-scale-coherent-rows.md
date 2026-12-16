@@ -229,3 +229,33 @@ For the shared-$b$ pair, let $\rho=N^{-.01}$ and work in its usual $B,V=N/B$ dya
 For the other five possible coincidences use the shared-$v$ pair. Freeze $v$, and also freeze whichever opposing site determines the interval for the constrained right integer (in the case of $m_3,m_4$, freeze one of those two). On the constrained limb, the allowed $b_i$ interval now has length at most $2N^{.99}/v\ll\rho B$. The first limb, if not constrained, is still estimated on its enclosing interval. At fixed rough $v$ the two-root upper sieve for rough $b_i,k_j$ works in *any* interval of this shorter length: in the progression parameter the length is $\ll\rho B/r_i$; enlarge to that length for the upper bound. At primes at most $y=N^{\min(\delta,.0001)}$ the steps are units and the two roots coalesce exactly at primes dividing $N$. For clarity one can use the same Selberg square as above with $Z=N^{.010}$ and at most $2^{\omega(t)}$ bad classes at modulus $t$. The total rounding is $O(Z^{4+o(1)})$ even with the coarse coefficient bound $|\lambda_a|\le a$, whereas $\rho B/r_i\gg N^{.17}$. Thus on the constrained limb the count is $\ll_\delta \rho B\mathcal A(N)/(r_i\log^2 N)$, uniformly in $v$ and in the interval's center. On the other limb use the same estimate with $\rho=1$. This argument also covers a center determined by a frozen tuple of the shared-$b$ half. Sum over rough $v$ by the one-root bound $O_\delta(V/\log N)$.
 
 After multiplication by the weights $\sqrt{rs}B/H^2$ and $\sqrt{rs}V/H^2$, both enclosing dyadic overlaps are $O_\delta(1/(\sqrt{rs}\log N))$ before a spacing restriction, and the constrained one has the extra factor $N^{-.01+o(1)}$. The dyadic sums and the sum $\sum_{r,s}1/(rs)$ preserve that saving. Hence a remaining signed estimate may assume four well-separated physical points at the same target; separation itself does not control their signed covariance or the overall variance.
+
+
+## Cancel the left prime flags before estimating the trace
+
+The earlier $2^4$ expansion is algebraically valid, but estimating its prime terms separately would obscure an exact cancellation. On this squarefree central support put $c=n_{\le Y}$ and $\ell=n/c$. Since $n>Y$, a prime $n$ has $c=1$, $S_Y(n)=1$, and $R(n)=0$. The exact cases for the signed factor at each site are
+~~~math
+\frac{R(n)}{\log n}=
+\begin{cases}
+ -1,& c=1,\ n\text{ composite},\\
+ -\dfrac{\log\ell}{\log n}\displaystyle\sum_{\substack{d\mid c\\d\le Y}}\mu(d),
+                       &c>Y,\ \ell>1,\\
+ 0,&\text{otherwise}.
+\end{cases}
+~~~
+For $1<c\le Y$ the divisor sum is the complete Möbius sum and vanishes. For $\ell=1$ the factor $\log\ell$ vanishes. If $c>Y$ and $\ell>1$, compositeness is already forced and no prime test on $n$ is needed.
+
+One can describe the first case on the left without a signed prime indicator: split the already squarefree $k$ at its true least prime $q$, taking
+~~~math
+               Y<q\le\sqrt k,\qquad k=q w,\qquad P^-(w)>q,\quad w>1 .
+~~~
+This is a disjoint identity, not a replacement by all factorizations. In the present box $q\ll N^{.295}<r,s$ for large $N$. Thus a surviving left site is either in this exact least-prime decomposition or has a short part $c>Y$ with at least two prime divisors at most $Y$ and a nonempty long part. In the latter case any primality flag on $k$ is identically zero. On the right $m=bv$ is already composite, so no additional least-prime decomposition is required when $c=1$.
+
+There is also an exact sign rule just beyond the short-part cutoff. For $c>1$, complementing divisors in the part above $Y$ gives
+~~~math
+          \sum_{\substack{d\mid c\\d\le Y}}\mu(d)
+            =-\mu(c)\sum_{\substack{d\mid c\\ d<c/Y}}\mu(d).
+~~~
+The inequality in the complementary sum is strict. On the actual rough support, for $Y<c\le Y N^\delta$ the right-hand sum consists only of $d=1$. Thus every nonzero residual in that band has sign $\mu(c)$, with magnitude $\log\ell/\log n$; for $c=1$ the surviving residual instead has fixed sign $-1$. In particular, when all eight short parts equal $1$, each surviving site has a product of two factors $(-1)(-1)$: for nonnegative radial weights the corresponding mixed trace summands are nonnegative. This is only a sign statement, not a lower bound on the size of that sector. Any proof relying on cancellation must either bound such sectors in magnitude or retain their signed interaction with the other short-part sectors.
+
+This removes the apparent need to estimate the four left prime-flag terms separately. It does **not** make the least-prime test or the longer short-part sums independent of the divisor selector, and gives no signed trace bound. The exact decomposition permits a composite-only analysis on the same fixed target without pretending that the full Type II coefficient is an arbitrary sign.
