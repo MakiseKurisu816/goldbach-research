@@ -249,3 +249,35 @@ For the harmonic simplification of this density, fix $M=cN$ and a label $t$ of $
 For the second term $\mu_{\le V}*\Lambda_{\le U_k}*1$, fix its prime power $e=\ell^j$, split $d=g d'$ with $g=(d,\operatorname{rad}(te))$, and use $[t,de]=[t,ge]d'$. If $\ell\le N^{.0005}$, or if $\ell\nmid g$, then $g\le N^{\eta+.0005}$ and the remaining harmonic $\mu(d')/\varphi(d')$ sum vanishes to all fixed log orders. Otherwise $\ell>N^{.0005}$ and $\ell\mid g$, so $\ell\nmid t$ and the density includes $1/\varphi(\ell^{j+1})$. This is an extra factor $1/\ell$ beyond $1/\varphi(e)$. Summing these terms in absolute value over the large $\ell$ thus saves a power, while all other divisor sums cost only fixed log powers. This proves the displayed center, independently of the admissible $W$.
 
 At a genuine left prime the mask is one; proper powers cost a power in this row range. The remaining centered pair of true prime tests is not controlled by either of the two distribution estimates used for the Type I center. In particular the middle dyads cannot yet be counted toward the overall variance threshold.
+
+
+### The middle-band center averages to a simple integral
+
+For a full prime interval $[P_1,P_2]$ inside the middle band, put $m=N-rk$ and change variables $x=m/c$ in the preceding center, so $dx$ in absolute value is $r\,dk/c$. Here the sum over $c$ is the entire interval $[m/P_2,m/P_1]$, with the primitive restrictions as above. On each dyad, uniformly in the endpoints and in central $k$,
+~~~math
+ \sum_{\substack{c\in[m/P_2,m/P_1]\\(c,Nr)=1}}\frac{\mathcal B(cN)}c
+ =
+ (1-1/r)\left(1-\frac1{(r-1)^2}\right)\log(P_2/P_1)
+       +O(N^{o(1)}/C).
+~~~
+Indeed for $(c,N)=1$,
+~~~math
+  \mathcal B(cN)=\mathcal B(N)\sum_{d\mid c}\beta(d),
+       \qquad
+  \beta(d)=\mu^2(d)\prod_{\ell\mid d}(\ell-2)^{-1}
+                       \quad(d\text{ odd}).
+~~~
+This follows prime by prime; $N$ even forces $c$ odd. Count $c=du$ with $(u,Nr)=1$ by elementary harmonic summation. Its error before multiplication by $\beta(d)/d$ is $O(\tau(Nr)d/C)$, and $\beta(d)\ll d^{-1+o(1)}$, so the summed error has the stated order. The Euler product for the main coefficient cancels since
+~~~math
+ \mathcal B(N)\frac{\varphi(N)}N
+       \prod_{\ell\nmid N}\left(1+\frac1{\ell(\ell-2)}\right)=1.
+~~~
+Omitting the prime $r$ removes its Euler factor and contributes the additional unit density $1-1/r$, giving the two explicit factors above.
+
+Thus for the **whole** middle interval $[N^{.58},N^{.84}]$, summing the center over dyads gives
+~~~math
+       .26L\left(1-\frac1{(r-1)^2}\right)
+       \int \frac{v(rk/N)w((N-rk)/N)}
+                    {\log k\,\log(N-rk)}\,dk+o(H/r).
+~~~
+In particular the center over the entire angular interval is of order $N/(rL)$ when the radial overlap integral is positive. The target row error scale is $H/r$, of order $N\mathfrak S(N)/(rL^2)$. This makes explicit why identifying the main term, or matching it up to a fixed fractional error, does not control the remaining signed row norm.
