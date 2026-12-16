@@ -259,3 +259,5 @@ The Jacobian is $(1-x)/2-b$, and the factor $1/2$ in the weighted density is the
 
 
 The same directed replay with $M=4096$ gives total $692280723263272228$ at scale $10^{18}$. Multiplying by $2(1-.248)$ now gives a coefficient below $1.041191$ directly at $\rho=.248$. Since the original lower remains greater than $1.041413$, this extends the stated same-target per-row receipt through $.248$ with the smaller constant $.0002$, after taking the fixed auxiliary errors sufficiently small. The $.247$ constant above is unchanged.
+
+For a different, aggregate result on short intervals of large prime rows, see [two-almost-prime reflections through row exponent .45](fixed-target-balanced-prime-rows-two-almost-primes.md). That argument uses signed distribution for the original product sequence and does not give a per-row bound by itself.
