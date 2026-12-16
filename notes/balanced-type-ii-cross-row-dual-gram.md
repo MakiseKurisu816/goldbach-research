@@ -893,3 +893,46 @@ Include the denominator $\varphi(rd)^{-1}$ from the exact character expansion, a
 Relative to $BV$ this is a power saving for $T=N^{.05}$ on the representative scales: the nominal exponent is $-.085+.075=-.010$ before the primitive reserve. The special case $t=1$ includes characters induced from the literal prime $r$.
 
 The principal character is installed with its exact unit density in this argument, not silently replaced by a smooth unconditioned center. In the prime-$d$ subbox only, its difference from the physical $n$-progression center is also power-small: the discrepancy between the actual sum of the $n$ weights over units and $\varphi(rd)/(rd)$ times the full sum is $O(N^{o(1)}L/D)$, by counting multiples of the two primes (here $L\gg D$). Multiplying by the other lengths, dividing by the modulus density denominator, and summing the labels gives $O(N^{o(1)}BV/D)$. For general composite $d$ no corresponding principal replacement is claimed here, since a small prime of $d$ can remove a non-negligible part of an arithmetic coefficient. In particular the additive full-band deductions in preceding sections should not be conflated with a bound for the remaining primitive multiplicative correlations.
+
+
+## Unweighted outer slots raise the balanced cutoff to $N^{.095}$
+
+The true tuple decomposition can be sharpened because its unbalanced tuples have an **unweighted** long slot, not a generic divisor-bounded coefficient there. In the convolution identity above the marked factors are at most $Y_0=N^{.04}$. Set $P=N^{.095}$. If an individual factor has complementary product $<P$, it is still unique and still an unweighted slot. Such occurrences may all be removed directly by the complete-modulus argument below. The same deterministic grouping as above then gives two product factors at least $P$; for the all-small tuples use $P^3\ll b$ as before. In particular this improvement does not assume that arbitrary balanced $n$ coefficients are smooth.
+
+Indeed, for an unweighted slot $n$ and its true complementary product $m\asymp M$, the $n$ weight on the physical support is a smooth weight of $mn/B$ or a bounded-variation interval restriction of it, with length $L\asymp B/M$. It has uniformly bounded total variation on the enclosing dyad. Fix $r,d,m$ with $c=rd$, and restrict to $(m,c)=1$ as forced by the actual progression. Expand the $n$ residue sum in the finite Fourier series modulo $c$. For $0<|h|\le c/2$, the coefficient $\gamma_c(h)$ satisfies
+~~~math
+                   |\gamma_c(h)|\ll\min(L/c,\ 1/|h|).
+~~~
+This is the geometric sum and summation by parts; endpoints need not be artificially smoothed. The $h=0$ term is exactly the discrete $n$ weight sum divided by $c$. At nonzero $h$, completing the smooth cofactor inverse sum for the phase $e_c(h\Theta\overline{mv})$ gives $N^{o(1)}\sqrt c\,\sqrt{(h,c)}$. Since
+~~~math
+ \sum_{0<|h|\le c/2} |\gamma_c(h)|\sqrt{(h,c)}
+     \ll (1+\log N)\sum_{t\mid c}t^{-1/2}=N^{o(1)},
+~~~
+the centered contribution for that fixed $(r,d,m)$ is $O(N^{o(1)}\sqrt A)$. The displayed inequality uses the pointwise upper bound by the sum of $\sqrt t$ over common divisors and the harmonic sum over nonzero multiples of each $t$. Summing the actual complementary coefficients up to $m<P$ and the row and label choices gives a normalized absolute row cost
+~~~math
+                  N^{o(1)} P\sqrt A/V .
+~~~
+This saves a power (nominal exponent $-.005$) for sufficiently small primitive reserves. The zero modes have the existing harmonic Möbius cancellation in $d$ with the extra unit restriction $(d,m)=1$: their discrete $n$ sum is independent of $d$ apart from the displayed divisor $1/(rd)$, and reciprocal weights on $m$ cost only fixed logarithms. The finite tuple coefficients are again bounded by fixed divisor functions. This removes all unbalanced tuples at the new cutoff without any sign assumption on their complementary coefficients.
+
+## Exact unit-band switch without discarding unit masks
+
+There is also an exact realization of the **whole** unit $p$ band of the actual bilinear square as a physical expression with primitive additive projections. It is valid for all admissible small $g$ and general squarefree $d_i$, and uses neither mutual opposite-factor units nor any assertion that the nonunit band is negligible. The price is that this identity is for a smooth full unit band, not for a selector imposed after the shorter cofactor $j_i$ completions.
+
+Fix the two labels, the common unit residue $s\bmod g$, and let $q=g c_1 c_2$. Let $F_i(k)$ be the $c_i$-periodic function counting with their true weights the products $u_i=m_i v_i$ that are units at $gc_i$, satisfy $u_i\equiv s\bmod g$, and satisfy $k u_i\equiv\Theta\bmod c_i$. Denote by $\Pi_{c_i}$ the exact additive Fourier projection onto reduced denominator $c_i$, or equivalently
+~~~math
+                   \Pi_{c_i}=\sum_{t_i\mid c_i}
+                         \mu(t_i)\operatorname{Av}_{c_i/t_i}
+~~~
+where the operation on the right averages over all lifts of the input class to residues modulo $c_i$. For a Schwartz spectral weight $\phi$, define $\Psi(x)=\int\phi(y)e(-xy)\,dy$. If $k_0(u_1,u_2)$ is the original CRT class modulo $q$, the exact equality with the negative exponential convention is
+~~~math
+ \begin{split}
+ \frac Lq\sum_{\substack{p\in\mathbb Z\\(p,c_1c_2)=1}}
+       \phi(pL/q)\sum_{u_1,u_2}\text{actual weights}\,
+                                    e_q(-p k_0(u_1,u_2))
+   =\sum_{\substack{k\in\mathbb Z\\ k\equiv\Theta\bar s\ (g)}}
+       \Psi(k/L)(\Pi_{c_1}F_1)(k)(\Pi_{c_2}F_2)(k).
+ \end{split}
+~~~
+Reverse the sign of $\phi$'s argument if the initial Poisson convention is reversed. The formula applies directly to the original smooth weight, or to that weight times a smooth common $p$ shell.
+
+To see it, for fixed product pair let $H(k)=1_{k\equiv k_0\ (q)}$. Its normalized finite Fourier coefficient is $q^{-1}e_q(-p k_0)$. In the CRT decomposition the local additive frequencies on $c_i$ have exact denominator $c_i$ precisely when $(p,c_i)=1$; the frequency on $g$ is unrestricted. Projecting $H$ thus leaves its $g$ indicator unchanged and projects each $c_i$ incidence separately. Poisson against $\Psi(k/L)$ recovers the displayed sum in $p$, with all its aliases, since the Fourier transform of $\Psi$ is $\phi(-y)$. Sum over the true label-compatible products to obtain the result. In particular no independent averaging over product residues is taken. Constants and proper local additive denominators vanish in this representation automatically. The remaining switched expression is still a coupled product of two **primitive** physical functions, with its label-dependent weights and its original sign structure. The identity supplies no bound for their dense correlation, and it does not by itself control the complementary nonunit band.
