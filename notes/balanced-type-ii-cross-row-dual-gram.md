@@ -1101,3 +1101,37 @@ For $t\le D/N^\eta$, replacing $H(t;N r v t)$ in the output by this coefficient 
                                     \mu(t)\prod_{p\mid t}\frac p{p+1},
 ~~~
 with the common factors in front retained. Extending this polynomial to all divisors of $Z$ would give a different Euler product and is not justified. The coefficient approximation also does not cover the terminal $t$ range. Most importantly, it does not give cancellation of this truncated polynomial across different prime rows with the same $k$. That joint signed divisor correlation is a whole-band version of the missing coherent estimate.
+
+
+## Why a rowwise Cauchy bound cannot close the full cofactor band
+
+One can quantify a loss on the dense long-frequency part independently of the preceding divisor-side reformulation. Consider the linear $g=1$ branch, the full-modulus completion term before its proper projections, and the smooth range $|j|\asymp J\asymp A/V$. Up to fixed smooth weights, its primitive inverse-phase part is
+~~~math
+  Z(b)=\frac{V}{A}
+       \sum_{r}\varepsilon_r\sum_{d,j}
+          a_{r,d,j}\,1_{(b,rd)=1}\,e_{rd}(j\Theta\bar b),
+                                  \qquad b\asymp B.
+~~~
+Here $a_{r,d,j}$ includes the signed squarefree label weight $\mu(d)$ and the actual smooth cofactor transform. This is the long-frequency branch, not an assertion about all the primitive projection terms combined. The natural target squared norm on this output is $BV^2$.
+
+Putting Cauchy on the literal rows, then using reciprocity and completing the **physical $b$ variable** in the $d,j$ square, gives the rigorous bound
+~~~math
+            \sum_{b\asymp B}|Z(b)|^2
+           \ll N^{o(1)}\frac{V^2}{A^2}R^2
+                       \left(B D J+\sqrt R\,D^3J^2\right)
+~~~
+for bounded row phases and the fixed smooth ranges. For fixed $r$, expand the two $d,j$ coefficients. Write $g=(d_1,d_2)$, $a=d_1/g$, $b_0=d_2/g$, and $\Delta=j_1 b_0-j_2 a$. The combined inverse modulo $r[d_1,d_2]$ has numerator $\Theta\Delta$. The small archimedean factor from reciprocity can be kept in the weight; its rescaled variation is bounded because $\Theta J\asymp A B$. Equivalently one can combine directly before reciprocity on the $b$-inverse side. When $\Delta\ne0$ the prime $r$ cannot divide it, since $JD\ll R$. Also $\Theta$ is a unit on the true labels. The possible gcd in the Estermann bound is at most $g(a,j_1)(b_0,j_2)$, since $a,b_0$ are coprime to each other and to $g$. The square-root cost is thus at most
+~~~math
+                      N^{o(1)}\sqrt R\,D
+                                   \sqrt{(a,j_1)(b_0,j_2)}.
+~~~
+This includes the actual $b$ unit masks. Completion over a length $O(B)$ costs at most logarithms as $r[d_1,d_2]\gg B$ up to box constants. Sum the two gcd square roots over their short $j$ ranges using divisor counting, and then over the $O(D^2)$ label pairs, to obtain the off-diagonal term shown above. For $\Delta=0$, count the equal reduced slopes $j_1/d_1=j_2/d_2$ in $O(DJ(1+\log N))$ ways by writing both pairs as multiples of one primitive integer pair. Each such term costs $O(B)$ before the outer factors. The final row Cauchy uses $O(R)$ actual primes, giving the displayed estimate. At the representative exponents, its two squared-norm costs have exponents $1.410$ and $1.595$; the target has exponent $1.400$.
+
+There is also a lower bound on the **diagonal component of this Cauchy majorant**, not on $Z$ or the original Goldbach covariance. Take a fixed interior label rectangle with $d$ in a dyad of ratio less than two, and retain genuinely prime $d$ for the diagonal lower bound. Choose a fixed rescaled $j$ subinterval with $|j|\asymp J$ where the actual smooth cofactor transform is bounded away from zero; this is possible for a nonzero smooth cofactor test, shrinking the label intervals if necessary. Discard $d\mid j$. The reduced fraction $j/d$ then has denominator exactly this prime $d$, and cannot coincide with a different $d'$ in that rectangle: a competing denominator would have to be a positive multiple of $d$, and the rectangle has ratio less than two. Thus this part of the equal-slope energy contains singleton contributions with no possibility of canceling the $\mu(d)$ sign. For each literal prime row in an interior dyad there are $\gg DJ/\log N$ such terms before fixed logarithmic factors, and a positive proportion of the $b$ window is unit at each $rd$. With unit-magnitude row phases the row Cauchy scalar and number of rows are both $\gg R/\log N$. This forces a diagonal of size
+~~~math
+                \gg \frac{V^2 R^2 B D J}{A^2(\log N)^C}
+                   =\frac{N^{1.410+o(1)}}{(\log N)^C}
+~~~
+for some fixed $C$, already too large for the needed squared scale by a power.
+
+Thus proving that the off-diagonal of this rowwise Cauchy expansion is negligible would **not** close the estimate: the Cauchy organization itself has introduced a diagonal above the target. This does not lower-bound the actual signed operator, and is not an impossibility result for the exact primitive kernel with all its signed pairings. It is a reason to retain the cross-row phases until after the arithmetic average, or to exploit a genuinely smaller support in a way that survives full-frequency projection.
