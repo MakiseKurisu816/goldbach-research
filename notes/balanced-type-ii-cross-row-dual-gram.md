@@ -870,3 +870,26 @@ On the opposite leg the zero $v$-frequency contributes at most $N^{o(1)}U/(g c)$
               N^{O(\kappa+\gamma)+o(1)}\,\frac{A}{B}\sqrt{\frac M V}.
 ~~~
 The overlap of the two zero slices is smaller, directly by the two constant bounds, with normalized cost $O(N^{o(1)}/L)$ after the harmonic sum. Thus all these slices are negligible on the displayed scales; at the largest $M$ the nominal saving above is $.05$. The dense joint contribution with both shorter cofactor frequencies nonzero still requires cancellation between distinct moduli.
+
+
+## Remove the small multiplicative conductors on the balanced outer rectangle
+
+There is a second, independent reduction for the genuine product $b=mn$ in the physical comparison. Expand the congruence $mnv\equiv\Theta\bmod rd$ in multiplicative characters on the actual squarefree modulus $rd$. On the full balanced dyads one can remove every nonprincipal character whose conductor divides $d$, and every character whose conductor is $rt$ with $t\mid d$, $t\le N^{.05}$. This applies before any additive dual selection, on all true squarefree $d$ in this box, and keeps the exact signed tuple coefficients in $m,n$. The large conductor characters remain unestimated.
+
+Separate smooth outer factors on the compact product rectangle, as in the original weight separation, so that the character contribution has the product of the three sums in $m,n,v$. Such separation may be obtained by Fourier expansion in scaled rectangle coordinates with bounded smooth norms and summable coefficients. For a character with conductor $t>1$ dividing $d$, use inclusion-exclusion over the omitted primes in $d/t$. The omitted prime $r$ does not divide $v$ in its support. Each remaining cofactor sum runs, after a fixed divisor $l\mid d/t$ is extracted, over a smooth interval of length $\asymp V/l$ against a nonprincipal primitive character of modulus $t$. The period mean is zero and $lt\le d\ll V$ by a fixed power, so Poisson gives arbitrary power saving. This removes all the characters induced from a nontrivial divisor of $d$.
+
+For conductor $rt$, the cofactor sum is at most $N^{o(1)}\sqrt{Rt}$, by the primitive Gauss-sum completion estimate, after including the same divisor masks. Fix $d$, $t\mid d$ and a primitive character modulo $t$. The other two sequences may incorporate that character and the exact unit masks at primes of $d$; they remain divisor-bounded. The multiplicative large sieve on the remaining primitive characters of modulus $r\asymp R$, and Cauchy over these characters and rows, give
+~~~math
+       \sum_{r\asymp R}\ \sum_{\chi_r\ {\rm primitive}}
+                |M(\chi_r)N(\chi_r)|
+              \ll N^{o(1)} R^2\sqrt{ML}.
+~~~
+Indeed the two sequence lengths are $M,L\ll N^{.552}$, both smaller than $R^2$ by a power. In this prime-modulus form the bound also follows by the Gauss expansion of each nonprincipal character, orthogonality over the unit characters, and the [additive large sieve](https://doi.org/10.1112/S0025579300004708) at distinct reduced fractions with prime denominators $\asymp R$. The coefficient vectors include all original complex signs; no unweighted replacement is involved.
+
+Include the denominator $\varphi(rd)^{-1}$ from the exact character expansion, and sum over at most $t$ possible primitive characters at $t$. For fixed $d,t$ the result is bounded by $N^{o(1)}R^{3/2}\sqrt B\,t^{3/2}/d$. Summing $d$ divisible by $t$ gives the harmonic factor $O(1/t)$, and summing $t\le T$ gives
+~~~math
+                       N^{o(1)}R^{3/2}\sqrt B\,T^{3/2}.
+~~~
+Relative to $BV$ this is a power saving for $T=N^{.05}$ on the representative scales: the nominal exponent is $-.085+.075=-.010$ before the primitive reserve. The special case $t=1$ includes characters induced from the literal prime $r$.
+
+The principal character is installed with its exact unit density in this argument, not silently replaced by a smooth unconditioned center. In the prime-$d$ subbox only, its difference from the physical $n$-progression center is also power-small: the discrepancy between the actual sum of the $n$ weights over units and $\varphi(rd)/(rd)$ times the full sum is $O(N^{o(1)}L/D)$, by counting multiples of the two primes (here $L\gg D$). Multiplying by the other lengths, dividing by the modulus density denominator, and summing the labels gives $O(N^{o(1)}BV/D)$. For general composite $d$ no corresponding principal replacement is claimed here, since a small prime of $d$ can remove a non-negligible part of an arithmetic coefficient. In particular the additive full-band deductions in preceding sections should not be conflated with a bound for the remaining primitive multiplicative correlations.
