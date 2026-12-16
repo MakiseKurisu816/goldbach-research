@@ -111,3 +111,46 @@ Finally, consider a term whose reflected long label is a proper prime power $q=p
                N^{o(1)}(X N^{-.144}+\sqrt N)
 ~~~
 sites per row. Divisor multiplicities and the logarithmic weights at an actual site cost only $N^{o(1)}$. Both displayed terms save a fixed power against $X$, so the discarded absolute mass gives $o(H)$ in the weighted norm. In the remainder each distinct long prime consumes more than $.288$ of the size exponent of $m\le N$, and $4(.288)>1$. This excludes a fourth competing prime for the reflected long label. It does not bound the signed interaction of the remaining cases or the overall variance.
+
+
+## Raise the right prime cutoff almost to the square root by averaging the true rows
+
+In the same $.41$–$.42$ band, take $V_p=1$ and initially $U_0=N^{.288}$; the preceding argument permits these parameters, since its reflected short class now has modulus at most $U_0$. We can raise the reflected von Mangoldt cutoff to
+~~~math
+                       U_*=\sqrt N/(\log N)^B
+~~~
+for a sufficiently large fixed $B$, with an $o(H)$ change in weighted row norm. In particular the full unselected representation requires at most two reflected long genuine primes, and if there are two then their common remaining factor is at most $(\log N)^{2B}$. This uses a mean square over the actual least-prime rows of the **same** even target, not a progression estimate for an individual row beyond its square-root level.
+
+Indeed the change in the right residual on central $m$ equals
+~~~math
+               \sum_{\substack{q\mid m\\U_0<q\le U_*}}\Lambda(q).
+~~~
+This follows either by $\mu*1=1_{\{1\}}$ or directly from the right Type I identity at $V_p=1$. The long proper powers here have negligible absolute row mass by the preceding proper-power estimate at $U_0$. Work on a row dyad $r\asymp R$, $X=N/R$, and a prime dyad $p\asymp P$ in the interval of change. Put $f(k)=1_{(k,N)=1}R_{V_k,U_k}(k)/\log k$, restricted to a common interval $k\asymp X$ containing the central supports. Write $S_J(p,a)=\sum_{k\in J,\ k\equiv a\bmod p}f(k)$ and let
+~~~math
+          E_J(p,a)=S_J(p,a)
+                  -\frac{1}{p-1}\sum_{\substack{k\in J\\p\nmid k}} f(k)
+                     \qquad (a\ne0\bmod p).
+~~~
+The primitive multiplicative large sieve at prime moduli, applied after character orthogonality, gives
+~~~math
+        \sum_{p\asymp P}\sum_{a\ne0\bmod p}|E_J(p,a)|^2
+                    \ll \frac{P^2+X}{P}\sum_{k\in J}|f(k)|^2 .
+~~~
+For example the prime-modulus character large sieve here follows by the Gauss identity and the additive large sieve on the reduced fractions $a/p$, whose spacing is $\gg P^{-2}$. The principal character is removed in the definition of $E_J$.
+
+The genuine target class is $a=N\bar r\bmod p$. Primes $p\mid N$ and the case $p=r$ contribute no genuine terms and are excluded. For fixed $p$ and $a$ the row condition puts $r$ in one residue class, occurring $O(1+R/P)$ times. This bound applies on both sides of $P=R$. Cauchy in $p$, with $\log p\ll\log N$, gives
+~~~math
+ \sum_{r\asymp R}\left|\sum_{p\asymp P}\log p\, E_J(p,N\bar r)\right|^2
+    \ll (\log N)^2(1+R/P)(P^2+X)\sum_{k\in J}|f(k)|^2.
+~~~
+The same bound with a fixed additional logarithmic power holds for the squared rowwise supremum over interval endpoints: decompose each prefix into dyadic intervals from one binary partition on the enclosing $k$ range and use Cauchy; every level partitions that range. Partial summation then restores the common radial and divided logarithmic weight, which has bounded variation uniformly in the row. Since $|f(k)|\le\tau(k)$, the weighted row square relative to $N^2$ is bounded, up to a fixed power of $\log N$, by
+~~~math
+                 \frac{P^2}{N}+\frac1R+\frac{P}{X}+\frac1P .
+~~~
+The only term without a fixed power saving is $P^2/N\ll(\log N)^{-2B}$, so $B$ can absorb all logarithms including the sums over dyads.
+
+For the principal term one may replace the restriction $p\nmid k$ by the full sum with an error $O(N^{o(1)}(X/p+1))$ before multiplication by $(p-1)^{-1}$. After summing the long $p$, this error saves a fixed power; the full sum has arbitrary inverse-log savings by the zero-main-term estimate of §1 at modulus $1$. This proves the claimed cutoff increase. All long proper-power labels can again be removed by the same absolute estimate.
+
+The proof also permits a one-sided short divisor polynomial $W(k)$ of the rough-transfer note multiplying the left residual, with $W(m)=1$. Take its support at most $N^\eta$ for small fixed $\eta<.0005$. At the initial cutoff, the weighted Type I removal uses $rN^\eta V_kU_k\le N^{.498+\eta}$, and the weighted left short-progression lemma applies to the reflected level $N^{.288}$. The argument for it only requires the left Möbius cutoff $V_k$ to dominate the mask support, not the right cutoff $V_p=1$. After raising the right cutoff, the same character proof uses $f=W R_{V_k,U_k}/\log$ with $|f|\le\tau^2$ and the weighted left zero-main-term lemma at modulus $1$. The larger divisor moment costs only fixed log powers, absorbed by $B$. This one-sided polynomial statement does not insert a sharp mask into a previously completed sum.
+
+For $V_p=1$ the retained right weight is zero at primes and is minus the sum of its long logarithmic labels at composite $m$. The old three-label case is absent in this new full-row representation. Its removal does not assert that the three-label part of the old representation was itself negligible.
