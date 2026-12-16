@@ -7,7 +7,7 @@ $$
  .001\le u\le .129,\qquad 0\le\delta,\qquad
  2\delta<u,\qquad 3u+2\delta<.390625.                               \tag{1}
 $$
-The shift is the full $N$, and the modulus $t\asymp N^{1/2+\delta}$ need not factor in any prescribed way. This concerns genuine short convolutions with the same Siegel–Walfisz and roughness hypothesis as SC; it is not a distribution estimate for arbitrary primes or a proof of Goldbach. For example $u\in[.097,.098]$, $\delta=.048$ is admissible, as is $u\in[.1151,.116]$, $\delta=.006$. On the admissible range $u\in[.1151,.116]$, $\delta=.020$, we can evaluate a real near-half-prime block of the fixed-even auxiliary signed statistic.
+The shift is the full $N$, and the modulus $t\asymp N^{1/2+\delta}$ need not factor in any prescribed way. This concerns genuine short convolutions with the same Siegel–Walfisz and roughness hypothesis as SC; it is not a distribution estimate for arbitrary primes or a proof of Goldbach. For example $u\in[.097,.098]$, $\delta=.048$ is admissible, as is $u\in[.123,.126]$, $\delta=.006$. On the admissible range $u\in[.1151,.116]$, $\delta=.020$, we can evaluate a real near-half-prime block of the fixed-even auxiliary signed statistic.
 
 ## 1. A ramification condition retained through the count
 
@@ -28,7 +28,7 @@ In [Lichtman (1.9)][L] the first bracket bears the ramification cost and the las
 
 ## 2. Application to one actual block
 
-Use the original right source $A$ and central interval $I$ of [PGS]. Let $A_H$ be its restriction to true least-prime angles in $[.1151,.116]$, and $C_H=\int_{.123}^{.126}C(x)\,dx/x$, where $C(x)$ is the angular center in PGS §1. Write $L=\log N$, $\zeta=(\log L)^{-3}$, $Z=N^\zeta$, and $\xi=.998$. On the left define $W(k)$ on squarefree units $k=ph\in I$ with a genuine prime $N^{.5001}<p\le N^{.5199}$ and $P^-(h)>Z$, and assign weight $\log p/\log k$. Set it zero otherwise. The prime is unique since $p>\sqrt N$, and $h>1$ for all sufficiently large $N$. This is a block of the actual auxiliary marked source, **not** assumed to be entirely in the original rank-capped source. Then
+Use the original right source $A$ and central interval $I$ of [PGS]. Let $A_H$ be its restriction to true least-prime angles in $[.1151,.116]$, and $C_H=\int_{.1151}^{.116}C(x)\,dx/x$, where $C(x)$ is the angular center in PGS §1. Write $L=\log N$, $\zeta=(\log L)^{-3}$, $Z=N^\zeta$, and $\xi=.998$. On the left define $W(k)$ on squarefree units $k=ph\in I$ with a genuine prime $N^{.5001}<p\le N^{.5199}$ and $P^-(h)>Z$, and assign weight $\log p/\log k$. Set it zero otherwise. The prime is unique since $p>\sqrt N$, and $h>1$ for all sufficiently large $N$. This is a block of the actual auxiliary marked source, **not** assumed to be entirely in the original rank-capped source. Then
 $$
  [W,A_H]=\xi e^{-\gamma}C_H\frac{.0198}{\zeta}+o(1).                 \tag{2}
 $$
