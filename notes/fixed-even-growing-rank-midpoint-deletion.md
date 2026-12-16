@@ -94,3 +94,26 @@ For the parameters in the statement, the true even sector is also negligible whe
 \ll \mathfrak S(N)N/(d\,\alpha L^2)+N^{.01}L^{O(1)} .
 ~~~
 As before the genuine right unit convention removes $(d,N)>1$; the small-root product is at most a constant times $\mathfrak S(N)$ after restoring the dimension-one and dimension-two Mertens factors. The additional local factors at $p\mid d$ are bounded because all those primes exceed $N^\alpha$. The additive error sums over $d\le\sqrt N$. This gives $O(\mathcal H_N\,\delta/\alpha^2)=O(\mathcal H_N/V)$. Its union with conclusion 2 is negligible by subtracting the intersection (both arguments bound every subset selected by the left integers for which the same envelope or pairing applies). In the statement’s original parameters, a surviving true even input must therefore have both more than $\lfloor .36 V\rfloor$ intermediate primes and some prime factor below $N^{V/\sqrt U}$.
+
+## 7. Delete the far-high intermediate-count sector
+
+The true even sector with at least $K=\lceil8.7 V\rceil$ intermediate primes is also negligible, for the parameters of the statement. Use the same least-prime toggle before taking absolute values. If an eligible $k$ has $\nu\ge K$ intermediate primes, majorize the indicator by
+~~~math
+\binom{\nu-1}{j}\big/\binom{K-1}{j},\qquad j=\lfloor4.7 V\rfloor .
+~~~
+This chooses only $j$ additional genuine intermediate primes and assigns each to its existing side of $v,w$. All unchosen factors are left free, but exceed the marked $p$. All selected cores including $p$ have product at most $z^{j+1}\le N^{.00014}$ for large $N$.
+
+Fix the marked core split and $v$. The same upper sieve used in section 6, on the remaining $w_1$ and $N-pv w_0 w_1$, now sieves both forms to $p$ and only the right form from $p$ to $N^{.001}$. If $(pvw_0,N)>1$ the actual source is zero; otherwise the local-root analysis is the same. The remaining length is at scale at least $N^{.4998}$ and total floor errors are harmless, since $p v w_0\le N^{.50014}$ and reconstruction has divisor-bounded multiplicity. The harmonic $v_1$ bound at roughness $p$, using the two toggle collars, then gives the normalized cost
+~~~math
+\ll \frac{\min(\delta,\log_N p)}{(\log_N p)^2}\,
+\frac{1}{p v_0 w_0}
+\ \le\ \frac{U^2}{p v_0 w_0}.
+~~~
+The unchosen factors need no fixed rank or fixed angular factorization. The possible marked cores besides $p$ have reciprocal weight at most $(2S_p)^j/j!$, with $S_p\le(2+o(1))V$. Summing also $1/p$ costs $O(V)$. The total normalized bound is therefore
+~~~math
+\ll U^2 V\,\frac{((4+o(1))V)^j (K-1-j)!}{(K-1)!}
+=U^{\,2-[\,8.7\log(8.7/4)-8.7+4\,]+o(1)}=o(1).
+~~~
+In the alternative regime of section 5, the same argument uses $S_p\le(1+o(1))U$, the crude weight bound $1/\log_N p\le L/U^4$, $K=\lceil4.4U\rceil$, and $j=\lfloor2.4U\rfloor$. The exponent on $L$ is $1-[4.4\log(4.4/2)-4.4+2]<0$, so the far-high sector is negligible in that regime too.
+
+In the original regime a surviving true even input must have between $\lfloor.36V\rfloor+1$ and $\lceil8.7V\rceil-1$ intermediate primes and a prime factor below $N^{V/\sqrt U}$. The remaining count band still grows; there is no claim that the true even contribution as a whole is small. The same restrictions on the proof of the odd sector remain in force.
