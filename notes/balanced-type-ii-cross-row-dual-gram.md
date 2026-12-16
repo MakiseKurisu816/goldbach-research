@@ -478,3 +478,35 @@ The switched kernel itself only compares nearby frequencies in a precise band. I
                   =\int \widehat W(y)\chi(y e^z)e(xy)\,dy .
 ~~~
 The label cutoff in $z$ is compact, and $\chi$ is supported away from zero. Hence the Fourier support in $x$ of $K(x,u)$ lies in a fixed annulus $0<c_0\le |y|\le C_0<\infty$ for every $u$. On summing all integer $k$, Poisson shows that a product of additive frequencies $\alpha,\beta$ can contribute only when $c_0/B\le \|\alpha+\beta\|\le C_0/B$ for large $B$, where the norm is distance to an integer (with conjugate conventions this is a difference). In particular exact coincident frequencies in the conjugated product are annihilated by the kernel. This does not bound products of two broad outputs with many such neighboring frequencies; their joint cancellation is still the missing estimate.
+
+
+## Small exceptional rank for the original physical rows with all composite labels
+
+The small-rank conclusion may be obtained directly on the physical comparison, before any reciprocal switch. In particular it is **not restricted to prime $d$** and does not use the later unit-band restorations. Fix $h$, keep the original $e=f=1$ box with $r\asymp R$ prime, and use the positive physical support $0<bv<(1-c)\Theta$ in the initial comparison. Write
+~~~math
+ P_r(b)=\sum_{\substack{d\asymp D,\ v\asymp V\\(rd,N)=1}}
+       \mu(d)\,w_d(d)w_v(v)\,1_{rd\mid\Theta-bv},
+          \qquad (P\varepsilon)(b)=\sum_r\varepsilon_r w_r(r)P_r(b),
+~~~
+where the separated weights are uniformly bounded. Let the output norm be weighted by the original bounded nonnegative $b$ cutoff on its dyad of length $O(B)$. Define $G_{\rm phys}=P^*P$ with this norm. Then
+~~~math
+         \operatorname{tr}(G_{\rm phys}^2)
+                  \ll (BV^2/R)^2(1+\log N)^{31}.
+~~~
+If the separated weights carry other factors, account for their norm costs separately. All signs and primality of the rows are kept in the operator.
+
+For a given $(r,b)$ there is at most one admissible $v$ since the support length is $O(V)<r$, the row is coprime to $\Theta$, and a solution forces $b$ to be a unit modulo $r$. Let $I_r(b)$ be its enclosing reciprocal interval indicator. For $r\ne s$, the number of $b$ on the box with $I_r(b)I_s(b)=1$ is $O(BV^2/R^2)$ on these scales. This is the two-prime reciprocal overlap proved above: expand the short intervals in nonzero and zero Fourier frequencies, estimate the complete inverse phase on $rs$ by Weil and completion, and retain the $BV^2/R^2$ zero term. The $O(R\log^C N+B/R)$ error is smaller by a fixed power here. Cauchy on this intersection gives
+~~~math
+ \sum_{r\ne s}|(G_{\rm phys})_{rs}|^2
+        \ll \frac{BV^2}{R^2}
+                \sum_{b\asymp B}\left(\sum_r |P_r(b)|^2\right)^2 .
+~~~
+At each $b$ the sum over rows is at most a constant times $\sum_v\tau(\Theta-bv)^2$: each literal row prime must divide the positive nonzero integer $\Theta-bv$, and that integer has only $O(1)$ prime factors of size $R$. For each admissible row and $v$ the number of composite labels is at most $\tau(\Theta-bv)$. Cauchy across $O(V)$ possible $v$ and divisor counting of $(b,v)$ by their product give
+~~~math
+ \sum_b\left(\sum_r |P_r(b)|^2\right)^2
+   \ll V\sum_{0<m<\Theta}\tau(m)\tau(\Theta-m)^4
+   \ll V\Theta(1+\log N)^{31}.
+~~~
+The last step uses the weighted arithmetic-geometric mean to majorize the summand by $(\tau(m)^5+4\tau(\Theta-m)^5)/5$, and the elementary bounds $\tau(n)^5\le\tau_{32}(n)$ and $\sum_{n\le x}\tau_{32}(n)\le x(1+\log x)^{31}$. For the divisor-function inequality at a prime power, a choice of five exponents in $\{0,\ldots,e\}$ can be injected into the weak compositions of $e$ into $2^5$ cells by counting the subsets that occur in the nested chain of their five threshold indicators as the threshold ranges from $1$ through $e$. Multiplication proves the inequality at every integer. The summatory bound follows by removing the last factor in the ordered factorizations and summing the remaining reciprocal factors. Using $BV=\Theta$ proves the claimed off-diagonal bound. On the diagonal, the number of $b$ for each true $d,v$ progression is $O(1)$ since $rd\asymp B$, and its multiplicity inside any fixed row is divisor-bounded. This yields $(G_{\rm phys})_{rr}\ll N^{o(1)}DV$; the sum of their squares is smaller than $(BV^2/R)^2$ by a power.
+
+Consequently at any threshold $\Lambda=BV^2/(R(1+\log N)^a)$ for fixed $a\ge0$, the number of eigenvalues at least $\Lambda$ is $O((1+\log N)^{31+2a})$. On the orthogonal complement of their row eigenspace, the normalized square is bounded by $O((1+\log N)^{-a})$ for row vectors of squared norm $O(R)$. This statement covers the **whole genuine $d$ range in this physical rectangle**, not the entirety of the far term. It does not bound the largest directions or use signs to infer a positive prime-pair count.
