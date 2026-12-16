@@ -678,3 +678,33 @@ The cofactor phase is the single inverse phase $e_q(j\Theta\bar v)$ on $(v,q)=1$
 using $(q,\Theta)=1$. Completion of the smooth cofactor sum and the [Estermann bound](https://doi.org/10.1112/S0025579300002187) therefore give $N^{O(\kappa)+o(1)}\sqrt R D$: the common factor is canceled by the $1/g$ in $q=rde/g$. Smooth completion is uniform because $q\ge r>V$; the normalized transform coefficients have bounded $\ell^1$ norm. If $j=0$, then $d'\mid h$ and $e'\mid h'$. For fixed $h,h'$ their finite divisor choices and $g\ll D$ give $D N^{o(1)}$ label pairs, and the cofactor sum is bounded by $O(V)$. The squared row after cofactor Cauchy is consequently bounded by $N^{O(\kappa)+o(1)} V(DV+D^2\sqrt R D)$. Sum the square roots over at most $R$ rows and use $B\asymp RD$ to obtain the estimate. No independence of the two original moduli is used.
 
 The genuine signed outer coefficient in the Goldbach application is not assumed to be smooth. In particular, replacing it wholesale by $W_b$ is not justified by the estimates above. They do show that the smooth centered component on this entire composite-label rectangle is not the source of its generic obstruction; an estimate using the fine structure of the true outer arithmetic weight is still needed.
+
+
+## Short periodic outer weights with the exact conditional center
+
+The smooth outer calculation extends to small arithmetic periods, including periods sharing prime factors with a true composite label. Let $s\le N^{.001}$, and multiply the smooth $b$ weight by any common $s$-periodic function $f$ with $|f|\le1$. Keep the exact zero-frequency term for every **compatible joint progression** of $b$; in particular it is not correct to use the old smooth center regardless of the residue. On the entire physical squarefree-$d$ rectangle the remaining row norm obeys
+~~~math
+ \frac{\sum_r|E_r^{(s,f)}|}{BV}
+ \ll N^{O(\kappa+\gamma)+o(1)}\,s
+                           \left(\frac1D+\frac{sD\sqrt R}{V}\right)^{1/2}.
+~~~
+In the representative box this saves a power for $s\le N^{.001}$ and sufficiently small reserves, since the worst nominal exponent on the right is $.001+(.001-.005)/2=-.001$. The signs of the original $d$ weights remain inside the sums.
+
+It suffices to prove the claim for a fixed class $b\equiv a\bmod s$ before summing the at most $s$ classes with their true $f(a)$. Group labels by $g=(d,s)$, write $d=g d_0$ and $D_0=D/g$. Since $d$ is squarefree, $(d_0,s)=1$ and $r>s$. Compatibility of the two progressions is exactly
+~~~math
+                    av\equiv\Theta\bmod g,\qquad (v,g)=1.
+~~~
+If $a$ is not a unit modulo $g$ this sector is empty, because $g\mid d$ and $(d,N)=1$. Otherwise the condition fixes a single cofactor residue modulo $g$. On that sector the joint progression has modulus $s r d_0$. By CRT it is specified by $b\equiv a\bmod s$ and $b\equiv\Theta\bar v\bmod r d_0$; the compatibility condition already supplies the original congruence modulo $g$.
+
+Poisson gives the factor $B/(srd_0)\asymp g/s$, the fixed-class phase $e_s(h a\overline{rd_0})$, and the cofactor phase $e_{rd_0}(h\Theta\overline{sv})$. The $h=0$ term is exactly the joint conditional center, and the nonzero frequencies have $|h|\ll H_s=(s/g)N^\kappa$ after smooth truncation. Apply Cauchy in $v$ within one fixed $g$ sector. For two reduced labels $d_0,e_0$, put $q=r[d_0,e_0]$ and use the same determinant $j=h(e_0/(d_0,e_0))-h'(d_0/(d_0,e_0))$. If nonzero it is a unit modulo $r$ since $|j|\ll H_sD_0<r$. The inverse sum now runs on the fixed cofactor progression modulo $g$, with $(g,q)=1$. Substitution in that progression and univariate completion still give the same Estermann bound as for an unrestricted interval: the affine substitution permutes classes on the complete modulus and changes its additive coefficient and a constant phase, not the inverse coefficient. As above
+~~~math
+           \sqrt{q(q,j)}\ll \sqrt R\,D_0 H_s.
+~~~
+A zero determinant gives $O(V)$ per pair and only $D_0 N^{o(1)}$ label pairs per $h,h'$. With $O(H_s^2)$ cofactor frequency pairs, the squared amplitude $(g/s)^2$ cancels this count up to the small truncation reserves. Thus the row after cofactor Cauchy is bounded in square by
+~~~math
+       N^{O(\kappa)+o(1)}
+                V\left(D_0 V+D_0^2\sqrt R\,D_0 H_s\right).
+~~~
+Use $D_0\le D$, $D_0 H_s\le D s N^\kappa$, sum the row bounds and the divisor-bounded choices of $g\mid s$, and then sum the $s$ classes. This proves the stated estimate without discarding the common-prime sectors. In particular the conditional center generally depends on the small residue class and its compatibility; no independence across it has been assumed.
+
+This does not approximate the full Möbius weight by short periodic weights with a controlled remainder. It isolates one more set of genuinely structured outer components that cannot be responsible for the missing centered covariance.
