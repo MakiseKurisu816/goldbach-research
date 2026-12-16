@@ -50,6 +50,19 @@ Its derivative at $.5$ is less than $3.34$ (for example bound both positive-argu
 
 The original grouping of the sharp cutoff by mark subsets gives a multiplier $+1$ on the left shell for a prime mark $s=p$. For $s=pq$ each singleton times $e$ is below $D$, whereas $epq>D$, because the deficit differs from $\nu(pq)$ by $(.70,.90)\zeta+o(1)$ and both marks exceed $.90\zeta$. Its multiplier is therefore $1-1-1=-1$. Extra $\beta$-to-$\beta'$ label factors never multiply the shell back into the cutoff. This gives a genuine positive contribution to the original sharp weight on the selected two-mark shell. In fact allow $\nu p/\zeta\in[1,3]$ with $q$ determined by the same total mark band. Then $p<q$ automatically and both factors exceed $.90\zeta$. Its harmonic density at total angle $S\zeta$ is $S^{-1}\log(3(S-1)/(S-3))$, more than $1.57$ times the single-prime density $1/S$ throughout this band. Thus the combined selected one- and two-mark shell in the original $Q_D$ has positive signed mass $\gg_{c_0} \beta'H$. On these rows all prime factors are below the giant-prime range, but we do not claim control of other shells on the same rows, or of the complement of these mark families.
 
+## Completing the grouped window cancels the two-mark gain
+
+The same wall estimate applies to the whole angular window $D/s<e\le D$, of width $\nu s<\beta$, with the bounded step multiplier
+$
+ B_s(e)=\sum_{\substack{a\mid s\\ ae\le D}}\mu(a).
+$
+The proof above is uniform on its finitely many subintervals. The integral in the angle of $e$ is exactly
+$
+    \int_{\nu D-\nu s}^{\nu D} B_s(N^x)\,dx
+       =-\sum_{a\mid s}\mu(a)\nu a .
+$
+It equals $\nu s$ for a prime mark and vanishes for each squarefree mark of rank at least two. Since the leading harmonic density of $c_N(e)$ is constant to $o(\beta')$ throughout this entire window, the actual complete grouped $\beta'$-rough-base contribution is strictly negative of order $\beta'H$ for the prime marks in our band, and $o(\beta'H)$ for the two-prime marks. In particular their positive left slice is canceled at that order elsewhere on the **same** marked support. This does not evaluate bases with intervening factors through $N^{\beta'}$ or the full residual.
+
 [debit]: https://github.com/MakiseKurisu816/goldbach-research/blob/b3945a18a79da6235eeb2edf95ea335b74d53b66/notes/fixed-even-sharp-absolute-debit-barrier.md
 [match]: https://github.com/MakiseKurisu816/goldbach-research/blob/f38552698ce3368fd143f45118b1caa8fcf87cd2/notes/fixed-even-parity-matched-sharp-atoms.md
 [face]: https://github.com/MakiseKurisu816/goldbach-research/blob/f5d165ce53370d143605bf3db0fe67298aba7bf5/papers/gpt-zl-mobius-face-packets/README.md
