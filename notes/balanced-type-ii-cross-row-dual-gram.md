@@ -211,3 +211,28 @@ On the joint modulus $c_1c_2$ the second Kloosterman argument is a unit, so the 
                    \frac{M_g(J^2+J T_0)}{g^2 C_0^2}.
 ~~~
 Substitute the definitions and sum $g$ harmonically to obtain the displayed estimate. The phases and arithmetic masks from the preceding section remain unchanged; the upper bound was taken only on this selected joint determinant support. It does not address the much larger population outside these near-resonant joint ranges.
+
+
+## Discard large cofactor-frequency gcd on the entire unit band
+
+In the preceding doubly completed comparison, put
+~~~math
+                       t_i=(j_i,c_i),\qquad 0<|j_i|\ll J.
+~~~
+Keep the original full unit band $(m,c_1c_2)=1$. For every $T\ge1$, the portion with $t_1t_2\ge T$ has cost, relative to $(BV)^2$, at most
+~~~math
+              N^{O(\kappa+\gamma)+o(1)}\,\frac{A^3}{B V^2 T^{3/2}} .
+~~~
+In particular $T=N^{.14}$ saves a power on the representative scales for sufficiently small reserves. This is a restriction on the **cofactor** frequencies $j_i$, not the preceding deletion involving $(m,c_i)$; the latter gcd is identically one here. The new deletion is valid at every $m$ height in aggregate over the original band, with no small-determinant condition.
+
+To see the additional saving, factor $c_i=t_i(c_i/t_i)$. All three relevant moduli $c_1,c_2,g$ are pairwise coprime, and $c_i$ is squarefree. The Chinese remainder factors of the $i$th complete Kloosterman sum on primes dividing $t_i$ have zero first argument and unit second argument, hence each is a Ramanujan sum of magnitude one. Its remaining prime factors satisfy the Weil bound. Thus the joint complete sum is bounded by $N^{o(1)} C_0/\sqrt{t_1t_2}$, where $C_0=A/g$. This also follows directly by factoring the joint modulus: $\gcd(j_1c_2+j_2c_1,c_1c_2)=t_1t_2$ by coprimality. As the $j_i$ are nonzero, the number of them in the truncated range divisible by a fixed $t_i$ is $O(J/t_i)$, including the case where there are none. For fixed labels and $m$ the sum over the specified pairs of $j_i$ is therefore at most
+~~~math
+       N^{o(1)} C_0 J^2
+        \sum_{\substack{t_i\mid c_i\\t_1t_2\ge T}}(t_1t_2)^{-3/2}
+                  \ll N^{o(1)} C_0 J^2 T^{-3/2}.
+~~~
+Here the last step uses only the divisor bound, so no distribution of the labels or $j_i$ is being assumed. One factor $1/(t_1t_2)$ comes from counting frequencies and the other square-root factor comes from the local exact Ramanujan evaluation.
+
+Include at most $N^{o(1)}C_0^2$ label pairs and $O(g)$ residues $s$, the first Cauchy and completion scalar $O(B^2/(g C_0^2))$, the two cofactor transforms $O(V^2/(g^2 C_0^2))$, and the $O(M_g)$ possible $m$. After dividing by $(BV)^2$, this is $N^{o(1)}M_gJ^2/(g^2 C_0 T^{3/2})$ for fixed $g$. Since $M_g\ll N^\kappa A^2/(Bg)$ and $J=N^{O(\kappa+\gamma)}A/V$, summation of $g^{-2}$ yields the bound above. The nominal exponent is $.20-1.5(.14)=-.01$ before the small reserves. For example this entire estimate applies when $d_i/g\mid j_i$ on one side and $d_i/g\ge N^{.14}$, even if the other side is fully unit.
+
+This may overlap the earlier near-determinant deletion; one may take their union by using the present estimate on the complement of that earlier support. It gives no cancellation on the generic range $t_1=t_2=1$, and does not give the full far-variance bound.
