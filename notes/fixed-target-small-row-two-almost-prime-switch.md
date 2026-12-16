@@ -80,3 +80,45 @@ One can extend the receipt to $N^{.03}\le r\le N^{.07}$ with the constant $.01$ 
          \frac{2(1-\rho)}{.499-\rho}\, .399103+o(1).
 ~~~
 The ratio is increasing in $\rho$, so for $\rho\le .07$ this is at most $1.730377+o(1)$. The original row lower coefficient is still greater than $1.742408-o(1)$. This gives the rounded-down $.01$ on the stated band only. No change to the original balanced row variance follows.
+
+
+## 4. A deeper switch and the numerical loss at the balanced rows
+
+A different weight extends the conclusion to $N^{.03}\le r\le N^{.102}$, with lower coefficient $.0005$ on the same scale. Up through $N^{.10}$ one may instead take $.004$. Use
+~~~math
+                 a=43/400,\qquad b=189/500,\qquad \lambda=101/100 .
+~~~
+Again $\lambda<4-1/b$, so points of rank four and above have nonpositive weight. The original-row lower coefficient (before the $.998$ interval width) lies in $(1.6598,1.6623)$, and the switched angular integral lies in $(.3651720761,.3667762620)$. Both bounds use the same weighted sieve and the same actual factorization as in §§1–2; only the weights and integration ranges have changed.
+
+Here are details for checking the enclosures. Set $s_0=.5/a$ and
+~~~math
+ C(t)=\int_0^{\max(t,0)}\frac{\log(1+x)}{2+x}\,dx,\qquad
+ J=\int_a^b \frac{1-u/b}{u(.5-u)}
+                   \big[1+C((.5-u)/a-3)\big]\,du,\qquad
+ T=\int_0^{s_0-4}\frac{C(t)}{3+t}\,dt .
+~~~
+The lower coefficient from the linear sieve is $4(\log(s_0-1)+T)-2J/\lambda$. This follows by the delay definitions of the linear sieve: on the relevant $s\in[1,4]$, $sF(s)/(2e^\gamma)=1+C(s-3)$; integration for $4<s_0<5$ gives $s_0 f(s_0)/(2e^\gamma)=\log(s_0-1)+T$. The upper argument never uses $s\le1$.
+
+For a rational replay of the coefficient, bound $C$ by integrating products of the alternating series for $\log(1+x)$ and $1/(2+x)$. Use degrees $13,12$ respectively for the upper product, and $14,13$ for the lower. Both factors and both partial sums are nonnegative on $0\le x\le28/43$. The integrand of $J$ is decreasing: its prefactor is $2/u+(2-1/b)/(.5-u)$, times a positive decreasing factor. The integrand of $T$ is increasing because $C'(t)$ is increasing on this interval and $C(t)\le tC'(t)$. Use left and right sums of $4096$ equal intervals, with the respective lower and upper polynomials for $C$. Rounding the integrand terms outward at scale $10^{18}$ gives the following integer sums, before multiplication by the interval widths:
+~~~text
+J lower = 27053915495009010207778
+J upper = 27072121091494162811562
+T lower =    31374776793039663905
+T upper =    31395049813654901441
+~~~
+For $\log(s_0-1)=\log(157/43)$, the first fourteen odd terms of the atanh series with argument $114/200$, and the geometric tail upper bound, suffice for the stated coefficient interval. For the angular upper sum use the code of §2 with $G=16000$, lower index $43G/400$ and
+~~~python
+debt = sum(max(0, 189*G-500*t) for t in (i+1,j+1,whi))
+wn = max(0, 101*189*G - 100*debt)
+den = 101*189*i*j*wlo
+~~~
+It gives $36677626192956$ at scale $10^{14}$. For the lower sum use $G=8000$ and only the fully interior squares $i+1\le j$, $i+2j+3\le G$. Use $(i,j,G-i-j-2)$ in the debt, $(i+1,j+1,G-i-j)$ in the denominator and round down. This gives $36517207616358$ at the same scale.
+
+For this weight take $D_s=N^{.4999}/(2R)$ on each true-row dyad and $z_s=D_s N^{-.005}$ as before. At $\rho\le.102$ the switched upper coefficient is at most
+~~~math
+        \frac{2(.898)}{.4999-.102}\, .3667762620
+                        <1.655518,
+~~~
+whereas $.998(1.6598)=1.6564804$. At $\rho\le.10$ the upper coefficient is less than $1.650907$. These comparisons give the strict rounded-down constants above via the same product-distribution theorem with fixed reserve $.0001$.
+
+Finally this also diagnoses why merely changing the weights in this computation does not reach the $.41$–$.42$ rows. If $\theta$ is the total exponent available for the switched product in moduli $rd$, this calculation asks for upper coefficient $2(1-\rho)I/(\theta-\rho)$, where $I$ is the true angular integral. Even the **lower** enclosure of $I$ paired with the **upper** enclosure of the original weighted coefficient forces $\theta>.6697$ at $\rho=.41$ and $\theta>.6753$ at $\rho=.42$ for this comparison to be positive. Conversely a suitable estimate to total level $.677$ would suffice with these fixed weights (assuming the same uniform main term and an arbitrarily small fixed reserve). Even a hypothetical total level $2/3$ would not make this particular certificate positive. This is a limitation of the stated comparison, not a lower bound on the actual switched count or an impossibility for other weights. Distribution estimates that require freely factorable modulus weights do not automatically apply to a literal modulus carrying the row prime $r$.
