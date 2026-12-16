@@ -62,3 +62,32 @@ The preceding equal cutoffs are not necessary. In the cofactor Vaughan identity 
 In fact the reflected short modulus is at most $V_pU_p$, whereas the cofactor prime progression scale is $X\gg N^{1/2}$, and the total CRT rounding in §1 is at most $N^{o(1)} V_kU_k V_pU_p$. The harmonic Möbius proof uses $\sqrt{V_k}$ for its Rankin split and is otherwise unchanged. The large terms now have $d>V_k,j>U_k,u>V_p,v>U_p$. In particular the reflected signed slot $u$ can be forced past $N^{1/4-\gamma}$ for any fixed $\gamma>0$ by taking $\upsilon_p$ small enough; equal reflected cutoffs can both approach $N^{1/8}$. These are genuine restrictions on the residue sum, not a larger coefficient or sieve level.
 
 The [low-product cancellation](balanced-type-ii-low-product-cancellation.md) still works with the threshold $du\le (N/r)N^{-\rho}/(U_kU_p)$: the exact divisor expansions use $e\le U_k$ and $f\le U_p$, and their product is the rounding multiplicity. The [imbalanced-box removal](balanced-type-ii-imbalanced-boxes.md) uses $U U_p$ and $R D U_k$ in its two respective modulus conditions in place of $U Y$ and $R D Y$.
+
+
+## Row-dependent and independent cutoffs on the two sides
+
+The unselected physical row admits a wider choice of Vaughan cutoffs than a single common fixed power. Set $L=\log N$, fix $0<b<\epsilon/4$, and allow the left and right cutoffs to be picked separately on each genuine row:
+~~~math
+              \exp((\log L)^3)\le Y_r,Z_r\le N^b .
+~~~
+For the cutoffs used in the following row, let $R_Y$ and $R_Z$ denote the same exact Vaughan residual with the respective truncations. Then
+~~~math
+ E_r(Y,Z)=\sum_{(k,N)=1}v(rk/N)w(m/N)
+                  \frac{R_Y(k)R_Z(m)}{\log k\log m},
+ \qquad m=N-rk .
+~~~
+If $C_r$ denotes the true prime-cofactor centered row with the common predictor of §2, then uniformly over the allowed rows and cutoffs in the weighted norm,
+~~~math
+             \sum_r r\sup_{Y,Z}|E_r(Y,Z)-C_r|^2=o(H^2).
+~~~
+The supremum is **inside** the row sum. This is a statement for the complete row, not for the same cutoffs after imposing a half of the factorization or a divisor selector.
+
+Here are the uniformity details. In the two harmonic evaluations in §1, split the convolution in integers composed of primes of $M=aN$ at $\sqrt Y$. With exponent $1/(2\log L)$ the same Euler product costs at most a fixed power of $L$, uniformly for $a\le N^{2b}$: for primes up to $L^2$ use the prime harmonic bound with $p^{1/(2\log L)}\le e$, and for larger primes the sum is bounded using $O(L)$ possible prime factors of $M$. The harmonic tail above $\sqrt Y$, including one log weight by spending half the Rankin exponent, is therefore at most
+~~~math
+              L^{O(1)}\exp\big(-(\log Y)/(8\log L)\big).
+~~~
+For the small part the unexcluded harmonic Möbius sums have arguments at least $\sqrt Y$. The classical zero-free-region bound and partial summation used in §1 give errors bounded there by a fixed logarithmic power of the argument times $\exp(-c\sqrt{\log Y})$ for some absolute $c>0$. At the new lower endpoint both bounds, including the remaining Euler-product factors, are smaller than any fixed inverse power of $L$. Thus the zero-main-term short progression estimate remains valid with constants uniform in $Y$. Its integer counting errors are bounded in the same way with $N^b$ in place of the old common $Y$, and the maximal prime-progression term is independent of the cutoff. In particular the estimate summed over the moduli $a\le N^{2b}$ applies even when those moduli come from a different cutoff $Z$.
+
+First apply the cofactor Type I estimate to $T_{Y_r}(k)/\log k$. The coefficient of any short divisibility label is allowed to depend on the row; the grouped bounds are uniform, and $rN^{2b}\le N^{1/2-\epsilon/2}$ by the strict choice of $b$. This compares $C_r$ with the centered row having $R_{Y_r}(k)$, with the same cutoff-independent predictor on the reflected side. Next subtract $T_{Z_r}(m)$ on the reflected side and remove that predictor on $R_{Y_r}(k)$ by the uniform short progression estimate. The residue class for each short label is still $N\bar r$ modulo that label, a reduced class by primitivity, and the divided logarithmic weights have uniform bounded variation. These arguments prove $o(H^2)$ for every choice of cutoffs by row, with a bound independent of those choices. Since for fixed $N$ only finitely many cutoff values change the weights, one can choose the pair maximizing the discrepancy separately at each row. This proves the asserted supremum estimate.
+
+As a result one may compare or average whole-row residuals across cutoff scales, with arbitrary probability weights chosen by row, before trying to estimate the signed remainder. The same conclusion does not carry over termwise to a selected Type II block; in particular a fixed-power roughness mask is not justified by this result when either cutoff is below that power. This is a freedom in the representation of the unresolved full norm, not a new upper bound for it.
