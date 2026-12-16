@@ -77,6 +77,13 @@ To check it, let $\mathbf 1$ be the all-ones arithmetic function, $\delta_1$ the
 
 ### Exact support and low-rank signs on the left
 
+For a squarefree $k$ with an even number of factors, complementary divisors have the same Möbius sign, and $\sum_{d<\sqrt k,\ d\mid k}\mu(d)=0$. The exact Möbius formula above therefore confines the short coefficient on all these even ranks to
+~~~math
+ \frac{\Lambda_{\rm short}(k)}{\log k}
+     =\sum_{\substack{d\mid k\\ k/N^{.5001}<d<\sqrt k}}\mu(d).
+~~~
+This is a true narrow balanced-divisor identity, not an estimate for the weighted signed sum in that window.
+
 If any prime factor of $k$ is at least $N^{.5001}$ then every Heath–Brown tuple containing it puts it in a free slot, so the short source vanishes there. On a squarefree $k$ of rank at most three, the coefficient can also be read exactly. Partition its factors into nonempty blocks assigned to free or Möbius slots. For $u$ occupied free slots and $z$ occupied Möbius slots, fix which block occupies the log slot. The number of assignments is the polynomial $(j-1)_{\underline{u-1}}(j)_{\underline z}$ in the number $j$ of slots of each type. Its degree is at most two. The order-three alternating sum at $j=1,2,3$ therefore evaluates it at $j=0$. It vanishes if any Möbius slot is occupied; otherwise its coefficient is $(-1)^{u-1}(u-1)!$. Summing the log weight over the possible log blocks gives $\log k$. Only partitions whose free blocks are all below the short cutoff are kept throughout.
 
 Thus a squarefree rank-two $k$ can survive only when both factors are nearly equal, and then $\Lambda_{\rm short}(k)/\log k=-1$. On a surviving squarefree triple the coefficient is $2$ minus the number of pairs of prime factors whose product fits in a short slot; it is nonnegative, since at least one pair exceeds the cutoff on the central interval. This does not determine the signs for arbitrary higher ranks or for repeated factors.
