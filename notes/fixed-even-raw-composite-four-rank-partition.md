@@ -137,3 +137,35 @@ The endpoint choices are outward because $\overline f$ is nondecreasing and $a(d
 Now omit every remaining rank $j\ge5$ by charging only its raw model. The grid of section 3 at $G=1000$, with minimum lower bin $125$ (an outward enlargement from $.1251$), gives combined model-only debit $<.064146\mathcal H_N$ for ranks 5–7. Rank 8 is impossible above $.1251$. Also omit rank 3 with least angle at least $.300$ by its same model-only bound $<.052420\mathcal H_N$ in the [other raw partition](fixed-even-raw-composite-eleven-factor-partition.md). For rank 4 with least angle at least $.225$, its simple simplex volume divided by the minimum reciprocal denominator gives debit $<.004338\mathcal H_N$; the corresponding angular upper at scale $10^{20}$ is $187588664954920099$. These sectors are mutually disjoint, and all are disjoint from the low-least-angle sieve deletion.
 
 Thus the total is less than $.085265+.064146+.052420+.004338+.001=.207169$ including the stated smoothing allowance. The original allowance after these cuts is greater than $.28268\mathcal H_N$. The still-unproved $.280$ upper now only concerns true rank 2, rank 3 with least factor below $.300$, and rank 4 with least factor below $.225$, in each case with the true least factor above $N^{.1251}$. No earlier raw or midpoint charges are added to this table.
+
+## 6. A margin-oriented four-rank partition with allowance greater than $.319$
+
+There is a useful trade-off between the least-angle floor and the remaining allowance. Instead of section 5's $.1251$ floor, use **$.1192$** and delete all ranks $\ge5$ above it by raw model mass. This alternative has a simpler switched lower level and leaves a larger certified allowance. It is not additive to either earlier partition.
+
+Use ordinary total level $.4999$ for $a\le .102$. For $.102<a\le .1192$, use total level $.5499$ when the true right least exponent $b\le.4498$, and $.5097$ otherwise. In the first region, if $b\le.415$ use caps $(b-\kappa,a,.5499-a-b+\kappa)$, keeping the true left mark in the middle. The third cap is positive throughout. The second wall is at most $.9978+2\kappa$, and the other bounds are $<1.675$ and $<1.60$. If $b>.415$ absorb the literal mark into the first cap $b-\kappa$ and put the rest in the second. Now $b+D+\kappa\le.9997+\kappa$ in both right ranges; the third and fourth walls are smaller than 2 with strict margins. Apply exactly the two-factor smoothing, marker reconstruction, target-prime and unit-mean treatments from sections 1 and 5. The right population with $b>.4498$ is precisely a literal semiprime range with right weight 1, of angular mass
+$\log [(.49/.51)/(.4498/.5502)]<.162$.
+
+To reproduce a convenient somewhat loose debit, on the improved bands use $\overline f(s)\ge\log(s-1)$ for $s\ge2$, which follows by integrating $(\overline f)'(s)=\overline F(s-1)/(s-1)$ and $\overline F\ge1$. Put $b_0=.1192$, $a_0=.102$, $d_0=.4999$. After temporarily replacing Buchstab by $e^{-\gamma}$, the per-unit-right-density debit for the chosen improved level $D$ is at most
+~~~math
+ B(D)=\frac{2(1+C(d_0/a_0-3))}{d_0}
+ -\frac{2\bigl(C(D/a_0-3)-C(D/b_0-3)\bigr)}D
+ -\frac{e^{-\gamma}}{b_0}.
+~~~
+This follows by changing variables $x=D/a$ in the improved-band lower integral. The same positive series for $C$ is valid above 5 too; here at degree 100 use the tail $r^{101}/(1-r)$, not the special $r\le1/2$ bound. At scale $10^{27}$, using $.56145948\le e^{-\gamma}\le.561459484$, directed bounds are:
+~~~text
+ B(.5499)  [32125672690540157713710307, 32125706247587137579483265]
+ B(.5097)  [56013972600450140201100020, 56014006157497120066873020].
+~~~
+The upper mix $2.3170475\, B(.5499)+.162\,[B(.5097)-B(.5499)]$, using the appropriate opposite endpoints, is less than $.078307$. Now $u_0=(1-.1192)/.1192=1101/149$. The elementary Buchstab derivative estimate of section 2 gives
+~~~math
+ C_A\int_{u_0}^\infty|\omega(u)-e^{-\gamma}|du
+ \le C_A\left(\frac{(91/149)^2}{4\cdot7!}+\frac{6}{5\cdot8!}\right)
+ <.000112 .
+~~~
+For the last bound, for $n\ge8$ bound the linear integral by $n-6$ and its factorial tail by a geometric series of ratio at most $1/6$.
+
+For ranks 5–8 above $.1192$, enlarge the angular domain to lower exponent $.119$ and use the lower-corner ordered convolution of section 3 at grid 1000, first index 119. The four angular uppers at scale $10^{20}$ are $3825897196950374364$, $123602199925203905$, $539911592491007$, and $5035906786$. Their sum times $2.3170475$ is less than $.091525$. Rank 9 is impossible. Consequently the total debit including a fixed $<.0005$ for sieve smoothing and bin limits is less than
+~~~math
+ .078307+.000112+.091525+.0005=.170444.
+~~~
+The original $.48985$ allowance leaves more than $.319406$. In particular **$.319\mathcal H_N$ is sufficient** for the retained actual ranks 2, 3 and 4 in this partition, with least factor above $N^{.1192}$. This is a looser (more favorable) sufficient ceiling, not an achieved upper bound. It trades a slightly smaller least-angle floor for more allowance than the $.1251$ version.
