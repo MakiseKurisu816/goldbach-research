@@ -218,3 +218,10 @@ Subtract the last upper enclosure from the middle lower one for $G_2$. Equivalen
   \right]<1.04011 .
 ~~~
 The original lower coefficient is greater than $1.041413$. This leaves the claimed $.001$ on the stated small-row scale, after taking the fixed approximation parameters sufficiently small. The tier levels do not deliver the much larger switched level needed in the balanced $.41$–$.42$ rows.
+
+
+### Two more tiers reach .243
+
+The same proof actually gives a coefficient $.0005$ up to the row exponent $.243$. Insert a tier with level $.508$ on $z\ge .423$ using $(\log_N Q_1,\log_N Q_2)=(.421,.087)$ as upper bounds; choose the factor of exponent $\max(z,1-z)$ so it lies in $[.5,.577]$. This meets the required $(.437,.579)$ window and $7(.421)+12(.087)=3.991<4$. Insert a final tier with level $.527$ on $[.4665,.4795]\cup[.5205,.5335]$ using upper bounds $(.4656,.0614)$ and the larger of the same two factors. Its factor exponent is in $[.5205,.5335]$, inside $(.5196,.5344)$, and the modulus inequality is $7(.4656)+12(.0614)=3.996<4$. As above, each tier uses the factorization of the actual upper-sieve remainder, not arbitrary moduli.
+
+For the nested levels $.4999,.508,.515,.522,.527$, the directed angular bounds are total upper $.187258$ and successive cumulative lowers $.150734,.129627,.099809,.029004$. The added tails use the same integral and directed sums; lower endpoints at $.423,.4665,.5205$ are respectively $.150734958408021482,.080566707248334287,.012389961984407655$, and upper endpoints at $.4795,.5335$ are $.059482485054763838,.004469902461801606$. At $\rho=.243$ the resulting upper coefficient is less than $1.040655$, compared with the original lower $1.041413$. This proves the stated rounded-down lower bound within that band. It gives neither a P2 receipt for each balanced row nor a new prime–prime variance bound.
