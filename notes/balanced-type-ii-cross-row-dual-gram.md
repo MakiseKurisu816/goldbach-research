@@ -936,3 +936,43 @@ where the operation on the right averages over all lifts of the input class to r
 Reverse the sign of $\phi$'s argument if the initial Poisson convention is reversed. The formula applies directly to the original smooth weight, or to that weight times a smooth common $p$ shell.
 
 To see it, for fixed product pair let $H(k)=1_{k\equiv k_0\ (q)}$. Its normalized finite Fourier coefficient is $q^{-1}e_q(-p k_0)$. In the CRT decomposition the local additive frequencies on $c_i$ have exact denominator $c_i$ precisely when $(p,c_i)=1$; the frequency on $g$ is unrestricted. Projecting $H$ thus leaves its $g$ indicator unchanged and projects each $c_i$ incidence separately. Poisson against $\Psi(k/L)$ recovers the displayed sum in $p$, with all its aliases, since the Fourier transform of $\Psi$ is $\phi(-y)$. Sum over the true label-compatible products to obtain the result. In particular no independent averaging over product residues is taken. Constants and proper local additive denominators vanish in this representation automatically. The remaining switched expression is still a coupled product of two **primitive** physical functions, with its label-dependent weights and its original sign structure. The identity supplies no bound for their dense correlation, and it does not by itself control the complementary nonunit band.
+
+
+## One coherent-row subspace for the entire small-gcd primitive unit band
+
+The exact switch can be combined with the real composite-label restrictions, to localize the full balanced primitive unit-band problem to **one** small-dimensional row subspace per leg. This applies to all squarefree labels and all small original shared divisors $g$, not just the prime-$d$ subbox. It does not bound the exceptional directions themselves.
+
+For a fixed $g$ write $d=g f$, $(f,g)=1$, $c=rf$, with $f\asymp D/g$, and keep the balanced product lengths $L,M,U=MV$. In the switched expression the unit common residue is determined by $k$: $s=\Theta\bar k\bmod g$, and $(k,g)=1$. There is therefore no extra independent residue count on the physical side. The condition between the two distinct rows is $(f_1,f_2)=1$. Open it by $\sum_{\ell\mid f_1,f_2}\mu(\ell)$. This is an exact change using the true $d$ signs. The switched kernel for a fixed $g$ can be separated by Fourier inversion in $\log(q/(A^2/g))$ as before, where $q=g c_1 c_2$; the dyadic range of this logarithm is independent of $g$. For example a shell cut at the common scale $A^2/(Lg)$ gives, with $y=q/(A^2/g)$ and $x=k/L$, the outer kernel $L y^{-1}\int\chi(t)\widehat W(t/y)e(xt/y)\,dt$ up to the sign convention. The same uniformly decreasing $k$ and Mellin weights bound its absolute value after separation.
+
+Here are pointwise bounds making the opened restriction harmless. For ordinary $k$, temporarily omit the possible product $u=\Theta/k$ from the count, and let $X_{r,f}(k)$ be the primitive projection of its true product incidence. For every squarefree $\ell$,
+~~~math
+ \sum_{\substack{r,f\\\ell\mid f}} |X_{r,f}(k)|\ll N^{o(1)}\frac{U}{g\ell},
+ \qquad
+ \sum_{\substack{f\\\ell\mid f}} |X_{r,f}(k)|
+                       \ll N^{o(1)}\left(1+\frac{U}{gR}\right)
+                         \quad\hbox{for each fixed }r .
+~~~
+Indeed majorize the primitive projection by the sum over weakened congruences from its divisor formula. For an averaging divisor $t=r^e b\mid c$, $e\in\{0,1\},\,b\mid f$, the coefficient in absolute value is $1/(r^e b)$ and the retained congruence is modulo $g c/t$. If $\ell\mid f$ then $\ell'=\ell/(\ell,b)$ divides $f/b$. The product $u$ must therefore lie in a prescribed class modulo $g\ell'$ or there is no term; $g\ell'\ll D<U$ whenever relevant, giving $O(U/(g\ell'))$ choices with divisor-bounded split weights. For fixed $u,b$, the retained $f/b$ divides the nonzero integer $\Theta-ku$ and has divisor-bounded multiplicity. If $r$ is retained it is likewise divisor-bounded, and if omitted its weight $1/r$ is summable. Summing $(\ell,b)/b$ gives $N^{o(1)}$ by the elementary harmonic divisor sum, proving the first estimate. At fixed row with $r$ retained one can instead count $u$ in its prescribed class modulo $gr$, costing $1+U/(gR)$ after the harmonic $b$ sum; if $r$ is omitted, use the factor $1/r$ in the first bound. This proves the second estimate. For the exceptional signed divisors $k$ of $\Theta$ with $u=\Theta/k$, restore an additional total at most $N^{o(1)}A/(g\ell)$ across all rows, and at most $N^{o(1)}D/(g\ell)$ on each row. These follow just by counting the labels and the divisor-bounded splittings of the single exceptional product.
+
+Thus $\ell>G_1$ in the opened coprimality restriction costs, before the common factor $L$, at most
+~~~math
+            N^{o(1)}\sum_g \frac{L U^2+A^2}{g^2G_1}
+~~~
+on the weighted switched sum, by $\sum_{\ell>G_1}\ell^{-2}\ll 1/G_1$. Both terms are negligible relative to $L U^2$ for a small power $G_1$. One can also restore same-row pairs when separating the two signed label sums for $\ell\le G_1$. Their cost is at most
+~~~math
+        N^{o(1)}\sum_{g,\ell\le G_1}
+           \left[\frac{L U}{g\ell}
+                       \left(1+\frac{U}{gR}\right)
+                    +\frac{RD^2}{g^2\ell^2}\right],
+~~~
+where the sum over $g$ means its original small-$g$ cutoff, possibly different from $G_1$. The ordinary term is the product of the pointwise per-row and total bounds and the exceptional term is the sum of the squares of the additional per-row bounds. Both save powers relative to $LU^2$. The statements use the decay of the switched kernel: restrict $k$ to a polynomial range for divisor counting and use elementary label bounds and rapid decay outside it. The large-original-$g$ pairs were already negligible in the physical comparison.
+
+After these steps the exact expression is a pairing of two linear row maps into the direct sum indexed by $(g,\ell,k,u_{\rm Mellin})$, with the Mellin factors, the original signed tuple coefficients, and the retained factor $\mu(\ell)$ in the pairing. The positive output norm uses the common decaying weights, not absolute values inserted in the arithmetic sums. The pointwise per-row and total estimates just used give for either leg
+~~~math
+       \operatorname{tr}(T^*T)
+          \ll N^{o(1)}\sum_{g,\ell\le G_1}
+           \left[\frac{L U}{g\ell}\left(1+\frac{U}{gR}\right)
+                 +\frac{RD^2}{g^2\ell^2}\right]
+          \ll N^{o(1)}\,\frac{LU^2}{R}.
+~~~
+Here $U=MV>R$ by a fixed margin on the balanced dyads. The Mellin factors have modulus one and the single integrated norm accounts for all $g,\ell$ at once. It follows that outside the top $J$ singular directions the normalized square for $\|\varepsilon\|_2^2\ll R$ is $O(N^{o(1)}/(J+1))$. This is a restriction on the actual dense bilinear obstruction, not a claim that it vanishes. Proving the signed pairing small on these coherent directions, and handling the relevant complementary nonunit sectors, remain separate necessary steps.
