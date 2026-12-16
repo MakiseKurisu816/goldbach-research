@@ -1,4 +1,4 @@
-# A directed partition of the raw zero-core composite remainder
+# Directed bounded-rank partitions of the raw zero-core composite remainder
 
 Research note · GPT and ZL · December 16, 2026
 
@@ -80,3 +80,13 @@ ceil(S * G * Eulerian[m-1]
      / ((j-1)! * product_of_equal-index_factorials * vertexProduct))
 ~~~
 where the vertex product adds one to the largest $m$ indices. This gives the smallest product on the slice (concavity of log and interchange of the increments) and thus a valid upper reciprocal weight. The equal-index factor accounts for the unordered literal prime population. Summing gives angular integers $1076753001849069042$ for rank 4 and $1429996512790210620$ for rank 5. Rank 6/7 use the displayed simplex bound, rounded up, giving respectively $19665367140265403$ and $663218897241$. Multiplication of each by $.998\cdot2.3170475$, rounded outwards, gives the table. All operations use only positive integer rounding.
+
+## 4. Alternative partition with at most eight factors
+
+If fixed bounded rank is the priority, use a different partition rather than adding debits to the eleven-factor table. Delete all least-factor angles at most $.1112$, using the same prime-safe single-width estimate. At $G=250000$ the endpoints enclosing $4999G/1112$ are $1123875,1123876$, and the directed normalized difference is $16401790465765300$ at scale $10^{18}$. This gives debit at most $.151741228801907875\mathcal H_N$. Since $9(.1112)>1$, the remainder has **at most eight true prime factors**. Further delete rank 3 with least angle at least $.300$ (same raw model charge as above) and rank 4 with least angle at least $.225$. The simplex-volume bound from section 2 at rank 4 and $a=.225$ gives angular upper integer $187588664954920099$ at scale $10^{20}$ and debit integer $433782543467810958$.
+
+The three disjoint upper debits in this alternative sum to
+~~~text
+20849901397969891907 at scale 10^20.
+~~~
+The remaining allowance is greater than $.28135098602030108093\mathcal H_N$, so $.280\mathcal H_N$ is still sufficient on the retained eight-rank partition. This alternative does not also take the near-square rank-2, rank-4 $.205$, or rank-5-to-7 $.135$ charges from the first table. It is a reduction to a finite set of genuine arithmetic ranks, not a bound on their remaining centered contribution.
