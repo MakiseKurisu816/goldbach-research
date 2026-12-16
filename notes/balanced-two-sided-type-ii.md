@@ -154,3 +154,35 @@ For the principal term one may replace the restriction $p\nmid k$ by the full su
 The proof also permits a one-sided short divisor polynomial $W(k)$ of the rough-transfer note multiplying the left residual, with $W(m)=1$. Take its support at most $N^\eta$ for small fixed $\eta<.0005$. At the initial cutoff, the weighted Type I removal uses $rN^\eta V_kU_k\le N^{.498+\eta}$, and the weighted left short-progression lemma applies to the reflected level $N^{.288}$. The argument for it only requires the left Möbius cutoff $V_k$ to dominate the mask support, not the right cutoff $V_p=1$. After raising the right cutoff, the same character proof uses $f=W R_{V_k,U_k}/\log$ with $|f|\le\tau^2$ and the weighted left zero-main-term lemma at modulus $1$. The larger divisor moment costs only fixed log powers, absorbed by $B$. This one-sided polynomial statement does not insert a sharp mask into a previously completed sum.
 
 For $V_p=1$ the retained right weight is zero at primes and is minus the sum of its long logarithmic labels at composite $m$. The old three-label case is absent in this new full-row representation. Its removal does not assert that the three-label part of the old representation was itself negligible.
+
+
+## Remove the two-prime near-square case with a one-sided mask
+
+Use the allowed one-sided polynomial $W(k)$ with fixed band parameter $A$ and small fixed exponent $\eta$, so its roughness cutoff is $z=N^\delta$ as in the [rough-transfer note](balanced-simultaneous-rough-transfer.md). Keep $V_p=1$. The two-long-prime case in the preceding near-square representation is $o(H)$ in the weighted norm, even in absolute value. Thus the equivalent full row may be written with **one genuine, uniquely determined right prime** $p>\sqrt N/(\log N)^B$ and no competing long label, the right weight being $-\log p/\log m$ at composite $m=p c$. The left weight remains the actual signed $W(k)R_{V_k,U_k}(k)/\log k$.
+
+Here is the count for the discarded case. Write $m=c p q$ with $U_*<p<q$, so $c\le L^{2B}$, $p\le\sqrt{N/c}$, and $\log(pq)/\log m\le1$. Fix the primitive $c,p,r$. The prime $q$ lies in the class $N\overline{cp}\bmod r$, and within that progression the two affine forms are $q=q_0+rt$ and $k=k_0-cp\,t$. An enclosing interval of $t$ has length
+~~~math
+                       Z\asymp \frac{N}{cpr}
+                         \gg \frac{N^{.08}}{L^{2B}}.
+~~~
+Upper-bound the sum of $W(k)|R_k(k)|/\log k$ over those $t$ for which $q$ is prime. This weight is at most $\tau(k)^2$ when $W(k)>0$, and zero otherwise. For the good $k$ at the rough cutoff, require both $k$ and $q$ to be $z$-rough. For a nonrough $k$ with $W(k)>0$, use its least-prime band $j$, the lower endpoint $y_j=N^{\delta/2^{j+1}}$, and a forced product $G$ of $2(A+j)+1$ distinct primes in its band. Require $k$ to be $y_j$-rough, retaining $z$-roughness on $q$. Dominate $\tau(k)^2$ by the short divisor sum in §4 of the rough-transfer note, with $h\le N^{.01}$ and fixed divisor power. Impose its combined label $D=[G,h]$, with $G=1$ in the good case. If $(D,cp)>1$ there is no primitive point; otherwise this fixes one progression of $t$ modulo $D$.
+
+The two-root upper-bound count (4) of that note applies here with $Z$ instead of $X$, with an extra factor $\mathcal A(c)$ accounting for primes dividing $c$. Specifically, outside $Dcp$ both affine forms have a single root modulo an eligible prime, and the roots coincide exactly at primes dividing $N$, by $r k+cpq=N$. At primes dividing $c$ the unit value of $k$ removes its root, costing at most the factors $(1-1/\ell)^{-1}$ in $\mathcal A(c)$ relative to the two separate one-root products. The prime $p$ exceeds the sieve cutoffs; tests at primes of $D$ cost at most $\tau(D)$ as in (4). The same bandwise upper square or even Bonferroni products have rounding $N^{\eta+o(1)}$, absorbed by $Z/D$ since $D\le N^{.01+\eta}$. Thus the bound for a given $D$ is $\ll Z\mathfrak S(N)\mathcal A(c)\tau(D)/(D\log z\log y)$ with $y=z$ or $y=y_j$. The harmonic divisor estimate (5) and the factorial sum over $G$ in §4 now give, for fixed $A$, the weighted bound
+~~~math
+                \ll_A \frac{Z\mathfrak S(N)\mathcal A(c)}{L^2}.
+~~~
+Only the $k$ side needs the divisor-weight argument; primality of $q>U_*$ implies the required roughness on that side.
+
+Finally
+~~~math
+ \sum_{U_*<p\le\sqrt N}\frac1p\ll_B\frac{\log L}{L},
+ \qquad
+ \sum_{c\le L^{2B}}\frac{\mathcal A(c)}c\ll_B 1+\log L .
+~~~
+The first follows by the ordinary prime upper bound on $O_B(1+\log L)$ dyads. For the second, expand $\mathcal A(c)=\sum_{d\mid c}\mu^2(d)/\varphi(d)$ and use convergence of the weighted harmonic divisor sum. Multiplying the estimates shows that the absolute mass of the double-label case per row is
+~~~math
+                  \ll_{A,B}
+                  \frac{N\mathfrak S(N)}{r L^3}(1+\log L)^2
+                         =o(H/r).
+~~~
+All long proper powers remain negligible with the polynomial mask by the same fixed divisor bounds as before. Summing the squared row errors with weight $r$ proves the assertion. A prime right argument already has zero residual identically. This new reduction does not estimate the fixed-$N$ signed correlation of the remaining unique-prime branch, and does not yet give the target variance bound.
