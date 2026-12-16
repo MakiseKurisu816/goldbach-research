@@ -316,3 +316,36 @@ Up to a harmless reversal of the convention for $h$, this is the usual progressi
 $\sum_{0<|h|\le H}\sqrt{(h,c_i)}\ll HN^{o(1)}$, by summing $\sqrt t$ over divisors $t\mid c_i$ with $t\mid h$ and counting nonzero multiples. Taking $H=O(M d c_i/q)$ proves the single-incidence estimate, including the case $H<1$.
 
 Finally expand the two centered factors. The two single-incidence terms cost $N^{o(1)}(V/A)M\sqrt A$ per label pair, and the constant term costs $N^{o(1)}(V/A)^2M$. Include the outer factor $O(B^2/A^2)$ and $A^2N^{o(1)}$ label pairs and divide by $(BV)^2$. No averaging in $N$, assumed independence of the incidences, or restriction on the row signs is used. The remaining dense term is a genuine joint correlation of **two centered** progressions in the same $k$, including the exact label-dependent smooth kernel. Neither single-incidence estimate bounds it.
+
+
+## Separate the dense kernel before taking a norm
+
+On the genuine subbox $d_1,d_2$ both prime, take a fixed separated rectangle and write $c=rd$ on either leg, with the original target-unit condition and actual label coefficient (including the row phase and $\mu(d)$). The two large prime ranges are disjoint, so the distinct coprime pairs are exactly those with neither repeated $r$ nor repeated $d$. Define the extended centered incidence
+~~~math
+     X_c(k)=F_c(k)-\rho_c\,1_{(k,c)=1},
+~~~
+where $F_c$ is zero off its own units. The product $X_{c_1}(k)X_{c_2}(k)$ therefore already has the joint unit mask built in.
+
+For a main shell set $M=A^2/B$ and use a fixed smooth cutoff $\chi(m/M)$ supported away from zero in the original $m$ sum. With $q=c_1c_2$, its weight is $U(m)=\widehat W(mB/q)\chi(m/M)$. Write $x=k/B$, $z=\log(q/A^2)$. Including the scale factor in the outer prefactor gives exactly
+~~~math
+ \frac{B^2}{q}\widehat U(-k/q)=B\,\mathcal K(x,z),\qquad
+ \mathcal K(x,z)=e^{-z}\int_{\mathbb R}
+           \widehat W(te^{-z})\chi(t)e(xte^{-z})\,dt .
+~~~
+This includes all switched $k$; it does not impose a sparse-packet restriction. Constants and fixed smooth factors from the separated rectangle can be attached to the two existing label weights or the common kernel.
+
+The repeated-label pairs may be restored in this **switched centered expression** at a power-saving cost. First consider the products of uncentered incidences at $k$ of polynomial size with zero-numerator incidences excluded. For any $v$ with $\Theta-kv\ne0$, there are only $N^{o(1)}$ labels by divisor counting. Given the first incidence and a repeated prime $p$ (either $r$ or $d$), both congruences imply $v_2\equiv v_1\bmod p$, since $k$ is a unit at $p$. Thus the other leg has $O(1+V/D)$ possible cofactors, and the resulting count per $k$ is $N^{o(1)}V(1+V/D)$. If one factor is instead a density term, a given first label permits $O(R+D)$ opposite labels sharing a prime, with density at most $N^{o(1)}V/A$ each. Two density terms are bounded by the same counting argument starting with all densities on the first leg, of total size $O(N^{o(1)}V)$. The products involving an incidence $\Theta-kv=0$ can be counted separately, even with no repeated-label restriction: this occurs for $N^{o(1)}$ signed divisors $k$ of $\Theta$, and all incidences and densities at each such $k$ total $O(N^{o(1)}A)$. Rapid decay of the kernel in $k/B$ follows by integration by parts, so the contribution of superpolynomial or sufficiently large polynomial $|k|$ is negligible by the elementary bounds $|F_c|\ll1$ and $\rho_c\ll1$. Consequently the cost of the restoration, relative to $(BV)^2$, is
+~~~math
+             N^{o(1)}\left(\frac1V+\frac1D+\frac{A^2}{BV^2}\right).
+~~~
+These powers are negative on the representative box. The divisor exceptions cannot simply be ruled out by the original physical support, because the switched kernel has broader support.
+
+Now multiply $\mathcal K$ by a fixed smooth cutoff in $z$ equal to one throughout the label box, and denote its Fourier transform in $z$ (with exponent $-iuz$) by $K(x,u)$. On any fixed compact scale box, differentiation in $z$ and integration by parts in $t$ and $z$ give $|K(x,u)|\ll_{L,P}(1+|x|)^{-L}(1+|u|)^{-P}$ for all fixed $L,P$. The factor $e^{iuz}$ separates *exactly* as $(c_1/A)^{iu}(c_2/A)^{iu}$. After restoring all pairs as above, the normalized centered expression is therefore
+~~~math
+ \frac{1}{2\pi BV^2}\int_{\mathbb R}\sum_{k\in\mathbb Z}
+       K(k/B,u)\,B_1(k,u)B_2(k,u)\,du,\qquad
+ B_i(k,u)=\sum_c w_i(c)(c/A)^{iu}X_{i,c}(k).
+~~~
+The second weight $w_2$ includes the original conjugations where applicable. No assertion that this complex product is a nonnegative square is needed.
+
+This reduction moves Cauchy, if used, **after the full signed label sum**. For example it would suffice on the subbox to prove a power saving in the weighted mean square of each $B_i$, summed over $k$ with weight $(1+|k|/B)^{-2}$ and integrated over $u$ with any sufficiently rapidly decreasing fixed weight as above, relative to $BV^2$. Applying Cauchy separately to each label pair does not give this estimate. The reduction neither proves that signed mean square bound nor extends the prime-only subbox to all composite labels.
