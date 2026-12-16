@@ -151,3 +151,32 @@ With the same $D_s=N^{.4999}/(2R)$, on $N^{.03}\le r\le N^{.218}$ the switched c
 The original lower coefficient is greater than $.998(1.0435)=1.041413$. Thus the main receipt of this note holds with coefficient $.002$ on the whole $.03$–$.218$ band, and with $.02$ through $.21$. This includes part of the exponent range above $.16$. It is a two-almost-prime count on the reflected side, not a prime count.
 
 With these weights, a suitable distribution estimate for the switched triple products at total modulus exponent $.629$ would suffice in the $.41$–$.42$ band, since at its upper end the threshold given by these certified bounds is less than $.62863$. This replaces the $.677$ comparison in §4 for this alternative weight; no such distribution input on the literal balanced moduli is proved here.
+
+
+## 6. A switched aggregate receipt with both left primes large
+
+The same step weight proves a different statement on genuinely large rows. For each sufficiently large even $N$, there are at least
+~~~math
+                  .002\,\mathfrak S(N)\frac{N}{(\log N)^2}
+~~~
+distinct decompositions $N=rk+m$ with $r,k$ prime, $N^{.326}\le r\le N^{.499}$, $.001N\le m\le .999N$, and squarefree $m$ having at most two prime factors. In particular $r$ is the smaller prime of $rk$ and both left prime factors exceed $N^{.326}$. This is an **aggregate statement over the entire band**, not a P2 bound on a specified row or on the narrow $.41$–$.42$ band.
+
+For the original weighted lower sum, apply the row sieve of §5 on each dyad with its true prime cofactor. The finitely truncated band satisfies the fixed-reserve hypotheses of the [row distribution lemma](fixed-target-row-sieve-level-three-almost-primes.md), since its upper exponent is $.499<1/2$. Sum the lower bound over the good literal prime rows. Their exceptional complements have negligible harmonic mass after summing the dyads. Prime harmonic summation gives the lower coefficient relative to $\mathfrak S(N)N/L^2$:
+~~~math
+     .998\,(1.0435)\int_{.326}^{.499}\frac{dt}{t(1-t)}
+                         > .75224 .
+~~~
+The formula uses the actual cofactor scale $\log(N/r)$, not $\log N$. The squareful error from the original weighted sum is power-small on this whole band: the uniform bound $O((N/r)N^{-a}+\sqrt N)$ sums to $o(N/L^2)$, since the largest $R$ is at most $N^{.499}$.
+
+For the positive three-prime term, **drop the row designation only in the upper bound**. The map $(r,k)\mapsto rk=N-m$ is injective on the actual central support, as $r<N^{.499}$ whereas $k\gg N^{.501}$ and thus $r<k$ for large $N$. Each such $N-m$ is $N^{.32}$-rough. Thus a switched upper sieve only has to count the actual three-prime products $m$ with $N-m$ rough. It no longer has to keep any particular prime $r$ in the modulus. Use sieve level $N^{.4999}$ for $N-m$, cutoff $N^{.32}$, sieve primes coprime to $N$, and the same genuine product-of-three-primes theorem as in §2, now for moduli $d$ alone. The upper-sieve parameter lies in $(1,3)$, so the total upper coefficient on the same scale is at most
+~~~math
+                      \frac{2\, .1873}{.4999}<.74935 .
+~~~
+The factor $.1873$ bounds the positive weighted triple integral from §5. All switched errors are for the fixed residue $N\bmod d$, with total $O_A(NL^{-A})$; the local sieve product is the same $\mathfrak S(N)$ factor. The difference is greater than $.0028$, allowing the rounded-down $.002$. Since weights are at most one, this gives the claimed count of distinct $m$ and decompositions. Dropping the row had been too expensive for a single dyad; it works here because the original lower coefficient adds over a broad band of **actual** rows before paying for the switched upper estimate.
+
+The same calculation gives the general comparison
+~~~math
+    .998\,(1.0435)\int_{\alpha}^{\beta}\frac{dt}{t(1-t)}
+                    -\frac{2\, .1873}{.4999}
+~~~
+for any fixed $1/6<\alpha<\beta<1/2$ for which a cutoff $N^z$ with $.4999/3<z<\alpha$ is chosen in the aggregated upper bound. A positive value gives the corresponding aggregate receipt. In particular it does not give a positive coefficient with $\alpha=.41,\beta=.42$.
