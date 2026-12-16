@@ -63,3 +63,34 @@ x = 19920-B; t = 79920-2*B-2*A-D; J = t*x-x*x
 Here $\operatorname{area}\mathcal S=(TX-X^2)/4=J/(4M^2)$ since $T>2X$, and $\min J=2080000$. Mertens gives each prime marker's log-ratio interval mass; bound the three log ratios by $10/a,10/d,7/b$. For $Q=10^{18}$ sum the exact ceilings of $5600M^2Q/(adbJ)$ over all cells, obtaining $57887284862779560$. This is the directed limiting upper $0.057887284862779560$, proving the strict $.058$ bound.
 
 For the center on this same actual chamber, freeze $p,d$ and expand $R_Y$ against the true remaining prime $e$, retaining its interval and the nonnegative density $\rho(N-pde)$. Ordinary weighted prime BV gives the scalar $S_Y(N)=\mathfrak S(N)+o(1)$ and arbitrarily log-small error by reduced-class averaging, as in the [midpoint model proof](fixed-even-growing-rank-midpoint-deletion.md). Thus the model contributes a nonnegative main term; subtracting it does not worsen this upper. The chamber may be charged once in an upper-bound partition. This is not an additive lower-ledger receipt or a global claim about $1+1$.
+
+## 4. A disjoint genuinely new chamber at the same $.280$ threshold
+
+The headline chamber above has $p\ge N^{.310}$ and is already inside the earlier tight-rank-3 deletion $p\ge N^{.308}$. Its new stand-alone bound is not added to that debit. Instead, apply the method to
+~~~math
+ \log_N p\in[.2987,.3013],\quad
+ \log_N d\in[.3357,.3383],\quad
+ \log_N r\in[.465,.472].
+~~~
+This is disjoint from both odd deletions in the [previous debit](fixed-even-odd-midpoint-debit.md), and from every even deletion. Centrality gives $p<d<e<pd$ again, so the positive phase is unchanged.
+
+Use the same two polygon walls and add $x/2+y\le C=.998-\beta/2-\alpha-\sigma$ to preserve the fourth CRT wall explicitly; the second wall now costs at most $.968$ and the other margins hold. The short color is still strictly smaller and the true literals still exceed all auxiliary divisors. For this polygon,
+~~~math
+ \operatorname{area}\mathcal S
+ = \big(TX-X^2-\max(0,T-C)^2/3\big)/4,
+~~~
+because the wall switch is inside $[0,X]$ whenever $T>C$, and $T>2X$ everywhere.
+
+The directed replay is as follows. Set $M=100000$, $Q=10^{18}$; take $0\le i,j<26$ and $0\le k<100$. Define
+~~~text
+a = 29870 + 10*i; d = 33570 + 10*j; b = 46500 + 7*k
+A = a+10; D = d+10; B = b+7
+x = 49800-B; t = 199800-2*B-2*A-D; w = 199600-B-2*A-2*D
+delta = max(0, 2*t-w)
+J = 12*(t*x-x*x)-delta*delta
+~~~
+Then $J/(48M^2)$ is the support area, $\min J=271752000$, and $\delta\le719<3x$ in every cell. Sum the integer ceilings of $67200M^2Q/(adbJ)$ to obtain $2896215063380857$. Thus the directed limiting price is $0.002896215063380857$, and the same centered charge is strictly below $.002897\mathcal H_N$ by the nonnegative model main. This chamber can be removed once from the actual odd remainder: the unchanged slim allowance was $>.48985$, the previous disjoint debit was $<.206668$, and
+~~~math
+ .48985-.206668-.002897=.280285>.280 .
+~~~
+Consequently $.280\mathcal H_N$ is still a sufficient upper bound for the remaining statistic. This threshold has not been proved.
