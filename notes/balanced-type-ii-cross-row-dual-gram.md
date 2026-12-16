@@ -134,3 +134,27 @@ Thus on the common set $N^{.390}<m\le\max(c_1,c_2)$, $(m,c_1c_2)=1$, **each sepa
                     \gg (BV)^2 N^{.20}(\log N)^{-2C}.
 ~~~
 The two separate norms need not be large on the same frequency, and the argument places no restriction on the relative phases of their summands. It pinpoints the missing ingredient: a joint estimate in the frequency and label pair, or cancellation across pairs, rather than another estimate of either separate norm.
+
+## Thin packets may depend on the actual pair of labels
+
+A supplemental deletion applies to different frequency sets on different pairs of completed labels. It can therefore isolate thin arithmetic resonances **inside** the natural high-frequency range, rather than discarding only a common initial band.
+
+Keep the unit-at-row-primes condition and write $k_i=(m,c_i)$ as in the preceding sections. For each fixed $(g,c_1,c_2)$ choose any subset $\mathcal U(g,c_1,c_2)$ of nonzero frequencies in the natural range, independent of the two $v_i$ sums. Suppose uniformly on the label pairs that
+~~~math
+                 \sum_{m\in\mathcal U(g,c_1,c_2)}
+                         (k_1k_2)^{-1/2}\le K .
+~~~
+Then its contribution to the cross-row comparison is at most
+~~~math
+                      (BV)^2 N^{o(1)}\,\frac{A K}{V^2}.
+~~~
+In particular $K=N^{.190}$ saves a power on the representative scales when $h\le N^\gamma$ with $\gamma<.005$ sufficiently small. This does not require the different sets of $m$ to have a common center or to be smooth in $c_i$.
+
+Indeed for each $i$ reduce the inverse sum modulo $c_i/k_i$. This reduced modulus is squarefree, coprime to both the step $g$ and the omitted factor $k_i$. The additive multiplier is now a unit. Invert the mask $(v_i,k_i)=1$ over divisors of $k_i$ and complete each resulting smooth progression. Its length is less than the reduced modulus by a power because the latter still contains $r_i>V$. The prime Weil bound and completion give $|S_i|\ll N^{o(1)}\sqrt{c_i/k_i}$, including the divisor cost of the inverted mask. Hence the sum over the chosen frequencies for a fixed pair and fixed common residue $s$ is at most $N^{o(1)}(A/g)K$. There are $O(g)$ common residues and $O(N^{o(1)}(A/g)^2)$ ordered label pairs; with the scalar $O(B^2/(g(A/g)^2))$ the cost for each $g$ is $O(N^{o(1)} B^2 A K/g)$. Sum harmonically over $g$ and divide by $(BV)^2$ to obtain the bound.
+
+For an example of a packet not specified by its absolute frequency size, remove
+~~~math
+ \{\,m=c_1 u+c_2 w:\ u,w\in\mathbb Z,\ 0<|m|\le M_g,\
+                                  |w|\le N^{.185}\,\}.
+~~~
+For each $w$ the number of possible $u$ is $O(1+M_g/c_1)=O(N^{\kappa+o(1)})$ at $A\asymp B$. Thus its weighted cardinality is at most $N^{.185+\kappa+o(1)}$, and the entire packet is negligible for small fixed reserves. Its location can vary with the actual moduli and extend to the top of the natural range. These deletions concern selected terms of the cross-row comparison only. In particular they do not estimate the common fully unit bulk, where the separate-norm obstruction above still calls for joint cancellation.
