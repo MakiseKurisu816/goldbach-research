@@ -214,3 +214,38 @@ For the long reflected prime region freeze $c=m/p$, and count the prime $p$ in t
 The exact density of the reduced class now gives $1/\varphi(rqh)$ rather than $1/(pqh)$. For fixed $r,c,q,t$ again split $d=g d'$. The factor from $h$ is $1/(\varphi(t)\varphi(d'))$; the coprimality condition on $d'$ is with $cNtrq$. The harmonic sum of $\mu(d')/\varphi(d')$ with cutoff $V/g$ is still smaller than any fixed inverse log power, uniformly in these coprimality conditions. Indeed its coefficients are the Dirichlet convolution of $\mu(n)/n$ with a multiplicative function having local coefficients $-1/(p^j(p-1))$ at $p^j$, $j\ge1$ (with the excluded primes suppressed). These coefficients are absolutely summable even with a fixed small positive power of $n$. Split their convolution at the square root of the harmonic cutoff and use the uniform coprime $\mu(n)/n$ estimate of §1. This controls the main term. The trivial bound on either actual or centered row contributions is $X$ times a fixed power of $L$: for the actual sums use fixed divisor moments with short forced-divisor decompositions as in the rough-transfer note, and for the centered sums use $1/\varphi(rqh)$ and harmonic divisor summation. Thus the summed absolute errors convert to the stated weighted row norm. Alternatively a divisor $N^{o(1)}$ bound on individual weights suffices for the power-small exceptional sets, but not for this conversion of inverse-log errors.
 
 For example, taking $\eta=.0001$, the short-product argument covers $p$ from the near-square cutoff to $N^{.54}$ with $q\le N^{.036}$, while the long-prime argument covers $p\in[N^{.91},N^{.98}]$ with $q\le N^{.030}$. Both statements require $q>U$. The explicit powers refer to the genuine primes, not to the auxiliary completed moduli. These are signed deletions for the new representation at the same target and do not lower the published global variance upper bound.
+
+
+## An explicit center for the entire left Type I part on the middle prime band
+
+On a right prime dyad $P$ in $N^{.58}\le P\le N^{.84}$, write $m=cp$, with $c\asymp C=N/P$ and $(c,Nr)=1$. This band has one possible right long label by size. Retain the one-sided mask $W(k)$, with $\eta<.0005$, and the original left cutoffs $V=N^{.002}$ and $U_k=N^{.076}$ (or smaller $U_k$). The full signed problem on this band reduces to the **true left prime contribution** minus the following explicit Type I center, up to $o(H)$ in weighted row norm:
+~~~math
+ \frac1{r-1}\sum_{\substack{c\asymp C\\(c,Nr)=1}}
+ \mathcal B(cN)\int_{\substack{x\text{ in the prime dyad}\\ k=(N-cx)/r}}
+          \frac{v(rk/N)w(cx/N)}{\log k\,\log(cx)}\,dx,
+ \qquad
+ \mathcal B(M)=\mathcal A(M)\prod_{\ell\nmid M}
+                      \left(1-\frac1{(\ell-1)^2}\right).
+~~~
+The integrand is taken only on the fixed central support. The sign convention here is the left expression paired with the **positive** reflected long-label weight; the actual right residual is its negative. The genuine left term tests that $k=(N-cp)/r$ is prime, with exactly the same $r,c,p$ and target. The claim centers the entire left Type I portion, not the true prime term.
+
+To verify the distribution step, expand $W(k)T_k(k)$ into its short labels $a$ dividing $k$. They have $a\le D_0=N^{.078+\eta}$. These grouped coefficients are divisor-bounded; the radial and logarithmic factors can be restored by partial summation. At a fixed $a$, for reduced $b\bmod ra$ and endpoints in the prime dyad, subtract the conditional principal-in-$r$ part from the prime progression in class $b$. In other words subtract $1/(r-1)$ times the prime sum in class $b\bmod a$ (primes on this dyad exceed $r$). Call the difference $E_{r,a}(b)$, with interval dependence understood. Character orthogonality leaves nonprincipal characters modulo the literal prime $r$, with all characters modulo $a$ retained. The prime-modulus multiplicative large sieve, applied for each fixed twist modulo $a$, gives
+~~~math
+       \sum_{r\asymp R}\ \sum_{b\bmod ra}^{*}
+                   \sup_{\text{endpoints}} |E_{r,a}(b)|^2
+              \ll L^{O(1)}\,\frac{(R^2+P)P}{R}.
+~~~
+The factor $\varphi(a)$ cancels by summing over the twists and by the orthogonality normalization. A binary prefix decomposition justifies the supremum with a fixed logarithmic loss, as above. This step uses no theorem on primes in individual moduli $ra$ past $\sqrt P$.
+
+At fixed $r,a$, the true class is $b=N\bar c\bmod ra$. As $c$ varies, each such class is used at most $O(1+C/(Ra))$ times. Cauchy in $c$, followed by the preceding estimate and the row weight, bounds the weighted norm of the discrepancy for this $a$, divided by $N$, by
+~~~math
+     L^{O(1)}
+         \sqrt{\frac{R^2+P}{N}}\sqrt{1+\frac{C}{Ra}}.
+~~~
+After summing over $a\le D_0$ and inserting the divisor bounds, the sum of the last factors is $\ll D_0+\sqrt{CD_0/R}\ll D_0$, since $C/R\ll N^{.01}$. The normalized error is $N^{-.002+\eta+o(1)}$: both $R^2$ and $P$ are at most $O(N^{.84})$. The principal-in-$r$ sums can now be centered by ordinary maximal Bombieri–Vinogradov over the short $a\le D_0$ at scale $P$. For each frozen $c$ the discrepancy bound after the divisor weights is $P L^{-M}$, and the factor $1/(r-1)$ makes its sum over $c$ at most $O_M(XL^{-M})$ per row. This proves that the Type I labels have exact integral density $1/\varphi(ra)$ with negligible error, using only same-target rows.
+
+For the harmonic simplification of this density, fix $M=cN$ and a label $t$ of $W$. For the first term $\mu_{\le V}*\log$, split $d=g d'$ with $g=(d,t)$ so $[t,d]=td'$. The harmonic $\mu(d')/\varphi(d')$ sum is negligible as proved above; its log moment is $-\mathcal B(Mt)$, with the same uniform error. To see the latter, apply the same absolutely convergent local convolution to the harmonic $\mu(n)\log n/n$ estimate of §1; the Euler factor of its convolution is $(1-1/(\ell-1))/(1-1/\ell)$. Since $M$ is even, there is no vanishing factor from $\ell=2$. At $t>1$ the putative main cancels by $\sum_{g\mid t}\mu(g)=0$. At $t=1$, whose mask coefficient is one, it gives $\mathcal B(M)$.
+
+For the second term $\mu_{\le V}*\Lambda_{\le U_k}*1$, fix its prime power $e=\ell^j$, split $d=g d'$ with $g=(d,\operatorname{rad}(te))$, and use $[t,de]=[t,ge]d'$. If $\ell\le N^{.0005}$, or if $\ell\nmid g$, then $g\le N^{\eta+.0005}$ and the remaining harmonic $\mu(d')/\varphi(d')$ sum vanishes to all fixed log orders. Otherwise $\ell>N^{.0005}$ and $\ell\mid g$, so $\ell\nmid t$ and the density includes $1/\varphi(\ell^{j+1})$. This is an extra factor $1/\ell$ beyond $1/\varphi(e)$. Summing these terms in absolute value over the large $\ell$ thus saves a power, while all other divisor sums cost only fixed log powers. This proves the displayed center, independently of the admissible $W$.
+
+At a genuine left prime the mask is one; proper powers cost a power in this row range. The remaining centered pair of true prime tests is not controlled by either of the two distribution estimates used for the Type I center. In particular the middle dyads cannot yet be counted toward the overall variance threshold.
