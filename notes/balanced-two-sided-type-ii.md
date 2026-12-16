@@ -91,3 +91,23 @@ For the small part the unexcluded harmonic Möbius sums have arguments at least 
 First apply the cofactor Type I estimate to $T_{Y_r}(k)/\log k$. The coefficient of any short divisibility label is allowed to depend on the row; the grouped bounds are uniform, and $rN^{2b}\le N^{1/2-\epsilon/2}$ by the strict choice of $b$. This compares $C_r$ with the centered row having $R_{Y_r}(k)$, with the same cutoff-independent predictor on the reflected side. Next subtract $T_{Z_r}(m)$ on the reflected side and remove that predictor on $R_{Y_r}(k)$ by the uniform short progression estimate. The residue class for each short label is still $N\bar r$ modulo that label, a reduced class by primitivity, and the divided logarithmic weights have uniform bounded variation. These arguments prove $o(H^2)$ for every choice of cutoffs by row, with a bound independent of those choices. Since for fixed $N$ only finitely many cutoff values change the weights, one can choose the pair maximizing the discrepancy separately at each row. This proves the asserted supremum estimate.
 
 As a result one may compare or average whole-row residuals across cutoff scales, with arbitrary probability weights chosen by row, before trying to estimate the signed remainder. The same conclusion does not carry over termwise to a selected Type II block; in particular a fixed-power roughness mask is not justified by this result when either cutoff is below that power. This is a freedom in the representation of the unresolved full norm, not a new upper bound for it.
+
+
+## A three-prime ceiling for the reflected long labels in the .41–.42 row band
+
+On the genuine prime row band $N^{.41}\le r\le N^{.42}$, keep the full central row with $X=N/r$ and the same centered predictor. In the asymmetric notation above, one may use
+~~~math
+ V_k=N^{.002},\quad U_k=N^{.076},\qquad
+ V_p=N^{.001},\quad U_p=N^{.288}.
+~~~
+The resulting four-slot row is still equivalent to the original centered row up to $o(H)$ in the weighted norm on this band. Moreover its reflected long von Mangoldt label can be taken to be a **genuine prime** $p>N^{.288}$, with at most three choices of this prime at any actual row point. Here the count concerns the marked long label, not the number of other prime factors of the physical integer.
+
+To check the Type I removal, the first progression moduli are bounded by $rV_kU_k\le N^{.498}$. The proof in the cofactor Type I note uses a fixed reserve below $N^{1/2}$ for Bombieri–Vinogradov; on this band use reserve $.002$ rather than the convenient general reserve $\epsilon/2$. All its other error estimates remain valid: the primitive and predictor integer rounding is $N^{.078+o(1)}$ per row and $X\ge N^{.58}$, while the predictor truncation is bounded by its same absolutely convergent divisor tail. The short divisors are smaller than the true row modulus. This gives the left residual with the unmodified center.
+
+On the reflected side the short modulus is $a\le V_pU_p=N^{.289}$. The prime-progression input is at scale $X$ on the left, hence with reserve $.001$ below $X^{1/2}$ since $X\ge N^{.58}$. The integer rounding in the mean calculation, after summing over those moduli, is at most $N^{.078+.289+o(1)}=N^{.367+o(1)}$. The zero-main-term calculation uses the actual harmonic cutoff $V_k=N^{.002}$, so it has arbitrary fixed logarithmic savings as in §1. The reflected short divisors and the Ramanujan expansion of the predictor impose the same reduced residue conditions as before. These checks justify the asymmetric row in the full weighted norm, without a theorem on primes in larger moduli.
+
+Finally, consider a term whose reflected long label is a proper prime power $q=p^j>U_p$, $j\ge2$. If $q\mid m=N-rk$, there is one class for $k\bmod q$ when $(q,r)=1$, and none otherwise because $r\nmid N$. The number of proper prime powers up to $t$ is $O(\sqrt t\log t)$. By dyadic summation their reciprocal mass above $U_p$ is $O(U_p^{-1/2}\log N)$. The union over such $q$ therefore has at most
+~~~math
+               N^{o(1)}(X N^{-.144}+\sqrt N)
+~~~
+sites per row. Divisor multiplicities and the logarithmic weights at an actual site cost only $N^{o(1)}$. Both displayed terms save a fixed power against $X$, so the discarded absolute mass gives $o(H)$ in the weighted norm. In the remainder each distinct long prime consumes more than $.288$ of the size exponent of $m\le N$, and $4(.288)>1$. This excludes a fourth competing prime for the reflected long label. It does not bound the signed interaction of the remaining cases or the overall variance.
