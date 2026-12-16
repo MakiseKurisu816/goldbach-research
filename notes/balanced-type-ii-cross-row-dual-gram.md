@@ -836,3 +836,37 @@ Here the important point is to count the determinant as a lattice equation rathe
 Summing the two $j$ indices and the $O(M^2)$ shorter-factor pairs gives $O(M C_0 J_0 T)$ tuples, up to divisor-bounded label multiplicities. This does not trust independence of those factors or discard their unit restrictions in any lower estimate.
 
 Finally take the absolute bound on this support only: multiply the tuple count by $g$ residues, $P_g$ frequencies, the two cofactor amplitudes, the Cauchy and Poisson factor, and the joint square-root modulus $O(C_0 N^{o(1)})$. Division by $(BV)^2\asymp(M L V)^2$ gives $N^{o(1)}P_g J_0 T/(M g^2 C_0^2)$ for fixed $g$. Substituting $P_g,J_0,C_0$ and $MLV\asymp\Theta$, then summing $g$ harmonically, proves the asserted bound. The zero cofactor slices, other nonunit sectors, and especially the dense nonresonant primitive joint sum are not settled by this particular deletion.
+
+
+## Remove the zero cofactor slices in the true bilinear comparison
+
+The shorter product factor can be summed before estimating the inverse cofactor's frequency norm. This gives a power saving for every zero cofactor slice on the entire full-unit band, uniformly for $M\ll N^{.30}$ in the balanced outer split. In particular no loss at the endpoint $M\asymp\sqrt B$ is needed. The key is that the frequencies of the product are rational slopes with no modular wrap, rather than arbitrary residues.
+
+Fix one leg with modulus $c\asymp A/g$, fix the common unit residue $s\bmod g$, and write $u=mv$ with $U=MV$. For a residue $x\bmod c$ let
+~~~math
+ F(x)=\sum_{\substack{m\asymp M,\ v\asymp V\\ (m,gc)=1\\
+                          mv\equiv s\ (g),\ mv\equiv x\ (c)}}
+                          A_m W_v(v/V).
+~~~
+We define this for all $x$; when $x$ is a unit it has exactly the original cofactor unit restriction as well. The actual coefficients $A_m$ are divisor-bounded and need not be smooth or unsigned. Poisson in $v$ gives its constant term $\bar F$, of size $O(N^{o(1)}U/(gc))$, and nonconstant Fourier frequencies $j\overline{gm}\bmod c$, with amplitudes at most $N^{o(1)}V/(g c)$ and $0<|j|\ll N^\kappa g c/V=:J_1$ after smooth truncation. The progression shift gives only a unit phase in each coefficient. Since $M J_1<c$ by a fixed power for the small-$g$ box, congruence of two such frequencies is exactly the integer relation
+~~~math
+                               j_1m_2=j_2m_1 .
+~~~
+The number of solutions in these ranges is $O(MJ_1(1+\log N))$: write $m_1=d a,m_2=d b$ with $(a,b)=1$, then $j_1=k a,j_2=k b$. For $H=\max(a,b)$ there are $O(H)$ choices of $(a,b)$ and $O(MJ_1/H^2)$ choices of nonzero $k$ and positive $d$. Parseval on the $x$ residues now yields
+~~~math
+                     \sum_{x\bmod c}|F(x)-\bar F|^2
+                                   \ll N^{O(\kappa)+o(1)}\,U/g.
+~~~
+This retains the actual $m$ coefficients and applies even when $U>c$; a crude count of product collisions without centering would lose at that endpoint.
+
+The original inverse cofactor sum on this leg is $\sum_{(x,c)=1}F(x)e_c(p\eta\bar x)$, with $\eta$ a unit and $p$ the first dual frequency. The constant $\bar F$ induces just $\bar F\mu(c)$ on unit $p$ by the Ramanujan formula. For the centered piece, additive Parseval in $p$ after permuting the unit residues by $x\mapsto\eta\bar x$ shows that the sum of squares in one $p$ period is $O(N^{O(\kappa)+o(1)}cU/g)$. The natural full band has enclosing length $P_g\asymp N^\kappa A^2/(Lg)\gg c$; in that band the sum of absolute values over unit $p$ is therefore
+~~~math
+                  \ll N^{O(\kappa)+o(1)}P_g\sqrt{U/g}.
+~~~
+Here the constant term fits the estimate since $U/(gc)\ll \sqrt{U/g}$ on these scales. Any smaller selected part of the full band is bounded by the same enclosing estimate.
+
+On the opposite leg the zero $v$-frequency contributes at most $N^{o(1)}U/(g c)$ pointwise in unit $p$, again by the exact Ramanujan evaluation, summing its $m$ coefficients. Combine the two estimates with the Cauchy and Poisson factor $O(L^2/(g C_0^2))$, at most $N^{o(1)} C_0^2$ label pairs, and $O(g)$ common residues. Dividing by $(BV)^2\asymp L^2 U^2$ gives the fixed-$g$ bound $N^{O(\kappa)+o(1)} P_g/(g C_0\sqrt{gU})$. The sum over $g$ is bounded by
+~~~math
+              N^{O(\kappa+\gamma)+o(1)}\,\frac{A}{B}\sqrt{\frac M V}.
+~~~
+The overlap of the two zero slices is smaller, directly by the two constant bounds, with normalized cost $O(N^{o(1)}/L)$ after the harmonic sum. Thus all these slices are negligible on the displayed scales; at the largest $M$ the nominal saving above is $.05$. The dense joint contribution with both shorter cofactor frequencies nonzero still requires cancellation between distinct moduli.
