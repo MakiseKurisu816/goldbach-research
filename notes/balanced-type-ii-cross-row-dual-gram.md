@@ -185,3 +185,29 @@ For $j_1,j_2\ne0$ let $C_*=c_1c_2$. The **product** of the two complete Klooster
  S\!\left(\bar g(j_1 c_2+j_2 c_1),\,m\Theta\bar g;\,C_*\right),
 ~~~
 with inverses modulo $C_*$. This follows by the ordinary CRT product rule and uses the original common $m$ and the original target $\Theta$, not independent samples of the two inverse factors. Keep the two translation phases above as well as the phase modulo $g$ and the same signed weights on $r_i,d_i$. Because $|j_i|\ll N^\kappa A/V<r_i$ by a power, each $j_i$ is a unit at its corresponding literal row prime on this nonzero portion. The first joint argument is the structured integer $j_1c_2+j_2c_1$ times a unit, not an arbitrary independent Kloosterman index. A bound for this joint sum over the label pairs and $m$, with its displayed shorter dual variables, is still required. Applying separate absolute bounds to the two factors simply discards the joint oscillation again.
+
+## Remove a small joint determinant, uniformly in the full unit band
+
+The joint presentation gives one deletion that depends on **both** shorter cofactor frequencies. In the preceding nonzero-$j_i$ sum put $J=N^{O(\kappa+\gamma)}A/V$ and retain only
+~~~math
+                         |j_1 c_2+j_2 c_1|\le T_0 .
+~~~
+For each fixed even target this whole portion, including the full natural unit range of $m$, has cost relative to $(BV)^2$ at most
+~~~math
+        N^{O(\kappa+\gamma)+o(1)}
+                \left(\frac{A^2}{\Theta V}+\frac{A T_0}{\Theta}\right).
+~~~
+At the representative scales $T_0=N^{.390}$ gives a power saving. Unlike a short window imposed on $m$, this can remove terms at every height in the original high band.
+
+For fixed $g$, write $C_0=A/g$. The number of eligible quadruples $(c_1,c_2,j_1,j_2)$ with $c_i\asymp C_0$, $0<|j_i|\ll J$, is
+~~~math
+                          \ll C_0(J^2+J T_0)N^{o(1)} .
+~~~
+In fact, for each $j_1,j_2$, freeze the modulus whose coefficient in the determinant has smaller absolute value. The other modulus then lies in an interval with at most $O(1+T_0/\max(|j_1|,|j_2|))$ integers. Summing the reciprocal of that maximum gives $O(J)$; the factor $N^{o(1)}$ permits the divisor-bounded arithmetical label multiplicities. The same count works for a translated interval of length $O(T_0)$ for the determinant when the translation is allowed to depend on $g,s,m,j_1,j_2$ but not on either of the two moduli. It does not require equal signs or a common center for different frequency pairs.
+
+On the joint modulus $c_1c_2$ the second Kloosterman argument is a unit, so the complete sum is $O(C_0 N^{o(1)})$ by the squarefree prime-product Weil bound, without a gcd loss from the first argument. Include the first completion and Cauchy factor $B^2/(g C_0^2)$, the two smooth cofactor transforms $O(V^2/(g^2 C_0^2))$, the $O(g)$ residues $s$, and the $O(M_g)$ possible frequencies $m$, where $M_g\ll N^\kappa A^2/(Bg)$. The resulting normalized subtotal at fixed $g$ is bounded by
+~~~math
+        N^{O(\kappa+\gamma)+o(1)}
+                   \frac{M_g(J^2+J T_0)}{g^2 C_0^2}.
+~~~
+Substitute the definitions and sum $g$ harmonically to obtain the displayed estimate. The phases and arithmetic masks from the preceding section remain unchanged; the upper bound was taken only on this selected joint determinant support. It does not address the much larger population outside these near-resonant joint ranges.
