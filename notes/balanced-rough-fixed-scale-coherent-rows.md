@@ -124,3 +124,43 @@ There are three types of accidental site identifications, all negligible even wi
 * If the two $M$ factors at shared $b$ have the **same** cofactor $v'$, the same CRT argument gives at most one such $b$ per $v'$. Their absolute $M$ overlap costs at most $O_\delta(\sqrt{rs}N^{1.01}/H^2)$, by $b\ll N^{.61}$ and at most $O(N^{.40})$ choices of $v'$. Multiply by the full absolute $P$ overlap, which is $O_\delta((rs)^{-1/2})$ by the pointwise estimate and the bounded rough harmonic $v$ sum. Summing row pairs costs at most $N^{.84}$, for total $N^{-.15+o(1)}$.
 
 Summing the first case also costs only $O_\delta(N^{-.39})$ by the prime harmonic interval. The surviving mixed trace therefore concerns genuinely distinct rows and a four-site pattern: a shared large divisor $b$ with different cofactors on the first two sites, and a shared cofactor $v$ with different large divisors on the other two sites, with no reused physical product. All four are incidences at the same even target. The exact signed centered matrix estimate on this remaining pattern is not established here. Bounding the two separate positive Grams by their traces instead would simply recover the natural scale, and would not prove that their coherent directions fail to align.
+
+
+## Put the signed residuals inside the four-site arithmetic
+
+The mixed trace can be reduced further without replacing its signs by divisor bounds. In the genuine rough squarefree block, every right-hand integer $m=bv$ is composite; only the four complementary left integers may carry a prime flag. An exact simplification of the Vaughan residual makes that distinction explicit and describes precisely which short congruences a signed four-site estimate has to preserve.
+
+For a squarefree integer $n$ in this block let
+~~~math
+  n_{\le Y}=\prod_{\substack{p\mid n\\p\le Y}}p,\qquad
+  n_{>Y}=n/n_{\le Y},\qquad
+  S_Y(n)=\sum_{\substack{d\mid n\\d\le Y}}\mu(d).
+~~~
+The Type I expression $T=\mu_{\le Y}*\log-\mu_{\le Y}*\Lambda_{\le Y}*1$ from the original reduction satisfies the exact identity
+~~~math
+             T(n)=\log(n_{>Y})S_Y(n),\qquad
+             R(n)=\Lambda(n)-\log(n_{>Y})S_Y(n).
+~~~
+Indeed, after fixing $d\mid n$ with $d\le Y$, the second convolution sums precisely the logarithms of primes $p\le Y$ dividing $n/d$. Squarefreeness makes this sum $\log n_{\le Y}-\log d$. Subtract it from $\log(n/d)$ and the $d$-dependence in that logarithm disappears. Consequently, writing $B_Y(n)=\log(n_{>Y})S_Y(n)/\log n$, one has $R(n)/\log n=1_{n\ {\rm prime}}-B_Y(n)$ on squarefree $n$. This is an identity with the actual Vaughan cutoff, not a model for the signs or a replacement of the original row coefficient.
+
+At each of the four surviving sites put $m_i=b_i v_i$ and $k_i=(N-b_i v_i)/r_i$ with the specified row labels. Their right factors $R(m_i)/\log m_i$ are exactly $-B_Y(m_i)$ because both factors of $m_i$ have polynomial size in this genuine selected piece. Their four left factors give an exact expansion into $2^4$ terms by choosing either the prime flag or $-B_Y(k_i)$ at each site. In particular no right-hand prime flag is needed in this selected block. Smooth radial factors, the deterministic divisor selector, primitive restrictions, and all complex conjugations in the mixed trace stay attached to the original sites.
+
+The elementary short divisibility conditions in this expansion have a favorable exact structure. In a right factor, squarefreeness gives $(b_i,v_i)=1$ and
+~~~math
+ S_Y(b_i v_i)=\sum_{\substack{e\mid b_i,\ f\mid v_i\\ef\le Y}}\mu(e)\mu(f),
+ \qquad
+ \log((b_i v_i)_{>Y})=\log((b_i)_{>Y})+\log((v_i)_{>Y}).
+~~~
+Thus when the first two sites share $b$ one must impose the lcm of their two $e$ labels, not multiply two independent outer densities. When the other sites share $v$ one must likewise take the lcm of their $f$ labels. In a left term $a_i\mid k_i$ the additional condition is $N-b_iv_i\equiv0\bmod r_i a_i$, not just an independent condition on a free left index. Expanding
+$\log(n_{>Y})/\log n=1-\sum_{p\le Y,\ p\mid n}\log p/\log n$
+introduces at most one extra short prime on the same site. In particular all short conditions, apart from the two fixed literal row moduli in each pair and the prime flags themselves, may be tested by a common modulus at most $Y^{16}$. This conclusion does not assume the moduli are coprime to each other. The factor $16$ is a coarse bound obtained by allowing one divisor at most $Y$ and one prime at most $Y$ in each of the eight original residuals.
+
+There is an elementary scope check on these congruences. For an enclosing **unselected** rectangle with those short residues fixed, the first shared-$b$ pair admits the same reciprocal CRT count as above; its error is still $O(N^{.42+o(1)})$ per residue triple when the common short modulus is below the literal primes. On the complementary pair, fix the shared $v$ class at the short modulus and count the two $b_i$ independently in their actual row progressions; each has count its interval length divided by $r_i$ times the short modulus, up to rounding (with unit $v$ at the row). Before a sieve or summing over residues, the error is bounded by
+~~~math
+ N^{o(1)}\left(\frac{B_1 V}{r_1}+
+              \frac{B_2 V}{r_2}+
+              \frac{B_1B_2}{r_1r_2}+V\right)
+~~~
+on the displayed angular ranges. For example the first two terms come from one rounding error in the two long-divisor progressions for each shared cofactor, and the third is the endpoint error in counting the common $v$ progression. These are counting estimates for the enclosing residue boxes. They do **not** permit throwing away the selector or replacing a prime flag in the signed expansion. In particular they cannot on their own convert the positive overlap estimate into cancellation in the four-site sum.
+
+The resulting main task is more explicit: control the signed combination of these short-divisor configurations, with at most four genuine left prime flags, on the same selected four-site lattice. This avoids treating the eight balanced residuals as independent arbitrary signs or introducing prime flags on the right where they vanish identically. No bound for that signed combination is concluded here.
