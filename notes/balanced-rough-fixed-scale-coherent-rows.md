@@ -189,3 +189,28 @@ Finally fix a genuine shared-$b$ tuple. Its five coordinates have $O_\delta(1)$ 
 To insert all three estimates in the trace, use boundedness of the actual coefficients. The enclosing weighted $M$ overlap in a dyad is $\ll N^2/(H^2\sqrt{rs})$ by multiplication by $\sqrt{rs}B/H^2$; the enclosing weighted $P$ overlap has the same bound by multiplication by $\sqrt{rs}V/H^2$. The factors $N^2/H^2$ and the number of dyads are at most fixed powers of $\log N$. Summing the products of the two overlaps uses $\sum_{r,s}1/(rs)=O(1)$. This proves the stated power error, with the original distinct-site restrictions and weights kept.
 
 In particular if $Y\le N^{.02}$, divisibility labels at distinct sites in the exact short-divisor expansion can overlap only through the shared $b$ or the shared $v$. Multiple tests on one coordinate, whether from within one site or from two sites sharing that coordinate, still combine by least common multiple. Outside those two coordinates the prime supports of the labels are disjoint, not assumed independent as random variables. The four possible left primality flags and the signed distinct-site estimate remain; this is a deletion in one selected rough block, not a bound for the overall variance.
+
+
+## Separate the two halves at all primes, without a short-divisor cutoff
+
+There is a stronger conclusion for coincidences involving the shared-$v$ half. In the same normalized off-diagonal trace one can, with error $O_\delta(N^{-\delta+o(1)})$, impose both of the following, **with no upper limit on the common prime**:
+
+* The five distinct coordinates $v,b_1,b_2,k_3,k_4$ in the shared-$v$ half are pairwise coprime.
+* The product of those five coordinates is coprime to $b u_1 u_2 k_1 k_2$ from the shared-$b$ half.
+
+This claim does not remove arbitrary large-prime coincidences within the shared-$b$ half. The preceding short-prime lemma still applies there.
+
+Fix a dyadic range for the common $v$ with size $V$, so that the enclosing divisor range has size $B=N/V$. Write $L_i=B/r_i\gg N^{.18}$ for the size of the interval of progression parameters on limb $i$. For an arbitrary prime $p$, the number of $v$ with $p\mid v$ is $O(V/p+1)$. With $v$ fixed, the genuine parameterization on a unit row is
+~~~math
+          b_i=b_{i,0}+r_i t_i,\qquad k_j=k_{j,0}-v t_i
+~~~
+for the corresponding left coordinate $k_j$. A test $p\mid b_i$ or $p\mid k_j$ therefore costs at most $O(L_i/p+1)$, unless its step vanishes modulo $p$. In the exceptional cases there are actually no solutions: $p=r_i$ is ruled out for $b_i$ by $r_i\nmid N$, while $p\mid v$ is ruled out for $k_j$ by $(v,N)=1$ and the row equation. These facts apply even when $p$ is one of the literal row primes. For a fixed prime $p>N^\delta$ the density of each divisibility test on the enclosing shared-$v$ tuples is thus
+~~~math
+                O\big(p^{-1}+V^{-1}+L_1^{-1}+L_2^{-1}\big)
+                     =O(N^{-\delta})
+~~~
+on the allowed fixed range of $\delta$. We used no distribution of primes at modulus $p$.
+
+For the second claim, freeze the entire genuine shared-$b$ tuple. The number of prime factors of its five coordinates is bounded by $O_\delta(1)$; apply the preceding test to this frozen list. For the first claim, coincidences involving $v$ or two coordinates on one limb are impossible by squarefreeness or $(k_j,m_j)=1$. For every other coincidence, freeze $v$ and the first limb. Its two tested coordinates again give only $O_\delta(1)$ eligible primes. Apply the progression test to the second limb and sum the first one with the absolute enclosure. This saves the same factor. Inserting the dyadic counts in the trace uses the same weighted enclosing overlaps as above, losing only logarithmic powers; there is no sum over all primes up to $N$ in either argument.
+
+The surviving four-site sum consequently has two coprime physical halves, even for the full factorization of the selected integers, not just for the short labels in the Vaughan expansion. This does not imply independent signs under the actual selector, and it leaves the signed opposite-row estimate open.
