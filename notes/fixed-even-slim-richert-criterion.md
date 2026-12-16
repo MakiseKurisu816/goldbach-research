@@ -84,6 +84,10 @@ For the rank-two section with least exponent $u\in[.49,.5]$, use the true small 
 in normalized units. The weights are exactly one on this sector. The directed residual allowance after both cuts exceeds $.48985$. In particular $.480$ suffices, and leaves room for all fixed-cutoff asymptotic errors. The positive statement is still conditional on that **unproved** residual upper bound. The finitely many smaller even targets are not covered by this argument.
 
 
+### A narrower alternative at the numerical allowance .280
+
+With the same new weight one can move the rank-two threshold from $.49$ down to $.473$. The same switched calculation on $[.473,.5]$ holds with the identical $d_2(u)$ and strict wall margins; the outward debit is $.31257774739968148380$. After the rank-three positive clipping the normalized residual allowance is still greater than $.29554$. Thus the numerical allowance $.280$ also suffices on the smaller actual geometry: semiprime least exponent below $.473$, and triple small-pair exponent above $.2865$, with roughness $.115$. This is the same new weighting, not a statement of the $.280$ bound on any observable.
+
 ## Unchanged observable: raising the earlier .280 allowance to .360
 
 The marked transfer also strengthens the **old** roughness and weight without changing either observable or its major arcs. Keep $a=.089$, $b=.3945$, $c=b/(4b-1)$, and keep the **unmarked** baseline at ordinary $.4999$. Add a marked bin $[.089,.110]$ at level $.533$, extend the $.554$ bin down to $.110$, and extend the final ordinary range up to $.3945$. The four marked-transfer inequalities still hold. Replay gives the upper marked debit $3.341066783277441369$ before central width, in place of $3.421830886465772726$. The lower-minus-major allowance after width is more than $.4868495$. Subtracting the unchanged positive-clipping allowance $.0022$ and near-square debit $.118263$ leaves more than $.36638$. Hence **$.360$ is sufficient on exactly the earlier nonnegative weighted two-rank observable** after the same rank-two removal. This gives greater numerical slack without changing the open arithmetic sum; it does not prove any bound on that sum.
