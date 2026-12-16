@@ -1044,3 +1044,23 @@ Apply [Bettin–Chandee, Theorem 1](https://arxiv.org/pdf/1502.00769#page=2) wit
 on the representative scales. For a fixed $t$ the sum of squares of the displayed $g,\ell$ factors costs only $N^{o(1)}$ by divisor expansion and harmonic sums. Then take triangle over $t\le S$: this contributes at most $S^{1/4}N^{o(1)}$. The result has exponent $.67+.85(.025)+.25(.027)=.698$ before the factor $\sqrt M$, whereas $\sqrt L U$ has exponent $.70$ before the same factor.
 
 The terms $t>S$ have a simpler bound. For each $t$ the sum of the normalized Ramanujan weights over nonzero $j$ is $O(N^{o(1)}J/t)$ by divisor expansion. Together with at most $N^{o(1)}A(\ell,t)/(g\ell t)$ labels this gives the pointwise bound $N^{o(1)}UJ(\ell,t)/(g\ell t^2)$. The sum of squares of these $g,\ell$ weights is again $N^{o(1)}$ for fixed $t$. Taking the switched interval norm and summing $t>S$ costs $N^{o(1)}\sqrt L U J/S$, with the same nominal saving $N^{-.002}$. Small fixed reserves may be taken below this margin. If a slightly smaller central dyad $|k|\ge L N^{-\epsilon}$ is used, the theorem and smooth norms lose only a small fixed reserve; the extreme short interval can be deleted from the full primitive operator first by the existing pointwise and exact-divisor bounds. Neither the small-$j$ estimate nor that deletion assumes cancellation in the arbitrary row phases. The remaining long cofactor-frequency contribution still needs a genuine coherent estimate.
+
+
+### Sum the Ramanujan divisors before applying the fraction estimate
+
+The short-frequency cutoff can be increased to $J=N^{.034}$ in the preceding signed operator estimate. Instead of applying a squared average to $c_t(j)$ and splitting at $S$, use
+~~~math
+                c_t(j)/t=\sum_{\substack{b\mid t\\ b\mid j}}
+                                             (b/t)\mu(t/b).
+~~~
+For fixed $t,b$ write $j=b j'$, leaving a numerator-index length at most $J/b$ and a fixed multiplier $\Theta b$ in the Bettin–Chandee theorem. Their product is still bounded by $\Theta J$, so there is no new large-multiplier factor. Use the same actual label and grouped output coefficient norms as above, with the numerator coefficient norm now bounded by $\sqrt{J/b}$, and keep the prefactor $b/t$.
+
+For the first and second terms of the theorem, respectively, the resulting dual bounds, up to $N^{o(1)}$ and the small reserves, are
+~~~math
+ \sqrt{( \ell,t)/(g\ell)}\,\sqrt M
+       \left[
+            N^{.67} J^{.85} b^{.15}t^{-5/4}
+              + N^{.625} J t^{-11/8}
+       \right].
+~~~
+For instance the first bracket before multiplying the coefficient norms uses $(J A^2/b)^{7/20}(At)^{1/4}$, and the second uses $(J A^2/b)^{3/8}(J At/b)^{1/8}$, since the two denominator scales are $At$ and $A/t$. Both terms are summed directly, not by assuming one vanishes. After the same squared summation over $g,\ell$, the divisor sums over all $t$ converge with a small reserve: in the first term $b^{.15}\le t^{.15}$ makes $t^{-1.10}$, and in the second the exponent is $-11/8$. Thus the leading exponent at the enlarged cutoff is $.67+.85(.034)=.6989$ before the factor $\sqrt M$, compared with $.70$ for $\sqrt L U$. This improves the removable short range, giving a nominal $.0011$ power saving in the operator norm, but leaves the true long cofactor frequencies.
