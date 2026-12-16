@@ -71,3 +71,12 @@ The linear-sieve upper coefficient at $s=\log D_s/\log z_s$ is $2e^\gamma/s$. He
 Here $\log(N/r)/L\le .97$ on the chosen band. The total progression error over each dyad is smaller than $N L^{-M}$ for every fixed $M$, so Markov's inequality gives the stated exceptional-row bound even after summing the fixed angular partition.
 
 Subtracting this upper bound from the original lower bound leaves more than $.04$ on its scale, since $.998(1.7459)-1.7017>.04$. The residue counts only prime or semiprime $m$. At $r$ in the original balanced band the same switching calculation is not strong enough: the modulus reserve for the switched sift would be much smaller. The proof therefore stops at the stated small rows rather than extrapolating the numerical gain.
+
+
+## 3. A wider range with a smaller certified constant
+
+One can extend the receipt to $N^{.03}\le r\le N^{.07}$ with the constant $.01$ in place of $.04$, and the same dyadic exceptional-row statement. On each dyad $R\le r<2R$ take $D_s=N^{.499}/(2R)$ and $z_s=D_s N^{-.005}$. This keeps a fixed reserve for the product progression theorem, since $rD_s\le N^{.499}$, and keeps the linear upper-sieve parameter in a fixed compact subinterval of $(1,3)$. With $\rho=\log R/\log N$, the coefficient of the switched bound is now at most
+~~~math
+         \frac{2(1-\rho)}{.499-\rho}\, .399103+o(1).
+~~~
+The ratio is increasing in $\rho$, so for $\rho\le .07$ this is at most $1.730377+o(1)$. The original row lower coefficient is still greater than $1.742408-o(1)$. This gives the rounded-down $.01$ on the stated band only. No change to the original balanced row variance follows.
