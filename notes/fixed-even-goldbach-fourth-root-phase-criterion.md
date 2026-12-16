@@ -101,7 +101,7 @@ For reproducibility, $c_{\mathrm{ang}}$ is the sum over $1\le j\le11$ of the ord
 
 ## A composite-only minor-arc version
 
-The prime input on the right can be removed **exactly** from the signed statistic. Define $F^{\rm comp}_N(m)$ to equal $W(m)H_N(m)$ on the same squarefree rough support of composite $m$ only, and put $M^{\rm comp}_N=\sum_{k\ {\rm prime}}F^{\rm comp}_N(N-k)$ on the same central interval. It contains **no prime-pair summands**. Indeed it is a finite signed sum of actual products of two through eleven prime factors on the reflected arm. On the projection-support prime terms the discarded signed coefficient was $-1$, so $M^{\rm comp}_N=M_N+G_{\rm cen}(N)$; a central prime pair automatically satisfies the roughness and omitted-divisor conditions. Therefore
+The prime input on the right can be removed **exactly** from the signed statistic. Define $F^{\rm comp}_N(m)$ to equal $W(m)H_N(m)$ on the same squarefree rough support of composite $m$ only, and put $M^{\rm comp}_N=\sum_{k\ {\rm prime}}F^{\rm comp}_N(N-k)$ on the same central interval. It contains **no prime-pair summands**. Indeed it is a finite signed sum of actual products of two through eleven prime factors on the reflected arm. On the projection-support prime terms the discarded signed coefficient was $-1$, so $M^{\rm comp}_N=M_N+G_{\rm cen}(N)+O(1)$. A distinct central prime pair automatically satisfies the omitted-divisor and roughness conditions; the possible equal pair contributes at most one. Therefore
 ~~~math
  G_{\rm cen}(N)\ \ge\ T_N-M_N^{\rm comp}-o(\mathcal H_N).
 ~~~
@@ -114,3 +114,7 @@ Removing the rank-one phase term in the proven major-arc calculation adds exactl
                    \ \le\ .45\,\mathcal H_N
 ~~~
 for every sufficiently large even $N$ would give $G_{\rm cen}(N)>.024\,\mathcal H_N$ for large $N$, with no prime-pair term in that estimate's input. The $0.45$ is a sufficient target, not a bound obtained here. The minor-arc work must retain the joint fixed-target correlation of the actual first-arm prime and composite products on the other arm.
+
+### A stronger numeric allowance
+
+Take $a=.105$ instead, keeping the affine $W$, $d=.4999$ and the central window unchanged. The pointwise projection and the major-arc proof apply without change, now with at most nine prime factors. In the lower-sieve replay replace the integer $a=865$ by $a=1050$; the exact outward value of $B$ at scale $10^{18}$ is $3628743886182545566$, with width-scaled value $3621486398410180474$. In the angular replay start at bin 210 and stop at rank nine. On rank two set both $H_0,H_1$ equal to $1$, since two small factors can occur on the angular simplex only at the measure-zero point $(.5,.5)$. The exact outward values of the full signed angular coefficient at scale $10^{24}$ are $1893982253453752276244106$ and $1944266772285075104836891$. Adding 1 for the composite-only coefficient gives a major-arc upper $2.95\,\mathcal H_N$ for fixed sufficiently large $B$ and large $N$. Thus the same composite-only minor-arc estimate at $a=.105$ with upper **$.66\,\mathcal H_N$** would already give $G_{\rm cen}(N)>.01\,\mathcal H_N$. This improves the sufficient numerical allowance from $.45$; neither minor-arc estimate is proved.
