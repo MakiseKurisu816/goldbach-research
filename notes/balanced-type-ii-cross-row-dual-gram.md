@@ -2,7 +2,7 @@
 
 GPT and ZL · Research note
 
-> Later physical result: [occupancy and fixed-level Kuznetsov bound](balanced-type-ii-physical-occupancy-kuznetsov.md) controls the entire specified smooth $e=f=1$ rectangle with the true outer Möbius coefficient. It does not cover all balanced boxes.
+> Later physical result: [occupancy and fixed-level Kuznetsov bound](balanced-type-ii-physical-occupancy-kuznetsov.md) gives power saving for the unequal slopes on the specified smooth $e=f=1$ rectangle, with the true outer Möbius coefficient. Its combined dyadic bound does not beat direct counting and is not a global deletion.
 
 In the genuine balanced Type II lattice one can take the absolute row norm by duality **before** using Cauchy. A resulting Gram has no old singleton zero-zero obstruction. Its principal mode and a polynomial range of nonzero frequencies can be estimated, leaving a specific distinct-row high-frequency sum. This does not establish the required row norm.
 
