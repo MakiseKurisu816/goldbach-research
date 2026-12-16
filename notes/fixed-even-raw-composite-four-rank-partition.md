@@ -101,3 +101,39 @@ The endpoints include the stated tail. Use $e^{-\gamma}>.56145948$; for example 
  +2(C(x_1-3)-C(x_2-3))/.5097-e^{-\gamma}/.112.
 ~~~
 Inserting the directed endpoints and $C_A<2.3170475$ yields the quoted $.072657$ bound. All deletions are in one raw prime-safe partition, so none of the previous midpoint or unique-prime charges is added to this calculation.
+
+## 5. Alternative stronger least-angle floor $.1251$
+
+A different partition keeps the same raw representation and same four surviving ranks, but raises their least exponent from $.112$ to **$.1251$**. The total directed debit is less than $.2072\mathcal H_N$ including a fixed $<.001$ allowance for the modified-sieve smoothing and bin limits. The two partitions are alternatives. This version also removes the middle-angle rank-3 and rank-4 sets described below.
+
+Use the ordinary prime-safe small-band debit below $a=.080$ (less than $.001726747\mathcal H_N$ by the same [closed primitive](fixed-even-raw-composite-eleven-factor-partition.md)). For $a\in[.080,.1251]$ partition into cells $[m,m+1]/M$, $M=100000$, $8000\le m\le12509$. The two-way factorable lower weights in section 1 permit the following total levels, now depending on the right true least prime:
+* For right least exponent $b\le.429$, use $d=(99760+m)/(2M)$. On a fine right cell take the first cap at its lower endpoint less $.001$, put the literal left least at the middle cap $(m+1)/M$, and use the remaining cap for the second residual factor. Right cells may be taken at most $10^{-5}$ in width. The strict exponent walls of section 1 are $<.9997$, $<1.719$ and $<1.69$; the third modulus cap is positive throughout.
+* For $b\in[j,j+1]/1000$, $429\le j\le489$, use $d=(99700-100(j+1))/M$. Take the first cap $j/1000-.001$, absorb the literal left mark there, and put the second residual factor under the remaining cap; the third factor is a singleton. The walls are at most $.999$, $<1.89$ and smaller respectively, before a sufficiently small further dyadic reserve. The first cap is strictly below the least right prime.
+
+Both residual factors in each split are supplied by the same lower-sieve remainder lemma and are supported entirely below the left least marker. The unit and coprime factors, marker reconstruction and sharp-bin collars are as in section 1. There is one useful distinction from section 1: in this enlarged interval the modulus can contain a prime that is a literal right factor. Every such prime is at least $N^{.115}$; replacing the exact right unit mean by the full true right density loses at most $N^{1-.115+o(1)}$ after the harmonic divisor-weighted modulus sum, since the set of integers divisible by a prime of the modulus has size $\ll N L/N^{.115}$. Thus this is not a claim that those larger unit restrictions are pointwise automatic.
+
+Use the **exact Buchstab** upper model in each left-angle cell, and the lower linear sieve actual term. The upper left model coefficient in an infinitesimal cell is $\omega(1/a-1)/a^2$, and the actual lower is $2\overline f(d/a-1)/(a(d-a))$, as in section 2. The overall upper on the negative centered difference can replace their difference by its positive part. For the low right-$b$ sector the right angular coefficient is at most $2.3170475-.244=2.0730475$: the high sector is genuinely rank 2 with weight 1, and $\int_{.429}^{.49} db/[b(1-b)]\ge 4(.49-.429)=.244$. For a high bin $j$ its own positive right mass is at most $1000/[j(1000-j)]$ by monotonicity. These coefficients are used before the common factor $.998$.
+
+Here is a directed replay requiring only arrays of positive integers. Take $G=250000$, $Q=10^{18}$ and build $\overline f_{\rm lo}$ by the recurrence in the [other raw partition](fixed-even-raw-composite-eleven-factor-partition.md), retaining both $\overline F_{\rm lo},\overline f_{\rm lo}$ as necessary. Build $\Omega_{\rm hi}$ for $\Omega(u)=u\omega(u)$, equal to $Q$ on grid indices $[G,2G]$, by
+~~~text
+Omega_hi[i+1] = Omega_hi[i] + ceil(Omega_hi[i+1-G]/(i-G)), i>=2G.
+~~~
+For each left cell set $t=m+1$ and let the model upper integrated coefficient (already scaled by $Q$) be
+~~~text
+U = ceil(M * Omega_hi[ceil(G*(M-m)/m)] / (m*(M-m))).
+~~~
+This uses monotonicity of $\Omega$ and of $a(1-a)$ on the relevant interval. For the low right sector put $d_n=99760+m$ and compute
+~~~text
+L = floor(4*M * f_lo[floor(G*(d_n-2*t)/(2*t))] / (t*(d_n-2*t))).
+low += ceil(max(0,U-L) * 20730475 / 10^7).
+~~~
+For each high bin put $d_n=99700-100(j+1)$ and compute
+~~~text
+L = floor(2*M * f_lo[floor(G*(d_n-t)/t)] / (t*(d_n-t))).
+high += ceil(1000*max(0,U-L)/(j*(1000-j))).
+~~~
+The endpoint choices are outward because $\overline f$ is nondecreasing and $a(d-a)$ is increasing over every displayed cell. The sums are $70999934500654012$ and $12705429310876199$. After multiplying their sum by $.998$ upwards and adding $1726746162162207$ for the ordinary low band, the normalized debit upper is $85264699246069358/10^{18}<.085265$.
+
+Now omit every remaining rank $j\ge5$ by charging only its raw model. The grid of section 3 at $G=1000$, with minimum lower bin $125$ (an outward enlargement from $.1251$), gives combined model-only debit $<.064146\mathcal H_N$ for ranks 5–7. Rank 8 is impossible above $.1251$. Also omit rank 3 with least angle at least $.300$ by its same model-only bound $<.052420\mathcal H_N$ in the [other raw partition](fixed-even-raw-composite-eleven-factor-partition.md). For rank 4 with least angle at least $.225$, its simple simplex volume divided by the minimum reciprocal denominator gives debit $<.004338\mathcal H_N$; the corresponding angular upper at scale $10^{20}$ is $187588664954920099$. These sectors are mutually disjoint, and all are disjoint from the low-least-angle sieve deletion.
+
+Thus the total is less than $.085265+.064146+.052420+.004338+.001=.207169$ including the stated smoothing allowance. The original allowance after these cuts is greater than $.28268\mathcal H_N$. The still-unproved $.280$ upper now only concerns true rank 2, rank 3 with least factor below $.300$, and rank 4 with least factor below $.225$, in each case with the true least factor above $N^{.1251}$. No earlier raw or midpoint charges are added to this table.
