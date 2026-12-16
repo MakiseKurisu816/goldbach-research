@@ -85,3 +85,20 @@ Omitting $p\mid Nr$ changes this by $o(1)$. On multiplying by the Mertens produc
             2\big(2\log 3-I/\lambda\big)=2.1961231\ldots .
 ~~~
 The rounded-down constant $2.19$ therefore leaves a strict margin for all the stated limits. This is an unconditional almost-prime lower bound for those rows of each fixed even target. The weights do not distinguish the two smaller composite ranks from primes; the centered true-prime correlation and the overall $0.539$ test remain open.
+
+
+## 3. What the full logarithmic divisor count cannot distinguish
+
+The bound of §1 also holds without the squarefree restriction on $q$. The same conductor identity is exact for all $q$ when $k>D$. In regrouping induced characters one uses $\varphi(ds)\ge\varphi(d)\varphi(s)$ and $\tau(ds)\le\tau(d)\tau(s)$, so the same harmonic upper bound for the coefficients holds. This variant lets one keep small **prime powers**, not just primes.
+
+Let $U_*=\sqrt N/L^B$ with the logarithmic reserve chosen for the desired row error. For any uniform bounded-variation central weight $F_r(k)$, apply the bound to $\Lambda(d)$ for $d\le U_*$ and use $\sum_{d\mid m}\Lambda(d)=\log m$. This gives in the weighted row norm, up to $o(H)$,
+~~~math
+ \sum_{k\ {\rm prime}} F_r(k)
+         \frac{\sum_{d\mid m,\ d>U_*}\Lambda(d)}{\log m}
+   =
+ \sum_{k\ {\rm prime}} F_r(k)
+       \left(1-\frac{1}{\log m}
+                \sum_{\substack{d\le U_*\\(d,Nr)=1}}
+                              \frac{\Lambda(d)}{\varphi(d)}\right),
+~~~
+with $(k,N)=1$ and the original central conditions in both sums. For partial summation the factor $F_r(k)/\log m$ has uniform variation on the central range; $\Lambda(d)\le L$ is absorbed by the arbitrary logarithmic margin. This fully calibrates the logarithmic long-divisor weight **including prime right arguments**. At a prime $m$ its weight on the left side of this identity is exactly one. Consequently changing that statistic to count only composite right arguments subtracts the original genuine prime-pair term, not a negligible correction. Proper long powers may be discarded as in the two-sided note, but this does not remove the prime term. This is why the square-root divisibility estimate and the explicit Type I center do not by themselves resolve the signed comparison for prime $m$.
