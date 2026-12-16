@@ -545,3 +545,20 @@ For a real horizontal twist $\alpha$ on a block, take the $t$ sum against $e(\al
 Dividing by $L_r$ and allowing $K$ modes costs $N^{o(1)}K(V+D^2\sqrt R)$ per row block.
 
 For ordinary $k$ only $N^{o(1)}V$ rows are active, because for each $v$ the nonzero integer $\Theta-kv$ has divisor-boundedly many literal row primes. The projected term stays on this active lattice. Therefore Cauchy across the **active rows at that $k$**, followed by the weighted row-block estimates, proves the first term of the normalized square bound. The weights of the successive $t$ blocks are summable uniformly in $r$. At exceptional divisors $k$ with $\Theta-kv=0$, the unnormalized horizontal transform of each row is bounded by $O(N^{o(1)}D)$, just by the centered single-progression estimate. Taking the reconstructed value at an exceptional $k$ costs at most $O(N^{o(1)}KD)$ per row even without using the inverse DFT normalization. There are $N^{o(1)}$ such integers, which gives the separate last term in the bound. This argument does not impose any affine approximation or smoothness on how the projected coefficients depend on the active cofactor.
+
+
+### Factor-sensitive strengthening of the horizontal strip
+
+For the nonzero $r$ modes in the preceding proof the incomplete exponential has the form $e_q(a\bar v)$ with $q=rde$ squarefree and $(a,q)=1$. In addition to the original completion estimate, apply [Irving, Theorem 1.3](https://arxiv.org/pdf/1403.8031#page=3), with two differencing factors in the order $q_0=r,\ q_1=d,\ q_2=e$ and interval length at most $O(V)$. Partial summation includes the fixed smooth $v$ weight. The theorem supplies, up to $N^{o(1)}$, the four terms
+~~~math
+ V^{1/2}e^{1/2},\qquad
+ V^{1/4}q^{1/4}d^{1/4},\qquad
+ V^{1/4}q^{1/4}r^{1/8},\qquad
+ q^{1/2}r^{-1/8}.
+~~~
+Their nominal exponents in the box are respectively $.295,.345,.34875,.34375$. The zero $r$ mode is still estimated separately modulo $de$ and is smaller. Therefore the earlier completion cost $\sqrt R D=N^{.395+o(1)}$ per pair of distinct short primes can be replaced by $N^{.34875+o(1)}$. At smaller $V$ from $h$, the exponent upper bound stays valid while the final comparison loses at most the small $h$ reserve. The normalized aggregate projection estimate becomes
+~~~math
+         N^{o(1)}K\left(\frac1D+\frac{N^{.34875}}{V}\right)
+                 +N^{o(1)}\frac{K^2 A^2}{BV^2}.
+~~~
+In particular the horizontal strip can safely contain $K=N^{.04}$ adaptive modes on every row block, with unrestricted cofactor profiles as in the preceding statement. This improves the small strip, not the whole set of $L_r\asymp N^{.19}$ modes.
