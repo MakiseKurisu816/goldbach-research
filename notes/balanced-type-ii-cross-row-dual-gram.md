@@ -562,3 +562,45 @@ Their nominal exponents in the box are respectively $.295,.345,.34875,.34375$. T
                  +N^{o(1)}\frac{K^2 A^2}{BV^2}.
 ~~~
 In particular the horizontal strip can safely contain $K=N^{.04}$ adaptive modes on every row block, with unrestricted cofactor profiles as in the preceding statement. This improves the small strip, not the whole set of $L_r\asymp N^{.19}$ modes.
+
+
+### Averaging the coupled determinants over the actual row labels
+
+For the same horizontal projection the pairwise short-sum bound can be replaced by a joint average across the actual row labels. Write $Q=RD^2$. The stronger normalized square bound is
+~~~math
+          N^{o(1)}K\left(\frac1D+\sqrt{\frac D V+\frac{D V}{Q}}\right)
+                +N^{o(1)}\frac{K^2 A^2}{BV^2}.
+~~~
+In particular $K=N^{.09}$ is permitted on the representative box with sufficiently small reserves. The result still permits arbitrary dependence on $v$ in the projected coefficients, and a different set of modes on each row and block.
+
+First replace a sharp horizontal sum on a block by a smooth envelope of length $O(D)$ equal to one there, integrating the sharp interval's Fourier polynomial against shifted twists. That polynomial has logarithmic $\ell^1$ norm. Triangle in the cofactor $\ell^2$ norm permits taking the maximum smooth twist independently for each row; the bound below is uniform in that choice. In the $d,e$ cross term for a common smooth twist, rapid decay of the horizontal transforms restricts the two indices $h,h'$ to lifts within $N^\epsilon$ of the respective common twist times $d,e$. The normalized transforms are $O(1)$; the chosen twist and block offsets give scalars independent of $v$. Thus the determinant $j=he-h'd$ is nonzero and $|j|\ll D N^\epsilon$. Nonvanishing follows by reducing modulo $d$, since $d,e$ are distinct primes and $h$ is a nonzero residue at $d$. Each pair $(q,j)$ with $q=rde\asymp Q$ has $N^{o(1)}$ multiplicity up to the arbitrarily small truncation reserves: the prime factorization identifies the factors up to their order, and $j$ determines both residues $h\bmod d$ and $h'\bmod e$.
+
+The coupled phase in $v$ is exactly
+~~~math
+                      e_q(j\Theta\bar v)\,e(-j k_0(v)/q).
+~~~
+Indeed the two inverse phases on $d,e$ combine on $de$, and reciprocity between $r$ and $de$ converts the $k_0(v)$ phase to its $r$ component plus the displayed archimedean term, using $k_0(v)\equiv\Theta\bar v\bmod r$. The final factor is $1+O(N^\epsilon/D)$ since $0\le k_0(v)<r$. Taking its error absolutely costs at most $N^{O(\epsilon)+o(1)}QV/D$ over all label and frequency pairs. No cancellation in the offset is assumed.
+
+For the remaining phase use reciprocity between $q$ and $v$ to write the common sum as
+~~~math
+ S(q,j)=\sum_{(v,q)=1} W(v/V)^2\,
+                     e_v(-j\Theta\bar q)\,e(j\Theta/(qv)).
+~~~
+If the original smooth cofactor weight is complex, interpret $W(v/V)^2$ here as its absolute square. For each fixed nonzero $j$ in the stated range,
+~~~math
+                \sum_{q\asymp Q}|S(q,j)|^2
+                          \ll N^{O(\epsilon)+o(1)}(QV+V^3).
+~~~
+To prove this, expand the square and write $v=gx,w=gy$ with $(x,y)=1$, $l=[v,w]=gxy$ and $J=j\Theta$. The exact mask is $(q,l)=1$; there is no need to impose $(q,N)=1$ in this enlarged sum. The inverse phase is $e_l(J(x-y)\bar q)$ (a reversal of sign is immaterial), and the remaining smooth factor in $q$ has total variation $O(N^{O(\epsilon)})$, since $D\Theta/(QV)\asymp1$. Complete periods of the inverse phase give the Ramanujan bound and the remainder uses the composite-modulus [Estermann bound](https://doi.org/10.1112/S0025579300002187) by completion. With $C=J(x-y)$ the result is
+~~~math
+    N^{O(\epsilon)+o(1)}
+              \left(Q\frac{(l,C)}{l}+\sqrt{l(l,C)}\right).
+~~~
+Here $(l,C)\le g(x,J)(y,J)$ by coprimality. For fixed $g$, use $x,y\asymp V/g$ and the elementary estimate $\sum_{x\asymp X}(x,J)\ll X N^{o(1)}$ (expand over divisors of $J$ and count positive multiples). The first term summed over $x,y$ is $O(QN^{o(1)})$ per $g$; the second is $O(V(V/g)^2N^{o(1)})$. Summing $g$ gives the claimed bound, including the diagonal. The enlargement from actual factorized $q$ to all integers $q\asymp Q$ is applied only after squaring absolute values.
+
+Cauchy across the actual labels and index pairs, of total count at most $Q N^{O(\epsilon)+o(1)}$, and then the last bound summed over the possible $j$ give a total cross contribution at most
+~~~math
+           Q N^{O(\epsilon)+o(1)}
+                       \sqrt{D V+D V^3/Q}.
+~~~
+This controls the sum of squared horizontal energies across all rows, not merely a typical row. The equal-$d$ contribution remains $O(R D V N^{o(1)})$. Divide by the horizontal block length $\asymp D$, multiply by $K$, and use the active-row Cauchy bound and exceptional-divisor treatment from the preceding proof. After normalization by $BV^2$ this gives the displayed estimate (the offset error and diagonal fit the $1/D$ term). The two terms under the square root have nominal exponents $-.21$ and $-.20$. The proof retains the true cofactor and all actual sign factors, using no averaging in the target. It does not control the entire horizontal range of length $\asymp N^{.19}$.
