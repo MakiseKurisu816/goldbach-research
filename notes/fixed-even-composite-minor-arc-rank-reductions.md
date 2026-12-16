@@ -76,3 +76,16 @@ Thus $.998(B_w-C_2-C_3)>.406$; a uniform upper bound $.40\mathcal H_N$ on the **
 ### Optional removal of the near-square semiprimes
 
 In the two-rank test, the rank-two part with smaller exponent $u\in[.49,.5]$ has weight exactly 1. Its angular mass is $\log(.51/.49)$. [Liu–Park–Song's product-of-primes Bombieri–Vinogradov theorem](https://people.math.harvard.edu/~pspark/boundedgaps.pdf#page=9) on the literal two-prime boxes, followed by an ordinary upper sieve for the actual complementary prime at level exponent $.4999$, bounds its full coefficient by $.998(2/.4999)\log(.51/.49)+o(1)$. The major coefficient of this same sector is $.998\log(.51/.49)$ with the usual arbitrarily small truncation error. Thus its signed minor contribution is less than $.120\,\mathcal H_N$. In place of the $.40$ bound above, it suffices to prove $.280\,\mathcal H_N$ for actual rank 3 together with actual rank 2 whose smaller prime is below $N^{.49}$. The removed terms are actual semiprimes; this does not use a parity model or an average over even targets.
+
+### Positive inputs and the two actual product channels
+
+The same numerical allowances hold with the low-rank weight replaced by $w_+(m)=\max(w(m),0)$. Rank 2 has positive weight. A negative rank 3 on the angular simplex requires exactly two marked coordinates with sum $s<1-2b=.211$ and one large coordinate above $.789$. Its total absolute angular coefficient is
+~~~math
+ \int_{2a}^{1-2b}
+       \frac{1-2b-s}{4b-1}
+       \frac{\log((s-a)/a)}{s(1-s)}\,ds
+       <.0022 .
+~~~
+The bound follows from $\log((s-a)/a)\le\log(.122/.089)$ and $s(1-s)\ge .178(1-.178)$. The exact radial slice changes this boundary by $O(1/L)$. Replacing $w$ by $w_+$ only increases the actual upper count and raises its normalized major coefficient by less than $.0022$ up to the vanishing and truncation errors. There is still room for the stated $.40$ allowance (or $.280$ after the near-square deletion), since the directed initial gap times $.998$ exceeds $.406$.
+
+After that near-square deletion the surviving rank 2 has a unique prime above $\sqrt N$ for large $N$. Combine it with the rank-three terms having a prime $q>\sqrt N$: write $m=qv$, where $v$ is a genuine prime or a squarefree product of two genuine primes and $v<\sqrt N$. The weight depends only on the prime factors of $v$, because $q>N^b$. This is one joint prime/product input with the same central restriction. The other channel consists only of true triples with largest literal prime $q\le\sqrt N$ and the product of the two smaller primes as cofactor, of size at least $.001\sqrt N$. No prime-pair summand appears in either channel. Applying separate absolute bounds to the two Fourier norms is not expected to reach the required signed scale: already the actual semiprime input has a positive-measure angular box, so its squared Fourier $L^2$ norm is of order $N/L$ (as for the actual prime input); the polylogarithmic major arcs occupy only $O(N\log L/L^2)$ of either squared norm by their major-arc factors and Plancherel. Thus the product of the two minor-arc norms is still of order $N/L$, not $\mathcal H_N$.
