@@ -455,3 +455,26 @@ Indeed each $d,v$ yields one residue class modulo $rd\asymp B$ and so has weight
                 \|T\|^2\ll \frac{BV^2}{R(\log N)^2}.
 ~~~
 The exceptional divisors contribute at most $N^{o(1)}RD^2$ to the squared Hilbert–Schmidt norm, which is smaller by a power than the displayed bound; tails are negligible. Finally a bounded row vector has squared norm $O(R/\log N)$ because the rows themselves are prime. Hence $\|T\varepsilon\|^2/(BV^2)\ll(\log N)^{-3}$ for $|\varepsilon_r|\le1$ in this bounded box. Prime sparsity in each application is accounted for separately; in particular the row count is used only once after the operator norm bound. This is a logarithmic local upper, not a power saving for arbitrary coherent directions or an estimate of the full far variance.
+
+
+## Exceptional output must be spread in both position and frequency
+
+Any exceptional row eigenvector at the power-scale threshold is also constrained on the **output** side. In particular neither concentrating on a small set of switched integers nor on a small set of additive frequencies can account for its norm. The estimates are uniform in the target and do not require the eigenvectors to be selected independently of it.
+
+Take a unit eigenvector $a$ of $T^*T$ with eigenvalue $\lambda\ge BV^2/R$, and normalize its output as $Z=Ta/\sqrt\lambda$. The previously proved row bound gives $\max_r|a_r|\ll N^{o(1)}/\sqrt R$. At ordinary polynomially bounded $k$, the absolute column sum is at most $N^{o(1)}V$, by the actual incidence/divisor argument above (or by the stronger prime-box Schur calculation for bounded weights). Thus $|Z(k,u)|\ll N^{o(1)}/\sqrt B$ pointwise at regular $k$, uniformly in $u$. At exceptional signed divisors $k$ allowing $\Theta=kv$, use $\sum_r|a_r|\ll\sqrt R$ and the pointwise row bound $N^{o(1)}D$. Their total normalized weighted square is at most $N^{o(1)}A^2/(BV^2)$, a power saving. Tails beyond a sufficiently large polynomial cutoff are negligible as before. Thus any set of at most $B N^{-\eta}$ positions for fixed $\eta>0$ captures a power-saving portion of the weighted output norm, even if the positions are chosen separately at each $u$.
+
+For the additive-frequency constraint, let $I$ be an integer interval of length comparable to $B$. If $\alpha$ is any real number, then
+~~~math
+            \left|\sum_{k\in I} e(\alpha k)(Ta)(k,u)\right|
+                      \ll N^{o(1)} B\sqrt{D}\,\|a\|_2 .
+~~~
+Indeed each exact numerator of the primitive $X_{rd}$ has normalized Fourier coefficient $O(N^{o(1)}A^{-1/2})$. Its incidence coefficient is the incomplete unit inverse sum in $v$, divided by $rd$, and the smooth completion and [Weil bound](https://doi.org/10.1073/pnas.34.5.204) give the claim. The centered unit mask adds only $\rho_{rd}/(rd)$ on unit numerators by the Ramanujan formula. For a full period of candidate Fourier indices the geometric-series window bounds sum to $O(B\log N)$, uniformly in $\alpha$ and the location of $I$, since $rd\asymp B$. Now sum the resulting $N^{o(1)}B/\sqrt A$ per label, over $O(D)$ labels per row and with $\sum_r|a_r|\le \sqrt R\|a\|_2$; this yields the displayed estimate. A smooth window on the same length gives the same bound.
+
+On the orthonormal discrete Fourier basis of $I$, divide this bound by $\sqrt{|I|}\sqrt\lambda$. Every coefficient of the normalized exceptional output is at most $N^{o(1)}\sqrt A/V$. Consequently any $L$ Fourier modes on a block capture at most $N^{o(1)}L A/V^2$ of its normalized squared output. This is a power saving for $L\le N^{.19}$ with sufficiently small primitive reserves, since the nominal critical exponent in $V^2/A$ is $.20$. The modes may depend on the target, $u$, and the output, as the coefficient bound was uniform. This is an assertion for common Fourier modes of the summed output, not for unrelated filters inserted before summing each row. Weighted blocks and the $u$ integral can be summed using the summable weights of the operator.
+
+The switched kernel itself only compares nearby frequencies in a precise band. In its formula change variables to $y=t e^{-z}$, obtaining
+~~~math
+                  \mathcal K(x,z)
+                  =\int \widehat W(y)\chi(y e^z)e(xy)\,dy .
+~~~
+The label cutoff in $z$ is compact, and $\chi$ is supported away from zero. Hence the Fourier support in $x$ of $K(x,u)$ lies in a fixed annulus $0<c_0\le |y|\le C_0<\infty$ for every $u$. On summing all integer $k$, Poisson shows that a product of additive frequencies $\alpha,\beta$ can contribute only when $c_0/B\le \|\alpha+\beta\|\le C_0/B$ for large $B$, where the norm is distance to an integer (with conjugate conventions this is a difference). In particular exact coincident frequencies in the conjugated product are annihilated by the kernel. This does not bound products of two broad outputs with many such neighboring frequencies; their joint cancellation is still the missing estimate.
