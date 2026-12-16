@@ -45,3 +45,20 @@ This is $O_A(L^{-A})$ uniformly on the retained polynomial prefix range. One way
 The remaining literal $R$ harmonic sum is bounded by fixed log powers, and $\sum_v X$ costs at most another harmonic factor; the signed scalar prefix therefore makes the total $o(\mathcal H_N)$. No auxiliary right roughness mask on the free variable is needed for this branch. Right prime powers incurred by substituting the normalized prime input are negligible on the original polynomial angular scales.
 
 This is an actual mirror **long-right subbranch** estimate. It works with the full true one- or two-prime background $R$ in the indicated range and no factorable-modulus condition on the long signed $w$. The right-short placements and the rest of the mirror orientation remain. Even if the full mirror were eventually controlled, the odd zero-core prime-exclusion benchmark in the combined problem would still have to be addressed.
+
+## 3. The free-slot threshold can be separated from the right angular cell
+
+In fact one need not take the right free cutoff so close to the actual $q$ cell or keep every $d$ below the first literal prime. Here is the uniformly larger parameter range. Let $v\le N^{a_0}$, and let $s_{\min}$ be the lower exponent in the actual largest right prime cell. Take any fixed $\tau$ with
+~~~math
+ \tfrac12+\tfrac12 a_0<\tau<s_{\min}
+~~~
+with strict margins, and define the right long component by $T_q=N^\tau$. The signed rough BV proof in section 1 works up to any fixed-power gap below $\sqrt X$, with $X\asymp N/v$. The exact modulus support now satisfies
+~~~math
+ Rd\le Rq/N^\tau\le N^{1-\tau}
+       <N^{(1-a_0)/2}\le\sqrt{N/v}.
+~~~
+Even if the modulus itself is allowed outside this inequality in the formal principal scalar sum, that inequality is forced at every supported radial point by the same condition $d\le q(w)/T_q$. Thus interval endpoints still separate as before. The modulus comparison remains valid for the full literal one- or two-prime background $R$ in this range.
+
+If $d$ and $R$ share a prime, use
+$1/\varphi(Rd)=[1/\varphi(R)\varphi(d)]\prod_{p\mid(d,R)}(1-1/p)$
+rather than exact factorization. Replacing this product by 1 in the principal scalar prefix costs at most $L^C\sum_{p\mid R}1/p$ times its common $1/\varphi(R)$ factor: bound the harmonic $d$ sum absolutely. Every true prime factor of $R$ exceeds $N^{.115}$, hence this cost is power-small. The same uniform signed prefix over $(d,Nv)=1$ gives arbitrary log savings since $q(w)/T_q\ge N^{s_{\min}-\tau}$. All congruence and unit restrictions of section 2 still apply. For example, in the range $v\le N^{.18}$ and largest right exponent at least $.600$, the proof covers the entire long component with free cutoff exponent $.592$, without requiring any upper bound on the size of the particular retained long divisor beyond $d\le q/T_q$. This is still a right-long estimate only.
