@@ -783,3 +783,28 @@ The enlargement to arbitrary $q$ is only in the nonnegative second moment; the a
                          \sqrt{\frac{D}{sV}+\frac{DV}{Q_0}}\right)^{1/2}.
 ~~~
 The nominal saving is at least $.05$ before the small reserves. Summing over the ordered $(a,c)$ with $a,c\le Y=N^{.02}$ costs at most $N^{.04}$ for the actual short-factor piece. Its exact centers still use the harmonic Möbius estimate and only the reciprocal $(ac)^{-1}$ sum. Consequently both factors in the surviving $M_1*M_1*\mathbf1$ term may now be required to exceed $N^{.02}$, with a power-saving error for the physical centered estimate and negligible centers. The residual bilinear arithmetic weight remains unresolved.
+
+
+## Reduce the remaining outer weight to a genuine balanced bilinear estimate
+
+One can force both sides of an exact bilinear grouping of the outer weight to be at least $N^{.048}$ in this physical rectangle. This is stronger than merely requiring two marked factors to exceed $N^{.02}$: it identifies a balanced estimate whose proof would suffice here and removes the unbalanced tuples rather than assuming cancellation for them.
+
+First, the preceding uniform divisibility estimate is valid for $s\le N^{.048}$ as written. In its proof with $G=N^{.10}$ the only required frequency-length inequality is $s N^\kappa < D/G$ by a fixed margin, and the coprimality of $s$ with the actual moduli follows from $s\mid b$. Neither changes at this enlarged endpoint. The nominal uniform saving in the centered row norm is still $.05$. Therefore one may sum that estimate over all $s<P=N^{.048}$ with arbitrary divisor-bounded coefficients, paying at most $P N^{o(1)}$. The corresponding exact progression centers can again be removed with the harmonic Möbius bound on the inner $d$ sum, because the center weights are proportional to $1/s$ and the reciprocal sum of the fixed-order divisor function grows only by a fixed logarithmic power.
+
+To obtain the bilinear grouping, use a finite convolution identity. Put $Y_0=N^{.04}$, $M_0(n)=\mu(n)1_{n\le Y_0}$, let $\mathbf1$ denote the constant-one arithmetic function, and let $\delta_1$ denote the Dirichlet-convolution identity. For a fixed integer $J=17$, the function $\delta_1-M_0*\mathbf1=(\mu-M_0)*\mathbf1$ vanishes up through $Y_0$, so its $J$th convolution power vanishes up through $Y_0^J$. Multiplying by $\mu$ and expanding gives, on the entire outer dyad $b\asymp B$,
+~~~math
+        \mu(b)=\sum_{j=1}^{J}(-1)^{j-1}\binom{J}{j}
+                       (M_0^{*j}*\mathbf1^{*(j-1)})(b).
+~~~
+The support condition holds with room because $Y_0^J=N^{.68}$, whereas the rectangle has $B\asymp N^{.60}$. The formula includes the true signed weights and introduces only finitely many tuple shapes.
+
+In one such tuple, call an unweighted variable long if its complementary product is $<P$. There is at most one: if two variables exceeded $b/P$, their product alone would exceed $b$ since $P^2<b$. No marked $M_0$ variable can be long, because its size is at most $Y_0$. For each possible long slot, collect the signed multiplicative tuples of the remaining variables into the coefficient of $s<P$. This coefficient is bounded by a fixed-order divisor function. The long variable is an unrestricted positive integer in the resulting identity $s\mid b$, and the finite convolution weights do not depend on it. Thus the preceding uniform progression estimate and exact-center argument remove all such tuples, with a power-saving centered error and negligible centers.
+
+For every remaining tuple use a deterministic partition into two groups as follows. If some variable is at least $P$, take the first such variable in the fixed tuple order for the first group and take all other variables for the other group. Enforce that the other product is at least $P$; this is exactly the exclusion of the unique long slot, if there was one. Indeed a long slot would be the only variable at least $P$. The restrictions on the earlier variables being $<P$ belong entirely to the other group's coefficient. If all variables are $<P$, take the first prefix with product at least $P$. Its product is $<P^2$; the complementary product exceeds $P$ since $b>P^3$. In this case the rule for the first prefix is entirely a restriction on its own group, and the remaining individual restrictions stay in the other group's coefficient. All these cases are disjoint, and there are only constantly many grouping rules.
+
+In particular, after dyadic subdivision the remaining task is an estimate for a finite combination (or with subdivisions, a fixed logarithmic number) of actual weights of the form
+~~~math
+               \sum_{\substack{m n=b\\m,n\ge P}} A(m)\,C(n),
+                          \qquad |A|,|C|\le \tau_{O(1)} ,
+~~~
+where $A,C$ are the signed tuple coefficients just described, not arbitrary independently chosen majorants substituted into the identity. Both product variables are also at most $O(B/P)$ on the dyad. A power-saving estimate for these balanced weights in the original fixed-target row sum, with the correct progression centers, would finish the outer-weight step of this box. No such estimate is derived by the convolution identity; it leaves the dense joint arithmetic rather than proving the full box or the global $.539$ bound.
