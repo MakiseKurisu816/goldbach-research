@@ -378,3 +378,35 @@ For each $r,\ell$ sum those coefficient vectors over the original $d$ divisible 
 Here the squared coefficient norm summed over $r,\ell$ is at most $N^{o(1)}V$ by the harmonic sums. Thus this portion divided by $BV^2$ costs at most $N^{o(1)}(1/V+(R L_0)^2/(BV))$. With $L_0=1$ the nominal saving is $.18$ in the mean square; more generally $L_0=N^{.085}$ saves $.01$ before the small reserves.
 
 For the original prime-$d$ switched box this permits discarding both proper denominators in the **correlation**, not just their standalone squares. The full signed incidence has weighted square at most $N^{o(1)}BV^2$: for ordinary $k$ use divisor counting on nonzero $\Theta-kv$ to bound the absolute aggregate by $N^{o(1)}V$ including centers, while the $N^{o(1)}$ exceptional divisors $k$ can cost at most $N^{o(1)}A$ each. The latter square is smaller than $BV^2$ by a power on the displayed scales. Dyadic tails can be included using the decaying kernel and the same divisor bound on polynomial ranges, with the elementary label bound beyond. Cauchy against this full norm therefore removes all terms with a proper-denominator factor in either leg at a power saving (nominally $.09$ from the $r$ projection). The dense signed correlation of the full primitive denominators $rd$ remains uncontrolled.
+
+
+## Confine the primitive mean-square obstruction to a small row subspace
+
+There is a fixed-target trace bound for the operator of the **full primitive denominators** left above. It does not give the desired operator norm, but shows that only a small-dimensional set of coherent row phases can fail the desired power saving, even with the whole dense $k$ range and the whole Mellin integral retained.
+
+On the genuine prime-$d$ subbox, remove the row multiplier $\varepsilon_r$ from the label coefficients on one leg, leaving bounded arithmetic weights $\omega_{r,d}$. Write $X^{*}_{rd}$ for the part of $X_{rd}$ with exact additive denominator $rd$. Equip the output $(k,u)$ space with the measure $(1+|k|/B)^{-2}(1+|u|)^{-P}$ times counting measure in $k$ and Lebesgue measure in $u$, for any fixed $P>1$. The linear operator in question is
+~~~math
+   (T\varepsilon)(k,u)=\sum_r\varepsilon_r T_r(k,u),\qquad
+   T_r(k,u)=\sum_d\omega_{r,d}(rd/A)^{iu}X^{*}_{rd}(k).
+~~~
+For each target, with uniform bounds in the fixed rectangle,
+~~~math
+       \sum_r\|T_r\|^2\ll BVN^{o(1)},\qquad
+       \sup_r\|T_r\|^2\ll (BV/R)N^{o(1)}.
+~~~
+These are estimates for the trace and the individual diagonals of $T^*T$, not a replacement for its largest eigenvalue.
+
+First use the full centered $X_{rd}$. For a given $k$ and literal row prime $r$, every nonzero incidence in that row has the same cofactor $v$: it lies in one residue class modulo $r$, and the positive support has length less than $r$. If $\Theta-kv\ne0$, the allowed $d$ have divisor-bounded multiplicity at that $k,v,r$. Thus for polynomially bounded $k$, the sum over $r$ of the squared absolute row incidences is bounded by $N^{o(1)}V$: after bounding the multiplicity within each row, each $v$ can belong to only divisor-boundedly many $r,d$. If $\Theta-kv=0$, there is at most one such $v$ for each $k$ and at most $N^{o(1)}$ such $k$; their exceptional total is $O(N^{o(1)}RD^2)$. The weighted $k$ count of all ordinary $k$ is $O(B)$, with negligible tails if the polynomial cutoff is taken sufficiently large. The centers cost $O(N^{o(1)}B V^2/R)$ in trace, since the centered density on one row is pointwise $O(N^{o(1)}V/R)$. Both extra terms fit in $BV N^{o(1)}$.
+
+For the individual diagonal, at each fixed $r,d,v$ the weighted $k$ count of its unit congruence class modulo $rd\asymp B$ is $O(1)$. Except for the exact-divisor exceptions, within each row the sum of squared incidences is bounded by divisor multiplicity times the number of incidences, giving $O(D V N^{o(1)})$. In the exceptional terms the cost for that row is $O(D^2 N^{o(1)})$, and the density term costs $O(B V^2/R^2)$ up to $N^{o(1)}$. Both are smaller than $BV/R\asymp DV$ on this box.
+
+Finally pass to the primitive part $X^*_{rd}$ by subtracting the two proper projections already established. The $d$ projection is negligible pointwise. For the $r$ projection, the coefficient-vector estimate on a fixed row from the previous section gives squared norm $O(N^{o(1)}V/r)$ in its normalized Fourier coefficients. Across the weighted $k$ range it therefore costs $O(N^{o(1)} BV/r)$ (sum periods of length $r$), both per row and after summing over rows. The zero projection was already zero. All these bounds are uniform in $u$ and may be integrated with the indicated weight.
+
+Let $E_J$ be the span of eigenvectors for the largest $J$ eigenvalues of $T^*T$, or all of row space if its dimension is smaller. On its orthogonal complement,
+~~~math
+       \frac{\|T\varepsilon\|^2}{BV^2}
+          \ll \frac{N^{o(1)}}{V(J+1)}\,\|\varepsilon\|_{\ell^2}^2 .
+~~~
+This follows by bounding the next eigenvalue by the trace divided by $J+1$. The bound refers to a **single** subspace for the full integrated $(k,u)$ statistic at that target, not a separately chosen subspace for each frequency. In particular, for $|\varepsilon_r|\le1$, the complement contributes at most $N^{o(1)}R/(V(J+1))$, a power saving for $J=\lceil N^{.02}\rceil$ when the $h$ reserve is sufficiently small. For two legs take the sum of the two exceptional subspaces. Projecting an arbitrary row vector onto their common orthogonal complement retains its $\ell^2$ bound, whether or not the projected vector still has bounded individual entries.
+
+There is also a delocalization constraint: for a unit eigenvector with eigenvalue $\lambda\ge BV^2/R$, the diagonal estimate gives $|\varepsilon_r|^2\le N^{o(1)}/V$ on every row, since $(T^*T)_{rr}\ge\lambda|\varepsilon_r|^2$. Thus a large direction cannot arise from a few individual rows. Neither this constraint nor the dimension bound excludes large coherent directions, which are still allowed by the dual row norm. It remains necessary to control them at each true target; no averaging in the even target has been taken.
