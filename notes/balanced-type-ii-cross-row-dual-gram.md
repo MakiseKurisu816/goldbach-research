@@ -976,3 +976,46 @@ After these steps the exact expression is a pairing of two linear row maps into 
           \ll N^{o(1)}\,\frac{LU^2}{R}.
 ~~~
 Here $U=MV>R$ by a fixed margin on the balanced dyads. The Mellin factors have modulus one and the single integrated norm accounts for all $g,\ell$ at once. It follows that outside the top $J$ singular directions the normalized square for $\|\varepsilon\|_2^2\ll R$ is $O(N^{o(1)}/(J+1))$. This is a restriction on the actual dense bilinear obstruction, not a claim that it vanishes. Proving the signed pairing small on these coherent directions, and handling the relevant complementary nonunit sectors, remain separate necessary steps.
+
+
+## Exact dilation to linear primitive families with the short-factor unit mask retained
+
+The balanced primitive physical operator above can be compared directly to the earlier single-cofactor (linear) primitive operators. In the unit band, the two actual shorter factors do not by themselves create a new large loss in the Hilbert norm: after an exact divisor splitting of their masks, passage from the linear scale $B$ to the product scale $L$ costs exactly the expected factor $M$ in the squared norm. This does not imply power saving unless the corresponding signed **linear** coherent operators are controlled.
+
+Fix $g$, put $d=g f$, $c=r f$, and consider $k$ with $(k,g)=1$. At a unit $m\bmod g$, put $b=km$. The $g$ part of the incidence becomes $b v\equiv\Theta\bmod g$. For a linear function of $b$, let $P_{c,g}(b)$ be the exact additive denominator-$c$ projection, in the $c$ coordinate at fixed $b\bmod g$, of the smooth weighted cofactor incidence
+~~~math
+     (v,gc)=1,\qquad b v\equiv\Theta\bmod g,\qquad
+                                         b v\equiv\Theta\bmod c .
+~~~
+Multiplication by a unit modulo $c$ commutes with the exact additive projection; the condition modulo $g$ is fixed during that projection. Consequently the true product incidence has primitive projection exactly
+~~~math
+      \sum_{\substack{m\asymp M\\ (m,gc)=1}} A_m\,P_{c,g}(km).
+~~~
+This equality does not replace the arithmetic weight in $m$ by a smooth one.
+
+Here one may open $(m,c)=1$ without leaving a label-dependent unit mask on $m$. In this range $m<r$, so only divisors $h\mid(f,m)$ arise. Expand the unit indicator by Möbius inversion. If $h\mid m$, then $h\mid b$ and CRT for the normalized primitive kernel gives
+~~~math
+       P_{c,g}(b)=\frac{\mu(h)}h\,P^{[h]}_{c/h,g}(b).
+~~~
+On the right the original additional cofactor mask $(v,h)=1$ is retained. To verify the identity for an individual cofactor, the normalized projector of a point at $b_0=\Theta\bar v\bmod c$ is $c_c(b-b_0)/c$, where $c_c$ denotes a Ramanujan sum. At every prime of $h$, the difference $b-b_0$ is a unit, so the local Ramanujan factor is $-1$. The remaining factors are exactly the projector modulo $c/h$. Multiplication by the mask coefficient $\mu(h)$ cancels this extra sign. Therefore the exact product projection is
+~~~math
+         \sum_{h\mid f}\frac1h
+             \sum_{\substack{m\asymp M\\h\mid m,\ (m,g)=1}}
+                        A_m\,P^{[h]}_{c/h,g}(km).
+~~~
+There is no remaining condition $(m/h,f/h)=1$ in this formula. The original $\mu(gf)$ in the label coefficient is unchanged. Restrictions such as $\ell\mid f$ from opening the coprimality of two labels can simply stay in their respective linear label families.
+
+For each such family define the dilation on a linear sum $F(b)$ by
+~~~math
+      \mathcal D_h F(k)=
+                  \sum_{\substack{m\asymp M\\h\mid m,\ (m,g)=1}}
+                                                  A_m F(km).
+~~~
+For $k\ne0$ its weighted norm on the $L$ scale is bounded by
+~~~math
+             \|\mathcal D_h F\|_{\ell^2_L}^2
+                     \ll N^{o(1)}(M/h)\|F\|_{\ell^2_B}^2 .
+~~~
+Indeed apply Cauchy over $O(M/h)$ choices of $m$, then count the representations $b=km$ with divisor multiplicity. The weights $(1+|k|/L)^{-P}$ and $(1+|b|/B)^{-P}$ are comparable on the actual dyads. The same proof works inside the integrated output norm if a Mellin variable is present. Since $LU^2\asymp M B V^2$, this introduces no loss in the normalized exponent. Together with the coefficient $1/h$ the norm factor is summable as $\sum_{h\ge1}h^{-3/2}$. A Mellin phase indexed by $rf$ may be written as the phase for $rf/h$ times a scalar depending on $h$ and the Mellin variable; it has no effect on the estimate.
+
+For clarity, large $h$ may be truncated without making a linear spectral assumption. For ordinary $k$ the projection count in the preceding section, now with reduced labels $f/h$ and the extra cofactor mask, bounds the total absolute linear incidence by $N^{o(1)}V/g$ at each $b=km$ with the exact-zero cofactor excluded. Hence after $1/h$ and the $O(M/h)$ multiples of $h$, the aggregate tail $h>H$ is $N^{o(1)}U/(gH)$. When $k$ divides $\Theta$, that exact-zero cofactor requires $m\mid\Theta/k$; there are only divisor-boundedly many such $(k,m)$ and their total contribution to the pairing is power-small by the same exceptional-product bound as in the preceding section. At $k=0$ the $g$-unit condition excludes it if $g>1$; at $g=1$ the pointwise primitive kernel is a unit Ramanujan value divided by $c$, costing $O(N^{o(1)}/L)$ in the normalized pairing. Thus the exact short-factor constraints are reduced to a family of linear problems with specified row and cofactor restrictions, rather than an arbitrary dilation that must be assumed to improve norms. None of these identities solves the signed linear coherent norm, which remains the shared bottleneck.
