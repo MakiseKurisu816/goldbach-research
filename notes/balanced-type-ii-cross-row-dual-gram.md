@@ -1064,3 +1064,40 @@ For the first and second terms of the theorem, respectively, the resulting dual 
        \right].
 ~~~
 For instance the first bracket before multiplying the coefficient norms uses $(J A^2/b)^{7/20}(At)^{1/4}$, and the second uses $(J A^2/b)^{3/8}(J At/b)^{1/8}$, since the two denominator scales are $At$ and $A/t$. Both terms are summed directly, not by assuming one vanishes. After the same squared summation over $g,\ell$, the divisor sums over all $t$ converge with a small reserve: in the first term $b^{.15}\le t^{.15}$ makes $t^{-1.10}$, and in the second the exponent is $-11/8$. Thus the leading exponent at the enlarged cutoff is $.67+.85(.034)=.6989$ before the factor $\sqrt M$, compared with $.70$ for $\sqrt L U$. This improves the removable short range, giving a nominal $.0011$ power saving in the operator norm, but leaves the true long cofactor frequencies.
+
+
+## A whole-band divisor formula for the signed linear operator
+
+One can avoid separating any cofactor-frequency window in the linear primitive problem. On the $g=1$ full squarefree-label rectangle, the entire switched primitive operator has an exact divisor-side formula. For a large range of the retained divisors its coefficient can moreover be replaced by an explicit density with power-small error in the output norm. This gives a rather different target for the coherent estimate than further short-frequency deletions.
+
+Use $\Theta$ as the fixed target, $k$ as the switched integer on scale $B$, and $Z=\Theta-kv$. Write $F_{rd}(k)$ for the actual linear cofactor incidence with unit mask at $rd$ and smooth cofactor weight $W_v(v/V)$. Thus it counts the class $k\equiv\Theta\bar v\bmod rd$. Let $\varepsilon_r w_r(r)$ be the row coefficient with modulus bounded, and $W_d(d/D)$ the smooth label weight. Keep $r$ prime, $(r,N)=1$, $v<r$ on the positive cofactor support, and the original $(d,N)=1$. Then the signed primitive output
+~~~math
+       \sum_r\varepsilon_r w_r(r)
+                \sum_{\substack{d\\(d,N)=1}}\mu(d)W_d(d/D)
+                                                   (\Pi_{rd}F_{rd})(k)
+~~~
+equals
+~~~math
+ \sum_{r,v}\varepsilon_r w_r(r)W_v(v/V)
+       \left(1_{r\mid Z}-\frac1r\right)
+       \sum_{\substack{t\mid Z\\(t,Nrv)=1}}
+             \mu(t) H(t;N r v t),
+ \qquad
+ H(t;Q)=\sum_{(\ell,Q)=1}\frac{\mu^2(\ell)}{\ell}W_d(t\ell/D).
+~~~
+When $Z=0$, use divisibility by every positive integer but retain the support restriction implicit in $W_d$. To prove the identity, use the exact primitive kernel $c_{rd}(k-\Theta\bar v)/(rd)$. Since $rd$ is squarefree, its local $r$ factor divided by $r$ is $1_{r\mid Z}-1/r$. Its $d$ part is $\sum_{t\mid d,\ t\mid Z}t\mu(d/t)/d$. With $d=t\ell$, multiplication by the true $\mu(d)$ gives exactly $\mu(t)\mu^2(\ell)/\ell$ with $(t,\ell)=1$. The additional cofactor unit restrictions are the displayed coprimalities. In particular this formula keeps the row-centering subtraction and the true Möbius sign on the divisors of $Z$; it is not an average over $N$.
+
+Let $C_W=\int_0^\infty W_d(y)\,dy/y$. Uniformly for polynomial-size $Q$ and $t\le D/N^\eta$ with fixed $\eta>0$,
+~~~math
+ H(t;Q)
+    =\frac{C_W}{\zeta(2)}\prod_{p\mid Q}\frac p{p+1}
+                       +O\!\left(N^{o(1)}\sqrt{t/D}\right).
+~~~
+Expand $\mu^2(\ell)=\sum_{a^2\mid\ell}\mu(a)$, then impose $(\ell,Q)=1$ by exact inclusion-exclusion. The error per square factor from smooth summation against normalized harmonic weight is $O(N^{o(1)}t/D)$; there are $O(\sqrt{D/t})$ such factors. Extending the resulting convergent $a^{-2}$ sum contributes the same error. Its main coefficient is $\varphi(Q)/Q$ times $\sum_{(a,Q)=1}\mu(a)/a^2$, which is the displayed Euler product. Equivalently, one may first count squarefree integers against the smooth weight and then use partial summation to insert $1/\ell$.
+
+For $t\le D/N^\eta$, replacing $H(t;N r v t)$ in the output by this coefficient costs at most $N^{-\eta/2+o(1)}V$ pointwise at ordinary polynomially bounded $k$, in the sense of excluding the single cofactor with $Z=0$. Indeed the remaining $t$ are divisors of a nonzero integer, while for a fixed $v$ only divisor-boundedly many genuine row primes divide $Z$ and the $1/r$ part sums harmonically. The exceptional cofactor can occur only at divisor-boundedly many $k\mid\Theta$, where elementary label counting bounds its entire output by $N^{o(1)}A$. Its contribution in a length-$B$ weighted square is therefore power-small relative to $BV^2$; the smoothed coefficient has the same elementary exceptional bound. Far polynomial tails are harmless under the switched weight. Thus a broad divisor portion of the effective linear kernel is, with power-small error, a genuine truncated signed divisor polynomial
+~~~math
+         \sum_{\substack{t\mid Z,\ t\le D/N^\eta\\(t,Nrv)=1}}
+                                    \mu(t)\prod_{p\mid t}\frac p{p+1},
+~~~
+with the common factors in front retained. Extending this polynomial to all divisors of $Z$ would give a different Euler product and is not justified. The coefficient approximation also does not cover the terminal $t$ range. Most importantly, it does not give cancellation of this truncated polynomial across different prime rows with the same $k$. That joint signed divisor correlation is a whole-band version of the missing coherent estimate.
