@@ -98,3 +98,19 @@ For reproducibility, $c_{\mathrm{ang}}$ is the sum over $1\le j\le11$ of the ord
 * Use bins $[i/G,(i+1)/G]$ with $G=2000$, $i\ge173$. Form arrays $U_i=(G/i)$ for the reciprocal upper endpoint bound, $A_i=(G/i-4)_+$ for its marked counterpart, and $B_i=U_i$ if $i\ge G/2$, otherwise zero. For lower arrays replace $i$ by $i+1$ in the reciprocals (but not in the long-bin membership test). Round outward at scale $10^{24}$; truncate convolutions after index $G$ and round outward at the same scale after each convolution.
 * For rank $j\ge2$ use the four arrays $U^{*j},\,A*U^{*(j-1)},\,B*U^{*(j-1)},\,A*B*U^{*(j-2)}$. With $H_0=(-1)^j h(j)$ and $H_1=(-1)^j h(j-1)$, their coefficients are $H_0,-jH_0,j(H_1-H_0),-j(j-1)(H_1-H_0)$. On the full-measure part of the slice there is at most one long coordinate, and the same coordinate cannot belong to both $A$ and $B$. Thus expansion of the product of the two weights gives exactly these four terms.
 * For each array at index $G-m$, $1\le m<j$, multiply by the Eulerian number $\left\langle{j-1\atop m-1}\right\rangle$ and divide the total by $j!(j-1)!G^{j-1}$. This is the volume in the first $j-1$ coordinates of the unit-bin slice at integer slice parameter $m$. Outward endpoints reverse for negative coefficients. Rounding the rank contributions outward and adding rank one gives the enclosing integers $2183138299243718938934504$ and $2298139089031139076677380$ at scale $10^{24}$.
+
+## A composite-only minor-arc version
+
+The prime input on the right can be removed **exactly** from the signed statistic. Define $F^{\rm comp}_N(m)$ to equal $W(m)H_N(m)$ on the same squarefree rough support of composite $m$ only, and put $M^{\rm comp}_N=\sum_{k\ {\rm prime}}F^{\rm comp}_N(N-k)$ on the same central interval. It contains **no prime-pair summands**. Indeed it is a finite signed sum of actual products of two through eleven prime factors on the reflected arm. On the projection-support prime terms the discarded signed coefficient was $-1$, so $M^{\rm comp}_N=M_N+G_{\rm cen}(N)$; a central prime pair automatically satisfies the roughness and omitted-divisor conditions. Therefore
+~~~math
+ G_{\rm cen}(N)\ \ge\ T_N-M_N^{\rm comp}-o(\mathcal H_N).
+~~~
+
+Removing the rank-one phase term in the proven major-arc calculation adds exactly 1 to the angular coefficient. The composite-only major-arc upper is thus $3.31\,\mathcal H_N$ for fixed sufficiently large $B$ and large $N$. Consequently the single, one-sided estimate
+~~~math
+ \Re\int_{\mathfrak m}
+        \widehat P_N(\alpha)\,\widehat F^{\rm comp}_N(\alpha)
+                       e(-N\alpha)\,d\alpha
+                   \ \le\ .45\,\mathcal H_N
+~~~
+for every sufficiently large even $N$ would give $G_{\rm cen}(N)>.024\,\mathcal H_N$ for large $N$, with no prime-pair term in that estimate's input. The $0.45$ is a sufficient target, not a bound obtained here. The minor-arc work must retain the joint fixed-target correlation of the actual first-arm prime and composite products on the other arm.
