@@ -169,3 +169,40 @@ For ranks 5–8 above $.1192$, enlarge the angular domain to lower exponent $.11
  .078307+.000112+.091525+.0005=.170444.
 ~~~
 The original $.48985$ allowance leaves more than $.319406$. In particular **$.319\mathcal H_N$ is sufficient** for the retained actual ranks 2, 3 and 4 in this partition, with least factor above $N^{.1192}$. This is a looser (more favorable) sufficient ceiling, not an achieved upper bound. It trades a slightly smaller least-angle floor for more allowance than the $.1251$ version.
+
+## 7. A refined four-rank allowance greater than $.330$
+
+For the same $.1192$ left least-angle floor as section 6, refine the total levels as follows. Use ordinary $.4999$ up to $a=.1000$. When the true right least exponent $b\le.4423$, use the levels
+~~~text
+left a in [.100,.110] : .5499
+left a in [.110,.115] : .5549
+left a in [.115,.1192]: .5574
+~~~
+Use the first (unmerged) placement of section 6 for $b\le.415$, and the merged placement for $.415<b\le.4423$. The low branch has $2d-a\le.9998$ throughout and the high branch has $b+d\le.9997$; preserve these strict reserves by taking the cap and angular slack sufficiently small. The remaining spectral walls are below their ceilings by fixed margins. For the true right least-factor intervals $(.4423,.470],(.470,.480],(.480,.490]$ use the total levels $.5297,.5197,.5097$ respectively throughout the improved left band, in the merged placement. Their second walls again satisfy $b+d\le.9997$. All other marking, lower-weight and unit arguments in sections 1, 5 and 6 are unchanged.
+
+The additional right density coefficients in those three high intervals are at most $.112,.041,.041$ respectively, from the ordinary log-odds semiprime integral in each bin (the right weight is 1). For the left side use the same conservative lower $\overline f(s)\ge\log(s-1)$. Directed bounds at scale $10^{27}$ for the four per-unit-right-density debit integrals are:
+~~~text
+low-right three levels:
+ [28741266393770317697991736, 28741312836723337832222631]
+high-right total level .5297:
+ [40629671909399387620561659, 40629718352352407754791005]
+high-right total level .5197:
+ [47384655297386426612702707, 47384701740339446746932068]
+high-right total level .5097:
+ [55452558462576190610989549, 55452604905529210745218925]
+~~~
+These numbers can be replayed with the positive $C$ series of section 4, using its general geometric tail. First use the base integral from $0$ to $.1000$. For each subsequent left cell $[a,b]$ at level $d$, add
+~~~math
+ e^{-\gamma}(1/a-1/b)
+ -\frac{2}{d}\bigl(C(d/a-3)-C(d/b-3)\bigr).
+~~~
+Use $.56145948\le e^{-\gamma}\le.561459484$, for example by the same Euler–Maclaurin formula with one more alternating correction and an even upper Taylor polynomial for the upper endpoint. Multiply the low-right upper by $2.3170475$; for the three extra high-right masses multiply each weight by the corresponding high-right upper minus the low-right lower. The resulting upper debit is $.069787$ before the Buchstab correction, which is below $.000112$ as in section 6.
+
+For the high-rank model-only part at the exact $.1192$ floor, use ordered lower-corner convolution with grid $5000$, first index $596$, and scale $10^{27}$. The resulting normalized rank 5, 6, 7 and 8 model debits, including the factor $2.3170475$ but not the radial saving $.998$, are bounded by
+~~~text
+ 86695914308196566720415409
+  2758515399645589010300578
+    11646988929689699665846
+          89725414116791800
+~~~
+at that scale. Their total is below $.089467$. With fixed sieve-smoothing and cell error below $.0004$, the sum is less than $.159766$. The raw allowance consequently stays greater than $.330084$; **$.330\mathcal H_N$ is sufficient** on the remaining actual ranks 2, 3, 4 with least exponent above $.1192$. This is a threshold on the unproved remainder, not a new achieved lower bound for the number of Goldbach representations. The three alternative partitions in this note are not added together.
