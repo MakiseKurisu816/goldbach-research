@@ -57,3 +57,27 @@ Nor can the fixed target usually be turned into a small fractional residue repre
 ### A complementary deletion with arbitrary local character at the row prime
 
 For each $h\asymp H_0$ one may discard any selected family of at most $H_0^{.37}N^{o(1)}$ characters $\chi_h$ chosen independently of $r$, even allowing **every** primitive $\chi_r$. Indeed, for each fixed $h,\chi_h$ pair the longest prime slot with the other two. Both resulting lengths are at most $N^{.64667+o(1)}\ll R^2$. Apply the ordinary primitive character large sieve over the literal row primes to each sum and use Cauchy. This costs $R^2\sqrt N\,N^{o(1)}$ before the $1/(RH_0)$ normalization. Summing over $h,\chi_h$ in the chosen family gives $N^{.5+\rho+.37\eta+o(1)}$, at most $N^{.99733+o(1)}$. In particular, when $h$ is prime, all $\chi_h$ of order at most $h^{.37}$ may be discarded: their number is at most $h^{.37}\tau(h-1)$ by cyclicity. This complements the low-order-at-$r$ deletion without any restriction on the orders at $r$ in this new sector. It still leaves dense higher-order families.
+
+
+## 4. Higher orders can also be removed when their actual families are sparse
+
+These further deletions use only the ordinary primitive multiplicative large sieve and its moment consequences. All are for the same high conductors $rh\le N^{.629}$ and the same angular region.
+
+First fix actual pairs $(r,\chi_r)$, with at most $R N^\kappa$ such pairs on the row dyad, chosen independently of $h$. The $\chi_h$ family can be unrestricted. Reverse the usual Cauchy comparison: for fixed $(r,\chi_r)$, pair the longest prime $p_3$ with $p_1p_2$ and apply the large sieve in $h$. The product length has exponent $1-z>2\eta$, since $z\le .55217$ and $\eta\le .219$. This gives error
+~~~math
+              N^{\,1+\kappa-\min(\eta,z/2)+o(1)} .
+~~~
+Indeed the large-sieve multipliers are $H_0^2+N^z$ and $N^{1-z}$, the squared coefficient masses are $N^z$ and $N^{1-z}$, and the divisor-normalized coefficient is $O(N^{o(1)}/(RH_0))$. Since $\eta>.4999-.42$, we may take $\kappa=.079$ throughout the high-conductor range. On $rh\ge N^{.60}$ we may take $\kappa=.176$ because $\eta\ge .18$ and $z/2\ge .17666\ldots$. The cyclic group modulo prime $r$ has at most $B\tau(r-1)$ characters of order at most $B$, so these include growing ranges of local character orders, with arbitrary $\chi_h$.
+
+In the reverse direction, the fixed-small-factor family's bound can be counted on an absolute $N$ scale. At each $h$ allow at most $N^\kappa$ selected characters independently of $r$. The same large-sieve calculation in $r$ gives $N^{.5+\rho+\kappa+o(1)}$, so again $\kappa=.079$ is admissible. For squarefree $h$ this removes all $\chi_h$ whose product of local orders is at most $N^{.079}$: there are only $N^{o(1)}$ possible vectors of local orders, since $\prod_{\ell\mid h}\tau(\ell-1)=N^{o(1)}$, and each vector accounts for at most the product of its orders. At the smooth cutoff of §3 each individual prime factor of $h$ is at most $N^{.07446+o(1)}$. Thus in a remaining character the product of the orders **outside any one** prime of $h$ is greater than $N^{.00454-o(1)}$.
+
+There is also a deletion where the selected families can be adaptive rather than independent across the two factors. For each fixed pair $(h,\chi_h)$ permit an arbitrary set of at most $N^{.40}$ pairs $(r,\chi_r)$ in its column, potentially a different set for every column. Pair the shortest prime slot of length $N^x$ with the other two, and apply Hölder with exponents $2j,2,(1/2-1/(2j))^{-1}$ on a column. For the short moment use the primitive large sieve on the $j$-fold Dirichlet convolution; its coefficients are divisor-bounded. The pair slot uses the ordinary second moment. After summing the columns, with the actual divisor normalization as above, the error exponent for a column size at most $N^\omega$ is
+~~~math
+ .5+\eta+\frac{\rho}{j}
+     +\frac{(jx-2\rho)_+}{2j}
+     +\frac{(1-x-2\rho)_+}{2}
+     +\left(\frac12-\frac1{2j}\right)\omega .
+~~~
+For $\omega=.40$, the substitution $\eta\le .629-\rho$ makes the expression maximal at $\rho=.41$. Use $j=6$ for $x\le .13$, $j=4$ for $.13<x\le .18$, and $j=3$ for $x>.18$. The respective upper exponents are $.99675$, $.9965$, and $.999$. Thus these fully adaptive column subsets are also power-small. This is a count of actual pairs $(r,\chi_r)$ **per** fixed $(h,\chi_h)$, not a bound on the number of characters allowed at each individual row.
+
+The density and the phase $\overline{\chi(N)}$ of the surviving character sum are still essential. No upper bound for that dense signed sum is inferred from these absolute deletions.
