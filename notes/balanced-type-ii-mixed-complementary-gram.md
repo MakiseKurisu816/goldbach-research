@@ -78,3 +78,39 @@ There are $O(D^2/G)$ pairs $(d_1,d_2)$ in the chosen dyads with such a gcd, up t
                    O\big((N+AC)^2 N^{o(1)}/G\big).
 ~~~
 All terms in the preceding zero and prime-nonunit estimates were upper bounded absolutely and those upper bounds also work with the $d$-pair support restricted to $(d_1,d_2)<G$. One can therefore use this deletion first, and those phase deletions only on the complement, without claiming commutation of a sharp projection. In the displayed example $AC$ has exponent $.95$; the remaining mixed covariance can consequently be taken between distinct left labels with small common divisor and with both dual indices nonzero and units at $r$.
+
+## 5. Arbitrarily located thin dual packets in the two-unit mixed sum
+
+The remaining Kloosterman sum has an additional useful feature: its two inverse-frequency factors can be bounded in a mean over their unit arguments, even though they have different original smooth labels. At the scales of §2 this estimates every set of at most $N^{.04}$ dual $c'$ frequencies per label pair, including sets lying entirely in the natural high-frequency range. It leaves the full two-unit term open.
+
+We first record the elementary mean-square bound used here. For $a\asymp A$ define
+~~~math
+ B_a(z)=\sum_{\substack{q\asymp Q\\(q,a)=1}}\alpha_q
+           \sum_{n\asymp F}\beta_n e_a(zn\bar q).
+~~~
+Assume the sequences are independent of $a$, bounded by fixed divisor powers, and treat positive and negative nonzero $n$ separately. Then
+~~~math
+      \sum_{a\asymp A}\sum_{z\in(\mathbb Z/a\mathbb Z)^\times}
+                    |B_a(z)|^2
+               \ll N^{o(1)}\big(A^2 QF+(QF)^2\big). 
+~~~
+To check the conductor accounting, separate $v=(n,a)$ by divisor Cauchy and write $a'=a/v$ and $n'=n/v$. The unit arguments modulo $a$ lift from $a'$ with multiplicity at most $v$. Expand $e_{a'}(zn'\bar q)$ in multiplicative characters and apply orthogonality in $z$. On conductor size $k$, the squared induced Gauss factor with this normalization is at most $N^{o(1)}v^2 k/A$. Here the standard induced Gauss formula gives modulus at most $\sqrt{k}$ for the unnormalized sum, even when the induction quotient and conductor share factors. For fixed $v$ and induction quotient $\ell'=(a/v)/k$, the extra unit masks on $q,n'$ are fixed, and the remaining unit conditions follow from the primitive character. By conjugating one coefficient sequence if needed, the product of the absolute character sums has the norm of an ordinary multiplicative convolution of length $O(QF/v)$ and squared norm $O(N^{o(1)}QF/v)$. The [multiplicative large sieve](https://doi.org/10.1112/S0025579300004708) costs $O((k^2+QF/v)QF/v)$ on a dyad of conductors. The $O(A/(vk))$ choices of $\ell'$ at that scale leave $O(N^{o(1)} QF(k^2+QF/v))$. Sum conductor dyads up to $A/v$ and then $v$ harmonically (or by $v^{-2}$ in the first term), proving the displayed bound.
+
+In the mixed Kloosterman sum expand over $x\in(\mathbb Z/L\mathbb Z)^\times$ first. The precise lifts from §1 put $s_1\Theta/\ell$ and $s_2\Theta/\ell$ on the respective inverse phases; both multipliers are units at the applicable left moduli. Thus the two independent factors are $B_{r d_1}$ and $\overline{B_{r d_2}}$ evaluated at unit multiples of $x^{-1}$, with $(Q,F)$ equal to $(U,ACU h_1/N)$ and $(V,ACV h_2/N)$, respectively. Dyadically smaller frequency lengths are allowed. The unit lifts of $x$ to each individual modulus are equidistributed, with the same multiplicity on every unit residue of that modulus. Therefore the average of the absolute product over $x$, with normalization $1/L$, is at most the product of the two unit root-mean-square norms
+~~~math
+      E_i(a)=\left(\frac1a\sum_{z\bmod a}^{*}|B_a(z)|^2\right)^{1/2}.
+~~~
+The outer test $e_L(mx)$ has modulus one. All scaled smooth factors from the original completions and the Poisson transform can be separated before this bound by Fourier expansion in their normalized variables, with the usual arbitrarily small reserve loss; no smoothness of the frequency selection is used. This includes separation from $m$ before using the triangle inequality. The arithmetic sequences within each component are independent of the left modulus.
+
+On the stated box $QF\ll A^2$ by a power for both factors. Summing $E_1(rd_1)E_2(rd_2)$ over the actual labels and rows costs at most
+~~~math
+   D\left(\sum_{r,d_1} E_1(rd_1)^2\right)^{1/2}
+    \left(\sum_{r,d_2} E_2(rd_2)^2\right)^{1/2}
+          \ll N^{o(1)+O(\gamma+\kappa)} D A^2 .
+~~~
+Here $rd_i$ has divisor-bounded multiplicity and
+$\sqrt{(UF_1)(VF_2)}\ll A N^{O(\gamma+\kappa)}$ at the natural cutoffs. With the $1/L$ already assigned to the normalized Kloosterman sum, the prefactor from §2 and Poisson is bounded by $NRC/(A^2\ell)$ up to small reserves. It follows that a packet of cardinality at most $K$ per $(r,d_1,d_2,h_1,h_2,\ell)$ costs at most
+~~~math
+              \frac{N A C K}{\ell} N^{o(1)+O(\gamma+\kappa)}
+~~~
+before summing the small primitive divisors and the divisor mask. With $A=N^{.60}$, $C=N^{.35}$ and $K=N^{.04}$, the exponent is $1.99$ up to those reserves. The proof permits arbitrary untranslated or translated packets of that cardinality and either full primitive-conductor regime. If one requires $r\nmid T$, the terms with $r\mid T$ in the corresponding packet can be subtracted using the absolute deletion in §3; likewise remove $T=0$ by §2. No multiplication by the count of all possible packets is justified; at the natural $c'$ cutoff, the full frequency length may have exponent $.44$, and remains uncontrolled.
