@@ -176,3 +176,59 @@ Now sum the square roots over the left divisor pairs by Cauchy, use $g\le G$, an
                           D^2\sqrt G\,\sqrt{F_1 U F_2 V}.
 ~~~
 The prefactor of §5 then gives $NAC\sqrt{GK}/\ell$ up to those reserves. At $K\le\ell N^{.10-\delta}$ and $G=N^{\delta/4}$, this is at most $N^{2-3\delta/8+o(1)+O(\gamma+\kappa)}/\sqrt{\ell}$, apart from fixed log-power costs. Choose the reserves smaller than the available margin and sum the divisor indices. The deletions of §2 and §3 allow the same packet to be restricted to both indices nonzero and units at $r$, using their absolute bounds on the excluded indices. The gain does not cover a union of arbitrary many such packets.
+
+## 7. A large frequency gcd on either leg allows the full dual range
+
+The last packet bound did not use any shortening of the unit modulus when an original frequency shares a divisor with its complementary left label. That shortening can be used to sum the **entire** dual $m$ range. On the concrete box of §2, after restricting to small $g=(d_1,d_2)$ as in §4, the part with
+~~~math
+             (n_1,d_1)\ge N^{.175}\quad\hbox{or}\quad
+             (n_2,d_2)\ge N^{.175}
+~~~
+is negligible, even with no cardinality restriction on $m$. This covers a particular nonprimitive frequency sector of the mixed comparison, not the fully primitive dense sector.
+
+Split both factors exactly by $v_i=(n_i,d_i)$; the original frequencies are smaller than $r$ by a power. The factor at leg $i$ now depends on its unit argument modulo $r d_i/v_i$. Let
+~~~math
+     L'=r\operatorname{lcm}(d_1/v_1,d_2/v_2),\qquad W=L/L'.
+~~~
+Then $W\ge v_1v_2/g$. The product $f$ of the two reduced factors is a function on the units modulo $L'$, extended by zero outside the units. To describe its contribution, denote by $\widehat f$ its normalized discrete Fourier transform. In the normalized sum over the units modulo $L$, the extra unit conditions from primes not dividing $L'$ can be inverted over $t\mid W$ with $(t,L')=1$. Substituting $x=t y$ gives the exact transform, up to the choice of Fourier sign,
+~~~math
+  \frac1L\sum_{x\bmod L}^{*} f(x)e_L(mx)=
+       \sum_{\substack{t\mid W,\ (t,L')=1\\W/t\mid m}}
+           \frac{\mu(t)}{t}
+                 \widehat f\big((m/(W/t))\bar t\bmod L'\big).
+~~~
+For $0<|m|\le M\ll \ell L N^\kappa/C$, each divisor has $O(Mt/W)$ eligible nonzero integers, and each frequency modulo $L'$ has multiplicity $O(1+Mt/L)\ll t N^{O(\kappa)}$ in that count. Thus Cauchy and normalized Parseval give the absolute $m$-sum at most $N^{o(1)+O(\kappa)}\sqrt{M/W}\,\|f\|_2$. This upper bound includes any bounded separated smooth weight on the natural $m$ range.
+
+For each leg let $H_{i,d_i,v_i}(z_0)$ be its conditional squared mean over arguments congruent to $z_0\bmod r$, with normalization $1/d_i$, including all such arguments rather than only the units. It is unchanged if computed on the shorter modulus with its natural normalization. Conditional CRT as in §6 bounds $\|f\|_2^2$ by $g$ times the $r^{-1}$-normalized sum of the products of the two conditional energies: the shortened complementary gcd divides $g$. Using $W\ge v_1v_2/g$, the combined bound therefore costs
+~~~math
+ \sqrt M\,g\,N^{o(1)+O(\kappa)}
+   \left(\frac1r\sum_{x_0\bmod r}^{*}
+       \frac{H_{1,d_1,v_1}(\lambda_1/x_0)}{v_1}
+       \frac{H_{2,d_2,v_2}(\lambda_2/x_0)}{v_2}\right)^{1/2}.
+~~~
+The same fixed $\lambda_i$ as in §6 are used modulo $r$.
+
+Two energy bounds suffice. On an unrestricted leg, the conditional proof of §6, keeping the gcd $v$ exact instead of summing up to $V_0$, gives
+~~~math
+ \sum_{d\asymp D}H_{i,d,v}(z_0)
+       \ll N^{o(1)+O(\kappa+\gamma)}
+             \frac{F_i^2 H_0}{D^2}\left(H_0+\frac{D^2}{v^2}\right),
+              \qquad H_0\asymp N^{O(\kappa)} Q_i D/F_i .
+~~~
+The proof uses the single reduced denominator dyad $d/v$ in the additive large sieve, so here no inequality $H_0V_0<D^2$ is needed. Summing after division by $v$ costs $D Q_i F_i+Q_i^2$ up to the reserves and logarithms. This is at most $D Q_i F_i^{\rm nat}$ in power scale, where $F_i^{\rm nat}=A/V$ or $A/U$ for the corresponding leg. This remains valid when $F_i$ is shorter than its natural scale.
+
+For the leg restricted to $v\ge Y=N^{.175}$ use the global argument of §5 instead, summing the gcd-specific bounds after division by $v$. In the normalizations above, summing over $r,d$ and the $r$-normalized unit residues costs
+~~~math
+     N^{o(1)+O(\kappa+\gamma)}
+        \left(\frac{A Q_i F_i}{Y^2}+\frac{(Q_i F_i)^2}{A Y}\right)
+         \ll N^{o(1)+O(\kappa+\gamma)}
+                     \frac{R D Q_i F_i^{\rm nat}}{Y^2}.
+~~~
+The extra weight $1/v$ gives the second power of $Y$ on the first term, and $Q_i F_i^{\rm nat}Y<A^2$ by a power makes the other term harmless. The equality of the gcd on $d$ and $rd$ uses $|n_i|<r$.
+
+Now use Cauchy over the actual rows and both tagged divisor labels $(d_i,v_i)$; there are at most $R D^2 N^{o(1)}$ pairs, since $v_i\mid d_i$. Sum the unrestricted energy at each conditional residue first, then the restricted energy globally. Before including the dual transform's $\sqrt M\,g$ factor the cost is at most $R D^2 A/Y$ up to the small reserves. With $g\le G$ and $M\ll \ell R D^2 N^\kappa/C$ the overall comparison is bounded by
+~~~math
+             N^{o(1)+O(\gamma+\kappa)}\frac{N A C}{\ell Y}
+                    \left(\frac{\ell R D^2}{C}\right)^{1/2}G .
+~~~
+At $\ell=1$ its exponent is $1.995$ before the arbitrarily small reserves and $G=N^\eta$, and the dependence on $\ell$ is decreasing. Choose those reserves within the strict margin. The condition $r\nmid T$ can be imposed by subtracting the absolute deletion of §3 (in this $r$-nonunit test the complete coefficient $T$ is fixed before grouping); the already estimated one-zero terms can likewise be removed. In the surviving fully unit high-frequency problem these large original gcds are no longer needed.
