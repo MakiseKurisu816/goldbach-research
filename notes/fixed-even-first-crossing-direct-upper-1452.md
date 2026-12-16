@@ -17,7 +17,7 @@ The verifier in [FC §4][FC] was replayed independently. The upper for the origi
 + .001000000000000000000000    fixed allowance
 =1.451486192941960603161427
 ~~~
-Thus $e+G<1.474+o(1)$. For the **different** augmented quantity $e_C=m_0-[R_\alpha-P,A]=e-[J_\alpha,A]$, the exact same identity omits the high-rank debit. Its upper is $e_C+G<1.397+o(1)$ (outward decimal $1.396562762804578977063372$). This is not another credit in the original bound. The replay checks the finite arithmetic; the analytic estimate used here is FC's first-crossing transfer.
+Thus $e+G<1.452+o(1)$. For the **different** augmented quantity $e_C=m_0-[R_\alpha-P,A]=e-[J_\alpha,A]$, the exact same identity omits the high-rank debit. Its upper is $e_C+G<1.397+o(1)$ (outward decimal $1.396562762804578977063372$). This is not another credit in the original bound. The replay checks the finite arithmetic; the analytic estimate used here is FC's first-crossing transfer.
 
 ## A sufficient threshold, not a new achieved upper
 
