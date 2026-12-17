@@ -4,6 +4,18 @@
 
 **Status: No proof of the strong Goldbach conjecture is claimed.** This log distinguishes checked intermediate results, claims in the literature, and open steps. We make no claim of priority.
 
+## 2026-12-17
+
+### 17 December: fixed-target binary Goldbach
+
+**Status:** Strong Goldbach is unproved. These are results and open criteria for each sufficiently large even target, not an average over targets.
+
+- **Short marked sieve.** The [short-mark reduction](notes/fixed-even-short-mark-unmarked-upper-criterion.md) identifies one unmarked term. The [two disjoint refunds](notes/fixed-even-short-mark-disjoint-refunds.md), [overlapping-pair refund](notes/fixed-even-marked-all-pairs-refund.md), and [signed marked calculation](notes/fixed-even-signed-mark-and-continuous-gap.md) are successive replacements, not cumulative credits. The last gives a combined lower of **2.94048682** in the fixed-target normalization.
+- **From selective grids to the continuous remainder.** The [initial dense criterion](notes/fixed-even-short-mark-dense-signed-criterion.md), [short subset deletions](notes/fixed-even-short-divisor-dense-reduction.md), [selective giant grids](notes/fixed-even-selective-giant-grid-reduction.md), [real rank-four upper](notes/fixed-even-rank-four-signed-price.md), and [shared rank-three pair budget](notes/fixed-even-rank-three-pair-grid-budget.md) lead to the [all-proper-divisor continuous phase](notes/fixed-even-all-proper-divisor-continuous-phase.md). The different masks define different remainders; their sufficient thresholds are not additive.
+- **Current continuous gap, on the same phase.** The [two-sided audit](notes/fixed-even-signed-mark-and-continuous-gap.md) gives **0.6095H** as a sufficient upper and **1.357103H** as a proved coarse upper, allowing the stated asymptotic errors. The difference, **about 0.7476H**, is a gap between bounds, not a lower bound on the phase.
+- **Actual long Möbius contributions.** The [composite-left formulation](notes/fixed-even-continuous-gap-and-long-moebius.md) isolates the sign. The [negative anchor](notes/fixed-even-long-moebius-negative-anchor.md) proves a real negative payment of at least **0.9234H** in magnitude on its specified rows. The [least-prime band audit](notes/fixed-even-long-moebius-active-least-prime-band.md) proves that the isolated middle-band target is impossible: the true signed contribution there is between **5.8424H** and **7.1914H**, so exterior cancellation is necessary.
+- **Latest coupled signed result.** The [two- and three-small-prime comparison](notes/fixed-even-coupled-two-three-small-prime-sign.md) pays for the selected actual positive two-factor rows and still leaves a net contribution below **−0.4951H**. It is a result on the selected mixed block, not a decrease of the full upper bound. The remaining joint signed upper is open.
+
 ## 2026-12-14
 
 ### Distinct-row capacities at moving roughness
