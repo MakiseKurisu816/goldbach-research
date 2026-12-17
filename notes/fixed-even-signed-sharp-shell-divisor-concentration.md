@@ -53,14 +53,14 @@ The original grouping of the sharp cutoff by mark subsets gives a multiplier $+1
 ## Completing the grouped window cancels the two-mark gain
 
 The same wall estimate applies to the whole angular window $D/s<e\le D$, of width $\nu s<\beta$, with the bounded step multiplier
-$
+$$
  B_s(e)=\sum_{\substack{a\mid s\\ ae\le D}}\mu(a).
-$
+$$
 The proof above is uniform on its finitely many subintervals. The integral in the angle of $e$ is exactly
-$
+$$
     \int_{\nu D-\nu s}^{\nu D} B_s(N^x)\,dx
        =-\sum_{a\mid s}\mu(a)\nu a .
-$
+$$
 It equals $\nu s$ for a prime mark and vanishes for each squarefree mark of rank at least two. Since the leading harmonic density of $c_N(e)$ is constant to $o(\beta')$ throughout this entire window, the actual complete grouped $\beta'$-rough-base contribution is strictly negative of order $\beta'H$ for the prime marks in our band, and $o(\beta'H)$ for the two-prime marks. In particular their positive left slice is canceled at that order elsewhere on the **same** marked support. This does not evaluate bases with intervening factors through $N^{\beta'}$ or the full residual.
 
 [debit]: https://github.com/MakiseKurisu816/goldbach-research/blob/b3945a18a79da6235eeb2edf95ea335b74d53b66/notes/fixed-even-sharp-absolute-debit-barrier.md
