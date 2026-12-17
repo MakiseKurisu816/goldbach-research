@@ -12,7 +12,7 @@ $$
 $$
 An upper of $.7811+o(1)$ on this middle contribution is sufficient for the existing $.6095$ continuous-phase criterion. It is not established here. None of the new signed bounds is subtracted from an upper already counting the relevant rows.
 
-**Later audit in §4:** the isolated $.7811H$ middle target is impossible: that genuine middle block is already larger than $2.6481H$. The sufficient implication is formally correct, but its outside payments are too weak. The proof effort must control the middle and exterior jointly, or establish a larger exterior negative payment.
+**Later audit in §§4–5:** the isolated $.7811H$ middle target is impossible: the genuine middle block is between $5.8424H$ and $7.1914H$, up to $o(H)$. The sufficient implication is formally correct, but its outside payments are too weak. The proof effort must control the middle and exterior jointly, or establish a larger exterior negative payment.
 
 ## 1. An actual signed low-least interval
 
@@ -86,6 +86,20 @@ $$
  \xi(M_2+M_3)\int_{.0677}^{.12775}\frac{dx}{x}<1.39148 .
 $$
 The integral is the genuine one-root price $1/x$, with the negative factor $x$ canceling the literal marking factor in one of the two denominators. Hence the very same middle block of §3 is at least $4.03964-1.39148>2.6481$ in the normalized count for every sufficiently large even target. In particular its isolated sufficient upper $.7811H$ cannot hold. This does not give a positive lower on the **full** continuous phase: the exterior contains additional negative mass, and it has only been priced conservatively in §2. With the current full-phase sufficient criterion, the exterior would have to supply roughly $2.04H$ or more of net negative cancellation against this certified middle lower. Separate positive caps cannot meet the old isolated target.
+
+
+## 5. A two-sided actual enclosure for the middle
+
+The lower in §4 can be strengthened by keeping the positive pair incidences on the late part. On $a/2\le x\le .12775$, the exact identity, up to the negligible radial error, is
+$$
+ T_a(m)=-x+\sum_{\substack{q\mid m,\ q>p\\\nu q\le a}}(1-\nu q),
+ \qquad p=P^-(m).
+$$
+The terms of the last sum are **incidences**, not disjoint events; retaining all of them is exact. Freeze $p,q$ and sift the quotient to $N^x$ at residual exponent $h=.499-x-y$, $y=\nu q$. For the lower, keep only cells whose residual-to-floor ratio exceeds two throughout; the lower function is at least $2e^\gamma\log(h/x-1)/(h/x)$ (exact through ratio four, and a lower thereafter by the differential equations). For the upper, use cutoff $\min(x,h/3)$ and the linear upper price $2/\min(h,3x)$, since $F$ is decreasing beyond ratio three. Below-root product BV suffices for each true pair incidence and each least-prime marginal.
+
+With the $10^{-4}$ angular mesh, retain true ordered pairs with lower ticks $i\le j$. Use $i=677,\ldots,1276$ for the positive lower and $i=677,\ldots,1277$ for the upper, $j\le1353$, and half on the diagonal. For the lower write $h_0=499000-100(i+j)$, $h_1=h_0-200$, $X=100(i+1)$ and keep $h_1>2X$. At scale $Q=10^{21}$ the lower cell is the floor of $200(9999-j)\operatorname{loglo}((h_1-X)/X)/(h_0(i+1)(j+1)f)$, $f=2$ on the diagonal and one otherwise. For the upper take the ceiling of $200Q(10000-j)/(\min(h_1,300i)ij f)$. The lower sum is greater than $1259745647814216343995/Q$ and the upper sum is $1752620868994743320919/Q$. For the negative marginal, the lower uses the one-tag lower sieve on cells $i=677,\ldots,1276$, with lower log and adverse endpoints, giving more than $.33842319790506$ before $\xi(M_2+M_3)$. Its upper uses $e^{-\gamma}F((.499-x)/x)\le 2/(.499/.12775-1)$, since the minimum ratio is between two and three, and the harmonic integral gives the upper $.957634$ after $\xi(M_2+M_3)$.
+
+The early part in §4 is between $4.03964$ and $4.09234$ by using its **same** receipts also in the upper direction. Combining all the directed bounds gives the actual middle contribution between **$5.8424H$ and $7.1914H$**, up to $o(H)$. This is not an estimate of the whole phase. It shows that the missing control is a joint balance against sizable exterior negative weight, not suppression of this middle positive mass.
 
 [Anchor]: https://github.com/MakiseKurisu816/goldbach-research/blob/8a9929b1bcc2fc8e8c1eb791471aeebc17cf3e63/notes/fixed-even-long-moebius-negative-anchor.md
 [Gap]: https://github.com/MakiseKurisu816/goldbach-research/blob/e41e3eca2924677ef0af837e0034ba43a1d6aa85/notes/fixed-even-signed-mark-and-continuous-gap.md
