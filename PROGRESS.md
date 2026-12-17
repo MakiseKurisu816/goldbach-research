@@ -6,6 +6,7 @@
 
 ## 2026-12-18
 
+- **A two-mark lower beyond the static paired sieve.** The [fixed-target Buchstab bridge](notes/fixed-even-k18-paired-buchstab-beyond-static.md) gives a genuine native-rough two-mark raw count greater than **6×10^(−25) H** on a verified subchart where the tested static two-length placements keeping both marks together have lower-sieve parameter below 2. This is an uncentered local count, not a prime-pair estimate or a change to the whole signed bound.
 - **Fixed K=18: better whole lower and sufficient threshold.** The [directed same-support replay](notes/fixed-even-k18-directed-positive-and-adverse-tail.md) improves the entire ranks 2–7 signed lower to **−5.511×10^(−6) H** and the separate adverse high-tail debit to **0.83777×10^(−6) H**. A ranks 2–7 lower of **−0.5030×10^(−6) H** would suffice, but remains open. Whole-phase upper **1.337029H**, unchanged. [Daily page](progress-pages/2026-12-18.md).
 
 ## 2026-12-17
