@@ -76,4 +76,9 @@ The above directed terms combine to
      = −0.000006199310516775516226+o(1).
 Thus a safe stated lower on the **whole fixed-K=18 ranks 2–7 term** is **−6.21×10^(−6) H+o(H)**. This is not a sum of the individually published balanced or symmetric component caps. Those pieces lie inside this support and are not charged again.
 
+There is a strictly better combination that keeps the same support. On each of the 6104 numerical right boxes, first form the three directed positive-arm bounds (positive true rough lower, prime upper and high-tail upper), and take the maximum of their difference and zero. This is valid because the actual positive-arm ranks 2–7 count on each such box is nonnegative. It is not the maximum of estimates on two different roughness floors. For each right box use the exact same left angular rows and the same directed sums of §2; price the true positive tail by .998·2 K_left s_{8:18}^+(19) times that box's upper J_prime mass, rounding outwards. Summing the box maxima gives **169907729885477496** ticks (3724 boxes contribute), a true lower for the positive-arm ranks 2–7 count on the original support. No negative-arm or wheel entry has changed. Hence the improved full signed lower receipt is
+    169907729885477496−2·13988813261720954677+21733357005478526278
+       = −6074361788077905580 ticks.
+In particular **[U,C_{2:7}] > −6.08×10^(−6) H + o(H)** on this fixed K=18 support. The earlier −6.21 calculation in this section is an independent simpler check, not a second payment.
+
 With the old switch price .896×10^(−6)H and the new one-sided 8:18 price .86530×10^(−6)H, the same local sector would be strictly negative if the full fixed-K ranks 2–7 lower reached **−.4755×10^(−6) H+o(H)**. The actual derived lower is still far below it. The separate adaptive −.619×10^(−6) threshold is on a different choice of η and is not used here. The whole-phase upper remains unchanged.
