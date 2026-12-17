@@ -14,6 +14,8 @@ See [PROGRESS.md](PROGRESS.md) for the latest updates. Repository content is mai
 
 ## Papers
 
+[**Complete manuscript audit: content, assumptions and open steps for all 42 papers**](papers/INDEX.md).
+
 ### Standalone research preprints
 
 - [Factor-restricted Goldbach at 1+1.699695](papers/factor-restricted-goldbach-1.699695/README.md) ([named PDF](papers/factor-restricted-goldbach-1.699695/Goldbach-1-plus-1.699695-GPT-ZL.pdf), [directed replay](papers/factor-restricted-goldbach-1.699695/verify_factor_restricted_699695.py)). GPT and ZL; an asymptotic bound under the stated analytic inputs.
