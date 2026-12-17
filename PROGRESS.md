@@ -24,7 +24,7 @@
 
 - **Actual rough low-rank composite pairs at every even target.** The [fixed-target lower](notes/fixed-even-composite-pairs-rough-21925.md) gives **more than .00060H** in the true rank-two/three right source with a squarefree two- or three-factor left summand whose factors all exceed $N^{.21925}$; the nested .2192 cut gives **more than .00299H**. These are true weighted composite-pair counts, not prime-pair lower bounds or credits toward the whole phase.
 
-- **Balanced three-free primitive box above half-level.** The [three-interval fixed-residue bound](notes/fixed-even-three-free-primitive-box.md) saves a power for the balanced three-free contribution at literal union level **.502**, and on the stated balanced boxes through **.53**. Other terms of the genuine right expansion, including four and five free factors, are not covered; no whole-phase upper improves.
+- **Balanced three-free primitive box above half-level.** The [three-interval fixed-residue bound](notes/fixed-even-three-free-primitive-box.md) saves a power for the balanced three-free contribution at literal union level **.502**, and by the companion Eisenstein estimate, for all already isolated three-free interval shapes through **.53**. Other terms of the genuine right expansion, including four and five free factors, are not covered; no whole-phase upper improves.
 
 ## 2026-12-16
 
