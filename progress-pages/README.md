@@ -2,6 +2,8 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
+**Latest:** [17 December: the continuous phase and genuine signed payments](2026-12-17.md).
+
 - [01: Smaller support for the signed primitive-conductor remainder](001.md)
 - [02: Fifth checkpoint: exact overlapping residue data and an instability of approximate recovery](002.md)
 - [03: Eighth checkpoint: a sieve witness supported strictly outside the old tail](003.md)
