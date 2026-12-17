@@ -71,3 +71,15 @@ $$
      [T_{\rm rem},A]\le .60751+o(1)
 $$
 would suffice for a positive prime-pair count for every sufficiently large even target. We do not establish this upper. If using a separate two-short/odd-packet split, restrict both signed halves by $F\notin\mathcal U$ or recombine them first; previously published full-packet bounds cannot be transferred by subtraction. The proof uses the raw closure and does not assert that its separately defined principal mean vanishes. The original whole-phase upper $1.357103H$ remains unchanged.
+
+## 5. A disjoint six-short strip
+
+The same counting argument permits a separate narrow six-short closure: all six distinct prime labels have angles in $[.0835,.0838]$, so their product is at least $N^{.501}>D_0$. The eligible marks for this family are disjoint from those of the four-short family (whose marks are at least $N^{.0938-o(1)}$). A modulus $F\le N$ cannot be in both closures: it would be divisible by the coprime product of a qualifying four-mark modulus $>D_0$ and a qualifying six-mark modulus $\ge N^{.501}$. This is disjointness of literal moduli, not a statement about supports of an opened parent expansion.
+
+On a surviving $k$-mark product $E$ the inversion coefficient $\mu(E)\lambda_6(E)=\binom{k-1}{5}$ by pairing at its least mark. Here $6\le k\le11$; repeated marked primes have power-small cost as before. The cofactor exponent is at least $1-.0838k\ge.0782$, so use the cofactor as the free prime in the same two-form upper. Powers are negligible as above. The directed normalized charge is bounded by
+$$
+ .998\sum_{k=6}^{11}\binom{k-1}{5}\,
+ \frac{2(1-.0835k)}{\min(.1355,(1-.0838k)/2)^2}
+ \frac{(3/835)^k}{k!}<1.625\cdot 10^{-16}.
+$$
+The harmonic width uses $\log(.0838/.0835)\le3/835$; the displayed rational sum rounds up term by term at scale $10^{32}$ to less than $16246966201236620$ ticks. The charge is nonnegative (the same all-integer convolution applies). The combined complement still has sufficient target $.60751$ as in §4. This strips one open six-short range not in the four-short closure, not all long six-short moduli and not the full complement.
