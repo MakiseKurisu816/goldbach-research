@@ -56,3 +56,37 @@ There is a further small but exact mean obstruction even if both rough counts, Z
       = .507300529367592814×10^(−6).
      
 After subtraction the resulting ceiling is below the sufficient signed value by more than .0043005×10^(−6)H in mean, even in that optimistic test. Paying some true adverse high mass or strengthening the actual short lower can remove this small method-only obstacle. It would not by itself make the original imperfect rough bounds exact, nor establish a uniform estimate. This is an arithmetic mean limitation of a specified envelope, not a counterexample to strong Goldbach.
+
+
+## 4. Stronger alternative: center both arms against the native rough anchor
+
+The issue with the previous certificate is its **independent long-rough** envelopes, not zero principal mean itself. A different contrast uses the **entire native** rough population with the original floor η=(1−r_native−v_native)/19. Write C_η for actual native ranks 2–7 and R_η for actual native rough terminals, and let L_±(m) be the exact continuous left product profiles inside I. Put
+     
+    k(m)=L_+(m)/(2L_−(m)),   t_η=log w/(η log N),
+    v_N(r,v,w)=(1−k(N−rvw)) · [Σ_(j=2..7) s_j(t_η)]/[Σ_(j≥1) s_j(t_η)].
+     
+On the central physical interval the negative left density is strictly positive. Indeed it is the positive product density from its literal angular box and the final prime coordinate. Its reciprocal harmonic left factor is I_-; the left ratio approaches I_+/(2I_-) uniformly there, because after freezing the four marked primes the final density is 1/log(m/(p1p2p3d)). The published directed midpoint masses give k≥.12359+o(1), with a fixed reserve at sufficiently large N. Outside the interval the physical pairing is zero and v_N can be smoothly extended as a bounded radial weight. It is not necessary to replace the actual radial weight by its angular limit in the centering identity.
+
+Use the **joint**, rather than individually centered, contrast
+     
+    Z_all=[ρF_+,C_η]−2[ρF_−, C_η−v_N R_η].
+     
+At the exact continuous level with r,v,w fixed and m=N−rvw, the C_η and R_η densities are the respective rank sums divided by log w. Thus
+     
+    L_+·s_C − 2L_-·(s_C−v_N s_R)=0
+     
+identically in the common radial variable. This zero is for the combined pairing; neither right arm need vanish separately. The [full native coprime proof](fixed-even-full-long-liouville-coprime-strips.md) applies to the two terms by linearity. Retain their principal pairs, which have the same arithmetic coefficient at each modulus and cancel after extending the β integral to the line; the beta tails are power-small since on the published q≤N^.100 family even the smallest beta width is N^−.370. Small noncoprime denominators have no near-one bad modes and can be included as before. This still leaves the dense and large noncoprime complement.
+
+Pointwise on the actual native counts there is an exact relation
+     
+    S_C = Z_all − 2[ρF_−, v_N R_η] + wheel.
+     
+Thus **only one actual native adverse all-rough upper**, already proved on this exact chart, is needed for the scalar debit. Use t_η∈[18.99,19] for large N; the lower end follows from the original 10-tick cell width and the fixed radial interval. On the Q=10^24, B=10000 mesh, the ordinary endpoint rank recurrence gives downward sum over all ranks at 18.99 equal to **10661638652508753299349265**, and upward sum of ranks 2–7 at 19 equal to **9662973307037985842876827**. For example, above i>kB the lower increment is floor(S_(k−1)[i−B−1]/(i−B)) and the upper increment is ceil(S_(k−1)[i−B]/(i−B−1)), with S1 initialized at Q. Monotonicity of the individual rank multipliers gives
+     
+    v_N ≤ 794317525855034906743526 / Q + o(1).
+     
+Use this on the original adverse native rough upper **13902382789305292931383** at 10^27, and restore the original wheel lower **21774216618751410500** at Q. Twice the directed upper debit minus the wheel is **311595982629788144846** ticks at 10^27. In particular
+     
+    S_C ≥ Z_all − .311595983×10^(−6)H+o(H).
+     
+A uniform lower **Z_all≥−.19140×10^(−6)H** would therefore meet the original −.5030×10^(−6)H threshold with a strict margin. Unlike the required positive bound on Z_J in Section 3, this target is compatible with the exact zero dyadic mean of its own observable. **The uniform lower for Z_all is not proved.** The two alternatives do not add: this construction uses the full native rough anchor once, and neither claims an improved unconditional whole-ledger bound or a solution of the other physical phases.
