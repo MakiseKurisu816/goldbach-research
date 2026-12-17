@@ -22,6 +22,8 @@
 
 [Two angular bounds retaining the genuine negative source](notes/fixed-even-retained-negative-source-angular-bounds.md).
 
+[Improved allocations on the same genuine angular supports](notes/fixed-even-improved-negative-source-allocations.md).
+
 [Research checkpoint: fixed-target binary Goldbach, 16 December 2026](notes/research-checkpoint-fixed-target-2026-12-16.md).
 
 [Earlier checkpoint: binary Goldbach and the 0.699691 secondary bound](notes/research-checkpoint-binary-goldbach-2026-12-14.md).
