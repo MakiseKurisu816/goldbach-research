@@ -18,6 +18,25 @@
 
 - **Multiple odd refinements.** The [odd split family](notes/fixed-even-coupled-odd-split-family.md) pays the same two-small positive tags once against actual negative ranks 3 through 17 (odd). The selected mixed upper is below −2.7559H, or below −1.9332H after also paying the specified four-small positives. These replace the overlapping earlier payment, not the full-phase upper. The same work proves an angular limitation of charging every positive and negative rank by separate sieve envelopes.
 
+## 2026-12-16
+
+[Full dated page and commit ledger (227 commits, UTC+08:00)](progress-pages/2026-12-16.md).
+
+- **Fixed-target checkpoint.** The [December 16 checkpoint](notes/research-checkpoint-fixed-target-2026-12-16.md) gives the least-prime-resolved far-covariance route. The low-least-prime sector is controlled through exponent `0.16`; a normalized upper of `0.539` on the remaining far variance would suffice for that route, but is open.
+- **High-frequency and spectral work.** The day's Hecke, Kuznetsov, operator and shared-factor commits remove specified true cross-row packets and expose the surviving fully unit coherent term. The loss near `N^.20` is a limitation of the independent Cauchy majorant, not a lower on the actual covariance. The checkpoint links the exact domains.
+- **Direct signed ledger.** The [direct upper](notes/fixed-even-direct-raw-upper-1960.md) reaches `1.960` in the original fixed-even accounting as of the date's logged advances. The [merged short signs](notes/fixed-even-direct-merged-short-signs.md) check genuine rank-three rows with the actual cutoff gates. Neither closes the whole remainder. The [four-rank partition](notes/fixed-even-raw-composite-four-rank-partition.md) gives a separate sufficient `0.330` ceiling for its stated source; do not add it to the direct ledger.
+- **Prime differences and a negative sector.** The [prime-differences preprint](papers/gpt-zl-prime-differences/README.md) proves scoped true difference results, not a fixed-sum representation. The [audited giant block](papers/gpt-zl-two-prime-giant-block/README.md) certifies a real negative contribution in one sector and leaves the complement open.
+
+## 2026-12-15
+
+[Full dated page and commit ledger (284 commits, UTC+08:00)](progress-pages/2026-12-15.md).
+
+- **Finite composite reduction.** The [finite composite self-correlation](notes/finite-composite-self-correlation.md) approximates the normalized prime-pair count with error at most `0.000000466` at rank 25, under its stated distribution inputs. The signed composite correlation has not been proved positive.
+- **One-seventh and nonzero shifts.** The [one-seventh threshold and parity-null test](notes/one-seventh-threshold-and-parity-null.md) sharpen the sufficient threshold and show where a parity-only model stops helping. The [nonzero-shift preprint](papers/gpt-zl-nonzero-shift-goldbach/README.md) recasts the missing sign as an upper bound on genuine composite partners at nonzero shifts; it does not prove that bound.
+- **Same-target rough correlations.** The [refined marked-rank tail](notes/rough-rank-five-tail-cubic-marker-upper.md) takes the relevant sufficient comparison threshold to about `9.512219` on that route. It is not the value of a proved prime-pair lower, and intermediate replacement prices are not additive.
+- **Balanced Type II and completed modes.** The [square-root completed-box calculation](notes/balanced-type-ii-square-root-kloosterman-boxes.md), [terminal crossed-variance cap](notes/terminal-balanced-crossed-variance-cap.md), and later exclusions in the commit ledger remove specified different-modulus, low-conductor and sparse shared-prime regions. The surviving dense fixed-target signed term remains open.
+- **Public manuscripts added.** The log includes the [linear divisor weight](papers/gpt-zl-fixed-target-linear-weight/README.md), [bilateral correlation](papers/gpt-zl-bilateral-linear-correlation/README.md), [cubic weights](papers/gpt-zl-fixed-target-cubic-weights/README.md), [two-frequency tail](papers/gpt-zl-two-frequency-goldbach-tail/README.md), [two marked divisors](papers/gpt-zl-two-marked-prime-divisors/README.md), [one-seventh window](papers/gpt-zl-one-seventh-divisor-window/README.md), [short-window spectral test](papers/gpt-zl-local-spectral-goldbach/README.md), [roughness bound](papers/gpt-zl-roughness-bound-goldbach/README.md), and [swept minor arcs](papers/gpt-zl-swept-minor-arcs/README.md). See the [paper audit](papers/INDEX.md) for hypotheses and gaps.
+
 ## 2026-12-14
 
 ### Distinct-row capacities at moving roughness
