@@ -2,7 +2,9 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [17 December: the continuous phase and genuine signed payments](2026-12-17.md).
+**Latest:** [18 December: fixed-K=18 lower and adverse-tail debit](2026-12-18.md).
+
+- [17 December: the continuous phase and genuine signed payments](2026-12-17.md)
 
 - [16 December: fixed-target checkpoint and commit ledger](2026-12-16.md)
 - [15 December: finite comparisons, preprints and commit ledger](2026-12-15.md)
