@@ -4,6 +4,10 @@
 
 **Status: No proof of the strong Goldbach conjecture is claimed.** This log distinguishes checked intermediate results, claims in the literature, and open steps. We make no claim of priority.
 
+## 2026-12-18
+
+- **Fixed K=18: better whole lower and sufficient threshold.** The [directed same-support replay](notes/fixed-even-k18-directed-positive-and-adverse-tail.md) improves the entire ranks 2–7 signed lower to **−5.511×10^(−6) H** and the separate adverse high-tail debit to **0.83777×10^(−6) H**. A ranks 2–7 lower of **−0.5030×10^(−6) H** would suffice, but remains open. Whole-phase upper **1.337029H**, unchanged. [Daily page](progress-pages/2026-12-18.md).
+
 ## 2026-12-17
 
 ### 17 December: fixed-target binary Goldbach
