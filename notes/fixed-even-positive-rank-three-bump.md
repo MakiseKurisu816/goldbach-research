@@ -68,3 +68,19 @@ $$
  \le [T,A']+\xi M_B+.00032+o(1).
 $$
 This compares physical brackets and the **original** phase, not the Fourier grids of $A'$ to the grids of $A$. The displayed charges fit strictly inside the original sufficient threshold $.6095$ if $[T,A']\le.60890+o(1)$. It remains to prove such an upper on the modified signed sum. Unequal long-slot shapes and larger tiny products are not canceled by this construction. There is no numerical reduction of the original whole-phase upper $1.357103H$, and no Goldbach proof.
+
+## 4. A variant on a five-slot chart outside the elementary placement
+
+For the four equal literal modulus labels at level $.507$, [the literal-subset comparison](fixed-even-four-free-ratio-transport.md) has open placement intervals $(0,.056375)$, $(.12675,.183125)$, $(.2535,.309875)$ and $(.38025,.436625)$. Use a five-slot chart centered at $(.187125,.187125,.187125,.187125,.2515)$, with each width at most $.0004$ and the same total tiny-product gate. A small pair has angle $.37425$, a mixed pair $.438625$, and every triple exceeds $.5$. The singletons miss all four intervals too. There is strict room under these perturbations (and under sufficiently small perturbations of the four literal modulus factors); this is a genuine miss for that placement test, not a claim against other estimates.
+
+For this variant **replace** the two earlier five-slot bumps by four with the same $3/7+(5/11)\sum g$ addition, centered at
+$$
+ (.187125,.187125),\quad(.187125,.2515),\quad
+ (.2515,.37425),\quad(.187125,.37425).
+$$
+Use plateau/support half-widths $.0005/.0006$ for a singleton coordinate and $.0009/.0010$ for a pair coordinate. These are precisely the four sorted parent types of the two rank-three partition patterns. The smallest pair sum in these physical supports exceeds $.368$, so there is no pair bonus. The same exact argument applies, with the original four-slot bump unchanged. For the mass bound, halve the first and third rectangles by the sorting constraint and use the full second and fourth. Lower denominator triples in units $10^{-6}$ are $(186525,186525,624550)$, $(186525,250900,560175)$, $(250900,373250,372650)$, $(186525,373250,437025)$. The numerator uses both singleton penalties in the first two and one in each of the last two. The four upper integers at scale $10^{24}$ are
+$$
+ 24853415271144652468,\quad35759379236318462391,\quad
+ 16858296254619967262,\quad46485275276164005830.
+$$
+Including the four-slot bump, the normalized charge is below $.000210356$; the modified sufficient threshold for **this variant** is $.60896$. These are alternative right sources, not cumulative gains. Neither modified whole-phase upper is known.
