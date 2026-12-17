@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[A fixed-even paired Buchstab lower beyond static placements](notes/fixed-even-k18-paired-buchstab-beyond-static.md).
+
 [Fixed K=18: stronger whole low-rank lower and smaller adverse tail](notes/fixed-even-k18-directed-positive-and-adverse-tail.md).
 
 [Rank-sensitive frequency reductions for actual composite terminals](notes/fixed-even-rank-sensitive-rational-strips.md).
