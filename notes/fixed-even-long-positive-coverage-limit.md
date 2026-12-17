@@ -28,3 +28,17 @@ If one knew the exact A_{+,short} and the exact adverse full ranks 2–7 count, 
 ## How much would a higher level alone help?
 
 The same mean calculation applies to a hypothetical absolute level T, by replacing 59766 with 100000T in both the cutoff and the directed replay. Grant **exact** counts for all positive least primes up to (T−r_l−v_l)/3 and for the entire adverse arm; this is an optimistic test of the same atlas, not a distribution theorem at T. At T=.625 the omitted normalized positive mean still exceeds **1.520314×10^(−6)**; at T=.800 it exceeds **.541472×10^(−6)**; even at T=.81540 the directed lower is **.503159481192080662×10^(−6)**. At the last level the right receipt is 51733266434928071217454 ticks and the omitted mean is 503159481192080662 ticks at 10^24. Monotonicity in T therefore rules out closing this particular uniform certificate merely by enlarging the level to any T≤.81540, even if the included counts were exact. This is not a necessary level for methods that do not discard the long sector.
+
+## A real fixed-even long-rough lower and a concrete signed target
+
+There is a pointwise bound on the actual positive long-**rough** term, which can still contain primes. With the same z_max, let R_* be the indicator of a terminal whose least prime exceeds N^(z_max). Let A_{+,R_*} denote the actual positive weighted count, and Λ_* the same count weighted by Liouville λ(w)=(-1)^Ω(w). Neither is a geometric model count.
+
+The ordinary forward positive lower can use the uniform numerical level D=max(.58590−r_h−v_h,.49990−v_h−r_h/2). Indeed the A placement supplies absolute .58590 on the full positive left box unless the allocation 13 is already better: if r_h reaches .1718, allocation 13 covers .58590, and below this transition the A middle capacity is at least .184 with room. Use true right cutoff z_max in each original cell. The sieve parameter D/z_max lies between 2.66 and 2.924 on the replay, so the coefficient is the usual 2log(D/z_max−1)/D. On the 10-tick grid put d2=max(2(58590−r_h−v_h),99980−r_h−2v_h), in doubled ticks; i=floor(3B d2/[2(59766−r_l−v_l)]). Use the downward sums log(i/B−1) ≥ Σ_(j=2B+1)^i floor(Q/(j−B))/Q. The right lower integral is 168015846385546142883753 ticks after summing floor(4ΔrΔv(4365E+985000r_h) B_lo[i]/[291000 r_h v_h d2]); here B_lo is the just-specified log sum. The original positive left midpoint lower and .998 give **A_{+,R_*}>1.6341277465×10^(−6)H+o(H)**.
+
+For the actual long high tail, retain the [positive reverse bound](fixed-even-k18-positive-least-prime-lower.md#2-slightly-smaller-true-positive-high-tail-price) with K=513647936094083805816 at Q and apply it to true right ranks 8–18 with the same z_max. For its upward right integral use t-index ceil(3B u_h/(59766−r_l−v_l)), the upper rank-8–18 sum, numerator score at r_l (ρ/r decreasing), and denominator r_l v_l u_l. This gives 6470782224704374605 right ticks; after .998 and K, the uncentered uniform upper is **3.317056527×10^(−9)H+o(H)**.
+
+For these actual terminals w>1, (1+λ(w))/2 selects even ranks. Consequently the actual long portion of the positive ranks 2–7 is at least
+     
+    (A_{+,R_*}+Λ_*)/2 − A_{+,≥8,long}.
+     
+In particular proving Λ_*≥**−1.60×10^(−6)H+o(H)** uniformly would give **more than .01374×10^(−6)H** in true long positive ranks 2–7. The long-rough lower and high-tail upper are arithmetic estimates; this signed Liouville input is **not proved**. No positive long composite lower is inferred from roughness alone, and this comparison does not change the signed ledger.
