@@ -16,6 +16,10 @@
 
 [Logarithmic variance gap and true shifted means](notes/fixed-even-variance-gap-and-true-shift-means.md).
 
+[Optimized coupled two-root bound](notes/fixed-even-coupled-two-root-tag-bound.md).
+
+[Growing low-order character amplifier](notes/fixed-even-growing-character-order-sieve.md).
+
 [Research checkpoint: fixed-target binary Goldbach, 16 December 2026](notes/research-checkpoint-fixed-target-2026-12-16.md).
 
 [Earlier checkpoint: binary Goldbach and the 0.699691 secondary bound](notes/research-checkpoint-binary-goldbach-2026-12-14.md).
