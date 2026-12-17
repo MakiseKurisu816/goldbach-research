@@ -26,6 +26,9 @@
 
 - **Balanced three-free primitive box above half-level.** The [three-interval fixed-residue bound](notes/fixed-even-three-free-primitive-box.md) saves a power for the balanced three-free contribution at literal union level **.502**, and by the companion Eisenstein estimate, for all already isolated three-free interval shapes through **.53**. Other terms of the genuine right expansion, including four and five free factors, are not covered; no whole-phase upper improves.
 
+- **Unbalanced four-free box above half-level.** The [ratio-transport estimate](notes/fixed-even-four-free-ratio-transport.md) keeps the fourth integer physical and applies a complete rank-three correlation to its ratio with a dual frequency. It saves a power on an open fixed-residue box at **.507**, where none of the literal factor subsets fits the elementary placement. Balanced four-free and hard five-free terms remain open.
+- **Layered sharp signed projection.** The [marked placement](notes/fixed-even-layered-sharp-union-05615.md) extends the exact cutoff to **.5615** on a narrow real right least-prime band and twenty paired mark cells, without restricting the original residual Möbius word further. This changes the two projections by opposite amounts, not the whole-phase bound.
+
 ## 2026-12-16
 
 [Full dated page and commit ledger (227 commits, UTC+08:00)](progress-pages/2026-12-16.md).
