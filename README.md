@@ -24,6 +24,8 @@
 
 [Improved allocations on the same genuine angular supports](notes/fixed-even-improved-negative-source-allocations.md).
 
+[Short-divisor ambiguity and a genuine two-mark test](notes/fixed-even-k18-short-divisor-model-and-joint-test.md).
+
 [Sharper fixed-K=18 positive tail and the negative-rough envelope barrier](notes/fixed-even-k18-rough-envelope-barrier.md).
 
 [Whole fixed-K=18 ranks 2–7 signed lower and improved tail](notes/fixed-even-fixed-k18-whole-low-rank-lower.md).
