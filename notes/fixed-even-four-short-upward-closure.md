@@ -4,7 +4,7 @@
 
 Keep the original right source $A=A_{2:3}$, central interval $I=[.001N,.999N]$ and normalization $H=\mathfrak S(N)N/(\log N)^2$. Set $a=.1354$ and use the original $D_0=\sqrt N/(\log N)^{B_0}$ in the [composite-left transform](fixed-even-continuous-gap-and-long-moebius.md). Let $\mathcal Q$ consist of products $q>D_0$ of four distinct primes all at most $N^a$. Let $\mathcal U$ contain **all** moduli $F$ divisible by any such $q$. The restricted raw long sum $T_{\mathcal U}$ satisfies, at every sufficiently large even target,
 $$
-   -o(1)\ \le [T_{\mathcal U},A]\ \le .001805+o(1).
+   0\ \le [T_{\mathcal U},A]\ \le .001664+o(1).
 $$
 This removes this entire modulus family before expanding the right source, without changing its weights. It does not bound the remaining raw long sum or improve the old whole-phase upper.
 
@@ -28,7 +28,7 @@ $$
                   P^-(e)>P^-(q),\ P^+(e)\le N^a}}
         \frac{\Lambda(m/(qe))}{\log m}.
 $$
-The inner sum includes $e=1$; interpret its prime restrictions accordingly. This is nonnegative. Marking $q$ first removes any additional Boolean multiplicity. This is not a mask selecting entire rows $m$; the complement is the original sum over literal $F>D_0$ with $F\notin\mathcal U$.
+The inner sum includes $e=1$; interpret its prime restrictions accordingly. This is nonnegative. In fact exact nonnegativity holds also on the excluded square contacts: write $m/E=s v$ with $s$ supported on primes dividing $E$ and $(v,E)=1$. The unrestricted numerator for this $E$ is then $\sum_{d\mid v}\mu(d)\log(sv/d)=1_{v=1}\log s+\Lambda(v)\ge0$; its multiplier $\mu(E)\lambda(E)$ is nonnegative. Marking $q$ first removes any additional Boolean multiplicity. This is not a mask selecting entire rows $m$; the complement is the original sum over literal $F>D_0$ with $F\notin\mathcal U$.
 
 ## 2. An upper on the actual reflected rows
 
@@ -52,21 +52,22 @@ When only polynomial-size marks are frozen, $\mathfrak S_C/\mathfrak S(N)=1+o(1)
 
 Let $\beta=.0938$, $j=\omega(e)$; $j\le5$. Write $W$ for the limiting upper for the harmonic sum of $q$, and $\ell$ for the harmonic width of one extra mark. Prime harmonic summation and sorting give
 $$
- W\le \frac{.0416^4}{576\cdot .0938\cdot .1354^3}<.000022331,
+ W\le \frac1{144a^3}\int_0^{.0416}\frac{u^3}{a-u}\,du
+   =\frac1{144}\sum_{n\ge4}\frac{(208/677)^n}{n}<.000020597,
  \qquad \ell\le\log(.1354/.0938)<.368.
 $$
-Indeed the deficits $x_i=a-\nu p_i$ satisfy $\sum x_i\le.0416+o(1)$. The simplex volume divided by $4!$ is $.0416^4/576$; the denominator $\prod(a-x_i)$ is at least $a^3(a-\sum x_i)$ by $(a-x)(a-y)\ge a(a-x-y)$. Strict inequalities allow the moving logarithmic offset at $D_0$. The bound on the logarithm follows, for example, from the first five Taylor terms of $\exp(.368)$.
+Indeed the deficits $x_i=a-\nu p_i$ have total $u\le.0416+o(1)$, whose labelled slice volume is $u^3/6$ times $du$; divide by $4!$ to sort. The product denominator is at least $a^3(a-u)$ by $(a-x)(a-y)\ge a(a-x-y)$. Sum through $n=20$ and majorize the tail by $(208/677)^{21}/(144\cdot21(1-208/677))$. Strict inequalities allow the moving logarithmic offset at $D_0$. The bound on the logarithm follows, for example, from the first five Taylor terms of $\exp(.368)$.
 
 For a prime cofactor of exponent $t$, one has $\max(0,.4584-ja)\le t\le .5-j\beta+o(1)$. If $t\ge.08$, let the cofactor be the free prime, and include its normalized log $t+o(1)$. The prices $2t/\min(\tau,t/2)^2$ are bounded respectively by $(55,45,43,100,100,0)$ for $j=0,\ldots,5$ (zero indicates an empty case). The harmonic cost for the $j$ extra marks is at most $\ell^j/j!$.
 
 For $t<.08$ (only $j\ge3$), designate the **largest** extra mark as the free prime, and freeze the prime cofactor and the other $j-1$ extra marks. Its exponent is at least $\beta-o(1)$, so the price before the cofactor harmonic is at most $8/\beta^2+o(1)$: the exponent $t_v$ of this free mark is at most $a<2\tau$, and the free prime carries no cofactor logarithm. The frozen cofactor's weighted harmonic is at most $\min(.08,.5-j\beta)+o(1)$. Thus the short prices are $(0,0,0,73,73,29)$. The frozen extras now cost $\ell^{j-1}/(j-1)!$ with no $j$ multiplier since the free mark is designated by order. Drop all these extra restrictions only in the nonnegative scalar upper.
 
-Multiply by $\xi W$ the sum of the long and short prices with the respective harmonic factors. Rounding outwards with $\ell=.368$ gives a sum below $80.951$ before $\xi W$, and hence less than $.001805$ after scaling. All arithmetic counts are on the same fixed $N$; the argument estimates actual prime and rough rows, not primitive or centered projectors separately.
+Multiply by $\xi W$ the sum of the long and short prices with the respective harmonic factors. Rounding outwards with $\ell=.368$ gives a sum below $80.950107$ before $\xi W$, and hence less than $.001664$ after scaling. All arithmetic counts are on the same fixed $N$; the argument estimates actual prime and rough rows, not primitive or centered projectors separately.
 
 ## 4. Use in the original criterion
 
 With $T_{\rm rem}$ the genuine raw complement, $[T,A]=[T_{\rm rem},A]+[T_{\mathcal U},A]$. The unchanged [signed criterion](fixed-even-signed-mark-and-continuous-gap.md) and its $.00032$ conversion thus show that
 $$
-     [T_{\rm rem},A]\le .60737+o(1)
+     [T_{\rm rem},A]\le .60751+o(1)
 $$
 would suffice for a positive prime-pair count for every sufficiently large even target. We do not establish this upper. If using a separate two-short/odd-packet split, restrict both signed halves by $F\notin\mathcal U$ or recombine them first; previously published full-packet bounds cannot be transferred by subtraction. The proof uses the raw closure and does not assert that its separately defined principal mean vanishes. The original whole-phase upper $1.357103H$ remains unchanged.
