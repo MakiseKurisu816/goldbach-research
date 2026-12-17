@@ -1,0 +1,70 @@
+# What each Goldbach paper establishes
+
+**Audit snapshot:** [077d372](https://github.com/MakiseKurisu816/goldbach-research/tree/077d372ce81323357691bdeb1ead239e9bc27be5/papers), 17 December 2026. The repository has **42 top-level manuscript folders** under papers/, with **17 PDF editions** and **25 Markdown-first folders**. A PDF, TeX source, Markdown source and verifier in one folder count as one manuscript; the nested ordered-pair certificates and companion notes are not additional PDF papers. This audits stated content, hypotheses and remaining steps, not a new line-by-line verification or an attestation of peer review.
+
+**No paper proves strong binary Goldbach.** A combined lower for primes and composites, an upper on a selected block, and a sufficient sign threshold are three different claims. Compatible weights, normalizations, and overlap accounting must be checked before combining any two papers.
+
+The strongest dedicated factor-restricted PDF at this snapshot is **1+1.699695**, with inherited inputs; the [separate checkpoint](../notes/research-checkpoint-binary-goldbach-2026-12-14.md#checked-secondary-result-factor-restricted-exponent-0699691) records the same-metric **1+1.699691** refinement, not a separate PDF. The live binary route is tracked in the [current progress log](../progress-pages/2026-12-17.md), not by ranking these papers' unrelated numerical thresholds.
+
+## Factor-restricted preprints and overview
+
+- [Factor restriction: b=.699780](factor-restricted-699780/README.md) (PDF edition): Improves the inherited signed-sieve budget: a positive limiting count for N=p+rq at b=.699780. The same line has supplements b=.699775 and b=.69977481. All inherit the analytic inputs; none removes the semiprime alternative.
+- [Factor restriction: b=.699695](factor-restricted-goldbach-1.699695/README.md) (PDF edition): Latest standalone PDF on this track. Gives a positive limiting coefficient ≥390767669431/10^16 in the stated normalization. It inherits the source dispersion and zero-location inputs; no effective new starting point or binary proof.
+- [Explicit factor-restricted starting results](factor-restricted-goldbach/README.md) (PDF edition): Gives b=.999585 for all even N≥4, b=.69999792 from the imported explicit threshold, and asymptotic b=.6999972, with the stated Guo et al. inputs. Also gives a single-modulus reduction with its central sign open.
+- [Research overview](goldbach-research-overview/README.md) (PDF edition): Historical survey of pinned 2e1c092 covering 120 notes and one verifier. Connects tensor, sieve, Fourier, spectral and model methods; it is not a new theorem or a complete independent proof audit.
+
+## Sieve, marked divisors and actual-count ledgers
+
+- [Adaptive least-label crossing](gpt-zl-adaptive-gap-crossing/README.md): The old and expanded genuine label-gap moments satisfy V+1.114775G≤6.882 and V†+1.114775G≤6.973 on their own source supports. Their independent sufficient ceilings remain open.
+- [Finite-angle tests](gpt-zl-finite-angle-tests/README.md): Sharp and smooth finite-rank corrections give two versions of [P,Aᴰ]+[P,J]≤3.445492 approximately. A separate lower ≥.19543 on the matching correction remains open.
+- [First-crossing marked sieve](gpt-zl-first-crossing-marked/README.md): Changes the stopped sieve words for one actual marked prime, lowering the same combined upper to 3.627465 on A or 3.636198 on Aᴰ. The two sources differ; neither bound proves a prime pair.
+- [Paired correction](gpt-zl-fixed-even-paired-correction/README.md): Raises the combined lower G+[P,A] to 2.91125. The separate [P,A]≤2.9112 estimate that would split off a prime pair is not proved.
+- [Prime-or-semiprime roughness](gpt-zl-roughness-bound-goldbach/README.md) (PDF edition): Gets a positive combined count in each half with both semiprime factors exceeding N^.2694. Cannot isolate the prime–prime contribution.
+- [Necessary complement ledger](gpt-zl-rtg-necessary-ledger/README.md): Gives a combined lower 2.852006428256 and necessary bounds on proposed composite remainder estimates. It does not independently separate G.
+- [Shared least-prime label](gpt-zl-shared-least-prime-label/README.md): Proves genuine label-masked bounds and cancellation for a two-long-slot case, yielding centered bounds on V in the specified normalization. The independent .155 ceiling is unproved.
+- [Single-prime correction](gpt-zl-single-prime-correction/README.md): Improves unary sieve pricing and gives combined lowers 2.91896882 (A) and 3.25006209 (Aᴰ). These are for different sources and neither is a lower for G alone.
+- [Slim vertex square](gpt-zl-slim-vertex-square/README.md): A two-slope bound and sum-preserving rounding give [P,Rw_+]≤3.637677. The slim weight is not the enlarged Aᴰ; this is an upper on a mixed source.
+- [Two even-prefix corrections](gpt-zl-two-even-prefixes/README.md): Uses two adaptive prefix branches in a .578 upper sieve; gives alternative combined uppers 3.621975 and 3.630708. The branch changes do not supply a lower on G.
+- [Two marked prime divisors](gpt-zl-two-marked-prime-divisors/README.md) (PDF edition): For the stated rough source obtains a fixed-target incidence asymptotic with two literal marked primes whose product is near N^.5241, in the specified ordered limits. Not arbitrary distribution at level .524, an exact rank-three count, or 1+1.
+- [Negative two-prime giant block](gpt-zl-two-prime-giant-block/README.md): Isolates a genuine signed negative upper of −.2913 on one block in the original physical-center ledger. The complementary .5712 upper remains unproved.
+- [Giant block with retained complement](gpt-zl-two-prime-giant-ledger/README.md): A replacement refinement: the selected signed block is at most −.30521 in the same type of ledger, and a complementary .5851 upper or the equivalent actual mixed-count target is sufficient. Neither is proved.
+
+## Fourier, spectral and fixed-target correlation tests
+
+- [Bilateral linear divisor weights](gpt-zl-bilateral-linear-correlation/README.md) (PDF edition): Shows [A,A]=4+o and, for a composite-only even-rank weight E, [E,E]=[P,P]+o, with weighted two-arm tails. The reflected form is not a sum of squares; strict positivity is unproved.
+- [Cubic weights at fixed N](gpt-zl-fixed-target-cubic-weights/README.md) (PDF edition): With the cited separated distribution and sieve inputs, brackets G plus the actual rank-two–four composite column between 5.96059 and 6.178631 in the limiting normalization. Missing an independent upper on the composite column.
+- [Linear weight at fixed N](gpt-zl-fixed-target-linear-weight/README.md) (PDF edition): Gets the single-arm mean 2+o and controls arbitrary-rank tails with a weighted moment. Odd composite ranks vanish; the signed even-composite upper below 2 remains open.
+- [Short-window spectral test](gpt-zl-local-spectral-goldbach/README.md) (PDF edition): For eligible windows of length at least N^.999, bounds G_*+Z_* between .932 and 1.143; also gives a matrix version for almost all auxiliary prime moduli. No scalar or eigenvalue deficit strong enough to force a prime pair.
+- [Nonzero-shift criterion](gpt-zl-nonzero-shift-goldbach/README.md) (PDF edition): Reduces the missing fixed-target sign to bounding actual composite rows with prime partners at nonzero shifts. The sufficient normalized threshold .0005669675307664 is not attained. Adds no zero hypothesis but inherits the cited one-seventh analytic inputs.
+- [One-seventh divisor window](gpt-zl-one-seventh-divisor-window/README.md) (PDF edition): Localizes the missing sign to one bounded-rank-type discrepancy in a tightly specified divisor region. The .023 figure is a sufficient test, not a proved prime-pair lower; the displayed reduction uses the cited spectral and switching inputs.
+- [Prime differences at fixed N](gpt-zl-prime-differences/README.md) (PDF edition): Constructs many actual prime pairs with difference 6p in eligible windows and rough rank-two–four reflected partners. This is a difference statistic; the sharper energy upper needed for a fixed sum remains unproved.
+- [Swept minor arcs](gpt-zl-swept-minor-arcs/README.md) (PDF edition): Removes rational resonances from the modulus-one short-window test and identifies the typical surviving sweep with Z_I². The strict upper below the sufficient spectral level is missing.
+- [Two-frequency cubic tail](gpt-zl-two-frequency-goldbach-tail/README.md) (PDF edition): Pays the high-rank angular tail and brackets the combined low-rank count (5.981 to 6.151 with the stated .555 transfer; wider with classical half-level). Independent composite-only separation remains open.
+- [GRH and compensated Ramanujan packets](grh-complementary-arc-packets/README.md) (PDF edition): Under external primitive Dirichlet GRH, removes packets while preserving the complementary term to the stated precision and gaining prime squared norm. The fixed-target signed Type II term is still missing; GRH is not proved here.
+
+## Actual responses and progression distributions
+
+- [Four reflected responses](gpt-zl-four-reflections/README.md): Bounds actual four-response statistics Q≤62.245−17.298G and S≤5.430−1.479G; obtains a mixed three-prime/one-composite supply. The separate sufficient bounds Q≤2.51 or S≤1.584 are open.
+- [Mixed prime-gap/composite response](gpt-zl-mixed-response-gap/README.md): At the same least-prime label, gets V+1.246364G≤6.986. This is a replacement affine estimate on that carrier, not an additive saving; V≤.155 remains open.
+- [One prime factor in the gap](gpt-zl-prime-gap-shell/README.md): Recovers a centered second moment on true pdℓ gap shells and gets V+1.4197G≤7.15554. This does not prove the separate V≤.155 needed for the criterion.
+- [Prime-step packings](gpt-zl-prime-step-packings/README.md): Builds disjoint same-label, same-reflected-rank prime progression packets in the stated ordered limits. Simultaneous packets allow p=1 or a large prime; cannot force p=1 or the independent packing cap.
+- [Reflected half-face](gpt-zl-reflected-half-face/README.md): Transfers sharp Möbius and rough-divisor data at a true fixed target, including an aggregate error through N^{.5+η^.9} in the stated limits. The slot, sharp, sparse, merged, one-smooth and trace files support different steps; no pointwise/full-sign upgrade.
+- [Reflected logarithmic band](gpt-zl-reflected-log-band/README.md): Repo claim: summed absolute discrepancy o(N/log N) through √N(log N)^B for the one fixed residue N and fixed central interval. Not maximal over residues, arbitrary log savings, or an o(N/log²N) bound.
+- [Arbitrary-modulus short convolution](gpt-zl-reflected-short-convolution/README.md): Estimates a genuine product of an independent rough short slot and an independent long slot with divisor-bounded coefficients. Uses the cited convolution/spectral input; not a prime-indicator BV theorem or an arbitrary modulus-dependent coefficient result.
+- [Simultaneous gap signs](gpt-zl-simultaneous-gap-signs/README.md): Produces prescribed Liouville signs on the pairwise differences of a fixed collection of true reflected responses under the stated rough envelope and transference input. These are signs of differences, not direct prime-versus-composite separation.
+- [Three shared primes](gpt-zl-three-shared-primes/README.md): Builds disjoint genuine composite–composite pairs with three shared prime labels and specified ranks. Does not force a prime pair or a sign circuit.
+
+## Sharp Möbius cutoff and composite shells
+
+- [Divergent Möbius signs](gpt-zl-divergent-mobius-signs/README.md): Constructs disjoint actual high-rank positive and negative families, each of size ≫H(log N)^.001 at the stated sharp cutoff. Demonstrates why absolute pruning fails; no bound on the signed sum.
+- [The sharp-cutoff atom](gpt-zl-mobius-cutoff-atom/README.md): Finds ordered-limit signed atoms through rank four and an opposite-signed subinterval on actual rows. Different divisor labels are not necessarily different rows; cannot infer a net full-window credit.
+- [Four signed Möbius packets](gpt-zl-mobius-face-packets/README.md): Gets a sharp first moment near 3.44548 and selected whole-row packets greater than .0651. The original remainder target .13033 is unproved, and the companion compensation cancels the apparent limiting gain if both families are removed.
+- [One- and two-label cancellation](gpt-zl-mobius-label-cancellation/README.md): Proves small signed contributions on complete singleton tails and specified two-label supports under separated masks, in the stated ordered limits. No arbitrary joint mask or full-remainder estimate.
+- [Mesoscopic packet compensation](gpt-zl-mobius-packet-compensation/README.md): A disjoint true whole-row companion cancels the original packet's limiting contribution in the specified order of limits. This is a warning against stacking those two estimates, not a new positive lower.
+- [Signed composite shells beyond half](signed-shells-beyond-half/README.md) (PDF edition): Builds real signed shell tests, including a three-prime label product above √N, relates their mixed pairing to g−1+o and proves a nonzero intersection lower. No self-correlation or exclusion of g=0.
+
+## Supplementary source files outside papers/
+
+Five TeX fragments under notes/ are source proofs rather than additional PDF manuscripts: [finite composite square](../notes/finite-composite-square-proof.tex) approximates the actual prime-pair count by a signed composite correlation; [centered composite Liouville](../notes/centered-composite-liouville-proof.tex) gives a different composite-only sufficient test; [symmetric signed core](../notes/symmetric-signed-core-proof.tex), [expanded two-tag core](../notes/expanded-two-tag-signed-core-proof.tex), and [adverse complement upper](../notes/signed-complement-upper-proof.tex) bound selected or complementary pieces of related tests and do not close the complete sign.
+
+When citing a preprint, use its own assumptions and explicit range. A finite replay checks numerical arithmetic; it does not independently prove the analytic distribution input.
