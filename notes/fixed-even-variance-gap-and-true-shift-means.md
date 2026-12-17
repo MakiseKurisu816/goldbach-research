@@ -72,4 +72,23 @@ Sum over the log-many primitive conductors dividing s. For each Q,w the actual l
 
 The unshifted coefficient in this signed statistic is (s/2−1)/h, of order N^(−.098). Arbitrary fixed log savings in the full statistic do not give a saving after dividing by this polynomially small coefficient. More fundamentally the even shifts outside zero carry their own actual true coefficients. For example the formal signed profile D(d)=cH constant on the tested band gives exactly zero in this comparison when h is a multiple of s: both triangular residue sums have equal total mass. No assertion is made that such a profile occurs arithmetically. It illustrates why these tests, even at multiple scales inside that band, do not isolate the zero defect.
 
-The two results leave the same genuine fixed-target signed bound open. The whole-phase upper is unchanged.
+### 2.3 A concrete missing joint covariance estimate
+
+One may center the true right coefficient by its triangular average over multiples of s on these same rows:
+    M_(s,h)c_Q(w)=(s/(2h)) sum_{s|d} K_h(d)c_Q(w+d).
+The ordinary parity average (1/h) sum_{d even} K_h(d)c_Q(w+d) has the same signed physical total up to O_J(H L^(-J)), by the result above. This parity average may itself be replaced by the ordinary smooth rank density g_Q in the physical sum up to o(H). Indeed, the ordinary true-product short-window estimate of the joint-zero checkpoint, applied in the same random-partition Jensen argument to the difference from its continuous density, gives arbitrary logarithmic squared error. The further difference between the triangular average of g_Q and g_Q has absolute sum O((h+1) BV(g_Q)) per Q, using bounded variation and keeping the hard interval. Multiplicity for fixed Q,w is bounded as above, and the total after summing Q is power-small since h is at most N^(.298+o(1)) and Q at most N^.510. The already proved ordinary mixed center estimate [U,g_Q]=o(H) on these actual rank cells therefore proves the assertion. This argument uses the original left model and radial weight.
+
+For the actual ranks 2–7 test, define the genuine real sequence
+    V_N(m)=sum_{original rows with AB=m}
+             U(B) [c_Q(w)−M_(s,h)c_Q(w)].
+Then sum_m V_N(m)=D(0)+o(H). The sequence is supported on odd m in the physical interval and is bounded by a fixed power of L: for fixed m and N−m each carrier has only boundedly many permissible polynomial prime labels. It is not a random or an independently modeled sequence.
+
+Let n be the number of integers in the physical interval, and take an integer window K with N^ε≤K≤N^(1−ε), ε fixed. By applying Cauchy to the length-K consecutive sums of V_N and expanding their squares exactly,
+    (n/(H² K²)) sum_{K/L^B<|a|<K, a even}
+             (K−|a|) sum_m V_N(m)V_N(m+a)
+       ≥ (D(0)/H)² − o(1).
+For the proof the moving sums have support size at most n+K, and their total equals K times sum_m V_N(m). The omitted diagonal and very small shifts have absolute normalized cost O(L^C(1/K+L^(−B))) by the bounded coefficients and H at least a constant times N/L²; choose fixed B large. Odd shifts vanish identically. This uses only a moving-square lower bound, and it does not estimate the actual off-diagonal sum.
+
+For example an upper bound on this **joint** off-diagonal covariance below 3.83161×10^(-13) by a fixed margin would give |D(0)|<.619×10^(-6)H and in particular the needed lower bound for the original ranks 2–7 test. No such upper bound is proved. The individual short-window means above only calibrate a removed model and do not control this two-location, same-target product.
+
+These results leave the same genuine fixed-target signed bound open. The whole-phase upper is unchanged.
