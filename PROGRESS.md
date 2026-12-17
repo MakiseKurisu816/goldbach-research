@@ -18,6 +18,8 @@
 
 - **Multiple odd refinements.** The [odd split family](notes/fixed-even-coupled-odd-split-family.md) pays the same two-small positive tags once against actual negative ranks 3 through 17 (odd). The selected mixed upper is below −2.7559H, or below −1.9332H after also paying the specified four-small positives. These replace the overlapping earlier payment, not the full-phase upper. The same work proves an angular limitation of charging every positive and negative rank by separate sieve envelopes.
 
+- **Whole rough two-short payment and obstruction.** The [marked mixed certificate](notes/fixed-even-whole-two-short-odd-average-obstruction.md) pays every exactly-two-short positive tag above the common least-prime floor .0001 against selected actual odd refinements: the signed block is at most **−2.39628H**. Its true even-target weighted mean is below **−4.54918H**, so the remaining block alone cannot satisfy the separate **3.00578H** ceiling. This rules out that bookkeeping strategy, not the whole signed phase. The whole-phase upper remains **1.357103H** versus the sufficient **.6095H**.
+
 ## 2026-12-16
 
 [Full dated page and commit ledger (227 commits, UTC+08:00)](progress-pages/2026-12-16.md).
