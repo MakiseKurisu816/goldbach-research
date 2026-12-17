@@ -12,6 +12,8 @@ $$
 $$
 An upper of $.7811+o(1)$ on this middle contribution is sufficient for the existing $.6095$ continuous-phase criterion. It is not established here. None of the new signed bounds is subtracted from an upper already counting the relevant rows.
 
+**Later audit in §4:** the isolated $.7811H$ middle target is impossible: that genuine middle block is already larger than $2.6481H$. The sufficient implication is formally correct, but its outside payments are too weak. The proof effort must control the middle and exterior jointly, or establish a larger exterior negative payment.
+
 ## 1. An actual signed low-least interval
 
 Freeze the true least prime $p$, $x=\nu p$, writing $m=pv$ with every prime factor of $v$ greater than $p$. The rows considered are composite. Squares above $N^{.015}$ and the radial replacement $\log m=L+O(1)$ cost $o(1)$ in the normalized sum: count square multiples by the integer bound and use the bounded number of true divisors at a fixed rough floor, or ordinary upper sieve for the radial error. Pair the two classes of short divisors, according as they contain $p$ or not. The remaining real coefficient of $\mu(d)$ on $v$ is $x$ for $\nu d\le a-x$, and $1-\nu d$ for $a-x<\nu d\le a$, up to the radial error. This pairing occurs before summing in $v$.
@@ -67,6 +69,23 @@ $$
  .000000122+.55053+.02419-.04661-.70072<-.17260
 $$
 using also the [tiny-least bound][Anchor]. The continuous-to-Möbius discrepancy remains at most $.00032$. Hence the same sufficient $.6095H$ target would follow, for example, from an actual middle-band upper of $.7811H+o(H)$ (unnormalized). This is a reduction to a specified real arithmetic sector, not a bound for that sector.
+
+
+## 4. A fixed-target lower bound rules out the isolated middle target
+
+The midpoint method in §1 also applies on the disjoint band $.04<x\le a/2=.0677$. Use the same recurrences, now with angular cells $i=4000,\ldots,6769$ at scale $10^{-5}$. The directed integers at scale $10^{24}$ for the lower and upper main integral and the upper error integral (the factor two included) are
+$$
+ 3302321228659377404200705,\quad
+ 3307324752930380182998212,\quad
+ 10575647202805290252187 .
+$$
+The sign is evaluated with the same actual least prime, not by assigning signs to populations with only marginal data. Using the lower angular mass from [Gap][Gap] gives a normalized **true lower** above $4.03964$ on this first band.
+
+On the rest $.0677<x\le.12775$, the short sum contains only the unit and singleton primes, apart from a negligible exact endpoint. On these genuine composites, $T_a\ge -x+o(1)$: the least prime contributes the one-small value $-x$, and each additional small prime contributes a nonnegative $1-\nu q$. Freeze the actual least prime, and upper-sieve its quotient at ratio two using total exponent $3x+o(1)<.499$. This needs only ordinary BV on the true right product in a reduced residue class. The upper price for the negative term $x$ is at most
+$$
+ \xi(M_2+M_3)\int_{.0677}^{.12775}\frac{dx}{x}<1.39148 .
+$$
+The integral is the genuine one-root price $1/x$, with the negative factor $x$ canceling the literal marking factor in one of the two denominators. Hence the very same middle block of §3 is at least $4.03964-1.39148>2.6481$ in the normalized count for every sufficiently large even target. In particular its isolated sufficient upper $.7811H$ cannot hold. This does not give a positive lower on the **full** continuous phase: the exterior contains additional negative mass, and it has only been priced conservatively in §2. With the current full-phase sufficient criterion, the exterior would have to supply roughly $2.04H$ or more of net negative cancellation against this certified middle lower. Separate positive caps cannot meet the old isolated target.
 
 [Anchor]: https://github.com/MakiseKurisu816/goldbach-research/blob/8a9929b1bcc2fc8e8c1eb791471aeebc17cf3e63/notes/fixed-even-long-moebius-negative-anchor.md
 [Gap]: https://github.com/MakiseKurisu816/goldbach-research/blob/e41e3eca2924677ef0af837e0034ba43a1d6aa85/notes/fixed-even-signed-mark-and-continuous-gap.md
