@@ -53,10 +53,10 @@ For the proof split off all factors of angle below a fixed $\delta_0<.001/j$. Th
 The true arithmetic transfer of [the signed-shell result][signed] applies to the bounded signed weight $C(e)1_{\omega(e)=j}$: the wall uses an absolute upper bound unchanged by this restriction, and the principal sieve gap is smaller than any fixed power of $\beta$. Thus the marked left shell at rank $j$ has this density multiplied by $\xi e^{-\gamma}(.20\zeta/\beta)M_s H$, with the same original label multiplier if included. In particular each fixed rank truncation $j\le J$ with $J\ge3$ is dominated by its last rank and has an alternating sign. The full signed cancellation at scale $\beta'H$ cannot be inferred from finitely many ranks of these shell divisors. This does not contradict the bounded remaining rank of the *different*, much rougher cofactor in [the matched-reflection construction][match].
 
 For the original $c_N(e)$ without the bare $\mu(e)$ correction, the same tiny-factor argument starts at core rank one. Its density at $.5$ is $1/.5=2$ since the singleton raw cutoff is inactive there. Thus for each fixed $j\ge1$, writing $\ell_b=\log(1/b)$, the actual model density of the original rank-$j$ weight in this shell is
-$
+$$
        (-1)^{j-1}\,\frac{2\ell_b^{\,j-1}}{(j-1)!}
             +o(\ell_b^{\,j-1}).
-$
+$$
 The same true transfer applies directly to it. The two formulas concern different signed weights; in particular one cannot discard a rank-capped bare Möbius contribution on the grounds that the unrestricted bare Möbius density is small.
 
 [face]: https://github.com/MakiseKurisu816/goldbach-research/blob/f5d165ce53370d143605bf3db0fe67298aba7bf5/papers/gpt-zl-mobius-face-packets/README.md
