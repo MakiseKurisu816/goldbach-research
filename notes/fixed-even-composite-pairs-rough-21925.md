@@ -39,7 +39,7 @@ Subtract this actual four-factor upper and the actual prime upper; no earlier od
 
 ## 3. Directed numerical replay
 
-Set $Q=10^{24}$ and use angular cells of mesh $1/20000$. In the least-angle upper price use lower $x$, lower $h$ for the denominator and the same lower $x$ and adverse captured level for the displayed upper envelope: the price decreases in both $h$ (in this range) and $x$ for fixed $h$. For the high right mass enclose logit increments by directed logarithms and the upper weight by $1/[u(1-u)]$ at the upper endpoint. For reproducibility with $E=10^6$, use $x$ ticks $X=50i,X'=X+50$, $u$ ticks $U=50j,U'=U+50$, and
+Set $Q=10^{24}$ and use angular cells of mesh $1/20000$. In the least-angle upper price use lower $x$, lower $h$ for the denominator and the same lower $x$ and adverse captured level for the displayed upper envelope: the price decreases in both $h$ (in this range) and $x$ for fixed $h$. For the high right mass enclose logit increments by directed logarithms and the weight $1/[u(1-u)]$ from above at the lower endpoint. For reproducibility with $E=10^6$, use $x$ ticks $X=50i,X'=X+50$, $u$ ticks $U=50j,U'=U+50$, and
 $$
  H_m=\min(499940+X/2,890540-3X'/2)-X',
  \quad D_t=\max(499000,\min(999700-U',\lfloor(1781000+3U)/5\rfloor))
