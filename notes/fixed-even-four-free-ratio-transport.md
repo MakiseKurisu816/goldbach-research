@@ -54,3 +54,17 @@ Optimize over integers $k,l\ge0$, $k+l\le4$; $l=1$ attains each of the four none
 ## 3. What remains
 
 The ratio estimate cannot simply be applied to a balanced four-free chamber. For example when $M\ge q$, the exact zero-frequency completion gives a $\sqrt Z$ loss; in the balanced setting the resulting first exponent is at least $D+1/2$. Nor can one use a rank-three theorem for the rank-five trace. The new power saving deletes only the specified unbalanced four-free terms. The whole signed upper and its sufficient threshold are unchanged.
+
+## 4. Why freezing two slots does not pay the hard five-free chamber
+
+One can keep *two* physical slots $v,w$ rather than one. The same proof uses $h_3\overline{vw}$: for any divisor $d\mid q$, compare the literal products $h_3 v'w'$ and $h'_3 v w$ modulo $d$. Now put $Y=\log_N(VW)$ for the combined physical scale. The two sufficient aggregate inequalities are identical with $y$ replaced by $Y$, and imply
+$$
+ x_3+Y<2-3D,\qquad x_3-Y>\tfrac52D-1,
+ \qquad\text{in particular }Y<\tfrac32-\tfrac{11}{4}D.
+$$
+
+On the four-short literal modulus family of the present calculation, this cannot cover a five-free box in which **both** frozen slots fail the elementary short placement. In fact the largest of the four literal modulus angles is at least $D/4$. Put that factor alone in group 2, group 1 empty and all other factors in group 3. Near $D=.507$ the other walls have room, so a literal independently Siegel–Walfisz slot of exponent
+$$
+             0<u<\tfrac12-\tfrac78D
+$$
+is already admissible (one can use a slightly larger upper bound if the largest factor is bigger than $D/4$). A free smooth integer slot at fixed positive exponent satisfies the required short hypothesis. If neither frozen slot is admissible, each therefore has exponent at least $\tfrac12-\tfrac78D$, and $Y\ge1-\tfrac74D$. This is greater than $\tfrac32-\tfrac{11}4D$ for every $D>1/2$. The comparison concerns only this order of completion and sufficient inequalities; it is not a lower bound for the true five-free discrepancy.
