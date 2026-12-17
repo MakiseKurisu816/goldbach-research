@@ -16,6 +16,8 @@
 - **Actual long Möbius contributions.** The [composite-left formulation](notes/fixed-even-continuous-gap-and-long-moebius.md) isolates the sign. The [negative anchor](notes/fixed-even-long-moebius-negative-anchor.md) proves a real negative payment of at least **0.9234H** in magnitude on its specified rows. The [least-prime band audit](notes/fixed-even-long-moebius-active-least-prime-band.md) proves that the isolated middle-band target is impossible: the true signed contribution there is between **5.8424H** and **7.1914H**, so exterior cancellation is necessary.
 - **Latest coupled signed result.** The [two- and three-small-prime comparison](notes/fixed-even-coupled-two-three-small-prime-sign.md) pays for the selected actual positive two-factor rows and still leaves a net contribution below **−0.4951H**. It is a result on the selected mixed block, not a decrease of the full upper bound. The remaining joint signed upper is open.
 
+- **Multiple odd refinements.** The [odd split family](notes/fixed-even-coupled-odd-split-family.md) pays the same two-small positive tags once against actual negative ranks 3 through 17 (odd). The selected mixed upper is below −2.7559H, or below −1.9332H after also paying the specified four-small positives. These replace the overlapping earlier payment, not the full-phase upper. The same work proves an angular limitation of charging every positive and negative rank by separate sieve envelopes.
+
 ## 2026-12-14
 
 ### Distinct-row capacities at moving roughness
