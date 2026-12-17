@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Fixed K=18: joint prime–semiprime allocation and the one-arm limit](notes/fixed-even-k18-joint-prime-semiprime-allocation.md).
+
 [Wider adverse fixed-K=18 Buchstab switch: stronger whole signed lower](notes/fixed-even-k18-wide-adverse-buchstab.md).
 
 [Adverse fixed-K=18 upper lowered by a true Buchstab switch](notes/fixed-even-k18-adverse-buchstab-switch.md).
