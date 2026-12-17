@@ -4,6 +4,9 @@ These pages preserve the source order and use GitHub math delimiters. [Full log 
 
 **Latest:** [17 December: the continuous phase and genuine signed payments](2026-12-17.md).
 
+- [16 December: fixed-target checkpoint and commit ledger](2026-12-16.md)
+- [15 December: finite comparisons, preprints and commit ledger](2026-12-15.md)
+
 - [01: Smaller support for the signed primitive-conductor remainder](001.md)
 - [02: Fifth checkpoint: exact overlapping residue data and an instability of approximate recovery](002.md)
 - [03: Eighth checkpoint: a sieve witness supported strictly outside the old tail](003.md)
