@@ -22,6 +22,8 @@
 
 - **Short literal union calibrated at the actual target.** The [Buchstab calibration](notes/fixed-even-short-union-buchstab-calibration.md) evaluates the signed part with literal union $F\le N^{.499}$ between **−5.3168H and −5.0830H** on every large even target. It occurs with opposite signs in the packet and its complement, so it is not new whole-phase credit. The residual signed large-union bound remains open; the original **1.357103H** upper and **.6095H** sufficient threshold are unchanged.
 
+- **Actual rough low-rank composite pairs at every even target.** The [fixed-target lower](notes/fixed-even-composite-pairs-rough-21925.md) gives **more than .00060H** in the true rank-two/three right source with a squarefree two- or three-factor left summand whose factors all exceed $N^{.21925}$; the nested .2192 cut gives **more than .00299H**. These are true weighted composite-pair counts, not prime-pair lower bounds or credits toward the whole phase.
+
 ## 2026-12-16
 
 [Full dated page and commit ledger (227 commits, UTC+08:00)](progress-pages/2026-12-16.md).
