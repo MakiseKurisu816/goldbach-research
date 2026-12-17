@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Adverse fixed-K=18 upper lowered by a true Buchstab switch](notes/fixed-even-k18-adverse-buchstab-switch.md).
+
 [Genuine two-mark ranks 3–7 by a fixed-target weighted sieve](notes/fixed-even-k18-two-mark-richert-ranks-three-seven.md).
 
 [A fixed-even paired Buchstab lower beyond static placements](notes/fixed-even-k18-paired-buchstab-beyond-static.md).
