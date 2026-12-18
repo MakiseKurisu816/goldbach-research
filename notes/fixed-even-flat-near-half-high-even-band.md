@@ -1,37 +1,24 @@
-# Absolute deletion of a genuine near-half high-even band for the flat midpoint
+# Absolute native near-half deletion for the flat high-even midpoint
 
-**GPT and ZL.** Fix the exact [flat midpoint detector](../papers/gpt-zl-binary-flat-midpoint-favorable-middle/README.md) and its true fixed-even opposite prime. As usual \(M=\mathfrak S(N)J_N\). For \(0<\theta\le\eta\) with \(\eta\) sufficiently small, take \(N\to\infty\) at fixed \(\theta,\eta\). On true squarefree rows with \(P^->N^\theta\), physical rank even and at least eight, and largest physical angle \(y\in[1/2-\eta,1/2)\), the following is an **absolute** bound:
+**GPT and ZL.** Keep the exact [flat midpoint detector](../papers/gpt-zl-binary-flat-midpoint-favorable-middle/README.md), its original physical \(z=e^{\sqrt L}\), squarefree and target-unit gates, \(L=\log N\), and actual opposite prime at the same fixed even \(N\). Write \(M=\mathfrak S(N)J_N\). Uniformly for \(L^{-1/2}\le\eta\le .01\), the actual rows of even rank at least eight with largest physical angle \(y\in[1/2-\eta,1/2)\) satisfy
 \[
- \limsup_{N\to\infty,\ 2\mid N}
-  \frac{[P,|R|\,1_{\rm band}]}{M}
- \ll_w \eta^3+
- \theta^{-1}(\eta/\theta)^{64+2e}\exp(-.1/\eta).
+ [P,|R|\,1_{\rm band}]\ll_w \eta^3 M .
 \]
-The right side is \(o(1)\) as \(\theta\downarrow0\) when, for example, \(\eta=.001/\log(1/\theta)\) (and also when \(\eta=\theta^\alpha\) for any fixed \(0<\alpha\le1\)). Above \(1/2\) the same high-even rows have exact zero coefficient. This leaves the region below \(1/2-\eta\) with its real signs; it does not provide the full fixed-target lower bound.
+Above \(1/2\) those rows have exact zero coefficient. This leaves the interval below \(1/2-\eta\) with its actual signs and is not a bound on the full signed complement.
 
-## 1. Exact reduction and an arithmetic upper before signs
-
-Use the exact hinge identity of the [high-even note](fixed-even-flat-high-even-mean.md). For the true largest prime \(\beta\), \(\epsilon=1/2-\log\beta/\log n\), retain in \(A\) **all** other actual factors with ordinary exponent \(\log p/\log N\le\eta\). Any omitted factor has physical angle \(>\eta\) because \(n<N\), and never enters the hinge. Let \(n=\beta A c\), so the actual residual cofactor \(c\) is \(N^\eta\)-rough. The normalized coefficient is
+Use the exact hinge identity from the [high-even mean note](fixed-even-flat-high-even-mean.md). For the largest true prime \(\beta\), let \(\epsilon=1/2-\log\beta/\log n\). Factor \(n=\beta A_s A_l\), where \(A_s\) contains all the other true primes of ordinary exponent \(\log q/L\le\eta\) and \(A_l\) contains all the others. Then \(A_l\) is \(N^\eta\)-rough. Its prime factors have physical angle \(>\eta\) since \(n<N\), and so are inert in the exact hinge:
 \[
- R/w=\Delta_A\Phi(\epsilon),\qquad
-  \Phi(t)=40(t_+)^3-96(t_+)^5,\qquad
-  \Delta_A=\prod_{p\mid A}(1-\mathcal T_{\log p/\log n}),
+ R/w=\prod_{q\mid A_s}(1-\mathcal T_{\log q/\log n})\Phi(\epsilon),\qquad
+ \Phi(t)=40(t_+)^3-96(t_+)^5,\qquad
+ \mathcal T_x f(t)=f(t-x).
 \]
-where \(\mathcal T_x f(t)=f(t-x)\).
+For \(\epsilon\in[0,\eta]\), replace the hinge by \(\Phi_\eta(t)=\Phi(t)\psi(t/\eta)\) with a fixed smooth compact cutoff equal to one on \([0,1]\). Negative arguments already give zero. Its fourth distributional derivative is a finite measure after rescaling, and \(|\widehat\Phi_\eta(\xi)|\ll\eta^4(1+\eta|\xi|)^{-4}\). In Fourier inversion put \(\zeta=\xi L/\log n\). The absolute Fourier factor on each marked prime is then exactly \(|1-e^{i\zeta\log q/L}|\), and the transformed Fourier density is bounded by \(\ll_w\eta^4(1+\eta|\zeta|)^{-4}\), uniformly in every central \(n\). Thus the absolute bound used next is independent of the remaining physical radial variable.
 
-First restrict \(\log A/\log N\le .1\). Freeze the actual primes \(\beta\) and \(A\). On the physical central progression of length \(\asymp N/(\beta A)\ge N^{.39}\), the opposite prime is \(N-\beta A c\). The upper two-form Selberg sieve, sieving \(c\) to \(N^\eta\) and the opposite prime to \(N^{.005}\) with radius \(N^{.02}\), gives \(O_w(M/(\beta A\eta))\). This is a mixed rough and prime estimate: over primes up to the smaller cutoff use both genuine roots, and above it only the applicable root; the two logarithmic factors are \(1/(\eta L)\) and \(O(1/L)\). The local correction from coefficient primes is \(1+o_N(1)\) at fixed \(\theta,\eta\); each is above \(N^\theta\) and their number is bounded by \(1/\theta\). If the true interval is empty the count is zero. Target-unit cleaning only deletes rows. Use fine fixed angular meshes before taking the limit; at fixed \(\theta,\eta\) the support has bounded rank, the hinge is continuous, and the physical angles differ from the ordinary angles by \(O_w(1/L)\). After refining, the \(\beta\) harmonic is \(\ll d\epsilon\) and true distinct label harmonics are bounded by the positive symmetrized integrals \(\prod dx_i/x_i\) divided by the label factorial. No even target is averaged. In the positive upper it is safe to allow all such finite subsets including the empty set, forgetting the original rank and total-angle restrictions on \(A\) only after the arithmetic count.
+Freeze \(D=A_s A_l\) and leave the genuine largest prime \(\beta\). The true forms \(\beta,N-D\beta\) on the central support have length scale \(N/D\); every nonempty band has \(\log(N/D)\ge (1/2-\eta)L-O_w(1)\). The genuine two-prime upper sieve with support a fixed small power of that length gives \(O_w(M/D)\); see the uniform [terminal progression estimate](fixed-even-flat-native-rank-reduction.md). The coefficient-prime correction is bounded since all factors of \(D\) exceed \(z\). No fake average across \(N\) is used. For a fixed \(A_s\), the actual central support and the \(\beta\) band confine \(\log A_l\) to an interval of length at most \(\eta L+O_w(1)\). The \(N^\eta\)-rough harmonic mass in any such interval is \(O_w(1)\): exclude \(1<a\le N^\eta\), allow the atom \(a=1\), and use partial summation with the elementary upper sieve bound \(\#\{a\le X:P^-(a)>N^\eta\}\ll X/(\eta L)\) for \(X\ge N^\eta\) (sieve only to \(N^{\eta/10}\), which is a small power of \(X\)). This removes \(A_l\) from the positive upper without a rank loss.
 
-## 2. Fourier estimate and cap tail
-
-On \(\epsilon\in[0,\eta]\) replace the hinge by \(\Phi_\eta(t)=\Phi(t)\psi(t/\eta)\) with a fixed smooth compact cutoff equal to one on \([0,1]\). Negative arguments already give zero. Its fourth distributional derivative is a finite measure after rescaling, so
+Finally, the squarefree harmonic sum over \(A_s\) is bounded by the Euler exponential with exponent
 \[
- |\widehat\Phi_\eta(\xi)|\ll \eta^4(1+\eta|\xi|)^{-4}.
+ \sum_{z<q\le N^\eta}\frac{|1-e^{i\zeta\log q/L}|}{q}
+ \le C+2\log(2+\eta|\zeta|).
 \]
-The absolute difference for a configuration is bounded by the Fourier integral with factor \(\prod |1-e^{-i\xi x_i}|\). Summing the positive symmetrized harmonic majorant exponentiates that factor, with exponent
-\[
- \int_\theta^\eta |1-e^{-i\xi x}|\,dx/x
- \le C+2\log(2+\eta|\xi|).
-\]
-(The frequency normalization only changes \(C\).) Integrating in \(\epsilon\) gives factor \(\eta\); integrating the Fourier majorant then costs \(O(\eta^4)\) uniformly in \(\theta\). Multiply by the actual sieve price \(1/\eta\) to get the first term.
-
-When \(\log A/L>.1\), choose a true \(f_0\mid A\) with exponent in \((.1,.1+\eta]\), possible by successive multiplication. Here \(|R/w|\ll \eta^3\,2^{\omega(A)}\). To majorize the remaining factor \(2^{\omega(A/f_0)}\), use an absolute constant times \(\sum_{d\mid A/f_0,\ d\le N^{.2}}64^{\omega(d)}\). Indeed at rank \(k\) select \(\lfloor k/10\rfloor\) factors: the mean product exponent in such subsets is at most .1, so at least half have exponent at most .2. Stirling and the strict inequality \(H(1/10)+(1/10)\log64>\log 2\), with \(H(t)=-t\log t-(1-t)\log(1-t)\), buy \(2^k\); finitely small \(k\) are absorbed by the absolute constant. Freeze the true \(\beta f_0d\), whose exponent is at most \(.8+\eta+o(1)\), and now use the true \(N^\theta\)-rough residual instead. The same genuine two-form bound pays \(O_w(M/(\theta\beta f_0d))\). The prime \(\beta\) has bounded harmonic mass. The weighted harmonic for \(d\) is \(O((\eta/\theta)^{64})\). For \(f_0\), Rankin at \(1/(\eta L)\) gives \(O(e^{-.1/\eta}(\eta/\theta)^{2e})\), because every factor is at most \(N^\eta\). These are positive upper bounds on actual reciprocal label sums before any relative clipping. Dropping \(\eta^3\le1\) gives the stated second term. The two derivations use one native detector and disjoint cases; they do not subtract an averaged adverse sign from a fixed-target term.
+For this upper split at \(\log q/L=1/|\zeta|\); use the log-weighted prime harmonic bound below and prime Mertens with the trivial bound 2 above. It is uniform also when one range is empty. Integrating the Fourier majorant now gives \(O_w(\eta^3)\) by the change of variables \(\eta|\zeta|\). Multiply by \(M\). Any dropped distinctness, sieve or largest-factor requirement was dropped only in a positive upper after freezing literal labels. This is an absolute legitimate deletion at the original moving native floor, not a matched credit against the dyadic adverse mean.
