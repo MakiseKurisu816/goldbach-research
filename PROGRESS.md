@@ -6,6 +6,9 @@
 
 ## 2026-12-18
 
+- **The full unit pairing on powerful root moduli.** The [powerful-modulus estimate](notes/fixed-even-powerful-square-root-unit-arcs.md) pays the entire genuine, separately unit-masked pairing on coprime q near √N whenever every prime in q has exponent at least two. It combines a square-modulus large sieve, a zero detector, and the shifted-character Gram bound. It includes the full square subfamily, not all denominators.
+- **Absolute deletion by the paired conductor lcm.** The [two count directions](notes/fixed-even-paired-conductor-lcm-deletion.md) pay arbitrary genuine spectral subcollections with lcm(f1,f2)≤N^.428, after faithful smoothing and exact numerator completion. The large-lcm complement still has no signed estimate.
+
 - **Joint product-conductor projection.** The [exact finite convolution](notes/fixed-even-joint-product-conductor-deletion.md) pays whole classes with primitive conductor of the product of the two numerator characters at most q^(1−ε) across the coprime square-root family. Both actual arms may individually have large conductors. The high-product-conductor complement remains unestimated.
 - **Simultaneous genuine prime contacts.** The [complete-lift estimate](notes/fixed-even-simultaneous-prime-contacts.md) pays the actual left/right shared-prime sector across all root denominators, including common primes of N, prime powers in q and exact Boolean contact gates. This is an estimate for complete arcs, not an arbitrary clipping rule.
 - **Wider jointly centered adaptive physical arcs.** The [adaptive radius audit](notes/fixed-even-wider-adaptive-centered-arcs.md) adds radius N^−.2502/q^(5/3) through q≤N^.4498 to the old coprime physical union, with determinant-controlled overlap clipping. Coherent bad noncoprime pairs and the dense exterior are not estimated.
