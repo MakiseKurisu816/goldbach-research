@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [18 December: lower prime fibers and a signed prime-root Type II packet](2026-12-18.md).
+**Latest:** [18 December: integer-root Type II and separate semiprime unit masks](2026-12-18.md).
 
 - [17 December: the continuous phase and genuine signed payments](2026-12-17.md)
 
