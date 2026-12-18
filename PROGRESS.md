@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Direct .033 route: two literal floors and total rank ≤16.** [Fixed-even .033 reduction](notes/fixed-even-flat-paired-033-direct-rank-16-core.md) uses a new direct reserve **>.410102475M** and a fully priced high-rank tail. A [genuine selected both-high square](notes/fixed-even-flat-paired-030-033-to-040-squares.md) contributes **>.01811172M** before cutting the tail. The resulting sufficient **−.20506M** lower on the real unselected rank-at-most-16 exterior is still open. This .033 ledger replaces, rather than adds, credit from other cutoffs.
+
 - **Full adverse crossing, and a direct .030 core criterion.** [Actual same-target bounds](notes/fixed-even-flat-paired-030-adverse-cross-direct-core.md) put the unselected crossing in **(−.54161614M, −.07151890M)** per orientation. The direct paired identity instead needs a lower **−.58486M** on the actual both-least-above-.030 core of total rank at most 26, after its independently paid high-rank tail. This lower remains unproved; the direct criterion is not additional credit to the selected-cell ledger.
 
 - **Sharpened square and separately certified crossings.** [The true .030 square plus 211 selected cells in each crossing orientation](notes/fixed-even-flat-paired-030-selected-crossing.md) have a disjoint signed contribution **>0.31356203M**. The square alone is **>0.23656863M** and replaces the previous square; there is no credit on the remaining crossings. A lower **−1.24256M** on the unselected exterior up to total rank 38 suffices, but is not proved.

@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [18 December: adverse .030 crossing and the direct rank-26 criterion](2026-12-18.md).
+**Latest:** [18 December: direct .033 reduction to rank 16](2026-12-18.md).
 
 - [17 December: the continuous phase and genuine signed payments](2026-12-17.md)
 
