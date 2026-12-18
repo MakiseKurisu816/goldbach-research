@@ -6,6 +6,11 @@
 
 ## 2026-12-18
 
+- **Full actual contact deletion at the exact square root.** The [two-block principal proof](notes/fixed-even-full-root-actual-contact-deletion.md) closes the non-p1 left principal on the original raw prime-terminal chart, including its balanced right block. Combined with the exact bilateral intersection, all true nonunit rows contribute o(H) on complete natural arcs through q≤2√N; common log widths also work with multiplicities. The genuine all-unit sign is still open.
+- **Wild product-character intervals at prime powers.** The [exact finite Gauss calculation](notes/fixed-even-wild-product-character-intervals.md) pays the selected wild intervals when the reduced local additive modulus has p-exponent at least three. The square-modulus singleton obstruction is kept explicit.
+- **The prime-root close-offset collar.** The [original shifted target upper bound](notes/fixed-even-prime-root-near-diagonal-collar.md) pays |m+n−N|≤√N(log N)^(1−ε) absolutely in both terms of the exact prime Ramanujan kernel. The longer nonzero shifts still require a signed estimate.
+- **An off-diagonal support-only obstruction.** The [synthetic rough comparator](notes/fixed-even-prime-root-off-diagonal-support-comparator.md) attains order H entirely away from the physical diagonal under boundedness, polynomial roughness, exact unit masks and native-scale marginal energy. It lacks the actual literal prime-factor weights and is not a Goldbach counterexample.
+
 - **Full buffered nonunit deletion with the actual intersection.** The [bilateral contact completion](notes/fixed-even-buffered-bilateral-contact-deletion.md) pays the whole nonunit union on the raw prime-terminal chart through q≤N^.4998 at radius N^−.9999. Disjoint simultaneous left/right contacts are also paid on complete exact-root arcs, separately from the unresolved one-sided non-p1 principal scope of that calculation.
 - **Large actual amplitudes at prime root moduli.** The [true coefficient estimate](notes/fixed-even-prime-root-large-actual-amplitudes.md) pays original right primitive amplitudes at least N^.768/(log N)^c, c<1, against both full true left arms, and at least N^.758/(log N)^c against the positive arm alone. Outside a quantified exceptional prime family it reaches N^(.75+2ε). The smaller-amplitude dense pairing is not estimated.
 
