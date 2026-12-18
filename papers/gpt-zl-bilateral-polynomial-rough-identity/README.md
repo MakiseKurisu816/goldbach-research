@@ -1,0 +1,50 @@
+# A bilateral mixed-cutoff CRT identity on fixed polynomial rough support
+
+**GPT and ZL** · 18 December 2026
+
+This is a transfer of the CRT identity to genuine polynomial rough composite rows, not a sign estimate giving binary Goldbach. It changes the divisor cutoffs from the original root-level T₀ and does not take the native right least-prime floor .1355.
+
+Set X=N, L=log N, l=log L, H=S(N)N/L² and I=[.001N,.999N]. Use the original normalized fixed-target reflection bracket, with m+n=N, m,n∈I and (mn,N)=1. All free coefficients preserved are unweighted P except the written weights. Put ξ=.998, G=[P,P]. For fixed δ in (0,.01), choose polynomial cutoffs D_a,D_b with
+N^(4δ) ≤ D_j ≤ N^(.5−5δ)
+(for instance both N^.4 at δ=.01), and write
+S_j(m)=Σ_{d|m,d≤D_j} μ(d)(1−log d/log m), T_j=P−S_j.
+As in the repository this differs from Λ/log−S_j only at proper prime powers at o(H) cost in all pairings used here. Let F_α(m)=μ²(m)1_{P^-(m)>N^α}. We prove that for each fixed positive B, all sufficiently small fixed α>0 satisfy
+[T_a F_α,T_b F_α] = G−ξ+O_ls,B,δ(α^B).
+Here O_ls means an absolute bound in limsup as N→∞ first. Both surviving sequences vanish on actual primes. No-G forces a genuinely negative two-composite pairing. The old root T₀→T_a change, or α=.1355, cannot be made without another argument.
+
+## 1. Pure CRT with a left divisor multiplier
+
+Let UJ be a divisor column Σ_{e|m,e≤E} a_e, a₁=1, with coefficients O(τ(e)^K L^K), finite fixed K. Let B(n)=Σ_{q|n,q≤Q} b_q(n), where b_q and its physical radial total variation are O(τ(q)^K L^K). Suppose D E Q≤N^(1−c), D/E≥N^c, Q≤N^(.5−c), fixed c>0. Then
+[S_D UJ,B]=[P,B]+o(1).
+To see this, freeze e,q on physical rows. Unit conditions imply (eq,N)=1; if (e,q)>1 the row is impossible. Write squarefree d=jd′ with j|rad(e), (d′,e)=1. Any (d′,Nq)>1 is excluded. The actual CRT row count for each (d,e,q) has density (φ(N)/N)/(e q d′) and error O(2^ω(N)) per endpoint; with radial partial summation and divisor weights the errors total (DEQ)N^o(1)=o(H). At each fixed j principal partial summation uses the uniform identities
+Σ_{d′≤D/j,(d′,K₀)=1} μ(d′)/d′=O_A(L^−A),
+−Σ_{d′≤D/j,(d′,K₀)=1} μ(d′)log d′/d′=K₀/φ(K₀)+O_A(L^−A)
+for K₀=N e q and every fixed A. These follow from the ordinary quantitative Möbius PNT after convolution with the K₀-smooth sequence (Dirichlet series ζ(1+s)^−1∏_{p|K₀}(1−p^(−1−s))^−1); split the convolution at sqrt(D/j), use Rankin to control the large tail by a power, and bound the harmonic and first absolute log moments of the correction by powers of L. K₀ is at most a fixed power of N. Thus this principal is independent of j after multiplying its radial factor, and Σ_{j|rad(e)} μ(j)=0 unless e=1. e=1 leaves 1/(φ(q)log m), which is [P,B] by weighted maximal prime BV in q≤N^(.5−c). Standard divisor-moment Cauchy or threshold splitting supplies the polynomial τ(q)^K weights: their trivial error moment summed with N/q+1 is at most NL^C, and unweighted BV saves an arbitrarily large logarithmic power.
+
+Likewise, if DE≤N^(.5−c), then [S_D UJ,P]=ξ+o(1). Freeze (d,e) and apply prime BV at lcm(d,e)=e d′ on the other prime. Regroup exactly as above; now sum μ(d′)/φ(d′) with (d′,eN)=1. Its Dirichlet series factors as ζ(1+s)^−1 times the Euler correction of [the original long Möbius reduction](../../notes/fixed-even-continuous-gap-and-long-moebius.md), with N replaced by eN. The first log derivative is independent of j and the same j-sum eliminates e>1; at e=1 the derivative is S(N). Prime circle interval I gives factor ξ. Uniformity with e polynomial follows from the same convolution and negative-exponent Rankin reserve with Y=D/j≥N^c; the correction at p|Ne contributes a product of (1−1/p)^−1 factors and at other primes its higher terms converge absolutely. Outer harmonic sums of the coefficient τ(e)^K τ(q)^K, when divided by eq, absorb any fixed log powers; choose A after them.
+
+If UJ equals one on central primes, it follows
+[T_a UJ,T_b UJ]=G−ξ+o(1)
+by expanding the second arm and applying the first identity with B=S_b UJ. This requires D_a D_b E²≤N^(1−c) and D_j E≤N^(.5−c); both hold for E≤N^(3δ) and the proposed cutoffs. This is an exact same-target comparison, not a product approximation on a fixed residue.
+
+## 2. Divisor approximation with a genuinely absolute fixed-target error
+
+Use starter z₀=N^(1/l). Its univariate usual upper Bonferroni sieve U₀ is taken in bands (z₀^(2^−i−1),z₀^(2^−i)] of ordinary primes p∤N, with even degree 2(r₀+i), r₀=floor(δ l/16). Let R₀ be its exact no-hit indicator. With lower odd Bonferroni L_i and upper U_i on each band, errors are nonnegative; sum (U_i−L_i)∏_{j≠i}U_j, noting exact telescope inequality, to upper-bound U₀−R₀. This is integer-valued divisor-supported on q≤N^(4(r₀+O(1))/l)≤N^(δ/2) with coefficients bounded by the number of bands O(l). At the integer 1/p model per-band prime reciprocal sum is bounded. The model upper of every other band is at most 1 plus its factorial tail; the product of those factors is bounded because their tails are summable. Therefore the expectation of the summed difference is O(C^(2r₀+1)/(2r₀+1)!) and the trivial lattice rounding costs N^(δ/2+o(1)). Thus # {U₀≠R₀}≪_A N/L^A for every fixed A. Since all columns in this approximation are bounded by fixed powers of τ, even after multiplying by the changed weights in both arms, this starter replacement costs o(H) by Cauchy and classical divisor moments. The same holds replacing μ² by J=Σ_{j≤N^δ,j²|m} μ(j): any difference is supported on a large square divisor, on at most O(N^(1−δ)+sqrt N) integers.
+
+For the top bands up to fixed α, use the log-exponent bands (α2^−i−1, α2^−i] intersected with exponents >1/l, i≥0, omitting empty bands. Put η_i=max(1/l,α2^−i−1). On band i use upper Bonferroni U_i to degree 2(r+i), r=floor(δ/(20α)), and odd lower L_i. Denote by R_i its exact no-hit indicator, and take V=∏_i U_i. Its coefficients are at most one (each divisor splits by its intrinsic prime bands); its divisor level is N^(4α(r+1))≤N^(δ/3) for small α. Define U=U₀V; total divisor level ≤N^δ. All actual R, U and J equal one on the central prime sequence.
+
+Write F=μ² R_α for the original right and left masks (unit rows ensure omitting p|N does not change them). Replacing μ²R₀ V by UJ is already paid by the starter/square rarity. It remains to replace F by μ²R₀ V; do this on both sides jointly. Let E=R₀V−R_α≥0. Telescoping from the smallest bands upwards, using the prior exact no-hit masks and leaving later upper Bonferroni factors in place, gives
+E(m)≤Σ_i R_{η_i}(m) B_i(m) τ(m),
+where B_i=U_i−L_i counts genuine squarefree witness divisors on band i with k_i=2(r+i)+1 distinct primes. Remaining upper products are at most τ(m) (bands disjoint). Pair difference with absolute T_a,T_b is bounded by the three nonnegative terms E(m)R_α(n), R_α(m)E(n), E(m)E(n), retaining μ² on both arms. Each term now has an actual earlier rough gate on each arm, either η_i or α, always at least 1/l.
+
+Here is a workable fixed-target upper for one such true witnessed term. Freeze a witness D|m and E′|n (or 1 if no defect). They contain actual primes within their respective bands and are squarefree. For fixed ε>0 small and squarefree m, with D|m and τ²(m) the worst weight needed because T is bounded by τ+1, we have
+τ²(m) ≤ C_ε 4^ω(D) Σ_{h|m/D,h≤N^ε} A_ε^ω(h).
+Indeed the product of the floor(εω(m/D)) smallest prime factors is ≤N^ε by the log-size average, and one term with A_ε=4^(1/ε) bounds the desired power up to C_ε. The same applies on n. Freeze (D,h;E′,k); coprime N is enforced, and simultaneous (Dh,E′k)>1 gives no rows. On the CRT progression for Dh|m, E′k|n, the actual η,η′ gates give upper
+≪ H/(ηη′ D h E′ k).
+To verify, use ordinary upper Bonferroni split into geometric log bands for the event that either active form is divisible by p in the progression. Primes dividing N or DhE′k are omitted in this upper sieve. The local hit rates are 2/p if below both rough cutoffs, 1/p if only one; their sums on bands are O(1). A fixed sufficiently large initial Bonferroni depth, increasing by two per band, gives bounded relative excess since factorial tails are summable. The level of this upper sieve is N^(O(α)) and can be ≤N^.1 by requiring α small. Maintain the exact unit condition by inclusion-exclusion over divisors of rad(N), costing N^o(1) in the lattice error. Each CRT row count has main Yν(s)/s for progression length Y∼N/(DhE′k) and ν(s)≤τ(s), so lattice rounding is negligible since all witness supports have exponent O(δ) and h,k≤N^ε. The main upper product is ≪S(N)/(ηη′L²) after the φ(N)/N unit density: at p|N it contributes the missing one-factor correction, and at p∤N under both cutoffs the usual (1−2/p)/(1−1/p)². Prime divisors of N above the smaller rough cutoff have total reciprocal o(1), and dropping sieve primes dividing DhE′k loses 1+o(1), since all such primes exceed N^(1/l). Thus the bound is uniform up to the moving starter.
+
+Now sum the extra weight A_ε^ω(h)/h only over primes >N^η. Euler and Mertens bound this sum by O_ε(η^−A_ε); similarly on n. The harmonic weight of the true witness words D is at most C^k_i/k_i!, and 4^k_i simply changes C. Consequently each defect side is bounded by
+Sum_i η_i^−M C^k_i/k_i! ≤ O_B,δ(α^B),
+for any fixed B (increase B to absorb the non-defect α^−M on the other side). Indeed η_i^−M≤α^−M 2^((i+1)M), and the factorial makes the relative series ratio ≤2^M C²/(2r+2)²; for small α this is less than 1/2. A side with no defect costs only O(α^−M). The two-defect bound factors after upper enlargement because cross gcd losses were already handled by compatibility. No model replaces an actual product with an independent product here.
+
+It follows that [T_a F,T_b F] differs from [T_a UJ,T_b UJ] by O_ls,B,δ(α^B), as required. Since T_j F has only genuine squarefree composite rows, a hypothetical G=0 forces the sum of the actual two opposite-sign orientation masses to exceed ξ−O_ls(α^B). This does not show that such masses are too small or contradict G=0; transfer to the original root cutoff and .1355 residual remains open.
