@@ -1,0 +1,47 @@
+# Lower prime fibers and large inducing conductors in the fixed-even phase
+
+**GPT and ZL** · 18 December 2026 · research note
+
+Use the actual weighted native rank-five by rank-three chart of the [complete below-root prime-band proof](fixed-even-complete-below-root-prime-band.md), with $X=N$ fixed even, $L=\log X$, and $H=\mathfrak S(N)X/L^2$. The actual left literal factors are $p_1,p_2,p_3,d_\pm,f_\pm$ and the actual right factors are $r,v,w$. The complete numerator and the physical offset are unchanged.
+
+1. The **whole** prime band $X^{.001}\le p\le X^{.4766}$, $p\nmid N$, has signed contribution $o(H)$ at common radius $X^{-.99988}$. This includes the true canonical crossing rule $(p_1p_2p_3,rv)=1$, actual contacts, and principal coordinates. It extends the earlier lower endpoint $X^{.4276}$, without changing the upper endpoint. At natural radius and for any fixed $\eta>0$, the same proof starts at $X^\eta$.
+2. On complete coprime **integer** moduli $q\le X^{.4766}$ the entire true *left* inducing-conductor sector $f\ge X^{.430}$ against the whole actual separately $q$-unit right arm is $o(H)$ at the same wide radius. This also keeps the original crossing rule. This is not a bound for the other left inducing conductors or the raw nonunit composite phase.
+
+Neither result treats the unrestricted near-root signed target.
+
+## 1. Lower prime bands
+
+All sums below can be separated on the true literal angular dyads and exact physical product intervals as in the preceding proof, at worst $X^{.00024}L^C$ total cost relative to the natural-width powers. The smooth compact $\beta$ multiplier has log-Fourier $L^1$ cost $O(\sqrt{1+X|\beta|})$ on each arm, while the integration length costs the other factor. The remaining literal cutoff factors are $\beta$-independent, with at most log-power cost. Keep the actual complete Gauss matrix on unit characters.
+
+Put $\xi=\log_X P$ in a prime dyad $p\asymp P$. On $.001\le\xi\le.060$ the five left primitive moments with orders $h=(2,2,2,3,6)$ are all saturated in the sense $X^{h\alpha_i}\ge X^{2\xi}$ at the original true angles. Their Hölder shares $1/(2h)$ sum to one, so ordinary primitive large sieve on the literal powers yields
+$$ \sum_{p\asymp P,\chi\ne1}|L_\chi|\ll X^{1+\epsilon} $$
+per compatible separated piece. The shorter group $rv$ or $w$ on the right has exponent at least $.42751$. Fixed-prime character orthogonality with the exact outside Gauss factors therefore costs $X^{-\xi/2}$ after natural-width integration. The high-density prime collection has already been summed in the primitive moments. The net exponent including the wide radius is at most $.99974+\epsilon$. This direct argument works below any fixed tiny endpoint at natural radius as long as $\xi$ has a fixed positive lower bound.
+
+For $.060\le\xi\le.4276$ select the left short slot $k=p_1$ at threshold $K X^{-.001}$, $K\asymp X^\kappa$. Give it power $14$ and use the other slot powers $(6,6,6,3)$ in the positive arm, $(6,6,4,3)$ in the negative arm. These too are all saturated throughout this band: for instance the negative terminal lower angle is $.297$, so its cube is long enough. The complete high-flag exponent is bounded by
+$$ 1-\tfrac12\min(\xi,.42751)+.015334, $$
+using the witnessed left amplitude, true opposite $\ell^1$ transport, and the complete Gauss coefficient. This gives strict power. On the low flag, factor out $K X^{-.001}$ before the primitive large sieve on the actual remaining length $X/K$; since $P^2\ll X/K$, the left squared norm is $O(X^{2-.002+\epsilon})$. The right squared norm is $O(X^{2+\epsilon})$. The unitary complete matrix and integration pay the low part with exponent $.999+.00024+\epsilon$. The upper band through $.4766$ is exactly the previously verified angular-cap argument; there is no overlap credit.
+
+## 2. True contacts and the canonical prime gate
+
+For the now extended prime range a contact can be any actual literal prime equal to $p$, not just a terminal near the previous endpoint. Such a contact has total mass $O(X/(pL))$ by counting the actual polynomially rough cofactor, with bounded factorization multiplicity, and there are only boundedly many literal roles. On the opposite **unit** arm, the nonprincipal coefficient of $c_p(n-N)$ is $O(1)$ and its principal coefficient is $O(1/p)$. One true unit principal against nonprincipal similarly has outside factor $O(1/p)$ from the complete Gauss expansion. For each actual independent product split of lengths $K_0 M_0\asymp X$, ordinary primitive large sieve and Cauchy bound the complete weighted opposite mean by
+$$
+ \sum_{p\asymp P}\frac1p\sum_{\chi\ne1}|B_\chi|
+ \ll X^\epsilon L^C
+        \big(P\sqrt X+\sqrt{XK_0}+\sqrt{XM_0}+X/P\big).
+$$
+All literal group lengths are polynomially away from $X$, and now $P\ge X^{.001}$, so the largest bound among these terms is at most $X^{.999+\epsilon}L^C$. The width expense of at most $X^{.00024}$ fits. In particular a true contact is handled **absolutely** against the actual unit opposite, by its physical $O(X/(pL))$ amplitude and this mean, not by a claim of cancellation inherited from the old top-band contact theorem. Nonprincipal character values are zero on nonunits, so no modulus-dependent change of raw sequence is made before the sieve. A simultaneous contact gives $c_p(-N)=-1$ exactly and costs $O(H X^{.00012}/p^2)$ per $p$; the same scale covers pole–pole and pole–contact directions. The sum is power-small.
+
+For the canonical crossing correction the only actual equalities are $r=p_2$ or $r=p_3$. When $p=r$ the corresponding correction is itself a simultaneous contact, and is bounded directly as above rather than divided by $r$ modulo $p$. When $p\ne r$, divide the two actual arguments by the frozen shared prime $r$, permute the complete numerators by $r$, and use additive large sieve at length $X/r$ with the original common scaled physical $\beta$. The bound remains $X^{.00012+\epsilon}(P^2/r+X/r^2)$ per shared $r$; the true reciprocal and squared-reciprocal prime sums make this power-small. This restores the exact original crossing rule, including smaller primes which were not in the previous upper band.
+
+## 3. Integer moduli with large left inducing conductor
+
+The exact unitary midpoint on complete reduced numerators uses $\tau_q(\chi\psi;-N)/\varphi(q)$, with outside weighted squared norms $f/\varphi(q)$ for a primitive inducing character of conductor $f$. The inducing Gauss factor is zero unless $q=fv$ with $v$ squarefree and coprime to $f$, and has magnitude $\sqrt f$ otherwise. The harmonic sum $\sum_{q=fv} f/\varphi(q)\ll L^C$ makes the **low** left estimate no larger than in the prime proof: use the upper capacity $Q^2\le X^{.9532}$, drop the low $p_1$ slot at its genuine threshold, and apply the primitive large sieve to its actual remaining four-prime product.
+
+The original right unit arm has total weighted squared energy $O(X^{2+\epsilon}L^C)$ at common $\beta$. Indeed the $q$-unit measure of a character induced from $g$ is the primitive $g$-measure with extra exclusions at primes of $q/g$. Expand these as $h\mid q/g$ and freeze the true argument divisibility $h$. The number of eligible $h$ for each modulus is bounded because every literal prime is polynomially large. For fixed $h$, rescale the coefficient to length $X/h$, use the primitive sieve at capacity $Q/h$, and use $\sum_{q:gh\mid q}g/\varphi(q)\ll L^C/h$ among nonzero inducing cases. This costs $O(X^{2+\epsilon}L^C/h^3)$; it sums, and in particular the actual $h>1$ corrections cost a fixed power less. This proves the true opposite weighted norm, not an imprimitive prime approximation.
+
+For the **high** left flag, $f\ge X^{.430}$ forces $q/f\le X^{.0466}$, which is below the floor of every literal left prime. Thus its true measured primitive coordinate and its actual $p_1$ flag do not depend on the omitted quotient. Since $(q,N)=1$, each entry has weight at most $L^C\sqrt f/q$ before the fixed-q right $\ell^1$ bound. The latter costs $XL^C\sqrt{1+q/K_R}$ with $K_R\ge X^{.42751}$. Sum $q=fv$ before the primitive high moments, retaining $v^{-1}$ from the outside factors; after the natural width the factor is at most
+$$ f^{-1/2} X^{(.4766-.42751)/2}L^C
+      =f^{-1/2}X^{.024545}L^C .$$
+Use the same adaptive left flag as in the previous upper band, namely $\delta_k=.4766-.5+\kappa/2+.00026$, and the same three $p_1$ moment cells. In the high exponent replace $2\xi$ by $2\nu$, $\nu=\log_X f$, and the outside saving by $\nu/2-.024545$. On the two endpoints $\nu=.430,.4766$ and the sixteen actual angular corners in each of the three $\kappa$ cells, the maximal exponents are $.999505$ (positive) and $.998338334$ (negative), before width. Convexity covers the interior. The low estimate retains its earlier $.99974$ bound before width, so both save after $.00024$.
+
+For the canonical shared-$r$ correction to this integer **unit** statement, $r\mid q$ contributes zero by the actual unit restriction. Otherwise divide by $r$ on both sides and use the same weighted complete-numerator unitary and primitive large-sieve argument at physical length $X/r$, including the true unit exclusions. This costs $O(X^{.00024+\epsilon}(Q^2/r+X/r^2)L^C)$ per shared $r$, summable with power. This finishes the one-sided high-inducing-conductor deletion with all original crossing labels. It expressly leaves the other inducing conductors and composite true nonunit contacts, and does not improve the previously reported whole-phase upper.
