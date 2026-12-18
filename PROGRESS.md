@@ -6,6 +6,10 @@
 
 ## 2026-12-18
 
+- **Exact midpoint on the unchanged .070 partition.** [The signed midpoint identity](notes/fixed-even-flat-070-exact-sieve-midpoint.md) raises the genuine calibration to **>2.00121918M**, with the same physical bank.
+- **Disjoint positive wedge in the .070 exterior.** [An actual new angular population](notes/fixed-even-flat-070-disjoint-angular-wedge.md) has net **>0.00332689M** after all adverse ranks are paid. The total budget is **>2.04305623M** and the remaining true ranks 2–6 would need **−2.04186M**. That pointwise lower is still unproved.
+- **Complete paired shell now reaches .017.** [Pair-dependent true sieve levels](notes/fixed-even-flat-paired-level-017-shell.md) give **>0.81322M** on the entire shell with both least factors above the .001 floor and at least one at most the .017 floor. The outer paired core remains unsigned; no one-prime credit is added.
+
 - **New disjoint .070 one-prime partition.** [The calibration and actual two-tag bank](notes/fixed-even-flat-070-disjoint-budget.md) give a sufficient exterior lower **−2.02906265M**, on their new support. The whole pointwise lower is still unproved.
 - **Small actual high-even debit at .070.** [Directional angular and prime-product bounds](notes/fixed-even-flat-070-high-even-adverse-debit.md) cost **less than .001196M** for all even ranks at least eight, even on any exterior subset. An actual same-target lower **−2.02786M** on remaining ranks 2–6 would suffice. The true negative low-rank mean still forces favorable compensation.
 - **Complete positive two-arm shell.** [Asymmetric true sieving](notes/fixed-even-flat-paired-asymmetric-least-factor-shell.md) gives a complete signed net **>0.75574M** where both least factors exceed the .001 power and one is at most the .015 power. It is not a one-prime credit; the both-above-.015 core is unsigned.
