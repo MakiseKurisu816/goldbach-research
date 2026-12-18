@@ -1,10 +1,10 @@
-# A finite eighteen-medium-factor test for the same bilateral residual
+# Two finite-rank smoothings of the bilateral medium residual
 
 **GPT and ZL** · 18 December 2026 · unconditional fixed-target reduction
 
-Keep the original fixed even \(N\), unit physical rows, normalization \(H=\mathfrak S(N)N/(\log N)^2\), original signed weight \(V\), and the polynomial left cutoff \(T_D F_\alpha\) of the [bilateral medium-factor reduction](fixed-even-bilateral-medium-multiplicity.md). In particular \(0<\delta\le .00025\), \(N^{4\delta}\le D\le N^{.5-5\delta}\), \(\tau=.1355\), and \(\alpha\) is sufficiently small with \(N\to\infty\) first. By smoothing the short lcm cutoff, the signed contribution of **all rows with 19 or more medium prime factors** has absolute value less than \(10^{-6}\) in the normalized bracket, apart from the original \(O_{\limsup,B,\delta}(\alpha^B)\) error. Thus only the actual rows with 1 through 18 medium factors need a signed lower in this new representative. A lower of .44260 on each hypothetical \(G=0\) sequence, with margin covering the original errors, would suffice. That lower remains open.
+Keep the original fixed even \(N\), unit physical rows, normalization \(H=\mathfrak S(N)N/(\log N)^2\), original signed weight \(V\), and the polynomial left cutoff \(T_D F_\alpha\) of the [bilateral medium-factor reduction](fixed-even-bilateral-medium-multiplicity.md). In particular \(0<\delta\le .00025\), \(N^{4\delta}\le D\le N^{.5-5\delta}\), \(\tau=.1355\), and \(\alpha\) is sufficiently small with \(N\to\infty\) first. By smoothing the short lcm cutoff, the signed contribution of **all rows with 19 or more medium prime factors** has absolute value less than \(10^{-6}\) in the normalized bracket, apart from the original \(O_{\limsup,B,\delta}(\alpha^B)\) error. This broad smoothing has an additional **native** correction and does not by itself reduce the original sufficient test to those 18 ranks. The plateau smoothing in the last section preserves the original scalar and gives an unconditional reduction to 2 through 68 actual medium factors.
 
-This is a different representation of the same medium scalar. The sharp-cutoff singleton estimate in the linked note cannot also be subtracted here. This lemma does not change the original whole-phase upper.
+Neither smoothing changes the original whole-phase upper. Do not carry the sharp-cutoff singleton estimate into either smooth calculation.
 
 ## Smooth the actual short column
 
@@ -16,7 +16,7 @@ Average the original lcm mask using this upper-tail profile; the divisor column 
 \[
  B_F(n)=\sum_{q\mid n} v_q\sum_{d\mid Z(n)}\mu(d)F(\log_N[d,q]).
 \]
-It is still an actual short divisor column with labels at most \(N^{.498}\) and with the same fixed divisor bounds. The original CRT argument cancels both \(V\) and \(B_F\) against \(T_DF_\alpha\) with the right rough gate, up to \(O_{\limsup}(\alpha^B)\). They agree on \(Z=1\), so the original medium scalar can instead use \(B_F\) on \(Z>1\). A literal \(q\) sharing a prime with \(Z\) cancels exactly in the latter inner sum; for \((q,Z)=1\) its weight is the genuine \(k\)-fold difference
+It is still an actual short divisor column with labels at most \(N^{.498}\) and with the same fixed divisor bounds. The original CRT argument cancels both \(V\) and \(B_F\) against \(T_DF_\alpha\) with the right rough gate, up to \(O_{\limsup}(\alpha^B)\). For this broad profile they **do not** agree on \(Z=1\): there \(B_F=\sum_{q\mid n}v_qF(\log_N q)\). Thus replacing the medium column by \(B_F1_{Z>1}\) also requires subtracting the separate native bracket \([T_DF_\alpha,(V-B_F)F_\alpha 1_{Z=1}]\). That native correction is not estimated here and cannot be combined with the earlier high-rank debit without checking its support. A literal \(q\) sharing a prime with \(Z\) cancels exactly in the latter inner sum; for \((q,Z)=1\) its weight is the genuine \(k\)-fold difference
 \[
  M_k(\log_N q)=\sum_{S\subseteq\{1,\ldots,k\}}(-1)^{|S|}
                  F\left(\log_Nq+\sum_{i\in S}a_i\right).
@@ -48,5 +48,16 @@ where
  \sum_{\ell=1}^7 (1+.985\ell+.097\ell(\ell-1))
            \frac{(\log(1/\tau))^{\ell-1}}{(\ell-1)!}<111000 .
 \]
-The last strict rational bound is obtained by using \(\log(1/\tau)<2\). With \(C\) replaced by 111000 the first summand is less than \(7.497\cdot10^{-7}\); a bound on all successive ratios is \(.2(20/19)^3(8\cdot19^2)/(8\cdot19^2-1)<.234\). Thus the entire tail is less than \(10^{-6}\), as claimed. Combine this with the existing .442580974 sufficient bound before the medium split, not with a credit from a different cutoff.
+The last strict rational bound is obtained by using \(\log(1/\tau)<2\). With \(C\) replaced by 111000 the first summand is less than \(7.497\cdot10^{-7}\); a bound on all successive ratios is \(.2(20/19)^3(8\cdot19^2)/(8\cdot19^2-1)<.234\). Thus the broad-profile medium tail alone is less than \(10^{-6}\), as claimed. The separate native correction for this broad profile remains.
 
+
+## A plateau profile preserves the scalar and leaves only 2 through 68 marks
+
+Take \(b_0=.497\), \(b_1=.498\), \(h=b_1-b_0=.001\). For this section only, take \(F(t)=\Pr(b_0+U_1+\cdots+U_{10}\ge t)\), where the independent \(U_i\) are uniform on \([0,h/10]\). This is just an average of legal short lcm cutoffs, not an independence assumption on the prime rows. It is identically 1 for \(t\le b_0\), so now \(B_F=V\) on \(Z=1\) because the original labels \(q\) have \(\log_N q\le .368\). **There is no native correction with this profile.** Its weak tenth derivative is bounded by \(2^9(10/h)^{10}\), by differentiating the tenfold uniform convolution (equivalently the degree-ten truncated-power formula for its distribution function). Relative to the previous \(10!/.498^{10}\), this is a factor less than \(1.324\cdot10^{33}\). Thus exactly the earlier tail calculation starting at \(k=69\) bounds all \(k\ge69\) by \(5.85\cdot10^{-7}\) in the normalized scalar, apart from the original rough-gate error.
+
+With exactly one medium mark of angle \(a\), any surviving term has \(q\) a pair of native primes of total angle \(s\), and \(s+a>b_0\), since a unary label has angle at most .291 and \(a\le\tau\). Its difference in \(F\) is nonnegative and at most one, and its pair weight \(2(.368-s)_+\) is nonnegative. Thus \([P,B_F1_{k=1}]\ge0\). Apply the same fixed-rank product-BV calibration as in the [sharp singleton estimate](fixed-even-bilateral-medium-multiplicity.md): here \(s>.3615,\ a>.129\), the unordered pair density is less than 1.5, and the remaining rough angular density is at most \(1/\tau\). The center therefore costs at most
+\[
+  \frac{.998\cdot1.5\cdot(.0065)^3}{3\cdot.129\cdot.1355}
+       <.000007840 .
+\]
+This estimate uses the plateau window, not the sharp-cutoff price. Add this bound and the \(k\ge69\) tail to the previously proved base .442580974. A lower of **.44260** for the real signed plateau bracket restricted to \(2\le k\le68\), along every hypothetical \(G=0\) sequence and with the original \(\alpha\)-error covered, suffices. That lower has not been proved. The scope is a finite-rank reduction on the original fixed-even bilateral scalar.
