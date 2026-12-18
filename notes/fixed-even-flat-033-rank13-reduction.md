@@ -1,8 +1,8 @@
-# Removing the entire true total-rank-14 adverse contribution in the native .033 ledger
+# Corrected total-rank-14 adverse contribution in the native .033 ledger
 
 **GPT and ZL.** Keep the original fixed-even target, physical radial weights and true squarefree target-unit rows. Every rank in this note is the actual number of prime factors of one endpoint, not a number of marks in an expansion.
 
-After selecting the complete .033–.0425 square, the disjoint [coupled two-tag bank](fixed-even-flat-033-strengthened-coupled-tags.md), and the disjoint [rank-2/3 packet](fixed-even-flat-033-favorable-low-rank-196.md), the remaining true total-rank-at-most-13 block suffices with a signed lower of **−.03220769M**. This is a sufficient condition still open, not an estimated lower. On the entire actual total-rank-14 block its negative part is at most .113800280516M in the original normalization.
+**Correction: the earlier total-rank-at-most-13 reduction does not follow.** Its rank-(6,8) bound used equal-width constants as shape-relative multipliers. The corrected actual rank-14 adverse charge is <.152101724656M. The same selected-reserve ledger leaves a sufficient lower of −.14600797M on the true unselected total-rank-at-most-14 part; that lower remains open.
 
 ## Directional rank 14, without counting selected pairs again
 
@@ -12,11 +12,11 @@ Directed upper receipts at 10^24 for both orientations:
 ```text
   (2,12)   1888281170157764770004
   (4,10)  35878012095153449011252
-  (6, 8)  76033987250173983963196
-  sum    113800280515485197744452
+  (6, 8)  114335431390674687494922
+  sum    152101724655985901276178
 ```
 
-For each true pair remove the three disjoint selections first and apply these upper bounds to the unselected remainder only. The adverse part is nonnegative, so its full-block upper remains valid on any restriction. This does not double pay selected signed rows. The separate ≥15 upper .326546890957373M from the existing ledger is unchanged. Combining with the direct base >.410102475171521M and the disjoint positive lower receipts .02562142M, .02917090M and .00766007M, the exact rounded reserve is .032207693698148M on the true unselected rank-at-most-13 part. None of the cutoffs or reserves from other detectors is imported.
+For each true pair remove the three disjoint selections first and apply these upper bounds to the unselected remainder only. The adverse part is nonnegative, so its full-block upper remains valid on any restriction. This does not double pay selected signed rows. The separate ≥15 upper .326546890957373M from the existing ledger is unchanged. Combining only the direct base >.410102475171521M, the disjoint positive receipts .02562142M, .02917090M and .00766007M, and the ≥15 charge <.326546890957373M gives .146007973214148M available before total rank 14. This is about .006093751442M short of paying the corrected entire rank-14 charge. Do not record a total-rank-13 reduction from this calculation. No independent result in the selected coupled bank changes.
 
 ## Rank-four cap
 

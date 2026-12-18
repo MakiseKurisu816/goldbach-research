@@ -1,6 +1,9 @@
 # Actual one-source directional bound on the difficult native rank (6,8) block
 
-**GPT and ZL.** Keep original fixed even N, squarefree target-unit central rows, native floor b=.033 on both, original R and symmetric radial weights w, M=𝔖(N)J_N. The adverse part of the actual ordered ranks (6,8) and (8,6), including any restriction to the previously unselected exterior, has upper **.076033988M**. This replaces an upper on that same exact rank block, not an additive credit. It does not supply a lower on the complete rank≤14 exterior. In particular it neither compares actual positive R6×R8 with actual negative R6×R8 on the same target nor treats product averages over N as fixed-target estimates.
+**GPT and ZL.** Keep original fixed even N, squarefree target-unit central rows, native floor b=.033 on both, original R and symmetric radial weights w, M=𝔖(N)J_N. The adverse part of the actual ordered ranks (6,8) and (8,6), including any restriction to the previously unselected exterior, has upper **.114335432M**. This replaces an upper on that same exact rank block, not an additive credit. It does not supply a lower on the complete rank≤14 exterior. In particular it neither compares actual positive R6×R8 with actual negative R6×R8 on the same target nor treats product averages over N as fixed-target estimates.
+
+
+**Correction.** The preceding revision used equal-width normalized unequal-Hölder numbers as though they were uniform ratios to the actual product-based coefficient. That inference was invalid; the estimate below uses the uniform multipliers and supersedes the previous figure.
 
 ## 1. Actual Motohashi source and the still genuine opposite sieve
 
@@ -22,7 +25,7 @@ The integral uses unordered distinct prime Mertens; fixed equal-prime contacts a
 
 Write I8 for the exact signed angular integral of R8/w on x_i>b, sum1, with the source density above. Let s_j(t) be the ordinary prime-angle spline with s_1=1 for t≥1; s_j=0 through j for j>1; s_j'(t)=j s_(j−1)(t−1)/(t−1). Ordered reciprocal j-factor density at sum v is s_j(v/b)/v, by summing the j coordinates in its numerator. Expanding the exact original flat divisor kernel C and grouping any j chosen angles gives
  -I8 = s_8(1/b)/8! + Σ_(j=1)^7 (-1)^j/(j!(8−j)!) ∫_(jb)^min(.5,1−(8−j)b) C(v) s_j(v/b)s_(8−j)((1−v)/b) dv/[v(1−v)].
-No continuous sign expectation is used: this is the literal source's exact angular law via product PNT. Certified interval for -I8 at 10^24 ticks [1957247501562336367635,2215666515339627444056]. The sign correction I8^+ is bounded using the [unequal Hölder wrong-sign Fourier constants](fixed-even-flat-033-paired-common-sign-envelope.md) for r8 (.337372051084 for m=4 and .130491530564 for m=6). Because equal-width coefficient factors convert into 320(∏x)^−5/8 and 3840(∏x)^−3/8 after dividing by ∏x, the rigorous I8^+ upper is 6194818196609539112802 ticks. Hence I8^- = -I8+I8^+ has upper 8410484711949166556858 ticks.
+No continuous sign expectation is used: this is the literal source's exact angular law via product PNT. Certified interval for -I8 at 10^24 ticks [1957247501562336367635,2215666515339627444056]. The sign correction I8^+ is bounded using the [uniform equal-exponent Hölder tail multipliers](fixed-even-flat-paired-033-directional-rank-14-core.md) for r8 (.550 for m=4 and .371 for m=6). These multiply the actual product-based absolute Fourier coefficient. The sharper unequal-Hölder G=1 constants are in equal-width units and are not used as product-relative multipliers. Because equal-width coefficient factors convert into 320(∏x)^−5/8 and 3840(∏x)^−3/8 after dividing by ∏x, the rigorous I8^+ upper is 10431524991024283339659 ticks. Hence I8^- = -I8+I8^+ has upper 12647191506363910783715 ticks.
 
 The reciprocal-power source computation partitions the x angles into cubes of side 1/2000 (b=66/2000). Bound each reciprocal power by its left endpoint, which is verified by exact integer eighth powers. For a cube indexed by k_1,...,k_8, residual t=1472−Σk_i lies in {1,...,7} for positive cross-sectional volume; its 7D measure in ordinary first-seven coordinates is [Σ_j (-1)^j binom(8,j)(t−j)_+^7]/(7!·2000^7) by cube inclusion-exclusion. The dense positive convolution at index 1472−t computes the summed upper over all complete ordered cubes exactly. The resulting directed reciprocal-power integrals (including 1/8!) are 54842292358852507678 ticks and 547002425782121791 ticks. This is a positive angular computation, not a dyadic-target assertion.
 
@@ -119,9 +122,9 @@ function sieveK(){
  return ce(10000n*(om*a+rho*b),a*b);
 }
 const [signedlo,signedhi]=signedI8(),R5=reciprocalAngle(5),R3=reciprocalAngle(3);
-const ip=ce(R5*320n*337372051084n+R3*3840n*130491530564n,10n**12n),im=signedhi+ip;
+const ip=ce(R5*320n*550000000000n+R3*3840n*371000000000n,10n**12n),im=signedhi+ip;
 const A6=rank6Angle(),K=sieveK(),aout=ce(A6*K,10n**30n), both=ce(2n*aout*im,P);
 console.log(Object.fromEntries(Object.entries({signedlo,signedhi,R5,R3,ip,im,A6,K,aout,both}).map(([a,b])=>[a,String(b)])));
 ```
 
-The final tick upper at scale 10^24 is 76033987250173983963196. In particular both ordered orientations of the actual native rank block, or any subset such as the unselected exterior, have combined adverse part <.076033988M.
+The final tick upper at scale 10^24 is 114335431390674687494922. In particular both ordered orientations of the actual native rank block, or any subset such as the unselected exterior, have combined adverse part <.114335432M.
