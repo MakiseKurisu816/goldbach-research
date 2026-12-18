@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Grouped true low-rank strip](notes/fixed-even-flat-070-grouped-low-rank-strip.md) · [Marked bank and wider rim](notes/fixed-even-flat-070-marked-lower-rim.md) · [.017 paired rank cutoff](notes/fixed-even-flat-paired-017-rank-38-cut.md).
+
 [Exact .070 midpoint](notes/fixed-even-flat-070-exact-sieve-midpoint.md) · [Disjoint positive exterior wedge](notes/fixed-even-flat-070-disjoint-angular-wedge.md) · [Complete paired shell to .017](notes/fixed-even-flat-paired-level-017-shell.md).
 
 [Disjoint .070 one-prime partition](notes/fixed-even-flat-070-disjoint-budget.md) · [High-even debit](notes/fixed-even-flat-070-high-even-adverse-debit.md) · [Complete paired least-factor shell](notes/fixed-even-flat-paired-asymmetric-least-factor-shell.md).
