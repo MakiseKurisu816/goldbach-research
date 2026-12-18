@@ -49,3 +49,14 @@ At a frozen radial point \(v\asymp N\) the signed harmonic of the first arm is
 Use the same Perron precision as in the linked prime calibration: the series here is \(H_\alpha(s)/\zeta(1+s)\) with \(H_\alpha(s)=\prod_{p\le Z_\alpha}(1-p^{-1-s})^{-1}\). At zero, \(H_\alpha(0)\sim e^{\gamma_{\rm E}}\log Z_\alpha\), \(H_\alpha'(0)/H_\alpha(0)=-\log Z_\alpha+O(1)\), and the second derivative of the full series is \(-(2+o(1))H_\alpha(0)\log Z_\alpha\). The constant residue vanishes, \(C\) has no linear term, and its quadratic coefficient is \(-30\); higher monomials are smaller. The fixed degrees, \(\alpha\), and central radial interval preserve the contour power-log precision. Multiply the two harmonics, integrate the physical radial weights, and multiply by \(V_{\alpha,\beta}\). The integral with two logarithmic squares is \((1+O(1/L))J_N/L^2\). This proves (1) and (2).
 
 In particular \([S,S]=(3600+o(1))M/L\). At the larger \(M/\sqrt L\) scale, \([R,R]=G_w-(120+o(1))M/\sqrt L\). A same-target uniform lower \([R,R]\ge-119M/\sqrt L\) would suffice for eventual positivity, but (2) controls only compact least-prime rectangles, not the full \([R,R]\). Neither the missing signed lower nor a binary Goldbach theorem follows.
+
+## 4. A larger actual either-low region
+
+The same joint argument works for the common cutoff \(Z_*=\exp(L^{3/4})\), using \([S_*,S_*]\) with the masks and harmonics for this common cutoff. The labels are still \(N^{o(1)}\), so the Poisson argument is unchanged. In the Perron step take height \(\exp(c_0 L^{3/4})\) and shift \(-cL^{-3/4}\); the smaller contour error is still exponentially small in \(L^{1/4}\). The reflected prime cross likewise repeats the actual BV calculation with its safe collar. The collar cost is \(O(M L^{-1/2}(\log L)^4)=o(M L^{-1/4})\). Thus \([P,S_*]=(60+o(1))M L^{-1/4}\) and \([S_*,S_*]=(3600+o(1))M L^{-1/2}\).
+
+Put \(R_*=P-S_*\). Since the central true primes are above \(Z_*\), \(R_*=R\,1_{P^->Z_*}\) exactly on physical rows. The **entire actual either-low region** of the original two-arm \([R,R]\) is the difference
+\[
+ [R,R]-[R_*,R_*]=2[P,S_*-S]+[S,S]-[S_*,S_*]
+               =(120+o(1))M L^{-1/4}.
+\]
+It includes both orientations and their intersection exactly once, with all signs. In the complementary two-arm high region \([R_*,R_*]=G_w-(120+o(1))M L^{-1/4}\); the sign comparison needed there is not implied by this positive either-low region.
