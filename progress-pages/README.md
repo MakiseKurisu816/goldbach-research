@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [18 December: exact-root near profiles and a narrower global middle spectrum](2026-12-18.md).
+**Latest:** [18 December: signed zero mergers and an owned root partition](2026-12-18.md).
 
 - [17 December: the continuous phase and genuine signed payments](2026-12-17.md)
 
