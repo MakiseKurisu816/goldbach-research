@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Exact .070 midpoint](notes/fixed-even-flat-070-exact-sieve-midpoint.md) · [Disjoint positive exterior wedge](notes/fixed-even-flat-070-disjoint-angular-wedge.md) · [Complete paired shell to .017](notes/fixed-even-flat-paired-level-017-shell.md).
+
 [Disjoint .070 one-prime partition](notes/fixed-even-flat-070-disjoint-budget.md) · [High-even debit](notes/fixed-even-flat-070-high-even-adverse-debit.md) · [Complete paired least-factor shell](notes/fixed-even-flat-paired-asymmetric-least-factor-shell.md).
 
 [Shallow sieve at the true midpoint](notes/fixed-even-flat-shallow-sieve-midpoint-collar.md) gives the latest .055 signed-exterior criterion.
