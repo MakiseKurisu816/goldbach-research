@@ -6,6 +6,10 @@
 
 ## 2026-12-18
 
+- **New disjoint .070 one-prime partition.** [The calibration and actual two-tag bank](notes/fixed-even-flat-070-disjoint-budget.md) give a sufficient exterior lower **−2.02906265M**, on their new support. The whole pointwise lower is still unproved.
+- **Small actual high-even debit at .070.** [Directional angular and prime-product bounds](notes/fixed-even-flat-070-high-even-adverse-debit.md) cost **less than .001196M** for all even ranks at least eight, even on any exterior subset. An actual same-target lower **−2.02786M** on remaining ranks 2–6 would suffice. The true negative low-rank mean still forces favorable compensation.
+- **Complete positive two-arm shell.** [Asymmetric true sieving](notes/fixed-even-flat-paired-asymmetric-least-factor-shell.md) gives a complete signed net **>0.75574M** where both least factors exceed the .001 power and one is at most the .015 power. It is not a one-prime credit; the both-above-.015 core is unsigned.
+
 - **Shallow true prime sieve at the midpoint.** [The shorter physical collar](notes/fixed-even-flat-shallow-sieve-midpoint-collar.md) raises the .055 calibration to **>1.87750M** without changing its physical exterior. The sufficient lower on that same exterior is now **−1.93422M**, still unproved. An independent complete least-factor strip from .030 to .0725 contributes **>0.44828M**; it is an alternative partition, not added to the .055 ledger.
 
 - **A complete signed fixed-even least-prime strip.** [The .030 to .055 band](notes/fixed-even-flat-intermediate-least-prime-strip.md) contributes **>0.22863M** with all signs kept. The .055 calibration and its disjoint two-tag bank give a new sufficient exterior lower of **−1.82385M**; the lower on that full exterior has not been proved.
