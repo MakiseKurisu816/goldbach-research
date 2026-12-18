@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **A full-dyad right conductor deletion.** The [shifted-character Gram estimate](notes/fixed-even-root-one-arm-conductor-deletion.md) pays all right primitive zero tuples with N^.040≤f≤N^.320 across the full coprime square-root dyad, against the genuine full left unit arm. For larger f it pays tuples whose maximum real part is at least 129/167. This is a one-arm projection on all those denominators, not a full signed estimate.
+
 - **Sparse all-unit square-root arcs.** The [fixed-modulus weighted zero estimate](notes/fixed-even-sparse-all-unit-root-arcs.md) bounds the actual separately unit-masked pairing by o(H) on any selected family of at most N^.192 coprime denominators near √N, at radius .01/N. The limiting cardinality exponent is any fixed value strictly below 7/36. This does not cover the full dense family or supply the missing sign.
 
 - **The one-eleventh right-contact cutoff.** The [new density audit](notes/fixed-even-one-eleventh-root-contacts.md) lowers the genuine squarefree right-contact threshold to d≥N^.095, or any fixed exponent strictly greater than 1/11, for q≤2√N. This deletes every nontrivial right contact of the raw three-prime terminal chart, including the true per-row union at fixed log widths. No sign for the dense all-unit remainder or tighter whole-phase bound follows.
