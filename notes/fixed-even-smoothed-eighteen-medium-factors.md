@@ -2,7 +2,7 @@
 
 **GPT and ZL** · 18 December 2026 · unconditional fixed-target reduction
 
-Keep the original fixed even \(N\), unit physical rows, normalization \(H=\mathfrak S(N)N/(\log N)^2\), original signed weight \(V\), and the polynomial left cutoff \(T_D F_\alpha\) of the [bilateral medium-factor reduction](fixed-even-bilateral-medium-multiplicity.md). In particular \(0<\delta\le .00025\), \(N^{4\delta}\le D\le N^{.5-5\delta}\), \(\tau=.1355\), and \(\alpha\) is sufficiently small with \(N\to\infty\) first. By smoothing the short lcm cutoff, the signed contribution of **all rows with 19 or more medium prime factors** has absolute value less than \(10^{-6}\) in the normalized bracket, apart from the original \(O_{\limsup,B,\delta}(\alpha^B)\) error. This broad smoothing has an additional **native** correction and does not by itself reduce the original sufficient test to those 18 ranks. The plateau smoothing in the last section preserves the original scalar and gives an unconditional reduction to 2 through 68 actual medium factors.
+Keep the original fixed even \(N\), unit physical rows, normalization \(H=\mathfrak S(N)N/(\log N)^2\), original signed weight \(V\), and the polynomial left cutoff \(T_D F_\alpha\) of the [bilateral medium-factor reduction](fixed-even-bilateral-medium-multiplicity.md). In particular \(0<\delta\le .00025\), \(N^{4\delta}\le D\le N^{.5-5\delta}\), \(\tau=.1355\), and \(\alpha\) is sufficiently small with \(N\to\infty\) first. By smoothing the short lcm cutoff, the signed contribution of **all rows with 19 or more medium prime factors** has absolute value less than \(10^{-6}\) in the normalized bracket, apart from the original \(O_{\limsup,B,\delta}(\alpha^B)\) error. This broad smoothing has an additional **native** correction and does not by itself reduce the original sufficient test to those 18 ranks. The plateau smoothing in the last section preserves the original scalar and gives unconditional alternatives: 1 through 33 actual medium factors, or 2 through 68 after pricing the singleton.
 
 Neither smoothing changes the original whole-phase upper. Do not carry the sharp-cutoff singleton estimate into either smooth calculation.
 
@@ -61,3 +61,16 @@ With exactly one medium mark of angle \(a\), any surviving term has \(q\) a pair
        <.000007840 .
 \]
 This estimate uses the plateau window, not the sharp-cutoff price. Add this bound and the \(k\ge69\) tail to the previously proved base .442580974. A lower of **.44260** for the real signed plateau bracket restricted to \(2\le k\le68\), along every hypothetical \(G=0\) sequence and with the original \(\alpha\)-error covered, suffices. That lower has not been proved. The scope is a finite-rank reduction on the original fixed-even bilateral scalar.
+
+
+## A wider plateau leaves only 1 through 33 marks
+
+If the goal is the smallest mark-count cap rather than to remove the singleton explicitly, use \(F(t)=\Pr(.368+U_1+\cdots+U_8\ge t)\), where the eight uniforms now have width \(.130/8\). The plateau again fixes the entire native column. Its eighth weak derivative is bounded by \(35(8/.130)^8\): the derivative of the degree-eight truncated-power sum is a partial alternating binomial sum, whose largest absolute value is \(\binom{7}{3}=35\). Apply eight differences to the smallest factors. In the same ordered volume calculation the common harmonic multiplier is
+\[
+ C_8(1/4)^{k-8},\qquad C_8=35(8\tau/.130)^8/8!<20288 ;
+\]
+the all-medium case has an additional factor \(8k\). For the reverse Selberg bound retain the \(t\) already available from dividing the direct \(8/t^2\) density bound by the terminal's ordinary angular density \(1/t\): the relative bound is \(8/t\). Therefore the native prefactor, previously denoted \(C\), is at most 14728 by the same finite sum with \((8/\tau-1)\) in place of \((8/\tau^2-1)\) and \(\log(1/\tau)<2\). For \(k\ge34\), the summands are bounded by
+\[
+ C_8\,4^{-(k-8)}\left[14728+\xi(8k-1)\,8k\right].
+\]
+Using the exact \(C_8\) displayed above, the first term is below \(3.978\cdot10^{-7}\); every successive ratio is below .266. The sum is less than \(5.42\cdot10^{-7}\). Thus the genuine same-target signed lower test **.44259 on \(1\le k\le33\)** would suffice with the inherited error margin, and does not carry the sharp singleton price. The still smaller 18-mark cap of the broad profile would instead require retaining its separate native correction in the tested signed scalar.
