@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [18 December: positive least-prime strip, paired terminal improvement, and the low-rank mean obstruction](2026-12-18.md).
+**Latest:** [18 December: shallow midpoint sieve, positive least-prime strips, and residual sign](2026-12-18.md).
 
 - [17 December: the continuous phase and genuine signed payments](2026-12-17.md)
 
