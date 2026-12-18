@@ -6,6 +6,10 @@
 
 ## 2026-12-18
 
+- **Exact smallest-prime contact at the square root.** The [two genuine left arms](notes/fixed-even-exact-root-left-p1-contact.md) have contribution o(H) on the raw prime-terminal right chart when the actual left contact is precisely the smallest literal prime p1, for q≤2√N and complete natural or fixed-log widths. Blended moments close the good nonprincipal spectrum; the remaining narrow principal term uses the signed sharp Möbius second moment and the boundary event estimate. The per-left-row arcs have no duplicate memberships. No dense all-unit sign follows.
+- **Wider right primitive conductor window.** The [deep-energy and exact contact transfer](notes/fixed-even-wider-root-conductor-window.md) pays the whole right primitive range N^.040≤f≤N^.4499 on the actual all-unit complete coprime root dyad and the frozen contact range f≤(N/d)^.4499 against the full actual left unit arm, for f≥N^.040. Larger deep conductors remain.
+- **Outer arcs recover the physical fixed-target diagonal.** The [complete inverse-square identity](notes/fixed-even-outer-inverse-square-diagonal.md) shows that when S≥N^(1+μ) the full q∈[S,2S] arc dyad of radius c/q² equals an explicit positive scalar times the original signed correlation, up to o(H), retaining the true unit masks and exact target. This is an identity, not a deletion or a sign estimate.
+
 - **The full unit pairing on powerful root moduli.** The [powerful-modulus estimate](notes/fixed-even-powerful-square-root-unit-arcs.md) pays the entire genuine, separately unit-masked pairing on coprime q near √N whenever every prime in q has exponent at least two. It combines a square-modulus large sieve, a zero detector, and the shifted-character Gram bound. It includes the full square subfamily, not all denominators.
 - **Absolute deletion by the paired conductor lcm.** The [two count directions](notes/fixed-even-paired-conductor-lcm-deletion.md) pay arbitrary genuine spectral subcollections with lcm(f1,f2)≤N^.428, after faithful smoothing and exact numerator completion. The large-lcm complement still has no signed estimate.
 
