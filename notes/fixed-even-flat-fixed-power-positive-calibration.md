@@ -47,7 +47,7 @@ For the full signed model integrate \(-C'\) against the Dickman measure:
  -\frac{e^{-\gamma_{\rm E}}}{a}\int_0^{1/2}C'(v)\rho(v/a)\,dv
  \ \ge\ 60a-450a^2+1360a^3-1520a^4-10^{-8}.
 \]
-Indeed \(-C'(v)=60v-300v^2+480v^3-240v^4\). The normalized first four positive Dickman moments are \(1,3/2,17/6,19/3\), by differentiation of its Laplace transform. Extending the polynomial integral past \(v=1/2\) costs less than \(10^{-8}\) in absolute value: use \(\rho(u)\le1/\lfloor u\rfloor!\) and sum the degree-four polynomial bound over unit intervals from \(u\ge16\). The same factorial upper justifies the previous collar restoration margin. Subtracting \(186a^2+10^{-6}\) and \(26a^2\) proves the strict eventual bound (1) (the resulting constant exceeds \(1.32248\)).
+Indeed \(-C'(v)=60v-300v^2+480v^3-240v^4\). The normalized first four positive Dickman moments are \(1,3/2,17/6,19/3\), by differentiation of its Laplace transform. Extending the polynomial integral past \(v=1/2\) costs less than \(10^{-8}\) in absolute value: use \(\rho(u)\le1/\lfloor u\rfloor!\) and sum the degree-four polynomial bound over unit intervals from \(u\ge16\). The same factorial upper justifies the previous collar restoration margin. Subtracting \(94a^2+10^{-6}\) and \(26a^2\) proves the strict eventual bound (1) (the resulting constant exceeds \(1.32248\)).
 
 ## 3. Restricted disjoint certificate and exact complement
 
