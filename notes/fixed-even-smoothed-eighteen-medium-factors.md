@@ -74,3 +74,31 @@ the all-medium case has an additional factor \(8k\). For the reverse Selberg bou
  C_8\,4^{-(k-8)}\left[14728+\xi(8k-1)\,8k\right].
 \]
 Using the exact \(C_8\) displayed above, the first term is below \(3.978\cdot10^{-7}\); every successive ratio is below .266. The sum is less than \(5.42\cdot10^{-7}\). Thus the genuine same-target signed lower test **.44259 on \(1\le k\le33\)** would suffice with the inherited error margin, and does not carry the sharp singleton price. The still smaller 18-mark cap of the broad profile would instead require retaining its separate native correction in the tested signed scalar.
+
+
+## Exact physical ranks two to four with the narrow plateau
+
+There is a separate scope gain for the sharp cutoff \(\beta=.498\) and for averages supported on \(.497\le\beta\le.498\), including the narrow plateau above. Sort the true medium factors, retaining all original labels. At physical ranks two and three all \(B_\beta1_{Z>1}\) terms vanish. Indeed \(q=1\) cannot cross the threshold, while a native unary cannot simultaneously be below .291 and have enough other medium mass. A native pair with one medium factor and no other physical factors has total angle at least \(1-\tau\) and cannot be active. At rank four, \(k\ge3\) still vanishes, as the only possible native factor is too large and \(3\tau<.497\). The \(k=1\) term is the nonnegative pair case already priced above. For \(k=2\), with total medium angle \(s\), only a native unary angle \(y<.291\) can cross \(\beta\), and then \(s+y>\beta\). Each individual medium factor is below \(\beta-y\), so the literal truncated Möbius sum equals \(-1\). Multiplying by the negative unary coefficient gives \(+.985(1-y/.291)\). The other native angle is \(x=1-s-y>.438\).
+
+The entire right rank-four column is therefore nonnegative in these representatives. Product BV again calibrates its \(S_DF_\alpha\) bracket, while its true \([P,\cdot]\) part is retained as nonnegative. The \(k=2\) angular center integrates the unordered medium density \(\log(\tau/(s-\tau))/s\), times \(.985(1-y/.291)/(y(1-s-y))\) over \(\beta-.291<s\le.271\), \(\beta-s<y<.291\). On scale \(10^{24}\) the two directed upper ticks at \(\beta=.498\) and \(\beta=.497\) are \(682557176583093151211\) and \(729906756440827724209\), respectively. For reproduction, integrate the linear numerator in \(y\), and lower-bound its two denominator factors on each \(s\)-cell; the positive logarithm is decreasing in \(s\).
+
+```js
+const Q=10n**24n,up=(a,b)=>(a+b-1n)/b;
+function logUp(a,b) {
+ const n=BigInt(a-b),d=BigInt(a+b);let val=0n;
+ for(let j=1;j<=63;j+=2)val+=up(2n*Q*n**BigInt(j),BigInt(j)*d**BigInt(j));
+ return val+up(2n*Q*n**65n,65n*d**63n*(d*d-n*n));
+}
+function upper(B){
+ let T=0n;
+ for(let i=B-2910;i<2710;i++){
+  const I=i+1,A=B-I;
+  T+=up(985n*BigInt(2910-A)**2n*logUp(1355,i-1355),
+        582n*BigInt(A)*BigInt(10000-I-2910)*BigInt(i));
+ }
+ return T.toString();
+}
+console.log(upper(4980),upper(4970));
+```
+
+Combine the latter upper with the narrow plateau singleton debit \(.000007840\) (restricted here to physical rank four), and multiply the \(k=2\) center by \(\xi\). The entire physical rank four debit is then below \(.000737\). Together with the disjoint \(k\ge69\) tail, a sufficient condition is a genuine signed lower **.44332** along each hypothetical \(G=0\) sequence on the narrower plateau block of physical rank at least five and at most 68 medium factors, with the \(\alpha\)-errors covered. This is an alternative to the 33-mark test, not an extra credit to it. No sign on the remaining block is established.
