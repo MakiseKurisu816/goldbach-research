@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Stronger .033 high-rank sign bound.** [Unequal Hölder and a common envelope](notes/fixed-even-flat-033-paired-common-sign-envelope.md) give a true fixed-target adverse tail **<.326546890958M** for total rank at least 15, replacing .380509018389M. The [expanded disjoint positive rank-3–6 bank](notes/fixed-even-flat-033-weighted-tag-positive-rim.md) gives **>.00333011M**, replacing .00015113M. Keeping the complete square separately, a signed lower **−.11250700M** on the unselected true rank-at-most-14 part suffices; that lower remains open.
+
 - **Directional .033 reduction to native total rank 14.** [The true adverse tail](notes/fixed-even-flat-paired-033-directional-rank-14-core.md) is **<.380509018389M**. The [complete .033–.0425 square](notes/fixed-even-flat-paired-033-to-0425-square.md) and a [disjoint rank 3–6 bank](notes/fixed-even-flat-033-positive-rank36-exterior-bank.md) contribute **>.02562142M** and **>.00015113M**, respectively. Removing both, an actual lower **−.05536600M** on the unselected rank-at-most-14 exterior suffices. This lower remains open; the nested .040 square and .030 crossings are not added.
 
 - **Direct .033 route: two literal floors and total rank ≤16.** [Fixed-even .033 reduction](notes/fixed-even-flat-paired-033-direct-rank-16-core.md) uses a new direct reserve **>.410102475M** and a fully priced high-rank tail. A [genuine selected both-high square](notes/fixed-even-flat-paired-030-033-to-040-squares.md) contributes **>.01811172M** before cutting the tail. The resulting sufficient **−.20506M** lower on the real unselected rank-at-most-16 exterior is still open. This .033 ledger replaces, rather than adds, credit from other cutoffs.
