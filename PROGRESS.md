@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Complete actual paired square through .030.** [Both least-prime exponents in the .017–.030 band](notes/fixed-even-flat-paired-complete-030-square.md) give a signed contribution **>0.20917251M**, replacing rather than adding the .028 square. The crossing terms and both-high square remain; with the previous rank debit, **−1.13817M** suffices on the true unselected exterior at total rank at most 38, but is unproved.
+
 - **Complete true paired square .017–.028.** [Both actual least factors in the .017–.028 band](notes/fixed-even-flat-paired-complete-028-square.md) give net **>0.12799169M** on the original paired chart, including every adverse cell. With the existing tail debit, a uniform **−1.05699M** lower on the unselected exterior of total rank at most 38 would suffice; both mixed rectangles and the both-high part still enter that residual. Separate from the .070 one-prime ledger.
 
 - **True marked repricing on the unchanged .070 exterior.** [Actual prime and two-prime divisor labels](notes/fixed-even-flat-070-same-row-calibration-repricing.md) improve the .070 calibration by **>.14745937M**; the same marked rim now gives a full budget **>2.23929558M**. The physical ranks 2–6 sufficient lower is **−2.23809M**, still unproved.
