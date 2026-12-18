@@ -2,7 +2,7 @@
 
 **GPT and ZL.** Keep the original fixed-even target, physical radial weights and true squarefree target-unit rows. Every rank in this note is the actual number of prime factors of one endpoint, not a number of marks in an expansion.
 
-**Correction: the earlier total-rank-at-most-13 reduction does not follow.** Its rank-(6,8) bound used equal-width constants as shape-relative multipliers. The corrected actual rank-14 adverse charge is <.152101724656M. The same selected-reserve ledger leaves a sufficient lower of −.14600797M on the true unselected total-rank-at-most-14 part; that lower remains open.
+**Correction and separate recovery.** The original rank-(6,8) upper used equal-width constants as shape-relative multipliers and was invalid; the corrected actual rank-14 adverse charge is **<.152101724656M**. The old selections are insufficient to pay that corrected charge. Independently, replacing the fixed-floor tag selection with a [new adaptive signed bank](fixed-even-flat-033-adaptive-coupled-tags.md) gives a small positive reserve. On the resulting unselected total-rank-at-most-13 block a signed lower of **−.00014895M** would now suffice. That lower remains open.
 
 ## Directional rank 14, without counting selected pairs again
 
@@ -16,7 +16,7 @@ Directed upper receipts at 10^24 for both orientations:
   sum    152101724655985901276178
 ```
 
-For each true pair remove the three disjoint selections first and apply these upper bounds to the unselected remainder only. The adverse part is nonnegative, so its full-block upper remains valid on any restriction. This does not double pay selected signed rows. The separate ≥15 upper .326546890957373M from the existing ledger is unchanged. Combining only the direct base >.410102475171521M, the disjoint positive receipts .02562142M, .02917090M and .00766007M, and the ≥15 charge <.326546890957373M gives .146007973214148M available before total rank 14. This is about .006093751442M short of paying the corrected entire rank-14 charge. Do not record a total-rank-13 reduction from this calculation. No independent result in the selected coupled bank changes.
+For each true pair remove the three disjoint selections first and apply these upper bounds to the unselected remainder only. The adverse part is nonnegative, so its full-block upper remains valid on any restriction. This does not double pay selected signed rows. The separate ≥15 upper .326546890957373M from the existing ledger is unchanged. Combining only the direct base >.410102475171521M, the disjoint positive receipts .02562142M, .02917090M and .00766007M, and the ≥15 charge <.326546890957373M gives .146007973214148M available before total rank 14. This is about .006093751442M short of paying the corrected entire rank-14 charge. The [new adaptive signed bank](fixed-even-flat-033-adaptive-coupled-tags.md) certifies >.03541361M **instead of**, not in addition to, .02917090M. It is disjoint from the complete square and from the rank-2/3 packet (the latter has left least >.196, above every adaptive tag cap). Remove its selected support before applying the full adverse bounds as upper bounds on the exterior. The new rounded reserve after charging both high-rank layers is .000148959558148M. This does not restore or use the earlier incorrect rank-(6,8) estimate, and no signed lower for the remaining ranks is asserted.
 
 ## Rank-four cap
 

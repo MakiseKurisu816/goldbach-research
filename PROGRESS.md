@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Separate adaptive recovery of the total-rank-13 test.** [A larger true signed bank](notes/fixed-even-flat-033-adaptive-coupled-tags.md) gives **>.03541361M** instead of .02917090M; the corrected full 6×8 and rank-14 upper estimates are unchanged. [The new unselected rank-at-most-13 sufficient lower](notes/fixed-even-flat-033-rank13-reduction.md) is **−.00014895M**, still open.
+
 - **Correction to the .033 rank-14 estimate.** [The full rank-14 adverse bound](notes/fixed-even-flat-033-rank13-reduction.md) is **<.152101724656M**, including **<.114335432M** on both actual 6×8 orientations by the [corrected one-source bound](notes/fixed-even-flat-033-rank68-one-source-bv.md). The previous rank-at-most-13 reduction is withdrawn. The [stronger coupled selection](notes/fixed-even-flat-033-strengthened-coupled-tags.md) still gives **>.02917090M**. A signed lower **−.14600797M** on the true unselected rank-at-most-14 block suffices but remains open.
 
 - **Actual local 6×8 compensation in the .033 ledger.** [The signed two-tag union](notes/fixed-even-flat-033-coupled-rank8-and-favorable-tags.md) keeps genuine rank-6 by rank-8 pairs in selected cells and, after charging those and all other adverse local rank-eight incidences, contributes **>.02175714M**. It replaces the earlier .00333011M bank. A [separate true rank-2/3 packet](notes/fixed-even-flat-033-favorable-low-rank-196.md) contributes **>.00766007M** in one orientation. Keeping the complete square and the existing high-rank charge, **−.13859421M** now suffices on the still-unselected true rank-at-most-14 block; it remains open.
