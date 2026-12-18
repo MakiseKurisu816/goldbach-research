@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [18 December: signed flat bank, literal singleton law, and extended Möbius middle](2026-12-18.md).
+**Latest:** [18 December: disjoint fixed-power budget, paired high ranks, and moving literal tags](2026-12-18.md).
 
 - [17 December: the continuous phase and genuine signed payments](2026-12-17.md)
 
