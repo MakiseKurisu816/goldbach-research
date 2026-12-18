@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Native flat fixed-target rank reduction](notes/fixed-even-flat-native-rank-reduction.md) · [Two-arm calibration](notes/fixed-even-flat-two-arm-native-calibration.md) · [Actual high-even mean](notes/fixed-even-flat-high-even-mean.md) · [Near-half high-even deletion](notes/fixed-even-flat-near-half-high-even-band.md) · [True two-tag bank >0.1417M](notes/fixed-even-flat-two-tag-wider-bank.md).
+
 [Actual cubic positive block](notes/fixed-even-cubic-actual-positive-and-adverse-blocks.md) · [Fixed-target physical-rank compensation law](notes/fixed-even-near-root-true-rank-law.md).
 
 [True prime beta-band compensation](notes/fixed-even-one-prime-medium-low-compensation.md) · [Smooth one-prime rank bounds](notes/fixed-even-one-prime-smooth-absolute-rank.md) · [Cubic rank-six sign](notes/fixed-even-cubic-midpoint-rank-six-sign.md).
