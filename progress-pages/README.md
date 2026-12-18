@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [18 December: one-free reciprocal estimate and internal Möbius-core contacts](2026-12-18.md).
+**Latest:** [18 December: verified whole-phase bound, root-scale shadow, and split one-free extension](2026-12-18.md).
 
 - [17 December: the continuous phase and genuine signed payments](2026-12-17.md)
 
