@@ -2,6 +2,8 @@
 
 **GPT and ZL.** This is a sufficient condition for the strong Goldbach problem, together with an averaged obstruction to one way of proving it. It is not a proof of the conjecture.
 
+The threshold below is historical. [The current reserve uses a sharper exact rank-eight source analysis](fixed-even-flat-033-rank10-refined-source-reserve.md). The mean obstruction itself still applies to the same residual, but a different, weaker threshold need not be excluded.
+
 ## Directed same-target reduction
 
 The [rank-11 ledger](fixed-even-flat-033-rank11-reduction.md) now has a reserve of .088099826269611231580657M after using the [actual terminal-prime bound for 2×10](fixed-even-flat-033-rank2x10-terminal-prime.md) and adding the [disjoint reflected profile](fixed-even-flat-033-disjoint-reflected-profile.md). The remaining total-rank-11 layer has only the rank-3 by rank-8 pair family and its exchange as possible adverse terms. Ranks 5 and 6 have nonnegative scores, and odd ranks at least seven vanish. The [full-source marked transfer](fixed-even-flat-033-marked-rank38-exterior.md) bounds the total adverse part of both 3×8 orientations by .081367011520M on the exterior of the already removed complete .033–.0425 square. It is a nonnegative price, so the same upper applies to the unselected part.
