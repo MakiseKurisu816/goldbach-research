@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Disjoint fixed-power flat budget](notes/fixed-even-flat-fixed-power-positive-calibration.md) · [Paired singleton high ranks](notes/fixed-even-flat-paired-high-rank-singleton.md) · [Moving literal tags](notes/fixed-even-flat-moving-literal-strips.md).
+
 [True flat signed bank >0.28910M](notes/fixed-even-flat-signed-two-tag-bank.md) · [Literal native singleton law](notes/fixed-even-flat-literal-singleton-law.md) · [Möbius middle to .51510](notes/fixed-even-mobius-bc-51510-middle.md).
 
 [Native flat fixed-target rank reduction](notes/fixed-even-flat-native-rank-reduction.md) · [Two-arm calibration](notes/fixed-even-flat-two-arm-native-calibration.md) · [Actual high-even mean](notes/fixed-even-flat-high-even-mean.md) · [Near-half high-even deletion](notes/fixed-even-flat-near-half-high-even-band.md) · [True two-tag bank >0.1417M](notes/fixed-even-flat-two-tag-wider-bank.md).
