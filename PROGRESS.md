@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **A shared-conductor deletion in the actual global prime × rank-two/three phase.** The [complete-shelf proof](notes/fixed-even-global-prime-composite-shared-conductors.md) pays the true nonunit contacts and pole/near-one crosses on complete coprime arcs through q≤N^.4998. Inside the resulting middle spectra it also pays every primitive pair with shared conductor gcd≤N^.332, including pairs of full product conductor. On the new global representative .60963H would suffice, but the surviving high-shared-conductor pairing and dense exterior are unsigned; the existing whole-phase upper is unchanged.
+
 - **Two genuine near-root amplitude cuts.** The [Vaughan and short-slot estimates](notes/fixed-even-vaughan-and-short-slot-amplitude-cuts.md) lower the uniform prime-modulus right raw amplitude threshold for the two native arms to N^.7650. A separate paired moment pays simultaneous high actual p1 and r slot amplitudes in the genuine Mellin reconstruction for large inducing conductors. Neither estimates the smaller-amplitude dense pairing.
 
 - **Full actual contact deletion at the exact square root.** The [two-block principal proof](notes/fixed-even-full-root-actual-contact-deletion.md) closes the non-p1 left principal on the original raw prime-terminal chart, including its balanced right block. Combined with the exact bilateral intersection, all true nonunit rows contribute o(H) on complete natural arcs through q≤2√N; common log widths also work with multiplicities. The genuine all-unit sign is still open.
