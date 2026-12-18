@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Actual cubic positive block](notes/fixed-even-cubic-actual-positive-and-adverse-blocks.md) · [Fixed-target physical-rank compensation law](notes/fixed-even-near-root-true-rank-law.md).
+
 [True prime beta-band compensation](notes/fixed-even-one-prime-medium-low-compensation.md) · [Smooth one-prime rank bounds](notes/fixed-even-one-prime-smooth-absolute-rank.md) · [Cubic rank-six sign](notes/fixed-even-cubic-midpoint-rank-six-sign.md).
 
 [Smooth low-rank adverse packets](notes/fixed-even-smooth-low-rank-adverse-blocks.md) · [Principal mark cancellation across secondary frequencies](notes/fixed-even-principal-mark-all-secondary-frequencies.md).
