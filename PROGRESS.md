@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Complete true paired square .017–.028.** [Both actual least factors in the .017–.028 band](notes/fixed-even-flat-paired-complete-028-square.md) give net **>0.12799169M** on the original paired chart, including every adverse cell. With the existing tail debit, a uniform **−1.05699M** lower on the unselected exterior of total rank at most 38 would suffice; both mixed rectangles and the both-high part still enter that residual. Separate from the .070 one-prime ledger.
+
 - **True marked repricing on the unchanged .070 exterior.** [Actual prime and two-prime divisor labels](notes/fixed-even-flat-070-same-row-calibration-repricing.md) improve the .070 calibration by **>.14745937M**; the same marked rim now gives a full budget **>2.23929558M**. The physical ranks 2–6 sufficient lower is **−2.23809M**, still unproved.
 - **Same-row absorption on the low-rank strip.** [Every adverse two-factor divisor term there is covered by singleton terms of its own row](notes/fixed-even-flat-070-same-row-absorption-quarter-endpoint.md), giving the whole .130–.250 strip **>−1.90374404M**. The exact crossed-floor expression `[P,S_.070−S_.130+S_.250]` is therefore **>.24493452M** at the same fixed target, using the improved .070 calibration and this whole strip, not adding any separate .250 credit. The same note proves **[P,S_.250]>.54047M** as a standalone endpoint estimate. No complete exterior sign follows.
 
