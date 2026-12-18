@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Disjoint .070 one-prime partition](notes/fixed-even-flat-070-disjoint-budget.md) · [High-even debit](notes/fixed-even-flat-070-high-even-adverse-debit.md) · [Complete paired least-factor shell](notes/fixed-even-flat-paired-asymmetric-least-factor-shell.md).
+
 [Shallow sieve at the true midpoint](notes/fixed-even-flat-shallow-sieve-midpoint-collar.md) gives the latest .055 signed-exterior criterion.
 
 [Positive least-prime strip](notes/fixed-even-flat-intermediate-least-prime-strip.md) · [Paired prime-terminal improvement](notes/fixed-even-flat-paired-prime-terminal-repricing.md) · [Low-rank mean obstruction](notes/fixed-even-flat-low-rank-mean-obstruction.md).
