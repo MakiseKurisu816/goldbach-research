@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Smooth low-rank adverse packets](notes/fixed-even-smooth-low-rank-adverse-blocks.md) · [Principal mark cancellation across secondary frequencies](notes/fixed-even-principal-mark-all-secondary-frequencies.md).
+
 [True signed prime–semiprime contrast: physical binary arcs](notes/fixed-even-prime-semiprime-binary-physical-strips.md) · [The missing long-positive sector](notes/fixed-even-long-positive-coverage-limit.md).
 
 [Direct positive composite lower by actual least prime: signed lower −5.393](notes/fixed-even-k18-positive-least-prime-lower.md).
