@@ -128,3 +128,14 @@ console.log(Object.fromEntries(Object.entries({signedlo,signedhi,R5,R3,ip,im,A6,
 ```
 
 The final tick upper at scale 10^24 is 114335431390674687494922. In particular both ordered orientations of the actual native rank block, or any subset such as the unselected exterior, have combined adverse part <.114335432M.
+
+## An independent tighter upper using the signed actual source
+
+Both the full absolute Fourier envelope \(U\) and the signed source score are already transferred on the same actual rank-eight product boxes. Pointwise \((-R_8/w)_+\le(U-R_8/w)/2\). Keeping the same actual unit target and summing the signed angular source moment *inside this nonnegative envelope* gives \(I_8^-\le (J(U)-I_8)/2\). In the same reciprocal-power replay the directed \(J(U)\) upper is 19650022869836150134400 ticks: simply use the whole Fourier coefficients 320 and 3840 with the two previously proved reciprocal integrals, with no wrong-sign factor at all. The directed signed upper from Section 3 gives \(I_8^-\le 10932844692587888789228\) ticks. Thus multiplying by the unchanged actual rank-six marked transfer gives both orientations **<.098837082813M**, receipt 98837082812045194118017 at scale 10^24. Code using the printed exact directed receipts:
+
+```js
+const Q=10n**24n, up=(a,b)=>(a+b-1n)/b;
+const U=320n*54842292358852507678n+3840n*547002425782121791n;
+const negative=up(U+2215666515339627444056n,2n);
+console.log(String(up(2n*4520190562985565157231144n*negative,Q)));
+```

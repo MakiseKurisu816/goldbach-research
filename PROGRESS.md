@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Stronger native .033 rank-13 exterior.** [A disjoint true rank-2/3 bank](notes/fixed-even-flat-033-negative-rank23-profile-bank.md) gives **>.06787152M** in place of .00766007M. [Both actual 6×8 orientations](notes/fixed-even-flat-033-rank68-one-source-bv.md) have adverse upper **<.098837082813M**, and [both 3×10 orientations](notes/fixed-even-flat-033-rank3x10-signed-source.md) have adverse upper **<.006797911120M**. [After these payments](notes/fixed-even-flat-033-rank13-reduction.md), **−.06906084M** suffices on the unselected total-rank-at-most-13 remainder excluding 3×10; the 5×8 families remain. This lower is open.
+
 - **Separate adaptive recovery of the total-rank-13 test.** [A larger true signed bank](notes/fixed-even-flat-033-adaptive-coupled-tags.md) gives **>.03541361M** instead of .02917090M; the corrected full 6×8 and rank-14 upper estimates are unchanged. [The new unselected rank-at-most-13 sufficient lower](notes/fixed-even-flat-033-rank13-reduction.md) is **−.00014895M**, still open.
 
 - **Correction to the .033 rank-14 estimate.** [The full rank-14 adverse bound](notes/fixed-even-flat-033-rank13-reduction.md) is **<.152101724656M**, including **<.114335432M** on both actual 6×8 orientations by the [corrected one-source bound](notes/fixed-even-flat-033-rank68-one-source-bv.md). The previous rank-at-most-13 reduction is withdrawn. The [stronger coupled selection](notes/fixed-even-flat-033-strengthened-coupled-tags.md) still gives **>.02917090M**. A signed lower **−.14600797M** on the true unselected rank-at-most-14 block suffices but remains open.

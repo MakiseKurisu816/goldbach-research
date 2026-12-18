@@ -384,3 +384,7 @@ console.log({out,Tail15:ceil(sums[15]*P,C).toString(),Tail16:ceil(sums[16]*P,C).
 
 
 ```
+
+## Stronger current ledger and the rank-3 by rank-10 payment
+
+The [two-layer negative-rank-2/3 bank](fixed-even-flat-033-negative-rank23-profile-bank.md) replaces .00766007 by **>.06787152M**, in the same normalization and with the same disjointness from the complete square and adaptive low-tag bank. The [tighter one-source 6×8 estimate](fixed-even-flat-033-rank68-one-source-bv.md#an-independent-tighter-upper-using-the-signed-actual-source) replaces the corrected uniform-tail debit with **<.098837082813M**, via half the difference of an absolute Fourier envelope and the signed rank-eight source; no disputed shape ratio is used. The total rank-14 debit becomes **<.136603376078M**. For rank 13, outside the selections, separately charge the adverse part of both actual 3×10 orientations **<.006797911120M** by the [signed source transfer](fixed-even-flat-033-rank3x10-signed-source.md). This does not assert the net sign of those pairs; it pays only the adverse part, so it remains valid on the exterior. Selecting disjoint positive blocks first and then debiting these nonnegative upper bounds, the remaining unselected total-rank-at-most-13 part, now excluding (3,10) and (10,3), would suffice with a uniform signed lower of **−.06906084M**. It still includes the 5×8 block and all unhandled lower ranks. No proof of positivity of that remainder is given.
