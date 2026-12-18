@@ -2,6 +2,8 @@
 
 [**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
 
+[Same-support .070 repricing](notes/fixed-even-flat-070-same-row-calibration-repricing.md) · [Same-row absorption and quarter-rough endpoint](notes/fixed-even-flat-070-same-row-absorption-quarter-endpoint.md).
+
 [Grouped true low-rank strip](notes/fixed-even-flat-070-grouped-low-rank-strip.md) · [Marked bank and wider rim](notes/fixed-even-flat-070-marked-lower-rim.md) · [.017 paired rank cutoff](notes/fixed-even-flat-paired-017-rank-38-cut.md).
 
 [Exact .070 midpoint](notes/fixed-even-flat-070-exact-sieve-midpoint.md) · [Disjoint positive exterior wedge](notes/fixed-even-flat-070-disjoint-angular-wedge.md) · [Complete paired shell to .017](notes/fixed-even-flat-paired-level-017-shell.md).
