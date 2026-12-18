@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Two genuine near-root amplitude cuts.** The [Vaughan and short-slot estimates](notes/fixed-even-vaughan-and-short-slot-amplitude-cuts.md) lower the uniform prime-modulus right raw amplitude threshold for the two native arms to N^.7650. A separate paired moment pays simultaneous high actual p1 and r slot amplitudes in the genuine Mellin reconstruction for large inducing conductors. Neither estimates the smaller-amplitude dense pairing.
+
 - **Full actual contact deletion at the exact square root.** The [two-block principal proof](notes/fixed-even-full-root-actual-contact-deletion.md) closes the non-p1 left principal on the original raw prime-terminal chart, including its balanced right block. Combined with the exact bilateral intersection, all true nonunit rows contribute o(H) on complete natural arcs through q≤2√N; common log widths also work with multiplicities. The genuine all-unit sign is still open.
 - **Wild product-character intervals at prime powers.** The [exact finite Gauss calculation](notes/fixed-even-wild-product-character-intervals.md) pays the selected wild intervals when the reduced local additive modulus has p-exponent at least three. The square-modulus singleton obstruction is kept explicit.
 - **The prime-root close-offset collar.** The [original shifted target upper bound](notes/fixed-even-prime-root-near-diagonal-collar.md) pays |m+n−N|≤√N(log N)^(1−ε) absolutely in both terms of the exact prime Ramanujan kernel. The longer nonzero shifts still require a signed estimate.
