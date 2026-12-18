@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Full adverse crossing, and a direct .030 core criterion.** [Actual same-target bounds](notes/fixed-even-flat-paired-030-adverse-cross-direct-core.md) put the unselected crossing in **(−.54161614M, −.07151890M)** per orientation. The direct paired identity instead needs a lower **−.58486M** on the actual both-least-above-.030 core of total rank at most 26, after its independently paid high-rank tail. This lower remains unproved; the direct criterion is not additional credit to the selected-cell ledger.
+
 - **Sharpened square and separately certified crossings.** [The true .030 square plus 211 selected cells in each crossing orientation](notes/fixed-even-flat-paired-030-selected-crossing.md) have a disjoint signed contribution **>0.31356203M**. The square alone is **>0.23656863M** and replaces the previous square; there is no credit on the remaining crossings. A lower **−1.24256M** on the unselected exterior up to total rank 38 suffices, but is not proved.
 
 - **Complete actual paired square through .030.** [Both least-prime exponents in the .017–.030 band](notes/fixed-even-flat-paired-complete-030-square.md) give a signed contribution **>0.20917251M**, replacing rather than adding the .028 square. The crossing terms and both-high square remain; with the previous rank debit, **−1.13817M** suffices on the true unselected exterior at total rank at most 38, but is unproved.
