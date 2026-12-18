@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Whole high-rank adverse price cut to .012285142M.** [True prime-product distribution](notes/fixed-even-flat-033-whole-high-real-product-bv.md) pays the entire total-rank≥15 tail, and also every pair with maximum rank ≥12, replacing .326546890957373M and making the separate 2×12 price unnecessary. The independent 4×10 price is now **<.003403819M**. [The actual unselected rank-at-most-10 block](notes/fixed-even-flat-033-rank10-whole-high-update.md) suffices with signed lower **−.60612943M**; the lower remains open.
+
 - **Exact rank-eight signs reopen the native rank-10 test.** [New exact literal angular sign bounds](notes/fixed-even-flat-033-rank8-exact-source-chord.md) reduce four overlapping old prices, replacing them. [The updated actual unselected rank-at-most-10 criterion](notes/fixed-even-flat-033-rank10-refined-source-reserve.md) is a signed lower **−.25750520M**. The older averaged obstruction rules out the previous stronger target, but does not rule out this weaker one. No uniform lower is proved.
 
 - **Native .033 reaches a total-rank-10 criterion, with an averaged obstruction.** [The actual 3×8 exterior adverse debit](notes/fixed-even-flat-033-marked-rank38-exterior.md) is **<.081367011520M**. A stronger true 2×10 upper and disjoint reflected profile give **−.00673281M** as a sufficient lower on the unselected rank-at-most-10 part. [An independent even-target averaging check](notes/fixed-even-flat-033-rank10-reduction-and-average-wall.md) rules out this lower uniformly: that same residual has normalized average at most **−.10653712**. A bound along hypothetical counterexamples, or stronger signed accounting, remains necessary.
