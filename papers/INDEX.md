@@ -4,7 +4,7 @@
 
 **No paper proves strong binary Goldbach.** A combined lower for primes and composites, an upper on a selected block, and a sufficient sign threshold are three different claims. Compatible weights, normalizations, and overlap accounting must be checked before combining any two papers.
 
-The strongest dedicated factor-restricted PDF at this snapshot is **1+1.699695**, with inherited inputs; the [separate checkpoint](../notes/research-checkpoint-binary-goldbach-2026-12-14.md#checked-secondary-result-factor-restricted-exponent-0699691) records the same-metric **1+1.699691** refinement, not a separate PDF. The live binary route is tracked in the [current progress log](../progress-pages/2026-12-17.md), not by ranking these papers' unrelated numerical thresholds.
+The strongest dedicated factor-restricted PDF at this snapshot is **1+1.699695**, with inherited inputs; the [separate checkpoint](../notes/research-checkpoint-binary-goldbach-2026-12-14.md#checked-secondary-result-factor-restricted-exponent-0699691) records the same-metric **1+1.699691** refinement, not a separate PDF. The live binary route is tracked in the [current progress log](../progress-pages/README.md), not by ranking these papers' unrelated numerical thresholds.
 
 ## Factor-restricted preprints and overview
 
