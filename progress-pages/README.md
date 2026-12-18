@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [18 December: the positive .070 wedge, low-rank sufficient test, and full paired shell to .017](2026-12-18.md).
+**Latest:** [18 December: grouped low ranks, the marked .070 rim, and a paired rank cutoff](2026-12-18.md).
 
 - [17 December: the continuous phase and genuine signed payments](2026-12-17.md)
 
