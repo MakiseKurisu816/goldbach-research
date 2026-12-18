@@ -6,6 +6,9 @@
 
 ## 2026-12-18
 
+- **True marked repricing on the unchanged .070 exterior.** [Actual prime and two-prime divisor labels](notes/fixed-even-flat-070-same-row-calibration-repricing.md) improve the .070 calibration by **>.11492736M**; the same marked rim now gives a full budget **>2.20676356M**. The physical ranks 2–6 sufficient lower is **−2.20556M**, still unproved.
+- **Same-row absorption on the low-rank strip.** [Every adverse two-factor divisor term there is covered by singleton terms of its own row](notes/fixed-even-flat-070-same-row-absorption-quarter-endpoint.md), giving the whole .130–.250 strip **>−1.90374404M**. The exact crossed-floor expression `[P,S_.070−S_.130+S_.250]` is therefore **>.21240250M** at the same fixed target, using the improved .070 calibration and this whole strip, not adding any separate .250 credit. The same note proves **[P,S_.250]>.54047M** as a standalone endpoint estimate. No complete exterior sign follows.
+
 - **Complete grouped low-rank strip.** [A genuine same-even prime/divisor calculation](notes/fixed-even-flat-070-grouped-low-rank-strip.md) bounds the full least-angle strip .130–.250 below by **−1.95524729M**. The actual mean of the complement shows why these two regions cannot simply be priced separately at their worst cases.
 - **Stronger marked bank and disjoint rim.** [The three-group true marked lower sieve](notes/fixed-even-flat-070-marked-lower-rim.md) increases the same original bank and pays a wider disjoint rim, giving **>2.09183620M** of certified budget. The sufficient outside ranks 2–6 lower **−2.09064M** remains open; the older overlapping wedge is not added.
 - **Actual paired rank cut.** [The .017 paired-core tail](notes/fixed-even-flat-paired-017-rank-38-cut.md) can be discarded for total rank 39 and above at an absolute cost **<.00027487M**. The signed core up to rank 38 remains open; this is separate from the one-prime test.
