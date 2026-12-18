@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [18 December: stronger native rank-12 reserve](2026-12-18.md).
+**Latest:** [18 December: native .033 exterior reduced to true rank 11](2026-12-18.md).
 
 - [17 December: the continuous phase and genuine signed payments](2026-12-17.md)
 

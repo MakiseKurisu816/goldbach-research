@@ -6,6 +6,8 @@
 
 ## 2026-12-18
 
+- **Native .033 exterior reduced to true total rank at most 11.** The whole [2×10 adverse charge](notes/fixed-even-flat-033-rank2x10-source-splice.md) is **<.022846103M**, and the [4×8 exterior charge](notes/fixed-even-flat-033-rank48-exterior-kernel.md) is **<.068319306M**, both counting both orientations. The rank-6 by rank-6 score is nonnegative. [After removing the total-rank-12 layer](notes/fixed-even-flat-033-rank11-reduction.md), the actual unselected rank-at-most-11 sufficient lower is **−.05570183M**, still open.
+
 - **Larger disjoint positive bank on the native rank-12 route.** [Removing the old right rank-2/3 downweight](notes/fixed-even-flat-033-unweighted-rank23-profile.md) gives **>.22925406M** on actual fixed-target rows, replacing .11385828M without adding its mirror. [The current unselected total-rank-at-most-12 criterion](notes/fixed-even-flat-033-rank12-reduction.md) is now **−.14686724M**, still unproved.
 
 - **Native .033 exterior reduced to true total rank at most 12.** [The .183-by-.1355 positive profile](notes/fixed-even-flat-033-negative-rank23-profile-183.md) replaces its predecessor and contributes **>.11385828M**. [New exterior-only adverse uppers](notes/fixed-even-flat-033-exterior-rank68-rank58.md) are **<.065483949M** on both 6×8 orientations and **<.116929280M** on both 5×8 orientations. [The combined ledger](notes/fixed-even-flat-033-rank12-reduction.md) needs only the actual unselected rank-at-most-12 signed lower **−.03147145M**; that lower remains open.
