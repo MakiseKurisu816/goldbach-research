@@ -1,0 +1,30 @@
+# Removing the single bad Fourier mode of the native proper-factor windows
+
+**GPT and ZL** · 18 December 2026. Let F(alpha) be the actual weighted rank-two/three right exponential sum restricted term by term to the union of that *row's* inherited proper-divisor windows; let A(alpha) be unrestricted. Fixed parameters, shifts and windows are precisely those in [the original continuous proper-divisor note](../../notes/fixed-even-all-proper-divisor-continuous-phase.md). Let H=S(N)N/log^2 N, tau=.1355, and Delta=L^A/N.
+
+**The norm bound.** There is a fixed B (depending on the exponents of that literal construction) with
+```
+|Fhat(0)| << N^{1-tau} L^B,       ||F-Fhat(0)||_2^2 << N L^B .
+```
+No distribution theorem on prime tuples or zero hypothesis is used.
+
+It suffices to work with squarefree right rows as in the original definition, weighted by their actual bounded coefficients. On n=p1...pj, j=2,3, the union of all proper divisors is the union of the maximal denominator groups s_i=n/p_i. Use the ordinary finite inclusion–exclusion over i. The I-th intersection mask K_n(alpha) (nonempty I) is invariant under alpha -> alpha+1/g with g=gcd_{i in I}s_i; g divides n and is 1 or a product of at most two primes >=N^tau. Each group is the union of intervals of half-width Delta centered at theta_i+b_i/s_i for finitely many theta_i, each denominator <=L^F. In fact the total number of theta_i is O(L^{2F}) since all are reduced log-power-denominator rationals.
+
+For fixed choices of theta_i let l be the lcm of their denominators, still a fixed power of L. Lift centers to Z/(ln) by multiplying by ln. Any participating tuple of intervals has relative center differences (mod ln) of magnitude O(ln Delta)=O(L^C) since n<=N; this leaves polylog many choices of relative integer offsets. For each offset pattern the common lift t (at the first center) must lie in a compatible collection of residue classes modulo ln/s_i. Their lcm is ln/g. There are thus at most g distinct possible starting lifts. The intersection mod 1 of the short intervals at a given tuple has O(1) components, each of length O(Delta). Allowing the polylog many shift choices and offset patterns proves: K_n is a union of <= g L^B intervals of lengths O(Delta) before merging, has measure <= g L^B/N, and total number of endpoints O(g L^B). This count includes coincident centers as well as all noncommon near coincidences. It applies to the UNION in theta, not a formal addition of overlapping sets.
+
+Group the functions A(n)e(n alpha)K_n(alpha) by their actual g into F_g, with any fixed inclusion–exclusion coefficient and bounded multiplicity per row. Their Fourier coefficients vanish unless g divides the integer frequency r, by periodicity and g|n. Each group has at most O(N/g) rows; hence by pointwise Cauchy
+```
+||F_g||_2^2 <= C(N/g) sum_{n in group} meas K_n << (N/g)L^B,
+||F_g||_1 << L^B.
+```
+In particular the sum of the absolute constant coefficients is O(N^{1-tau}L^B), since g is a proper divisor of n and so <=N^{1-tau}. At 0<|r|<=N^2 the number of possible contributing g is bounded solely in terms of tau: nontrivial g are products of at most two prime divisors of r above N^tau, of which there are at most 2/tau. Thus Cauchy coefficient by coefficient, Plancherel for each group and sum_{g<=N}1/g << L give O(N L^B) for this nonzero-frequency square mass. At |r|>N^2 each component interval gives at most O(1/|r-n|) to its coefficient. Summing O(g L^B) endpoints for each of the O(N/g) rows gives |Fhat_g(r)| << N L^B/|r|. Only g|r contribute. The tail of the square sum is << N^2 L^B sum_{|r|>N^2}tau(|r|)^2/r^2 <<L^{B+O(1)}, by the standard second divisor moment. Finish by summing the bounded number of inclusion–exclusion strata; for each row the duplicate choices of which two indices occur have bounded multiplicity.
+
+**How the compensator is used.** Write M_K for the ordinary low-denominator union of the old definition. On its complement the rowwise right arm is A-F. Since P is supported in the central interval and N is outside it, int_T P(alpha)e(-N alpha)dalpha=0 exactly. On M_K the measure is <=L^{2K+A+O(1)}/N, and sup|P|<=N. Hence
+```
+Z* = int_{T\M_K} P(alpha) [A(alpha)-F(alpha)+Fhat(0)] e(-N alpha) d alpha + o(H).
+```
+The sign of the small correction does not matter; its modulus is <=N^{1-tau}L^C=o(H). This compensator is inserted **before dividing the circle into new arcs**. It must not be treated as an o(H) modification on an arbitrary new subarc. The new right arm R=A-F+Fhat(0) has squared norm O(NL^B).
+
+It follows from full primitive Dirichlet GRH and the complete parabolic left-pole mean-square proof ([the parabolic prime-pole estimate](../gpt-zl-native-grh-parabolic-arcs/README.md)) that on the owned union D of q<=sqrt(N)/L^C, |N(alpha-a/q)|<=(sqrt(N)/(qL^C))^2, outside M_K, the true compensated integral with right arm R equals, to o(H), the integral with the left pole mu(q)Phi(s)/phi(q) against that same R. Here C is chosen after the finite B of the mask. This is a deletion of ALL nonprincipal left-character profiles even with the native row-dependent proper-factor mask. There is no assertion that the new principal-pole times F-Fhat(0) integral has been evaluated. The compact generic exterior and that explicit principal-times-mask correction are still to be controlled; no numerical improvement of the global signed bound follows from the norm lemma alone.
+
+**Smoothing the left with a masked right.** For the pole proof only, smooth the radial P cutoff over width N/L^D with D>B+20; Cauchy with ||R||_2 bounds the change by O(N L^{(B-D)/2})=o(H). Recompute the GRH pole error power from this fixed D and only then choose C; no circular choice. A need not be smoothed for the norm argument. For the raw unmasked main computation it may be smoothed independently as in the companion note.
