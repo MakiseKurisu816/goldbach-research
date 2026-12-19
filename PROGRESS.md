@@ -6,6 +6,8 @@
 
 ## 2026-12-19
 
+- **Retain all mixed signs, and isolate the true high–high lower.** [The complete mixed block](notes/fixed-even-flat-033-complete-mixed-lower.md) is bounded below by **−.833448428M**; [repricing only the two-high-floor tail](notes/fixed-even-flat-033-high-high-adverse-budget.md) leaves a sufficient lower **+.43778838M** on the actual signed total-rank-at-most-10 high–high block. That lower is open. [A refined angular model](notes/fixed-even-flat-033-model-survives-low-literal-tags.md) still has zero prime-pair mass while preserving all low literal tags through .200; this is not an arithmetic counterexample.
+
 - **A true fixed-even literal-prime mark rules out the specific native angular model.** [The tagged arithmetic test](notes/fixed-even-flat-033-prime-marked-model-witness.md) has error **<.000060M + o(M)** from its explicit center. The earlier model instead shifts this statistic down by **>.00020M** from its true angular baseline. This excludes that model with the new test included, not other models or the conjecture.
 
 ## 2026-12-18
