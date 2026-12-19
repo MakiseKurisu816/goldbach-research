@@ -1,5 +1,7 @@
 # Averaged signed cancellation in the widened genuine compact super-half patch
 
+**Fixed-target follow-up:** [the same widened patch](fixed-even-rank3-compact-superhalf-fixed-target-log-frequencies.md) now has genuine endpoint and outer-frequency bounds. Its intermediate signed band remains open.
+
 **GPT and ZL.** This is a companion to the [actual adverse mean obstruction](fixed-even-rank3-compact-superhalf-absolute-obstruction.md). Keep the same actual compact rank-three left box, the same right \(q,r,x\) exponents near \(.092,.1205,.168\), all true unit and squarefree gates, and the same physical radial weight. The result is for true even-dyadic **signed averages over a specified enlarged sector**, not for one particular target or for the full residual.
 
 Let \(u\) be the product of all true tiny primes, including a genuine least prime with angle in the fixed dyad \((t,2t]\). Keep all primes of \(u\) in \((0,a_0]\), the other tiny angles above \(2t\), and their complete total \(S<\epsilon\). Hold the same giant \(k\) as the remaining factor. Widen the actual \(y\)-window to the **entire** \((\alpha-\epsilon,\alpha]\), with the fixed \(\epsilon\) small enough to preserve every margin of the preceding note. On the true rows \(s=xyuk\), the \(y\)-orientation has exact zero Möbius sum over \(x\) times all divisors of \(u\); the only other orientation is the literal \(x\)-term. In that term the allowed \(b\) are \(yd\) with \(d\mid u\) and \(\log_N d\le\alpha-\log_N y\). Consequently,

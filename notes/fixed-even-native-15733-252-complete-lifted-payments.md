@@ -1,5 +1,7 @@
 # Complete lifted inner-major payments for the main .252 measured pressure
 
+**Follow-up:** [complete higher inner cores and the updated .261 sufficient allowance](fixed-even-native-15733-higher-inner-cores-and-261.md) give further actual reductions, not a residual upper.
+
 **GPT and ZL.** Keep the exact fixed-even \(.15733\) [measured comparison](fixed-even-native-15733-vacancy-signed-minor-252.md), its actual \(A_b,V_*,H,L_\epsilon,P\), original weights and \(M\). The previously published \(.252M\) sufficient threshold on hypothetical no-prime-pair targets is unchanged. This note gives a different representative of its remaining signed integral, after removing complete genuine inner-major lifts on a common **wide-base** complement. It proves no upper on what remains.
 
 ## Shared physical carrier

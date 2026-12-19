@@ -6,6 +6,10 @@
 
 ## 2026-12-19
 
+- **Complete high-inner cores are paid; the main residual has a .261M sufficient criterion.** [The actual fixed-target comparison](notes/fixed-even-native-15733-higher-inner-cores-and-261.md) pays higher denominator cores on full preimages and gives a separate two-sided lift enlargement. Sharper angular integration on the same carrier increases the sufficient allowance to .261M. The remaining signed upper is not proved.
+
+- **The widened compact super-half test is localized at each fixed even target.** [Exact endpoint and true attendance estimates](notes/fixed-even-rank3-compact-superhalf-fixed-target-log-frequencies.md) reduce it to intermediate logarithmic frequencies through `L^5`, with the low band costing `O(epsilon A_0)`. The remaining frequency band is not controlled.
+
 - **The main .252 test now excludes complete lifted inner majors in every signed term.** [The actual wide-base comparison](notes/fixed-even-native-15733-252-complete-lifted-payments.md) includes the H × L term by ordinary prime distribution after freezing its actual other labels, and enlarges the lifts on a genuine rank-three chart. A separate same-carrier lower is .23613992630M, insufficient by itself. The remaining signed upper is still open.
 
 - **The main .15733 fixed-target route has a new single signed minor criterion.** [The literal same-carrier vacancy comparison](notes/fixed-even-native-15733-vacancy-signed-minor-252.md) keeps unused score on true ranks 3–6 without any double count. The independently replayed angular coefficient and true fixed-target major calibration leave a sufficient signed minor upper of .252M on the no-prime-pair branch. This upper remains open and is not the auxiliary .110 split.
