@@ -6,6 +6,8 @@
 
 ## 2026-12-19
 
+- **The overlapping top arcs have an exact Farey correction.** [Fixed-target kernel](notes/fixed-even-native-15733-overlapping-farey-correction.md) keeps the actual inverse-residue phases; the correction is not bounded.
+- **The measured high pressure admits a same-carrier fold.** [Joint identity and angular model](notes/fixed-even-native-110-joint-high-pressure-fold-and-scope.md) retain the actual middle credit and show why the one-arm marginals plus the direct folded lower cannot force the required sign.
 - **A complete top dyad reproduces part of the same signed residual.** [Fixed-target identity](notes/fixed-even-native-15733-top-dyad-signed-reproduction.md) computes the fraction on genuine charts with terminal BV slack. It scales the threshold too; no .261M upper is asserted.
 - **Wider complete inner cores and a two-direction overlap are paid.** [Fixed-target audit](notes/fixed-even-native-15733-wider-inner-cores-and-overlap.md) widens the near-square-root inner cores, gives an exact top-denominator residual partition, and pays the overlap with the reverse lift on specified genuine rectangles. The .261M signed upper is still open.
 - **Complete high-inner cores are paid; the main residual has a .261M sufficient criterion.** [The actual fixed-target comparison](notes/fixed-even-native-15733-higher-inner-cores-and-261.md) pays higher denominator cores on full preimages and gives a separate two-sided lift enlargement. Sharper angular integration on the same carrier increases the sufficient allowance to .261M. The remaining signed upper is not proved.
