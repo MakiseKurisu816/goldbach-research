@@ -1,5 +1,7 @@
 # Fixed-target .15733 joint minor condition from literal carrier vacancy
 
+**Follow-up:** [the complete lifted payment](fixed-even-native-15733-252-complete-lifted-payments.md) gives an alternative wide-base residual on the same signed criterion; it does not assert cancellation of arbitrarily clipped inner terms.
+
 **GPT and ZL.** This is a new conditional comparison on the original fixed even target, flat detector, same \(a=.15733\) high clip \(H\), same \(b=.110\) exterior \(A_b\), same true \(S=P+H\), original radial weights and \(M=\mathfrak S(N)J_N\). No upper on the remaining integrated pressure is established. The result does not prove Goldbach, does not replace a measured term by its average, and does not add any credit to the auxiliary equal-.110 single pair.
 
 ## Re-evaluate the genuine same-carrier allowance
