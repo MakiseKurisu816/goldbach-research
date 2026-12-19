@@ -6,6 +6,8 @@
 
 ## 2026-12-19
 
+- **Signed angular scope test.** [Factorial-mark limit](notes/fixed-even-native-110-signed-factorial-mark-limit.md) preserves the calibrated low-product marks and still permits different mixed moments at zero prime-pair mass in the model. An independent genuine unmarked rough count excludes this explicit construction.
+- **Near-tangent selected overlap removal.** [Local Farey estimate](notes/fixed-even-native-15733-near-tangent-farey-removal.md) pays the moving strip in absolute value; fixed-width signed long shifts remain open.
 - **The whole Farey family cancels its nonprincipal overlap in aggregate.** [Full-family audit](notes/fixed-even-native-15733-full-farey-aggregate-cancellation.md) leaves the selected-band long shifts open; there is no extra signed credit.
 - **Prime-facing calibration does not determine the nonprime mixed carrier.** [Model-scope calculation](notes/fixed-even-native-110-mixed-carrier-identification-limit.md) keeps the actual measured middle term and isolates the missing joint moment.
 - **The above-.140 signed packet expands to any eligible literal middle marker.** [Fixed-target score and incidence bound](notes/fixed-even-native-110-wide-literal-middle-marker.md) replaces its old lower with a coefficient about 76 times as large, without changing the measured criterion.
