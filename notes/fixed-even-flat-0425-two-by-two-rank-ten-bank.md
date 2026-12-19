@@ -2,7 +2,7 @@
 
 **GPT and ZL.** Keep the original fixed even target, physical central weight \(W\), actual squarefree target units, flat detector \(C\), and normalizer \(M=\mathfrak S(N)J_N\). Let \(x_0=.0425\), \(x_1=.0775\), \(z=.148\). On each arm require exactly two actual prime factors in \((N^{x_0},N^{x_1}]\), and require all remaining actual prime factors \(>N^z\), with the number of remaining factors at most three. This is a literal part of the original high–high block with ranks 3–5 on both arms, so total rank at most ten. Its signed contribution is \(>.00002117M\) for all sufficiently large fixed even targets. It is disjoint from the older enlarged .1355/.160 bank and the [.017,.030] square. This is a lower on the **selected** block; no lower on its complement is proved.
 
-The stronger directed certificate at the end of this note uses a cofactor floor .1465 and gives **.00010361876M**, replacing the .148 version below. The sufficient lower on its exact complement is +.29214691M and remains open.
+The final cell-dependent certificate gives **.00067106945M**. A lower of **+.29157946M** suffices on its exact complement and remains open. The fixed-floor certificates below are alternatives; none are added to that result.
 
 ## Genuine DHR comparison before the rank trimming
 
@@ -97,3 +97,30 @@ console.log([lower,debit,bank].map(String));
 
 
 The receipts are 5661276217922612735864863, 2292939556508347040818338, and 103618762663713291085. Thus the actual rank-at-most-ten signed block exceeds \(.00010361876M\) uniformly for sufficiently large even targets. Subtract it **once** on defining the exact complement; then \(+.29214691M\) on that complement suffices. No estimate on the complement itself is claimed.
+
+
+## Further replacement: wider actual marks and lower cofactor floor
+
+With mark interval \((.0425,.090]\) and \(z=.1265\), freeze the same literal pair of marks on each arm. Use true DHR depth \(N^{.639}\), so total rounding remains \(O(N^{.999}L^{O(1)})\); opposite-tail real modulus is \(ef\le N^{.499}\) at sieve depth \(N^{.319}\). Trim actual cofactor ranks 4 through 7 since \(8z>.915\). In the angular cap take \(S_-=.820,S_+=.915\), and the true cofactor opposite upper coefficient is \(2/.319\). This changes the support from the earlier section and is a replacement, not an addition. Exact rank 3–5 on both sides and disjointness from the bank with least widths above .1355 still hold. The row weight still uses the actual four mark angles; per arm its reciprocal measure is \(.0475^2/2\).
+
+Rank 3 has coefficient at least \(60(.820)(2(.820)^2-1)>16\) per mark product. Rank 4 uses the same exact two-mark formula and Jensen bound. Now both singleton terms may be negative, but each is bounded below by \(C''(.1265)\) (on \([.1265,.5]\) the cubic is increasing then decreasing to zero and its value at .1265 is negative; past .5 it is zero). Hence the rank-four lower coefficient is \(-C''(.09)+2C''(.1265)=6.56430648\), strictly greater than the true rank-five minimum \(2880(.1265)^3=5.82993972\).
+
+To replay the 96-cell DHR lower, in the preceding code use E=6390, z=1265, K=96, and replace 16 by K in the loop and definitions. For w>4 den, use dnum=31n*w*w+200n*den*den and dden=50n*den*den. This is valid by the original above-four bound \((2-2\log 2)w^2+4\), using \(\log 2>.69\) from the first two atanh terms. For the tail, extend factorial to 7, sum r=4..7, change 8450 to 8200 and 3440 to 3190; for the weighted bank replace 350 by 475. The directed receipts are 11447987878541584334125886, 7028353892542110691675562, and 191174023401050426394, respectively. Thus the new same-target positive block exceeds \(0.00019117402M\); \(+0.29205936M\) would suffice on the complement of this exact replacement block only. No signed estimate on that complement is claimed.
+
+## Cell-dependent refinement on the same genuine mark basis
+
+Partition the mark interval (.0425,.09] into ten equal-width .00475 bins. Sort the two bin labels within each arm; the cells are literal disjoint, with weighted mark measure Δ²/sym (sym=2 for identical bin labels and 1 otherwise). For each ordered pair of one-arm cells the code selects a cofactor floor from the fixed finite grid displayed in the replay. Write A,B for lower/upper sum of marked exponents on one arm and A',B' on the other. Apply the same genuine DHR at depth .999−B−B', with sigma envelope up to min(s,5.25). Each directional upper tail uses opposite-mark sieve depth min(.499−B_other,3z) so the exact linear-sieve first upper profile applies, source cofactor angular caps with S_+=1−A,S_−=1−B, and the same actual fixed-product BV. Every selected z>.09 so literal marks are intrinsic and rows cannot be counted twice. Retained cofactor ranks 1–3 on both arms ensure total rank≤10. For each arm the lower score factor per product xy is the minimum of 60(1−B)[2(1−B)^2−1], −C''(B/2)+2 min(0,C''(z)), and 2880 z³. For rank4 the C'' singleton floor holds because C'' is nonnegative above its one zero up through the clipping point and increasing below that zero; the pair term stays zero. The tiny switch in true logarithms is absorbed by the strict rounded global output; all endpoint formulae are continuous, and optional negligible smoothing in angular boxes is done after taking N→∞.
+
+```js
+const Q=10n**24n,H=100000n,F=[1n,1n,2n,6n,24n,120n,720n,5040n,40320n],ceil=(a,b)=>(a+b-1n)/b;
+let boxes=[];for(let i=0n;i<10n;i++)for(let j=i;j<10n;j++)boxes.push([8500n+(i+j)*475n,8500n+(i+j+2n)*475n,i===j?2n:1n]);
+const c=x=>120n*x*4n*H*H-960n*x**3n;
+const score=(B,z)=>{const h=H-B, g=c(H-2n*z);return [480n*h*(2n*h*h-H*H),-c(H-B)+2n*(g<0n?g:0n),23040n*z**3n].reduce((a,b)=>a<b?a:b)*Q/(2n*H)**3n;};
+const tail=(A,B,z)=>{let s=0n;for(let r=4n;r*z<H-A;r++)s+=ceil((H-A-r*z)**(r-1n)*H*Q,F[Number(r-1n)]*F[Number(r)]*z**(r-1n)*(H-B-(r-1n)*z));return s;};
+const dhr=(E,z)=>{const K=28n,last=E*1000n<5250n*z?E*1000n:5250n*z,d=K*z*1000n,st=K*4267n*z,l=last-4267n*z;if(l<=0n)return 0n;let s=0n;for(let i=1n;i<=K;i++){let t=st+i*l,w=t-d,N=w<=4n*d?16n*d*w*w-8n*w*d*(w+2n*d)+4n*d*d*(w+2n*d):31n*w*w+200n*d*d,U=w<=4n*d? d*d*(w+2n*d):50n*d*d;s+=2n*(t-l)*l*U*Q/(d*d*N);}return 8n*H*H*s/(E*E);};
+const cache=new Map();let raw=0n,cells=0;
+for(const [a,b,i] of boxes)for(const [c,d,j] of boxes){let best=0n;for(let z=11400n;z<=17400n;z+=100n){let e=99900n-b-d,key=e*H+z,L=cache.get(key);if(L===undefined){L=dhr(e,z);cache.set(key,L);}let v=L-ceil(2n*H*tail(a,b,z),(49900n-d<3n*z?49900n-d:3n*z))-ceil(2n*H*tail(c,d,z),(49900n-b<3n*z?49900n-b:3n*z)),x=score(b,z),y=score(d,z);if(v>0n&&x>0n&&y>0n&&v*x*y>best)best=v*x*y;}if(best>0n){raw+=best*475n**4n/(Q*Q*H**4n*i*j);cells++;}}
+console.log([String(raw),cells]);
+```
+
+Exact replay: 671069453440586352668 ticks at 10^-24, 3025 cells. Thus this literal replacement bank is >.00067106945M, and +.29157946M suffices on its exact complement. No simultaneous credit with the preceding fixed-floor alternatives is valid.

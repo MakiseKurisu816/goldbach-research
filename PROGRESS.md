@@ -6,6 +6,12 @@
 
 ## 2026-12-19
 
+- **Cell-dependent floors retain a larger genuine rank-ten block.** [The directed two-by-two comparison](notes/fixed-even-flat-0425-two-by-two-rank-ten-bank.md) keeps 3,025 disjoint pairs of actual mark cells and proves >.00067106945M on this replacement block. A lower of +.29157946M on its actual complement suffices there; it remains unproved.
+
+- **The same low–low lower rises to 5.85874200M.** [Direct signed high pricing](notes/fixed-even-native-cutoff-duality-and-high-payment.md) retains the genuine single-divisor cancellation and pays every positive two-divisor label. It replaces the previous pricing on the same high source.
+
+- **The complete lifted inner-major contribution remains negligible at a wider offset.** [Widened lifted payment](notes/fixed-even-stretched-lifted-inner-major.md) reaches exp(c sqrt(log N))/N for sufficiently small fixed c, on the single genuine prime–high-composite pair. Full preimages are summed before the actual opposite progression estimate. No signed upper for the remaining minor expression is proved.
+
 - **A genuine two-by-two bank in the rank-ten high–high block.** [The actual fixed-even calculation](undefinednotes/fixed-even-flat-0425-two-by-two-rank-ten-bank.md) keeps two true marked primes per arm and proves a disjoint contribution >.00010361876M. After removing exactly this support, a lower of +.29214691M on its complement suffices; the complementary estimate remains open.
 
 - **The same native low–low square exceeds 5.85603423M.** [Cutoff duality and matched high pricing](undefinednotes/fixed-even-native-cutoff-duality-and-high-payment.md) use the updated actual signed exposure and charge the same negative high score once. The lower replaces, rather than adds to, the earlier staircase result. It is not the required adverse upper or a Goldbach proof.
