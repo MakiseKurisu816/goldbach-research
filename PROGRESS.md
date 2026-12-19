@@ -6,6 +6,9 @@
 
 ## 2026-12-19
 
+- **Replacing one fifth of the actual middle credit already fails the all-even mean test.** [Directed audit](notes/fixed-even-native-110-measured-credit-mean-obstruction.md) is not a restriction on no-pair targets.
+- **The Farey correction pays a short range of nonzero shifts.** [Completion estimate](notes/fixed-even-native-15733-farey-near-shift-payment.md) keeps the real diagonal and open long shifts.
+- **The angular model can also preserve a published real high tag.** [Tagged model scope](notes/fixed-even-native-110-joint-high-pressure-fold-and-scope.md) gives a capacity limit only within the tested transport class.
 - **The overlapping top arcs have an exact Farey correction.** [Fixed-target kernel](notes/fixed-even-native-15733-overlapping-farey-correction.md) keeps the actual inverse-residue phases; the correction is not bounded.
 - **The measured high pressure admits a same-carrier fold.** [Joint identity and angular model](notes/fixed-even-native-110-joint-high-pressure-fold-and-scope.md) retain the actual middle credit and show why the one-arm marginals plus the direct folded lower cannot force the required sign.
 - **A complete top dyad reproduces part of the same signed residual.** [Fixed-target identity](notes/fixed-even-native-15733-top-dyad-signed-reproduction.md) computes the fraction on genuine charts with terminal BV slack. It scales the threshold too; no .261M upper is asserted.
