@@ -6,6 +6,10 @@
 
 ## 2026-12-19
 
+- **Same-carrier zero-score rows reduce the .110–.140 own-minor upper.** [Literal mark counts and multiplicity debits](notes/fixed-even-equal-110-same-carrier-zero-score-debit.md) give an upper .19238206466M on this genuine signed piece, with the established approximation convention. A bound .09761M would suffice on the remaining least-angle-above-.140 piece, but has not been shown.
+
+- **The widened compact super-half patch has signed mean cancellation.** [An actual even-target angular calculation](notes/fixed-even-rank3-compact-superhalf-widened-signed-mean.md) integrates the complete y-window before taking magnitude. Each fixed least-angle dyad contributes O(t) to the signed mean; no fixed-target estimate follows.
+
 - **Local first-two-prime cutoffs and sharper score lowers give >.00917030118M.** [The actual rank-ten comparison](notes/fixed-even-flat-0425-local-floor-exact-score-bank.md) counts each true marked pair once and uses the exact cubic score moment. It replaces the previous nested bank. The sufficient signed lower on its exact complement is now +.28308023M and remains open.
 
 - **The compact super-half adverse absolute tail cannot be capped uniformly by a constant.** [The true even-target mean obstruction](notes/fixed-even-rank3-compact-superhalf-absolute-obstruction.md) uses disjoint actual least-prime scales outside the old four-label grouping. It rules out summing rowwise positive parts as a complete upper strategy, not a signed cancellation estimate or a result restricted to zero-prime-pair targets.

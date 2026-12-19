@@ -1,5 +1,7 @@
 # Arithmetic mean obstruction to an all-rank absolute cap on the compact super-half term
 
+**Signed contrast:** [the full widened window](fixed-even-rank3-compact-superhalf-widened-signed-mean.md) exhibits actual even-target mean cancellation, without a fixed-target estimate.
+
 **GPT and ZL.** This applies to any actual compact rank-three box containing an open neighborhood of an ordered triple sufficiently near the balanced point. Keep the actual no-giant compact p-rank-three source, actual target units and squarefree support, true q,r marks, central W and the literal super-half J with \(\ell b>N^\beta\), \(b,\ell\le N^\alpha\) described in the [compact product-BV note](fixed-even-rank3-compact-below-half-product-cut.md). Assume a nontrivial nonnegative central weight. This is an arithmetic even-target average of genuine adverse rows, not a bound at each fixed even N, a lower for the signed J, or Goldbach.
 
 Use genuine tag exponents \(q\approx .092,\ r\approx .1205\), so the dyad parameter is \(d_0\approx .2125\); restrict the genuine compact left primes to an open box near \((1/3,1/3,1/3)\). On the right use a prime \(x\) in a fixed narrow window about exponent .168. To avoid overloading the prime symbols, write \(a_v=\log_N v\) for an angle. At the central exponents
