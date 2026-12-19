@@ -13,7 +13,7 @@ We obtain the actual same-target unconditional bound
  \le .305522074030987147791952 + O_W(\epsilon^2)
                    +O_{\epsilon,W}(e^{-B/2})+o_{\epsilon,B}(1).
 \]
-That pays just the second of the two real combined terms, not the remaining \({\cal R}(P,H_b)\). In particular an actual fixed-margin \({\cal R}(P,H_b)/M\le .05+o(1)\) on hypothetical \(G_w=0\) would suffice on this auxiliary branch. Such an upper is NOT established here.
+That pays just the second of the two real combined terms, not the remaining \({\cal R}(P,H_b)\). This separate upper does not supply the missing joint cancellation. The same conditional ledger already forces a positive lower for the other residual, as detailed below.
 
 ## True full cross upper before subtracting its own major part
 
@@ -32,7 +32,9 @@ The same actual angular formula in the one-eighth and equal-.110 notes yields \(
 
 For \(S_b^+\) and \(L_\epsilon\) the actual product major calculation on \(\mathfrak M^\natural\) gives the same pair \(I_{S_b} I_{L_\epsilon}\); this is a true fixed-N arc estimate, not its dyadic mean. The trimmed low raw angular dust is \(O(\epsilon^2)\) by the native \(F_2(x)=O(x^2)\) and rank3 positive \(x\)-density \(O(x^{3/2})\). Their full one-sided lower ticks \(I_{H_b}^-\ge1912558595930169171896708/Q\) and \(I_{L_b}^-\ge227547700663448211285522/Q\) give a genuine major lower after trim \(662746011551471146410142/Q-O_W(\epsilon^2)-O_{\epsilon,W}(e^{-B/2})-o(1)\). Subtract this SAME major from the above genuine full cross, yielding exactly \(305522074030987147791952/Q\) before trim and major truncation errors. The trim in the full pressure itself also costs \(O_W(\epsilon^2M)\) on the original actual two-affine positive sieve, independently of this angular expression.
 
-On no G the previous combined .42 sufficient target would be met if \(2{\cal R}(P,H_b)/M\le .10+o(1)\): after the real .30552207403 price there is \(>.01447\) slack before .42. Choose sufficiently small fixed epsilon, then sufficiently large fixed B, then sufficiently large N for both angular/true dust and arc errors within that slack. The entire remaining true \(P,H_b\) reflected product is still unknown. No inference about it is made from the upper for \(S_b^+,L_\epsilon\).
+## Why this is not a separate closure
+
+In the [equal-.110 criterion](../gpt-zl-binary-flat-native-equal-110-auxiliary-minor-criterion/README.md), its actual conditional lower is \([P,H_b]/M\ge2.211079371508084776777646+o(1)\) on \(G_w=0\). Subtracting the upper \(1.912574430544801625603232\) for that same pair's thin-major coefficient forces \({\cal R}(P,H_b)/M\ge .298504940963283151174414\), up to the arbitrarily small major and asymptotic errors. Together with the already proved cross upper, an independent \(.05M\) upper for \({\cal R}(P,H_b)\) would formally suffice, but it would contradict this forced lower on the hypothetical branch by itself. The viable combined \(.42M\) criterion therefore still requires genuine signed cancellation: it would entail a negative residual for the \(S_b^+\times L_\epsilon\) term of at least about \(.17701M\) at the forced minimum for the other term. Our positive upper does not prove that signed behavior.
 
 ## Arithmetic replay
 
