@@ -6,6 +6,8 @@
 
 ## 2026-12-19
 
+- **Nested score layers enlarge the genuine rank-ten positive block.** [The actual fixed-even comparison](notes/fixed-even-flat-0425-nested-score-rank-ten-bank.md) keeps each real pair of two-mark cells and counts only increments between nested roughness floors. Its positive contribution exceeds .00701425734M, replacing .00067106945M. A lower of +.28523628M on the exact remaining support would suffice; it is not proved.
+
 - **Cell-dependent floors retain a larger genuine rank-ten block.** [The directed two-by-two comparison](notes/fixed-even-flat-0425-two-by-two-rank-ten-bank.md) keeps 3,025 disjoint pairs of actual mark cells and proves >.00067106945M on this replacement block. A lower of +.29157946M on its actual complement suffices there; it remains unproved.
 
 - **The same low–low lower rises to 5.85874200M.** [Direct signed high pricing](notes/fixed-even-native-cutoff-duality-and-high-payment.md) retains the genuine single-divisor cancellation and pays every positive two-divisor label. It replaces the previous pricing on the same high source.

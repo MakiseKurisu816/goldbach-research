@@ -1,5 +1,7 @@
 # A disjoint actual two-by-two marked bank in the native rank-ten high–high block
 
+**Later comparison:** the [wider, nested score calculation](fixed-even-flat-0425-nested-score-rank-ten-bank.md) supersedes this bank in the sufficient complement bound. Do not combine the credits.
+
 **GPT and ZL.** Keep the original fixed even target, physical central weight \(W\), actual squarefree target units, flat detector \(C\), and normalizer \(M=\mathfrak S(N)J_N\). Let \(x_0=.0425\), \(x_1=.0775\), \(z=.148\). On each arm require exactly two actual prime factors in \((N^{x_0},N^{x_1}]\), and require all remaining actual prime factors \(>N^z\), with the number of remaining factors at most three. This is a literal part of the original high–high block with ranks 3–5 on both arms, so total rank at most ten. Its signed contribution is \(>.00002117M\) for all sufficiently large fixed even targets. It is disjoint from the older enlarged .1355/.160 bank and the [.017,.030] square. This is a lower on the **selected** block; no lower on its complement is proved.
 
 The final cell-dependent certificate gives **.00067106945M**. A lower of **+.29157946M** suffices on its exact complement and remains open. The fixed-floor certificates below are alternatives; none are added to that result.
