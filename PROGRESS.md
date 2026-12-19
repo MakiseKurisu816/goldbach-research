@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Top-arc extension.** The [prime–cofactor calculation](notes/fixed-even-top-prime-polylog-cofactor-payment.md) pays complete top arcs with denominator a prime times any polylogarithmic cofactor at `o(M)`.
+
 - **Terminal energy obstruction.** The [actual one-arm estimate](notes/fixed-even-terminal-energy-after-complete-phase-payments.md) leaves nearly all squared prime energy outside the paid unions; a terminal-only log saving cannot replace the signed pairing.
 
 - **Whole prime-facing source.** The [full true composite discount](notes/fixed-even-equal-110-whole-prime-arm-disjoint-discount.md) gives multiplier `3.438645734`, rank-three thin-minor cap `1.045090533M`, and edge cap `0.022189714M`; remaining sign open.
