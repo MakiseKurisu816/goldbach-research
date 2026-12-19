@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [19 December: a whole positive mixed-carrier upper](2026-12-19.md).
+**Latest:** [19 December: a full positive pairing and fixed-target split obstruction](2026-12-19.md).
 
 - [18 December: an angular model separates flat-score tests from prime pairs](2026-12-18.md)
 
