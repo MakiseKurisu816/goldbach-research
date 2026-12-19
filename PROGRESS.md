@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Shifted numerator test.** The [top-arc harmonic return](notes/fixed-even-top-numerator-shift.md) reads an actual shifted signed correlation instead of rescaling the unshifted remainder; no original signed upper follows.
+
 - **Angular-model discrimination.** The [Page-neutral marked comparison](notes/fixed-even-angular-transport-and-page-neutral-test.md) distinguishes a nonnegative tilt from genuine arithmetic outside a stretched-small exceptional set, not at every target.
 
 - **New wheel-compressed cores.** The [genuine compatible-residue projection](notes/fixed-even-equal-110-wheel-compressed-cores.md) removes complete new thin arcs while keeping the same signed `0.29M` criterion.
