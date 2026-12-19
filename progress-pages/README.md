@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [19 December: the Farey principal mode and semiprime saturation](2026-12-19.md).
+**Latest:** [19 December: an arithmetic tag rules out the rank-one transport class](2026-12-19.md).
 
 - [18 December: an angular model separates flat-score tests from prime pairs](2026-12-18.md)
 
