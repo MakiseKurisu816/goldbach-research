@@ -1,5 +1,7 @@
 # A nested score comparison on genuine fixed-even rank-ten rows
 
+**Later replacement:** the [local first-two-prime floors and exact score moments](fixed-even-flat-0425-local-floor-exact-score-bank.md) give the stronger bound. Do not add the two credits.
+
 **GPT and ZL.** Keep the same fixed even target, flat detector, radial weights, squarefree target units, and \(M=\mathfrak S(N)J_N\) as in the [actual two-by-two bank](fixed-even-flat-0425-two-by-two-rank-ten-bank.md). A replacement positive block inside the original both-least-above-.0425, total-rank-at-most-ten support contributes more than \(.00701425734M\) for each sufficiently large fixed even target. The estimate does not use an average over targets or assume anything about prime-pair incidence. It does not bound the complement.
 
 ## Actual rows and local count bounds

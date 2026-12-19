@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [19 December: nested score layers in the native rank-ten block](2026-12-19.md).
+**Latest:** [19 December: sharper rank-ten score and a compact absolute-tail obstruction](2026-12-19.md).
 
 - [18 December: an angular model separates flat-score tests from prime pairs](2026-12-18.md)
 

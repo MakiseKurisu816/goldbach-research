@@ -1,5 +1,7 @@
 # Exact full below-half modulus cut in the compact rank-three compensation
 
+**Follow-up:** [a true adverse mean obstruction](fixed-even-rank3-compact-superhalf-absolute-obstruction.md) rules out a uniform bound on the sum of rowwise positive parts, not a signed estimate.
+
 **GPT and ZL.** This refines the [full compact high/intermediate reassembly](../papers/gpt-zl-binary-flat-rank3-full-compact-shared-right-compensation/README.md) at exactly the same fixed even target, p-rank-three angular union, actual q/r tags and upper statistic T. It does not bound the remaining signed complement or prove Goldbach.
 
 Use the paper's actual dyadic lower tag angle \(d_0\in[.186,.239]+o(1)\), symmetric \(\alpha=(.559-d_0)/2\), \(X=N^\alpha\), actual completely \(Z_R\)-rough squarefree \(s\) and target units. Set
