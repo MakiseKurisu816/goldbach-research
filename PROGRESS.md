@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Periodic top-denominator obstruction.** The [fixed residue-class computation](notes/fixed-even-top-dyad-periodic-selector-obstruction.md) shows that each fixed class rescales the same signed residual and its criterion by the same amount. No new signed bound.
+
 - **Product and singleton lifts.** The [joint projection](notes/fixed-even-equal-110-product-and-singleton-lifts.md) now pays both singleton lifts and their product through the near-full product-relative denominator range. The only missing singleton contacts have logarithmic product denominator and are paid separately. The signed `0.29M` remainder is still open.
 
 - **Unrestricted two-tag lifted sectors.** The [exact primitive overlap](notes/fixed-even-equal-110-unrestricted-multitag-complete-lifts.md) pays the genuine two-tag complete-lift union through `V=N^(gamma−delta)` on fixed rank-three boxes, where `gamma` is a lower bound on the unselected largest prime’s exponent. No denominator coprimality with the two tags is assumed. This is a signed sector payment, not the missing `0.29M` upper.
