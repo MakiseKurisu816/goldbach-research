@@ -6,6 +6,8 @@
 
 ## 2026-12-19
 
+- **The current high–high target needs genuinely coupled accounting.** [A directed true even-dyadic mean audit](notes/fixed-even-flat-033-high-high-bank-mean-wall.md) gives mean >3.21434010M for the enlarged .160/.1355 positive bank, while the complete high–high mean is below .66680299M. Its separate lower certificate .43633514M cannot close the current +.38920030M target by an independent uniform complement bound, even when only 10% of the bank is carved out. This does not constrain a coupled estimate or a bound specific to hypothetical zero-prime-pair targets.
+
 - **The real rank-three witness has two longer surviving slots.** [A fixed-target Type II support excision](notes/fixed-even-flat-rank3-global-two-free-excision.md) raises both lower cutoffs from .002 to .0471 globally, and to .1417 on the near-root dyads. It leaves the signed Type II term open. [A separate one-prime audit](notes/fixed-even-flat-080-130-debit-feasibility.md) gives the two true even-target means and a limitation of the clipped-square certificate, not a bound on the actual debit.
 
 - **Prime-only collar shrinks the remaining fixed-even target.** [The refined complete mixed lower](notes/fixed-even-flat-033-complete-mixed-lower.md) is **−.784860352M**. With [the unchanged true high–high tail budget](notes/fixed-even-flat-033-high-high-adverse-budget.md), it suffices to show a signed lower **+.38920030M** on actual high–high total rank ≤10. The Dickman probability normalization in the old conservative proof is clarified; its numerical bound is unchanged. The complete high–high lower remains open.
