@@ -1,0 +1,33 @@
+# An actual three-free signed packet at c≈.564 in the .559 changed representative
+
+GPT and ZL. Keep only the now-proved adaptive .559 representative from the [chartwise strip construction](../gpt-zl-binary-flat-rank3-adaptive-modulus-floor-0559/README.md) and its original narrow genuine tags, all actual z0=exp(L^.04) rough and target-unit gates, same T3 after finite left μ(e) identity; no transfer of a conclusion from a fixed-cutoff alternative. This note pays a nonempty angular region of its true signed higher-c remainder, NOT its complete sign. No rank-three positivity or binary Goldbach conclusion.
+
+In genuine physical angular boxes take q∈[.0899,.0901], r∈[.1349,.1351], a∈[.1989,.1991], ell∈[.1399,.1401], and three actual unweighted/free left factors b,j1,j2 with angles in [.333196,.333204], [.333296,.333304], [.333496,.333504] respectively (j1,j2 are in the actual finite expansion of e). Every other original left factor is a nuisance variable, possibly signed; original p central implies their combined positive angle ≤.000012+o(1). In particular the actual HB component with three short Möbius factors all unit and exactly these two free e factors is a permitted subchart. e>H=.495 is automatic because its two real free factors already have product exponent >.6667. The whole c has exponent y∈[.5636,.5644].
+
+On these left charts any qualifying .559 selected-source size n is in [.333196,.333520] up to O(1/L). (Zero large free slots is far below .152, two already exceed .4409; at most .000012 left nuisance can be added.) With C=(5·.559+7/32−2)/3=.337916666..., R=1−.559=.441, and small existing .559 reserves, the four translation windows have a single eligible T=r: T=0 or q stop below .307, T=d begins above .3379 and the r slot covers this interval strictly. Thus its cutoffs A=n−r−.000002<.19862 and B=.559−q−n+.000002<.13591. The proposed RIGHT a and ell boxes satisfy both required adaptive cutoffs uniformly. No resetting to the old symmetric .130 thresholds.
+
+## Actual Maynard progression payment above .559
+
+Use primary [Maynard, Primes in arithmetic progressions to large moduli III, Proposition 5.4](https://arxiv.org/pdf/2006.08250#page=10) with the three literal unweighted/free left slots after subpower masks and the actual nuisance coefficient inside α_m (including all true Möbius signs on the small e slots). Switch the genuine literal modulus split to Rgroup=r ell and Qgroup=q a, attaching tiny opposite-k masks to one group. Without masks Rexp∈[.2748,.2752], Qexp∈[.2888,.2892], δ_M=y−.5≤.0644. Hence
+    Rexp−4δ_M≥.0172,   Qexp/2−2δ_M≥.0156.
+The nuisance has exponent <.001 including all actual finite Bonferroni labels eventually; even adopting a fixed .014 safety limit leaves ample slack. Each genuine dyadic X≈N satisfies these strict walls. The proposition averages absolute discrepancy with supremum over real reduced residues, and here the actual reduced target is N; divisor-bounded normalization of the modulus group coefficients is permitted (q/r actual prime window membership has bounded choices, ell carries at most one log divisor sum, a is then determined, tiny factors separate under original rough gates). Smooth original free-slot boxes as in the unrestricted three-free smoothing argument for the stated progression input, using true narrow-divisor endpoint count and fixed divisor moments for actual p,N-p, not an approximation of the source. Genuine b,j1,j2 are held as separate free weights, never merged into a fictitious longer unweighted interval. Original radial W and log e are restored by bounded log-fine boxes/variation. The exact tiny positive remainder masks are transferred by this same positive discrepancy theorem before their small harmonic tails; neither rough independence nor a signed α source SW condition is assumed.
+
+The reduced principal is signed and also negligible. Keep genuine target unit on all named factors; impose old tiny target primes on left and only non-target tiny on k, exactly as in the independently checked previous genuine three-free payment. After inserting the exact principal counts, fix all original left factors/labels giving p, plus q,r,ell and the actual tiny k-mask f. All dependence on a is its positive-power dyadic interval (adaptive a gate already surpassed) and coprimality to pN, with the original z0-rough gate. Since c is originally z0-rough, 1/φ(c f)=(1+O(L/z0))/(c φ(f)) at negligible absolute weighted error. The remaining exact a factor is μ(a)/a on its actual interval, with uniform log-saving by the proven semigroup/ordinary μ PNT argument. All other true harmonic weights have at most fixed logarithms, and log e and radial W are fixed on the left. Thus this actual signed packet contributes O_F(N L^-F) for any fixed F.
+
+## Why the unit-nuisance part is genuinely beyond the previous forward selections
+
+On the actual unit-nuisance subchart every nonempty proper left source subset is one of the three near-third factors or a sum of at least two. Sources of at least two fail the first mass wall 2n+g2+2g3<1 outright. For a one-factor candidate n∈[.333196,.333520], using the minima of the four right genuine label exponents, one can enumerate all \(3^4\) assignments of q,r,a,ell to the three Lichtman groups: minimum over assignments of their maximal wall violation is ≥.000280. A subpower nuisance could in principle supply another old payment on some overlapping rows, but the actual unit-nuisance box has none, and the new statement only expands by disjoint physical union. Two-free Weil requires a pair-free sum >1.5y≥.8454, whereas the largest pair here is <.667. The three reverse regions have \(c>N^{.664-o(1)}\) and are disjoint from this range.
+
+Exact 81-wall check (ticks E=10^6, all walls multiplied by 16):
+
+```js
+const E=1000000n,nL=333196n,nH=333520n,c=[89900n,134900n,198900n,139900n];
+let best=10n**12n;
+for(let s=0;s<81;s++){let u=s,g=[0n,0n,0n];for(let j=0;j<4;j++){g[u%3]+=c[j];u=Math.floor(u/3);}
+ const [a,b,k]=g; const w=[16n*(a-nH),16n*(2n*nL+b+2n*k-E),16n*(nL+a+5n*b+2n*k-2n*E)+7n*E/2n,23n*nL+16n*a+73n*b+39n*k-32n*E];
+ let mx=w.reduce((x,y)=>x>y?x:y);if(mx<best)best=mx;
+}
+console.log(String(best)); // 4480 ticks on the 16E scale
+```
+
+This does not claim a universal next cutoff. The actual residual outside selected arithmetic modes, including boxes with several genuinely material nuisance factors or without this favorable literal split, is still unsigned.
