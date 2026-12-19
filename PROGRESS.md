@@ -6,6 +6,8 @@
 
 ## 2026-12-19
 
+- **The above-.140 signed packet expands to any eligible literal middle marker.** [Fixed-target score and incidence bound](notes/fixed-even-native-110-wide-literal-middle-marker.md) replaces its old lower with a coefficient about 76 times as large, without changing the measured criterion.
+- **A literal switched sieve pays the true three-mark rank tail at a smaller factor.** [Whole-product audit](notes/fixed-even-native-110-switched-three-mark-tail.md) replaces the earlier triple receipt; no overlapping credits are stacked.
 - **Two literal disjoint packets improve the certified middle-credit floor.** [Fixed-even audit](notes/fixed-even-native-110-disjoint-middle-credit-packets.md) gives a wider three-mark alternative and a two-mark packet above .140, both outside the stable lower support. The measured joint criterion is unchanged.
 - **A literal three-mark packet has a proved favorable native score.** [Fixed-even three-mark and rank subtraction](notes/fixed-even-native-110-genuine-three-mark-negative-packet.md) gives a tiny contribution already within the measured exterior, not a new independent credit.
 - **Low-product factorial marks are calibrated on actual rough rows.** [Multiple genuine marks](notes/fixed-even-native-110-low-product-factorial-marks.md) give joint incidences without identifying the signed native score or the .110 floor.
