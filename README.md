@@ -1,6 +1,6 @@
 # Goldbach Research
 
-[**Latest progress: fixed-target binary Goldbach, 18 December 2026**](progress-pages/2026-12-18.md).
+[**Latest progress: fixed-target binary Goldbach, 19 December 2026**](progress-pages/2026-12-19.md).
 
 [Same-support .070 repricing](notes/fixed-even-flat-070-same-row-calibration-repricing.md) · [Same-row absorption and quarter-rough endpoint](notes/fixed-even-flat-070-same-row-absorption-quarter-endpoint.md).
 

@@ -4,6 +4,10 @@
 
 **Status: No proof of the strong Goldbach conjecture is claimed.** This log distinguishes checked intermediate results, claims in the literature, and open steps. We make no claim of priority.
 
+## 2026-12-19
+
+- **A true fixed-even literal-prime mark rules out the specific native angular model.** [The tagged arithmetic test](notes/fixed-even-flat-033-prime-marked-model-witness.md) has error **<.000060M + o(M)** from its explicit center. The earlier model instead shifts this statistic down by **>.00020M** from its true angular baseline. This excludes that model with the new test included, not other models or the conjecture.
+
 ## 2026-12-18
 
 - **Model-only limit of the native flat-score tests.** [An exact nonnegative angular model](notes/fixed-even-flat-033-native-moment-model-limitation.md) preserves all one-arm marginals and the listed conditional flat-score and rough-indicator moments, but has zero prime-pair mass and complete rank-at-most-10 exterior score at most −.862888276M. This identifies information the modelled tests do not supply; it is not an arithmetic counterexample or a fixed-target distribution law.
