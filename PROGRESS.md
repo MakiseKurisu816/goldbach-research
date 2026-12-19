@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Whole prime-facing source.** The [full true composite discount](notes/fixed-even-equal-110-whole-prime-arm-disjoint-discount.md) gives multiplier `3.438645734`, rank-three thin-minor cap `1.045090533M`, and edge cap `0.022189714M`; remaining sign open.
+
 - **Genuine rank-three edge.** The [switched edge cap](notes/fixed-even-equal-110-terminal-edge-signed-cap.md) bounds the original signed thin-minor terminal strip by `0.02361996M` plus inherited major error. The complementary bound remains open.
 
 - **Prime-denominator top arcs.** A [three-prime return](notes/fixed-even-top-prime-denominator-payment.md) pays the complete unweighted prime-denominator subset at `o(M)` on the true terminal-prime charts with distribution slack. The dense remainder is not bounded.
