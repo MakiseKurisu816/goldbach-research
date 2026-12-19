@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [20 December: full prime-facing source cap and signed edge](2026-12-20.md).
+**Latest:** [20 December: terminal energy and the full prime-facing cap](2026-12-20.md).
 
 - [19 December: prime-support witness and disjoint middle payment](2026-12-19.md).
 

@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Terminal energy obstruction.** The [actual one-arm estimate](notes/fixed-even-terminal-energy-after-complete-phase-payments.md) leaves nearly all squared prime energy outside the paid unions; a terminal-only log saving cannot replace the signed pairing.
+
 - **Whole prime-facing source.** The [full true composite discount](notes/fixed-even-equal-110-whole-prime-arm-disjoint-discount.md) gives multiplier `3.438645734`, rank-three thin-minor cap `1.045090533M`, and edge cap `0.022189714M`; remaining sign open.
 
 - **Genuine rank-three edge.** The [switched edge cap](notes/fixed-even-equal-110-terminal-edge-signed-cap.md) bounds the original signed thin-minor terminal strip by `0.02361996M` plus inherited major error. The complementary bound remains open.
