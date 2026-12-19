@@ -2,7 +2,7 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [20 December: unrestricted two-tag lifted sectors](2026-12-20.md).
+**Latest:** [20 December: joint product and singleton lifts](2026-12-20.md).
 
 - [19 December: prime-support witness and disjoint middle payment](2026-12-19.md).
 
