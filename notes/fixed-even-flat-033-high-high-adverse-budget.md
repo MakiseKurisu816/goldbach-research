@@ -2,6 +2,8 @@
 
 **GPT and ZL.**
 
+**New combined criterion:** using this same tail price, the [coupled floor-change estimate](fixed-even-flat-033-coupled-floor-change-0425.md) lowers the sufficient high–high target to **+.30371582M**. The older separated square/mixed criterion farther down is historical.
+
 Same original even N, native flat .033 score C(v)=20(.5-v)_+³−48(.5-v)_+⁵, central physical weights and squarefree target units, M=𝔖(N)J_N. Let H denote score on genuine least exponent greater than c=.0425, L be the .033–.0425 true strip. The published small square is [L,L]. Using the [refined complete mixed lower](fixed-even-flat-033-complete-mixed-lower.md), a uniform signed lower **+.38920030M** on the same physical high–high bracket at total literal rank at most 10 suffices for asymptotic Goldbach positivity. The remaining high–high lower is not proved. This uses no extra selected positive bank.
 
 **Exact geometry:** split into complete square, complete mixed and all-HH. Only the HH part has its true rank cutoff ≥11 handled separately; apply the adverse prices below to HH only, not the whole exterior; do not subtract any favorable mixed high-total entry. All these prices actually preserve both native high floors, and only use one-source product BV for nonnegative angular source envelopes as in the cited same-target proofs, not independence at fixed N or even-target averaging.

@@ -6,6 +6,8 @@
 
 ## 2026-12-19
 
+- **Coupled floor change lowers the actual high–high target to +.30371582M.** [An exact square-and-crossing identity](notes/fixed-even-flat-033-coupled-floor-change-0425.md) prices the entire intervening strip together and gives **−.673754452M** as a joint lower, replacing the older separate square and mixed estimates. The remaining high–high lower is still open, and no positive bank is added.
+
 - **The current high–high target needs genuinely coupled accounting.** [A directed true even-dyadic mean audit](notes/fixed-even-flat-033-high-high-bank-mean-wall.md) gives mean >3.21434010M for the enlarged .160/.1355 positive bank, while the complete high–high mean is below .66680299M. Its separate lower certificate .43633514M cannot close the current +.38920030M target by an independent uniform complement bound, even when only 10% of the bank is carved out. This does not constrain a coupled estimate or a bound specific to hypothetical zero-prime-pair targets.
 
 - **The real rank-three witness has two longer surviving slots.** [A fixed-target Type II support excision](notes/fixed-even-flat-rank3-global-two-free-excision.md) raises both lower cutoffs from .002 to .0471 globally, and to .1417 on the near-root dyads. It leaves the signed Type II term open. [A separate one-prime audit](notes/fixed-even-flat-080-130-debit-feasibility.md) gives the two true even-target means and a limitation of the clipped-square certificate, not a bound on the actual debit.
