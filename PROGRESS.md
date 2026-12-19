@@ -4,6 +4,10 @@
 
 **Status: No proof of the strong Goldbach conjecture is claimed.** This log distinguishes checked intermediate results, claims in the literature, and open steps. We make no claim of priority.
 
+## 2026-12-20
+
+- **Unrestricted two-tag lifted sectors.** The [exact primitive overlap](notes/fixed-even-equal-110-unrestricted-multitag-complete-lifts.md) pays the genuine two-tag complete-lift union through `V=N^(gamma−delta)` on fixed rank-three boxes, where `gamma` is a lower bound on the unselected largest prime’s exponent. No denominator coprimality with the two tags is assumed. This is a signed sector payment, not the missing `0.29M` upper.
+
 ## 2026-12-19
 
 - **Prime-support witness and disjoint middle payment.** The [fixed-even double mark](notes/fixed-even-equal-110-countermodel-prime-support-witness.md) is identically zero for the genuine prime arm but exceeds `0.0053858M` for the owner’s parity surrogate. The [independent same-carrier vacancy replay](notes/fixed-even-native-110-disjoint-middle-vacancy.md) pays `0.000011273665797M` without overlapping B or Amp and retains a `0.76[P,Amp]/M` term in the sufficient threshold. Neither supplies the missing signed upper.
