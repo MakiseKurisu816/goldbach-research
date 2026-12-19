@@ -6,6 +6,8 @@
 
 ## 2026-12-19
 
+- **Reverse same-mark companion.** The [two-way matched replay](notes/fixed-even-native-110-coupled-middle-reprice.md#follow-up-the-reverse-companion-can-use-the-same-level) raises the actual signed-clip lower on the original full positive companion from `0.830476028733` to `0.830642629078`; sufficient measured threshold `4.297645242687`. The new same-certificate lower and necessary cutoff are one dual comparison, not independent proof inputs.
+
 - **Matched middle-cap repricing.** The [same-row certificate](notes/fixed-even-native-110-coupled-middle-reprice.md) keeps the actual amplifier and old B occupancy in one marked capacity. It lowers the matched coefficient from `0.045131182361` to `0.044540852808`, moving the sufficient measured-pressure threshold from `4.29636919223` to `4.29754985134`. This is a threshold change, not an attained upper on the signed pressure.
 
 - **Full positive pairing and fixed-target split obstruction.** The [direct actual-source bound](notes/fixed-even-native-110-whole-positive-and-split-obstruction.md) gives `[S,U]/M ≤ 1.638024064 + o(1)`. On hypothetical no-pair targets the same signed fold gives `2(x−q_mid) ≥ 3.270713690 + o(1)`. The criterion would therefore require `[S,U]/M < 1.025655502` with strict slack; a detached signed cap cannot close at the new positive upper. No proof of 1+1.

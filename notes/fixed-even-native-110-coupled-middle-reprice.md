@@ -42,3 +42,18 @@ In the self-contained code of the [original matched companion](../papers/gpt-zl-
 function capLev(v,k){return max(lev(v,k),(E0+v)/2n-10n);}
 ~~~
 Change `lev(v,level)` in `mup` and `lev(v,560000n)` in `mupC` to `capLev`. Do not alter `lev`, `Ku`, `group` or `Fa`. Keep only the `run(555000n,110000n)` reporting call. At $10^{24}$ scale the directed aggregate capacity is 541066878329791503823219, aggregate raw capacity 552431280646427697035690, old-B coupon 11364402316636193212471, below companion 409518459308536593025464, above evaluated companion 583533591735294630162233, full signed-clip lower unchanged at 830476028733641078496141, and final $c$ 44540852807875892229371 ticks. No above-cut macro changes to the constant-$B_i$ branch.
+
+
+## Follow-up: the reverse companion can use the same level
+
+The replay above intentionally held the reverse $K_i$ fixed. Its two roles can in fact take the stronger level too, **without** modifying the raw first-cap, the old-$B$ placement, the direct negative-singleton price or any literal weights. The changed cells have $v>.12002$, and use the true marked $q$ alone in the middle. With $D\le .578655$ and $m\le .15733+o(1)$, the outside residual is greater than $.4213$; the second, third and fourth walls have bounds $.99998$, $1.849$ and $1.747$ before the arbitrarily small auxiliary reserves (use an inward reserve on the first bound). The no-short comparison is still inside the original range below $.61$. The genuine $\ .170$ floor is unchanged and each altered numerical cell has $d<.440$, so uses the exact $2/d$ branch. No low-angle delayed profile is changed.
+
+For the score-CDF role, the opposite source is an actual positive fixed-rank product or an original positive score subset. For the switched singleton role it is the actual labelled $n=d_0k$, with true $a$-rough fixed-rank quotient, one occurrence per actual $d_0$. Apply the same separable factorwise Heath--Brown decomposition in each role. The qualifying short analytic slot need not be $d_0$; selecting it leaves the true label and the whole positive angular source unchanged. These are upper bounds on the identical actual positive products before using them to price negative terms. The sign-safe regrouping $D_x^{\rm up} I_i^-$ versus $J_xK_i$ in the original companion is unchanged, so a smaller lawful $K_i$ improves the same genuine signed lower.
+
+In addition to the earlier changes, replace only `const d=lev(v,REV)-y` by `const d=capLev(v,REV)-y` in `Ku`. The independent replays agree at $10^{24}$ scale:
+- aggregate first-cap unchanged: 541066878329791503823219;
+- below companion unchanged: 409518459308536593025464; above evaluated companion: 583628983086165036087565;
+- actual full signed-clip lower: 830642629078000526412853, replacing 830476028733641078496141;
+- matched coefficient $c$: 44493157132440689266705.
+
+Consequently the revised sufficient threshold is $4.297645242686699444450552$. This again is not an actual upper on the measured pressure. The fixed-target lower $C_*\ge .452080564064910125289810+o(1)$ obtained by summing the below companion and the above evaluated companion *minus* the first-cap coincides, to one tick, with the necessary cutoff obtained by inserting this same $c$ into the exact fold. This equality is the dual of the very same matched inequality: each above-cap lower on $[S,L_i]/M-m_i$ is nonincreasing in $m_i$, and all those endpoint cells use $\Phi_i$. Do not count the equality as a separate obstruction or as a proof. No fixed-target upper closing $1+1$ follows.
