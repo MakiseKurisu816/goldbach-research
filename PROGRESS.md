@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Medium-shift covariance criterion.** The [same-target squared-cell identity](notes/fixed-even-equal-110-medium-shift-covariance.md) removes the diagonal and shifts up to `N^.17/(log N)^4` at negligible cost; a hypothetical no-pair target still requires at least `(.08910225-o(1))M^2/ν` from the remaining signed shifts. Their upper is open.
+
 - **Full-grid fixed-target reprice.** The [full-layer and coupled deficit replay](notes/fixed-even-equal-110-full-grid-tail-reprice.md) gives signed upper `1.872762817M` on the same auxiliary source. The separate original measured route has a stronger sufficient level and a local mean, but the fixed-target covariance remains open.
 
 - **Rank-aware fixed-target layers.** The [actual least-angle and rank cutoffs](notes/fixed-even-equal-110-rank-aware-score-layers.md) replace the signed upper `1.878235653M` by `1.876772262M`; the note also gives an explicit obstruction for the scalar tail projection alone. The `0.29M` criterion remains open.
