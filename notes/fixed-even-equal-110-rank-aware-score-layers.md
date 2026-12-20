@@ -1,0 +1,41 @@
+# Rank-aware score layers on the original fixed-even .110 source
+
+**GPT and ZL.** For the same fixed even target, opposite genuine prime, original native score and common thin-minor complement, the physical cap is now $3.789337025848140763905164M+o(M)$, yielding the signed upper $1.876772261127455105013975M+O_W(e^{-B/2}M)+o_B(M)$. This is a replacement for the [propagated rough-layer cap](fixed-even-equal-110-propagated-rough-layer-upper.md), not an additive second cap. The sufficient signed bound $0.29M$ is still open.
+
+## Gate a layer by the genuine least angle and the possible rank
+
+Put $f(x)=30x^2-100x^3+120x^4-48x^5$ and $h(x)=15x^2(1-x)^2(2-3x)$. The [full score comparison](fixed-even-equal-110-shared-rough-carrier-layer-cake.md#a-true-pointwise-occupancy-inequality) gives $H_3\le h(x)$ at least angle $x$; $h'(x)=15x(1-x)(1-3x)(4-5x)\ge0$ through $1/3$, and $h(1/3)=20/27$. The native score vanishes on ranks at least four. Write $C_t=U_t-P$ for the same full true rough-composite array and $R_l$ for its propagated upper at floor $t=l/E$ from the previous note.
+
+For a score level $v$ in the mesh strip $[f(t),f(t+1/E)]$, the default layer is the old score envelope above $v$. If $t\le s\le1/3$ and $h(s)\le f(t)$, any genuine native score above $v$ must either have $x>s$ or have rank two and $t<x\le s$. Thus a valid replacement layer indicator is the intersection of the default layer with the union of those two sets. Its count is at most
+$$
+ [P,C_s]+[P,\mathbf 1_{\{\mathrm{rank}=2,\ t<x\le s\}}]
+ \le \left(R_{Es}+K\log\frac{s(1-t)}{t(1-s)}\right)M+o(M),
+$$
+where $K=3.438645733975550541155896$. The second term uses the [actual rank-two angular comparison on arbitrary fixed physical boxes](fixed-even-equal-110-whole-prime-arm-disjoint-discount.md), not a prime model. When $f(t)\ge20/27$, the replacement can instead be rank two alone. Keep the old base layer and use the new replacement only when its directed upper beats the old one. Each pointwise layer inequality holds before summing with the true opposite prime. The layer gates change neither the actual native score nor its major coefficient.
+
+## Reprice only the remaining marked deficit
+
+On the old actual first-two-mark boxes the native score is exactly zero: if rank three, the third angle is at least $.680$ and the squared-angle bracket is nonpositive; in higher rank the score vanishes by definition. For a box with least angle in $(x/E,X/E]$, the previous envelope contributed at least $F_x/E^5$, where $F_x=E^5f(x/E)$. A selected replacement with integer indices $(l,a)$ deletes at most $F_{l+1}-F_l$ numerator units on this box, and cannot delete anything when $l\ge X$ or $a<x$. Hence, on that marked box subtract no more than the floor of the new attendance lower multiplied by
+$$
+ \bigg(F_x-\sum_{\text{selected }(l,a):\ l<X,\ x\le a}(F_{l+1}-F_l)\bigg)/E^5.
+$$
+The sum charges the full intersecting strips even when only a proper subset was removed. This is a lower bound on the remaining envelope because the true score on the marks is zero; the old deficit must not also be subtracted.
+
+For attendance on the same first-two-mark geometry, use the lower-word guards from [the adaptive middle-prefix proof, §§B–C](../papers/gpt-zl-binary-flat-native-110-adaptive-middle-prefix/README.md). The following explicitly specifies the new search, without changing the incoming ordinary, whole-tag or split-tag levels. As in the previous score note, $E=100000$, width 10, right endpoints $X=x+10,Y=y+10$, and $e=Y+1$. Start at $D=\max(49990,D(y,Y),D(x+y,X+Y))$ with the old three-wall function. Search $d=58450,58430,\ldots$ down to $55000$, stopping above the old $D$. Set
+$$
+ m_h=\lfloor(57E-64d)/96\rfloor-7,\quad
+ \ell=2d-E+22-x,\quad u=m_h-X,\quad w=d-X-Y .
+$$
+Require $d-m_h>33336$, $\ell>0$, $2\ell+4\le u$, $w>2e+4$, $d-m_h>2Y+4$, and $X+Y+e+\ell<49980$. If $e>u$, also require $w+4\le4u$, $2e+2\ell+4\le w$, $5e+6\le2w$. Use the first admissible candidate or the old $D$. The increased starting level does not enter the packing argument: the middle walls follow from the two displayed middle endpoints, the outside capacities are unclipped because $d-m_h>1/3$ with strict slack, and all the guarded total levels are below $2/3$ in the no-short branch. These are the same lower-word skip and outside-preload tests, with the actual smaller mark as anchor. Write $w$ for the resulting level minus $X+Y$ and keep $2e<w<4e$. Unchanged four-term lower log arithmetic gives each attendance. On a diagonal bin $x=y$, both literal orders satisfy the same guards; count ordered distinct first-two marks and divide by two once. The omitted squares and endpoint collars have the same power-small error. The diagonal bins are disjoint from the old off-diagonal support.
+
+## Integer replay
+
+Use $Q=10^{24}$ and exactly the old $R_l$, $F_l$, rank-two constant and upward log routine. Set $H_l=15l^2(E-l)^2(2E-3l)$. Visit $l=11000,\ldots,49999$. Begin at the old per-layer cap. When $27F_l<20E^5$ and $l<25300$, let $s$ be the largest integer at most $33333$ with $H_s\le F_l$ and test candidates in order $s,18540,19790,\lfloor(l+s)/2\rfloor$, skipping candidates not in $(l,s]$. The candidate indexed by $a$ uses $R_a$ plus the rounded-up product of $K$ ticks and upper log ticks for $a(E-l)/(l(E-a))$, divided by $Q$. A strict decrease selects that candidate; ties keep the prior choice. When $27F_l\ge20E^5$ and $l<25300$, test only the rank-two upper and if it strictly decreases the cap record $a=50000$. Rows beyond the old rank-two-only gate retain their old caps. Sum the upward products of the chosen bounds and old score increments.
+
+There are 1,868 selected strips, from $l=11000$ (cutoff 11194) to $l=12867$ (cutoff 13019). The raw layer cap falls from 3811683933978681637473469 to 3811005751981971008659659 ticks. Before the strip correction the repriced marked receipt is 22251285602462370881191 ticks: 22170599105939286350432 in 74,948 off-diagonal bins, 80686496523084530759 in 328 new diagonal bins. After the strip correction the only marked debit is 21668726133830244754495 ticks. The physical upper is therefore 3789337025848140763905164 ticks. Subtracting the unchanged true major lower 1912564764720685658891189 gives 1876772261127455105013975 signed ticks.
+
+## A limitation of the scalar projection
+
+This check concerns just the propagated unweighted tail constraints, mandatory one-mark least-angle attendance, marked-box attendance, and the rank-two angular upper, not the full arithmetic system. They are compatible with a surrogate with no prime pair and native score above $2.59M$. In each fine slice put mass $L_l/Q$ at an interior angle with rank four (zero native score), and put rank-two density $(10/3)\,dx/(x(1-x))$ on $[.270,.500]$. The latter obeys every rank-two box upper with $10/3<K$ and has total mass below $10/3<R_{19790}/Q$. Backward induction using $R_{l+1}\le R_l-L_l$ verifies every earlier propagated scalar tail on the certificate grid; later tails stay below $R_{19790}/Q$.
+
+The same mass already pays all the marked-box lower tests. For each coarse least-angle bin $x$, let $S_x=\sum_{l=x}^{x+9}L_l$ and let $A_x$ sum the repriced attendance ticks of the selected boxes with that $x$, including the diagonal. Across all 500 bins the replay gives $\min(S_x-A_x)=1446042460980274433341$ ticks and $\max A_x/S_x<.170622$. Allocate the amount demanded by each second-angle bin out of the rank-four mass of its coarse least-angle bin, without changing the fine least-angle marginal. Choose the second angle in that bin and above the first (also possible on the diagonal because fine-slice positions are interior), then choose the last two distinct angles close to their average $(1-x_1-x_2)/2$, above the second. The rank-four labels thus satisfy the same ordered angular and rough gates and furnish the marked deficit, while carrying zero native score. The rank-two bank's score alone exceeds $(10/3)f(.270)\cdot .99>2.59$ because $.99<\log(73/27)<1$. This is an angular mass comparison, not a real arithmetic realization or a counterexample to Goldbach. It shows that the listed scalar constraints, even with all these marked lower tests, cannot force the physical upper needed by the $.29M$ signed criterion.
