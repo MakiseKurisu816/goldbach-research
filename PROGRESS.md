@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **The classical shell covers all native right words.** [The fixed-band CRT argument](notes/fixed-even-short-fejer-classical-native-shell.md) cancels each native right Vaughan word inside `d1*d2 ≤ N^1.02320`, with both Type-I words included and no separate restriction on the left free cofactor or right nonterminal product. The cutoff is applied to actual divisor labels after opening, not to whole integer rows. Near-balanced rank-three charts remain outside the proved shell, and the required signed upper is open.
+
 - **The lower-product branch is removed up to the dense gate.** [Reflected convolution dispersion on the fixed band](notes/fixed-even-short-fejer-near-square-root-prefix.md) pays the complete literal Vaughan prefix `ub≤sqrt(N)/(Q² exp(sqrt(log N)))` in the coherent old mode and the complete polylogarithmic denominators. It includes all free cofactors and exact prime-power labels, but is not an all-frequency bound. The signed upper on the remaining branch is still open.
 
 - **A fixed Fejér band and even one old mode suffice.** The [compact-band signed criterion](notes/fixed-even-short-fejer-single-old-mode.md) tests the same literal prime/Vaughan cross at one fixed positive bandwidth, with no omitted-frequency charge. In the coherent old mode the full-norm error contracts at the same relative scale as the reference, so a signed upper `.02476 c_T S_0` would suffice. It is not proved; the available dense double-Type-II boxes do not cover the remaining cross.
