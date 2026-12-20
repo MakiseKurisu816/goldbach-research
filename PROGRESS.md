@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Sharper whole fixed-target upper.** The [score layers and actual marked deficit](notes/fixed-even-equal-110-score-layers-and-marked-deficit.md) replace `2.252342968M` by `1.931866030M` on the same `.110` signed source (inherited errors); `0.29M` is open.
+
 - **Full signed-upper improvement.** The [shared rough-carrier estimate](notes/fixed-even-equal-110-shared-rough-carrier-layer-cake.md) lowers the actual whole `.110` signed upper from `4.664091476M` to `2.252342968M`, plus the inherited errors; `0.29M` remains open.
 
 - **True fixed-target rank-three gain.** The [repacked least-factor slabs](notes/fixed-even-equal-110-rank-three-repacked-slabs.md) save `0.00011210786M` on the same original rank-three signed upper; the full sign criterion remains open.
