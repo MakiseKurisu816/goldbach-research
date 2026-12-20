@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **One physical radial band suffices.** The [weighted native covariance test](notes/fixed-even-one-radial-band-short-covariance.md) uses actual compatible short windows on any one nonzero fixed radial band. The conservative partial split-front replay gives `u = 1.6979362604883075`; a raw excess upper `.0493` or a diagonal-free signed prime–Type-II cross upper `.02476` in their respective local normalizations would suffice. Neither upper is proved. The opposing literal Vaughan sectors also have an unconditional negative mixed term, canceled at leading order by their positive squares; it is not a net saving.
+
 - **Full short-window Type II with the actual high source.** The [literal-H reduction](notes/fixed-even-full-short-type-II-literal-high.md) keeps the original physical cells and drops the hard-grid inverse term from the right weight. The reciprocal Möbius main term cancels the deterministic center after the original true-H dispersion. The remainder is still not bounded at the signed target. See also the separate [rough representation and absence bound](papers/gpt-zl-binary-flat-full-short-rough-absence/README.md) and the [selected projected double-Type-II range](papers/gpt-zl-binary-flat-projected-dense-double-II/README.md).
 
 - **The polynomial return concentrates on a sparse rough subset.** The [larger literal mark bank](notes/fixed-even-grand-grid-sparse-unmarked-return.md) covers `1−o(1)` of the ordinary reference density yet has negligible signed coherent return. The complementary reference proportion is of order `(log log N)^2/log N` but carries the deterministic return; its signed joint upper is still open.
