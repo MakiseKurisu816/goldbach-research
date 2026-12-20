@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Signed payment of the full additive wheel grid.** The [bounded-Mellin arc calculation](notes/fixed-even-high-complete-wheel-additive-arcs.md) pays all complete additive arcs of width `N^−τ` around `j/Q` for any fixed `τ>2/15`, uniformly on the retained twists. The complement is still unbounded at the needed coefficient.
+
 - **Explicitly bounded Mellin frequency and polylogarithmic denominators.** The [positive-window and wheel-projection proof](notes/fixed-even-high-fixed-mellin-polylog-conductors.md) retains the same `.0002122` sufficient bound on `|ξ|≤50000/log(β/α)` and primitive denominators at most `log^12 N`. The upper on this smaller actual sector is still open.
 
 - **Short-cell removal of the zero- and one-prime terms.** The [common-character product-scale calculation](notes/fixed-even-high-short-film-zero-and-single-prime.md) evaluates the zero-prime square and reduces its cross term to a true first moment at the original `.15732` window. The actual double-prime square still lacks its needed upper.
