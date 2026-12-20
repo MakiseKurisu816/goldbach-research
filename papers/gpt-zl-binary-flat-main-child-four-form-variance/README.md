@@ -1,0 +1,35 @@
+# Actual four-form second moment gives square-log-over-wheel-square sample size
+
+**GPT and ZL.** Same fixed even target N, signed main parent (or separate genuine P,H_.110 auxiliary), no averaging over target or independence of reflected rows. Start from the independently verified hypotheses and actual wheel parents in [the sparse child covariance construction](../gpt-zl-binary-flat-main-polylog-child-covariance/README.md), including the optional rough-extra-modulus mean square. Assume fixed parent scale h=N^theta, 0<theta<1 as in the existing parent examples, with comparable physical block lengths. Put L=log N, S=mathfrak S(N), D=Q/phi(Q) as in that note, so D asymptotic in order to log L; Q=N^o(1), g/Q asymptotic in order to S/D^2, M asymptotic in order to SN/L^2. These size inputs suffice; Q need not contain an exact initial prime segment. Set
+K=ceil(L^2/D^2), R=h/(QK), z_*=L^4,
+and use the same rough family m in [R,2R], P^-(m)>z_*. Keep all m children of every compatible parent. For all but o(1) of this modulus family, a positive fixed fraction of the actual children have the same signed covariance >=c M/(nu*m) under no-pair. Each child contains O(K) actual sampled positions, spread over its parent's interval. No more fixed-target signed upper or Goldbach proof. Constants c and the fraction need not equal the old ones.
+
+## Separate the real pair sum from the mean-product error
+
+For one true bounded physical pair U(n),V(N-n), keep the same notation as the previous proof, including K_b=Y_C/m+O(1), T=nu*m, and parent means. On each actual child define
+X_{Cb} = sum_{j in C,b} U(j)V(j) − K_b * barU_C * barV_C.
+The exact discrepancy from child covariance is only
+−barU_C e_{V,b} −barV_C e_{U,b} − e_{U,b}e_{V,b}/K_b.
+In particular there is NO centered e_{F,b} term to bound in L1. This retains the true same-row F=UV in full. The original rough-modulus reduced-fraction proof gives E[(sum_{C,b}|e_{U,b}|^2)] <= O(Z N/L), Z=log z_*~log L, and likewise for V (indeed Y/(R z_*)=O(K/z_*)=o(1)). Parent mean bound O(D/L), T asymptotic in order to NS/(KD^2), and Cauchy give averaged absolute X-to-covariance discrepancy divided by M
+O(sqrt(L Z/K) + L Z/K)=o(1).
+Apply to each genuine pair and sum with the original fixed coefficients. Markov gives o(M) for almost all selected rough m. This calculation uses no prime-pair asymptotic at fixed N.
+
+## Deterministic four-form shifted upper for the actual joint counts
+
+Write F_b=sum_{j in C,b} U(j)V(j). The true fixed positive-power supports let us majorize |U(j)V(j)| by a constant times the simultaneous rough indicators on the two reflected physical rows (some tiny fixed positive-power trim is already part of the chosen parent theorem). The diagonal part of sum_{C,b}|F_b|^2 is O(M) by the original genuine paired rough upper.
+
+For off-diagonal terms, two positions in the same child differ by a=Q m d, 1<=d<=C K for a fixed C, with 0<a <=C'h=o(N). For fixed (m,d) and n there is at most one such pair of positions (the original disjoint block and wheel residue are determined by n), so enlarging the count leaves the four actual forms
+n, N−n, n+a, N−n−a.
+They have four distinct roots as integer forms in n. For p|Q they have exactly the same reduced root set as n,N−n, because a is a multiple of Q. The only possible other local root collisions occur at primes dividing J=aN(N−a)(N+a), an integer of size at most N^O(1) with Q|J.
+
+For completeness, the ordinary dimension-four upper beta sieve on the whole central n interval at length O(N) gives the uniform upper O(N product_{p<=z}(1−nu_p/p)) for z=N^eta with sufficiently small fixed eta below the fixed trims. Indeed nu_p <=4 counts the forbidden residues; if nu_p=p for any included p there are no such rows. Otherwise the dimension-four upper product condition follows uniformly from nu_p<=4 and Mertens, separating the finitely many p<=5. Take fixed level N^.1 and eta sufficiently small so its sifter-to-level ratio is deep in the upper fundamental-lemma regime. The progression main is interval length *nu(d)/d, remainder O(nu(d)); the divisor summation with bounded sieve weights costs O(N^.1 L^C), negligible uniformly. This uses no prime progression theorem. In particular uniformity is unaffected by a growing shift a, since the exact roots are used modulo every p and error does not involve their location. Bounding smooth weights by constants only enlarges the off-diagonal contribution; all arithmetic inputs are on the actual integer pairs.
+
+The normalized local product after extracting product_{p<=z}(1−1/p)^4 is O(S D^2). To see this, all p|Q lie below z eventually, and their product is EXACTLY (g/Q)*D^4 = (g D^2/Q)D^2 = O(S D^2). At noncolliding primes off Q the factors are 1+O(1/p^2), uniformly, with finitely many small-prime conventions harmless. At the remaining primes off Q the additional local factors are <= product_{p|J,p not|Q}(1−1/p)^{-4}=O(1). In fact D_J=product_{p|J}(1−1/p)^{-1} << log L, by splitting at p=L and using log |J|=O(L); as Q|J and D~log L we have D_J/D=O(1). This avoids imposing any unstated primorial cutoff. Hence for every such actual shift the quadruple rough count is O(N S D^2/L^4), unconditionally uniform in m in the studied range; with the diagonal, sum_{C,b}|F_b|^2 = O(M + KNSD^2/L^4)=O(M). All signs were discarded only in this positive second-moment bound.
+
+The deterministic mean-product term in X has absolute size O(KD^2/L^2)=O(1) on each child, hence squared total O(T)=O(M) (K was chosen at this scale). Finitely many signed pair coefficients keep the joined sum of squares O(M), by Cauchy.
+
+## Positive fraction by the exact parent sum and transferred sign
+
+For each parent, sum_b X_{Cb} is exactly its original covariance, with no rounded datum. The same is true for the chosen signed linear combination. Let the original good parent set be the fixed positive fraction with joined parent covariances at least d_0 M/nu. The X of all their children consequently has total >=alpha_0 d_0 M, for every m. Put eta_0=alpha_0 d_0/2; the children with X<eta_0 M/T together contribute at most eta_0 M, regardless of signs. The remaining children carry at least eta_0 M and, by the uniform second moment O(M), must number >>M asymptotic in order to T. Exclude the o(T) children on which the discrepancy from covariance exceeds eta_0 M/(2T), using the preceding almost-all-moduli L1 error. This leaves a fixed positive fraction with true signed covariance >=eta_0 M/(2T) at that same N. No averaged statement over even N enters.
+
+For the separate positive P,H_.110 pair, the scale order K~L^2/D^2 cannot be made smaller while asking for a fixed positive fraction of positive covariance children in these same partitions: covariance positive requires at least one genuinely nonzero UV point. There are only O(M) such points by the actual joint rough upper (the support indicators, not weight size). Each point occurs in one child for a given m; at K=o(L^2/D^2) one has T/M~L^2/(K D^2) -> infinity. This is an unconditional limitation of this fine partition testing requirement, not a counterexample and not an assertion for the four-pair signed combination.
