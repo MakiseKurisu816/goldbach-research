@@ -1,0 +1,41 @@
+# Paying the full lower-product Vaughan branch in the fixed Goldbach projection
+
+**GPT and ZL.** 20 December 2026.
+
+Use the [literal Vaughan source](fixed-even-short-vaughan-small-product-removal.md), including **all** native terms of the two signed labels $u,b>Y=\lfloor N^{.005325}\rfloor$, the free cofactor $k$, and the true reflected score $H(N-n)$ of ranks two and three. The carrier, old wheel $Q$, radial weight, and sliding length $\ell$ are unchanged. Let $L=\log N$ and use the same lower-product gate as the [dense product branch](../papers/gpt-zl-binary-flat-projected-dense-double-II/README.md):
+$$
+D_0=\frac{\sqrt N}{Q^2e^{\sqrt L}}.
+$$
+We show that the entire $ub\le D_0$ part can be deleted in the [fixed Fejér test](fixed-even-short-fejer-single-old-mode.md), both in the single coherent old mode and in the complete old reduced denominators $\le L^{12}$. This is a scalar distribution argument on the full compact carrier. It does not give cancellation in every physical short window or in the original all-frequency norm.
+
+## True prime-product progressions, with the old additive character retained
+
+For old numerator of reduced denominator $q_0\mid Q$, $q_0\le L^{12}$, and fixed bounded Mellin frequency $t$, consider the raw coefficient
+$$
+\sum_n F_{\le D_0}(n)e(an/q_0+t\log n).
+$$
+After grouping $d=ub$, the signed coefficient $v_d=\sum_{ub=d,\ u,b>Y}\mu(u)\Lambda(b)$ satisfies $|v_d|\le\sum_{b\mid d}\Lambda(b)=\log d$, with no loss from the number of divisors. First restrict $(d,NQ)=1$ in this actual coefficient calculation. A true $n$ is an old unit, so a stride meeting $Q$ is impossible. A stride meeting $N$ forces $n$ and $m=N-n$ to share a target prime. On the true $H$ support every prime of $m$ is at least $N^{.15733+o(1)}$, so there are at most a bounded number of eligible target primes and at most $N^{1-.15733+o(1)}$ actual central positions in their union. All literal labels there are bounded by divisor functions and fixed powers of $L$. This is a power-small error before replacing any principal.
+
+Expand $1_{(n,Q)=1}=\sum_{e\mid Q,e\mid n}\mu(e)$ and resolve $n\equiv s\bmod q_0$. Write $j=[e,q_0]$. The true right progression is modulo $dj$, given by $m\equiv N\bmod d$, $m\equiv N\bmod e$ and $m\equiv N-s\bmod q_0$. The old equations are soluble exactly when $s\equiv0\bmod(e,q_0)$. Discard old nonunit right residues: they have no true $H$ mass because the actual high prime factors all exceed the old wheel primes. The remaining class is reduced modulo $dj$. For each such modulus the part coprime to $Q$ determines $d$ uniquely, $e$ has at most $\tau(q_0)$ choices, and $s$ has at most $q_0$ choices. Thus the total multiplicity including the $v_d$ weights is only a fixed power of $L$, and every modulus is at most $QD_0$.
+
+Apply the convolution Bombieri–Vinogradov theorem in [Fouvry–Tenenbaum, §4.4, Lemma 4.10](https://tenenb.perso.math.cnrs.fr/PPP/BV.pdf#page=18) with auxiliary $D=1$. Here both actual blocks have positive-power length scales: take the terminal prime as their Siegel–Walfisz block, and take the one nonterminal prime (rank two) or the product of two actual nonterminal primes with divisor-bounded multiplicity (rank three) as the other block. For a prime restricted to one interval of relative width a fixed inverse log power, the requisite Siegel–Walfisz bound follows by differences on the actual endpoints and the usual large-modulus trivial bound; excluding primes dividing an additional integer costs at most its number of prime factors. For a clipped interval of prime count $B_\beta$ at scale $P$, combine the trivial discrepancy bound $2B_\beta$ with the usual arbitrary-log discrepancy $O_A(P(\log P)^{-2A})$. Taking their geometric mean gives the required $O_A(\sqrt{B_\beta P}(\log P)^{-A})$ normalization. The auxiliary excluded-prime count is paid by the same argument (at most $\tau(d)$ and at most $2B_\beta$), after increasing the fixed divisor exponent. No estimate for one particular residue beyond Siegel–Walfisz is used.
+
+For precision with the angular and radial weights, cut the genuine factor ranges at relative mesh $1+L^{-B}$, for $B$ fixed sufficiently large for the requested log saving. The angular weights and the fixed bounded Mellin and radial weights then vary by inverse powers of $L$; freeze them on rectangular charts. Discard or restore the collars at actual order, factor-floor and compact carrier edges in the original sum, before using any principal. Each edge is an equality of affine log coordinates in these charts. Fix all variables but one with nonzero coefficient: the affected interval for that factor has relative width $O(L^{-B+O(1)})$ and endpoint error $O(1)$. Summing the actual other tuples uses their reciprocal or fixed divisor bounds, and the endpoint sum is $O(N^{1-.15733+o(1)})$ because the changed factor has positive floor. Repeated-factor exceptions likewise give a power-small number of incidences: fix a repeated prime $p\ge N^{.15733+o(1)}$ and sum $O(N/p^2)$, with the usual fixed divisor bound. Ordinary fixed divisor moments and Cauchy–Schwarz pay the collar error weighted by the original left labels. The number of rectangular charts is polylogarithmic, the convolution coefficients satisfy fixed divisor bounds, and $QD_0\le \sqrt N e^{-\sqrt L}$ is below the required square-root range with any fixed log reserve. This gives an $O_A(NL^{-A})$ aggregate discrepancy for each bounded $t$ and selected old numerator. In particular the input works at the actual target residues, and not just after averaging over targets.
+
+## Nominal principal and the square-root split
+
+After convolution Bombieri–Vinogradov the chart principal has its exact coprime total divided by $\phi(dj)$. Its old primes already divide no true $H$ row. To replace the $d$-unit total by the chart total, fix a true row $m$ and one of its at most three actual primes $p\mid d$. The exterior reciprocal sum for the corresponding strides is bounded absolutely by $\sum_{p\mid d,\ d\le D_0}1/\phi(d)\ll L^C/(p-1)$. The old reciprocal sum with its polylogarithmic multiplicities is also polylogarithmic; for instance $\sum_{e\mid Q}1/\phi([e,q_0])\le\sum_{e\mid Q}1/\phi(e)$. Thus the total replacement cost is $N^{1-.15733+o(1)}$ up to logarithmic factors. This replacement removes no unit restriction from a true progression.
+
+The remaining principal separates into the reflected chart total with its radial factor, the old scalar (of at most polylogarithmic size) and
+$$
+\sum_{\substack{u,b>Y,\ ub\le D_0\\(ub,NQ)=1}}\frac{\mu(u)\Lambda(b)}{\phi(ub)}.
+$$
+For clarity, for $b=p^r$ with $p\nmid NQ$, put $V=D_0/b$ and $R_K(x)=\sum_{v\le x,\ (v,K)=1}\mu(v)/\phi(v)$. The exact signed inner coefficient is
+$$
+\frac{\log p}{\phi(p^r)}
+\left[R_{NQp}(V)-R_{NQp}(Y)
+-\frac{R_{NQp}(V/p)-R_{NQp}(Y/p)}p\right].
+$$
+The second difference is the literal $p\mid u$ part, with $\mu(pv)=-\mu(v)$ and $\phi(p^{r+1}v)=p\phi(p^r)\phi(v)$ on units. The [uniform reciprocal Möbius cancellation](fixed-even-short-vaughan-small-product-removal.md#ordinary-principal-on-the-genuine-hyperbola) bounds all endpoint differences by any inverse log power when their lower endpoints are at least $\sqrt Y$; this covers the first difference and the second for $p\le\sqrt Y$. For larger $p$ the factor $p^{-1}$ pays the absolute reciprocal sum, since $\sum_{r\ge1}1/(p\phi(p^r))=1/(p-1)^2$. This pays the complete principal, with prime powers included and no independence approximation in the Möbius sum.
+
+Consequently every displayed raw coefficient is $O_{A,T}(NL^{-A})$ on the fixed band. In the coherent old numerator, squared projected energy is at most a constant times $\ell N^2L^{-2A}/Q$, by the original $\ell\operatorname{sinc}^2(\pi\ell t)$ weight and the $1/Q$ in the old Fourier norm. Dividing by $S_0=M^2\ell/(Qd_0)$ and using $M\gg N/L^2$ gives $o(1)$. Summing over the complete old numerators of denominator $\le L^{12}$ costs at most $O(L^{24})$ and still gives $o(S)$ there. In either criterion Cauchy–Schwarz then deletes the entire lower-product branch from the literal signed cross. It remains necessary to bound the actual signed cross above the gate $ub>D_0$: the previously paid dense boxes do not cover it all. Neither the sufficient upper nor a finite verification bridge is obtained here.
