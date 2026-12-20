@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **A literal reflected-factor union cancels.** The [mark-union proof](notes/fixed-even-grand-grid-reflected-marked-absence-union.md) shows that a true unweighted absence sector carrying half of its ordinary reference mass has negligible signed coherent contribution after polynomial-grid deletion. The unmarked double-prime upper remains open.
+
 - **Combined absence bound with a positive periodic kernel.** The [quantile and Fejer test](notes/fixed-even-quantile-fejer-absence-union.md) bounds the full absence-containing union below `−2.6245 M²/ν₀` on hypothetical no-pair targets. The separate presence lower shows why these two prices cannot close the `.0002122` test independently.
 
 - **Only real prime locations remain in the polynomial-grid coherent test.** The [whole-arm estimate](notes/fixed-even-grand-grid-two-literal-prime-remainder.md) pays the entire signed nonprime-location sequence in the original sliding norm and leaves a scalar involving two distinct actual prime locations. A finite radial Gram identifies the missing fixed-even input; the `.0002122` upper is still open.
