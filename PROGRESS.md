@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Short-cell removal of the zero- and one-prime terms.** The [common-character product-scale calculation](notes/fixed-even-high-short-film-zero-and-single-prime.md) evaluates the zero-prime square and reduces its cross term to a true first moment at the original `.15732` window. The actual double-prime square still lacks its needed upper.
+
 - **Two-sided angular pruning on actual rows.** The [literal tag CRT estimate](notes/fixed-even-high-two-sided-angular-tubes.md) removes shrinking exponent-resonance tubes inside the integer fixed-width band. It also makes the separate raw lag cutoff explicit. Neither remaining numerical upper is proved.
 
 - **Two smaller tests on the same fixed-even high source.** The [wheel spectral deletion and sparse-lag reduction](notes/fixed-even-high-small-wheel-modes-and-sparse-raw-lags.md) remove low-prime-count denominators in the original short band and restrict a separate long raw test to a polylogarithmic lag family. The retained numerical uppers `.0002122` and `.0492` remain open.
