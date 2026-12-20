@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Two smaller tests on the same fixed-even high source.** The [wheel spectral deletion and sparse-lag reduction](notes/fixed-even-high-small-wheel-modes-and-sparse-raw-lags.md) remove low-prime-count denominators in the original short band and restrict a separate long raw test to a polylogarithmic lag family. The retained numerical uppers `.0002122` and `.0492` remain open.
+
 - **Fixed-width Mellin localization.** The [full-carrier shifted sieve](notes/fixed-even-native-high-fixed-width-mellin.md) removes the logarithm from the required half-bandwidth: `B/ell` with sufficiently large fixed `B` is enough. The interior normalized `.0002122` upper remains open.
 
 - **Split-front audit on the original high source.** An [independent conservative replay](notes/fixed-even-high-split-front-conservative-audit.md) raises the necessary no-pair excess to `.014569889M`. The short-band cutoff improves to `ell^-1 log N`; the normalized short-band upper `.0002122` or the separately normalized long raw upper `.0492` would suffice. Neither is proved.
