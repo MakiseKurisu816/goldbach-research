@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **A sufficient low-band test and an exact mark split.** The [one-band low-frequency argument](notes/fixed-even-short-low-subband-wide-vaughan.md) transfers a genuine wider-window cancellation: in the sufficient original-normalized low band the complete Vaughan prefix `ub≤N^.14949` is negligible, not in the all-frequency original norm. Separately the [exact physical mark split](notes/fixed-even-short-vaughan-exact-bank-split.md) at a smaller Vaughan cutoff isolates the negative deterministic arm on the actual marked integer positions and leaves `PH` on the unmarked side in full norm. Neither argument gives the needed signed upper; the two deletions do not commute automatically.
+
 - **A literal small-product sector removed in the original short windows.** The [weighted reflected-stride argument](notes/fixed-even-short-vaughan-small-product-removal.md) pays the entire Vaughan subword `u,b>Y, ub≤N^.01073` at vanishing full short-window norm, including the possible forced Page twist. It leaves the diagonal-free cross with the larger products to estimate; the surviving signed upper is not proved.
 
 - **A true weak-score prune of the short mixed test.** The [directed one-slot count](notes/fixed-even-short-mixed-weak-score-prune.md) removes first-slot positive rank-three scores at most `.0002497`, at signed upper charge `.000009389853543493863600 c_psi S`; the `.02476` condition on the retained diagonal-free cross still suffices. A separate rankwise comparison gives sufficient cap pairs without any mixed-rank upper. No retained full-band upper is proved.
