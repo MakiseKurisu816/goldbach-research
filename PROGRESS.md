@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **A true weak-score prune of the short mixed test.** The [directed one-slot count](notes/fixed-even-short-mixed-weak-score-prune.md) removes first-slot positive rank-three scores at most `.0002497`, at signed upper charge `.000009389853543493863600 c_psi S`; the `.02476` condition on the retained diagonal-free cross still suffices. A separate rankwise comparison gives sufficient cap pairs without any mixed-rank upper. No retained full-band upper is proved.
+
 - **Fixed-multiple window for the full physical covariance.** The [short-scale spectral reduction](notes/fixed-even-short-covariance-fixed-multiple-window.md) limits the original one-band test to `|t| ≤ B/ell` at `O(B^-2 S)+o_B(S)` cost, even with a fixed radial weight on starts. It keeps all old classes, uses true four-form counts only after transferring the Type-II input to centered real arrays, and also gives a justified taper of lags below a fixed short-scale fraction. The retained signed upper is not proved.
 
 - **One physical radial band suffices.** The [weighted native covariance test](notes/fixed-even-one-radial-band-short-covariance.md) uses actual compatible short windows on any one nonzero fixed radial band. The conservative partial split-front replay gives `u = 1.6979362604883075`; a raw excess upper `.0493` or a diagonal-free signed prime–Type-II cross upper `.02476` in their respective local normalizations would suffice. Neither upper is proved. The opposing literal Vaughan sectors also have an unconditional negative mixed term, canceled at leading order by their positive squares; it is not a net saving.
