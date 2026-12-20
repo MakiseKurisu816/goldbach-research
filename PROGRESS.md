@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Coupled split-modulus cuts pay much larger right strides.** [The exact monomial region](notes/fixed-even-short-fejer-balanced-maynard-coupled-region.md) keeps both sharp cuts on the actual left factors and right labels. A genuine balanced-rank-three chart near `ub=N^.505` now pays the right product up to `D=N^.153` (the extension above `.010` is disjoint from the earlier fixed-box deletion). This is a wordwise cancellation in the coherent fixed Fejér test, not the upper on the complete signed remainder.
+
 - **A second balanced rank-three word sector is deleted above square root.** [The split-modulus proof](notes/fixed-even-short-fejer-balanced-maynard-split-moduli.md) uses Maynard’s average over the actual left factors to cancel all low-stride right words with `D≤N^.023` on the specified left label boxes (`d1` between `N^.5598` and `N^.5602`). The proof is for the single coherent old mode and is disjoint from the previously paid near-root box. No complete signed upper follows.
 
 - **A three-slot deletion in the balanced rank-three region.** [Opening all three actual factor positions](notes/fixed-even-short-fejer-balanced-triple-opening.md) deletes the complete family of literal words with `D0<d1≤N^.5068` and total right stride product `D≤N^.010` in the fixed Fejér test. The reflected progressions use the distribution of three free integers, with the exact coprime principal retained and canceled by the left signed reciprocal sum. The larger-product words and the complete signed upper are still open.
