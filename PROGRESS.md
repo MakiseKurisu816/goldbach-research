@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Opposite long-lag signs after the polynomial grids.** The [grand-grid reprice](notes/fixed-even-polynomial-grid-opposite-long-lag-signs.md) retains a real ordered positive term above `.40 M²/ν₀`; on hypothetical no-pair targets a separate ordered term is below `−.98 M²/ν₀`. These are different sectors, not a net bound.
+
 - **Actual cancellation barrier on long shifts.** In the [coherent mixed-rank calculation](notes/fixed-even-coherent-long-lag-absolute-obstruction.md), after the original-wheel hard arcs are removed, a selected ordered two-prime sector at physical distance of order `N` contributes more than `.45 M²/ν₀`. It is one positive term, not a net lower, and shows why absolute-value bounds cannot close the `.0002122` criterion.
 
 - **Coherent test on macroscopic lags.** The [scalar fixed-band reduction](notes/fixed-even-high-coherent-macroscopic-lags.md) restores the four-form absolute shift scale after complete hard arc removal. A strip of some fixed positive fraction of `N` may be discarded without changing the `.0002122` sufficient upper target. The signed upper for the remaining long shifts is open.
