@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Nested genuine rough-layer improvement.** The [least-factor propagation](notes/fixed-even-equal-110-propagated-rough-layer-upper.md) replaces `1.931866030M` by `1.878235653M` on the same signed `.110` source; `0.29M` remains open.
+
 - **Sharper whole fixed-target upper.** The [score layers and actual marked deficit](notes/fixed-even-equal-110-score-layers-and-marked-deficit.md) replace `2.252342968M` by `1.931866030M` on the same `.110` signed source (inherited errors); `0.29M` is open.
 
 - **Full signed-upper improvement.** The [shared rough-carrier estimate](notes/fixed-even-equal-110-shared-rough-carrier-layer-cake.md) lowers the actual whole `.110` signed upper from `4.664091476M` to `2.252342968M`, plus the inherited errors; `0.29M` remains open.
