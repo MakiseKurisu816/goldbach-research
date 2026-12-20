@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Near-shift deletion in the original high test.** The [fixed-band shift calculation](notes/fixed-even-high-macroscopic-shift-trim.md) reduces the outer primitive cutoff to `L^8` while retaining the `.0002122` sufficient upper. It deletes all shifts through `N/L^(8+ε)` in the original projection, or through `N/L^(10+ε)` after the verified hard arc deletion. The remaining signed upper is open.
+
 - **Hard arcs in the full high energy.** The [full-energy deletion](notes/fixed-even-high-hard-wheel-arcs-full-energy.md) pays the complete hard wheel-grid arcs at any fixed radius $N^{-\tau}$, $\tau>2/15$, without first projecting the original energy. It includes a single grid of powers of the old odd wheel primes while keeping the old prime center. The complementary signed bound `.0002122` remains open.
 
 - **Signed payment of the full additive wheel grid.** The [bounded-Mellin arc calculation](notes/fixed-even-high-complete-wheel-additive-arcs.md) pays all complete additive arcs of width `N^−τ` around `j/Q` for any fixed `τ>2/15`, uniformly on the retained twists. The complement is still unbounded at the needed coefficient.
