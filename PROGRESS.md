@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Actual cancellation barrier on long shifts.** In the [coherent mixed-rank calculation](notes/fixed-even-coherent-long-lag-absolute-obstruction.md), after the original-wheel hard arcs are removed, a selected ordered two-prime sector at physical distance of order `N` contributes more than `.45 M²/ν₀`. It is one positive term, not a net lower, and shows why absolute-value bounds cannot close the `.0002122` criterion.
+
 - **Coherent test on macroscopic lags.** The [scalar fixed-band reduction](notes/fixed-even-high-coherent-macroscopic-lags.md) restores the four-form absolute shift scale after complete hard arc removal. A strip of some fixed positive fraction of `N` may be discarded without changing the `.0002122` sufficient upper target. The signed upper for the remaining long shifts is open.
 
 - **Near-shift deletion in the original high test.** The [fixed-band shift calculation](notes/fixed-even-high-macroscopic-shift-trim.md) reduces the outer primitive cutoff to `L^8` while retaining the `.0002122` sufficient upper. It deletes all shifts through `N/L^(8+ε)` in the original projection, or through `N/L^(10+ε)` after the verified hard arc deletion. The remaining signed upper is open.
