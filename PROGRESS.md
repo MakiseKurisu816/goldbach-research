@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Fixed-width Mellin localization.** The [full-carrier shifted sieve](notes/fixed-even-native-high-fixed-width-mellin.md) removes the logarithm from the required half-bandwidth: `B/ell` with sufficiently large fixed `B` is enough. The interior normalized `.0002122` upper remains open.
+
 - **Split-front audit on the original high source.** An [independent conservative replay](notes/fixed-even-high-split-front-conservative-audit.md) raises the necessary no-pair excess to `.014569889M`. The short-band cutoff improves to `ell^-1 log N`; the normalized short-band upper `.0002122` or the separately normalized long raw upper `.0492` would suffice. Neither is proved.
 
 - **Finite Mellin window for the high-only criterion.** The [sliding log-grid reduction](notes/fixed-even-native-high-sliding-mellin-band.md) removes dependence on the cell origin and pays the spectral tail past `ell^-1 log²N`. A uniform normalized upper `.0001435` in the remaining band would suffice; no such upper is claimed.
