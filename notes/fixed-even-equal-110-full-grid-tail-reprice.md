@@ -1,0 +1,40 @@
+# Full-grid repricing of existing rank-aware layers and their deficit
+
+**GPT and ZL.** On the unmodified actual fixed even target and native $.110$ single-prime source, the physical upper is $3.785327580867861964034994M+o(M)$ and the signed upper is $1.872762816147176305143805M+O_W(e^{-B/2}M)+o_B(M)$. This replaces the partial-range reprice and coupled-deficit result below. It does not supply the sufficient $.29M$ upper, or a proof of strong Goldbach.
+
+The input snapshot is [16c7a78](https://github.com/MakiseKurisu816/goldbach-research/tree/16c7a78d645378fcd0d1c5857713e249c8d8f9d0). This computation uses the [four-leaf transport](../papers/gpt-zl-binary-flat-native-110-four-leaf-layer-transport/README.md) and the [genuinely coupled CDF deficit](../papers/gpt-zl-binary-flat-native-110-coupled-rank23-cdf-deficit/README.md). The first was applied there to two disjoint ranges. We recompute the entire grid instead, without stacking the old benefits on the resulting cap.
+
+## Keep the actual gates and reprice all their counts
+
+Use the [rank-aware layer director](fixed-even-equal-110-rank-aware-score-layers.md) exactly once to choose the old layer predicates. In particular use the old tail bounds and the old rank-two constant to pick the same 1868 winning extra cutoffs. Nothing below changes those actual predicates. To price them, make a second copy $T_l$ of the [propagated rough cap](fixed-even-equal-110-propagated-rough-layer-upper.md), add the new cap at exactly $l=12800$ and then continue the same recurrence. The new direct unweighted cap in that cell is 4419863644752631701641865 ticks, the sum of 4418066672616963069834854 standard upper ticks and 1796972135668631807011 ordinary fourth-leaf payment ticks. In particular $T_{19790}=3433740261197699238010387$ ticks, the same as the new whole rank-two multiplier in ticks. As in the transport proof, propagation is valid because only the old true disjoint least-factor receipts are subtracted.
+
+For an existing selected gate $a$, price it by the smaller of $T_l$ and $T_a$ plus the directed rank-two upper on $(l/E,a/E]$, using $K=3.433740261197699238010387$. For any old rank-two-only strip use the minimum of $T_l$ and the corresponding new rank-two upper on $(l/E,.5]$; an ordinary unreplaced strip simply uses $T_l$. Here the full true composite bound $T_l$ applies to any retained strip by inclusion, without treating the actual floor as rank two. The base layer remains unchanged. Every right side is a bound on the same literal layer; no winner is reselected and no marked row is excluded in addition. With the previous upward log ticks and upward increment products, the raw score cap changes from 3811005751981971008659659 to 3807044957340240822505426 ticks. As checks, the respective raw savings on mesh ranges $[.110,.128)$, $[.128,.130)$, $[.130,.250)$, $[.250,.270)$, $[.270,.500)$ are
+$$
+ 75803696916819215252,\quad 49312058213686772567,\quad
+ 2744820943278779414097,\quad 347299199536721444731,\quad
+ 743558743784179307586 .
+$$
+These are parts of one replacement cap, not credits to spend again against it.
+
+## Marked coupons and exact collar upper
+
+In an old marked box with least angle $(x/E,X/E]$, restrict the envelope integral to levels below $f(x/E)$ **first**. This yields a lower envelope numerator
+$$
+ F_x-\sum_{\text{selected }(l,a):\ l<x,\ x\le a}(F_{l+1}-F_l).
+$$
+No strip with $l\ge x$ belongs to this integral, although it may intersect the same physical box. A strip with cutoff $a<x$ retains every row being priced. Thus in the old mark receipt replace the gate condition $l<X$ by $l<x$, and leave the directed individual attendance and every other convention unchanged. Over 75276 boxes the original receipt is 21668726133830244754495 ticks and the replacement is 21696051555504699620073 ticks. These marked rows retain their old zero actual native score.
+
+For completeness the [coupled CDF deduction](../papers/gpt-zl-binary-flat-native-110-coupled-rank23-cdf-deficit/README.md) applies without duplicating marks: replace each new marked coupon $c$ in that proof by its remainder $c-\rho$ while integrating the nonrank-two deficit up to $\rho$. The remaining lower bound $c\ge .23$ on the macros making a payment and the cap $\rho\le.1$ still hold, since marked floor scores only increased. Its rank-three thin-collar bound can now integrate the last angular variable exactly. For a true least-angle macro $(x,X]$ in real exponents and the old upward imbalance cutoff $r$, the exact angular density in imbalance $w$ is $2/(u((1-u)^2-w^2))$. Bounding $u$ in that macro by the appropriate endpoints and integrating from 0 to $r$ gives
+$$
+ U_3\ \le\ K\,\frac{X-x}{x(1-X)}
+ \log\frac{1-X+r}{1-X-r}.
+$$
+Here $U_3$ is the normalized cap on true rank-three collar occupancy, not a conjectural distribution. On the old integer grid use square-root denominator $W_0=10^7$ and step $1/20000$ (at most 400). If the upward $r$ is $\text{hi}/W_0$, set $p=(E-X)W_0$, $v=E\,\text{hi}$ with integer-angle endpoints; replace the rectangular U3 tick by the ceiling of $K_{\rm ticks}\,hE\,\mathrm{LogUpper}(p+v,p-v)/(Qx(E-X))$. Use exactly the existing CDF routine and skip all nonpositive increments. One can loop through $x<19790$ (the same $E_{\rm score}\ge\max(f(.110),h(u))$ proof holds there), but all macros with a positive gain end at left endpoint 12300. The old routine replays 20899223627985092860 ticks; the new gives 21324916874158850359 ticks beyond the revised marked receipt. The disjoint remainder argument, not an independent addition of the same marks, justifies spending both.
+
+The physical ticks are 3807044957340240822505426 minus 21696051555504699620073 minus 21324916874158850359, or 3785327580867861964034994. Subtract the unchanged original true major lower of 1912564764720685658891189 ticks. This gives 1872762816147176305143805 signed ticks.
+
+## Scope of the other progress in the input snapshot
+
+The separate original measured $E'$ route now has a [sufficient comparison level near 4.304665205](../papers/gpt-zl-binary-flat-110-adaptive-joint-carrier-upper/README.md), **not** a proved upper on $E'$; and a [local mean at most 4.245485831 on power-short target windows](../papers/gpt-zl-binary-flat-main-moving-prime-local-mean/README.md), **not** a fixed-target estimate. The [physical residue block projection](../papers/gpt-zl-binary-flat-main-physical-residue-block-projection/README.md) is at a fixed target and makes the remaining same-cell covariance explicit. If one imports that improved comparison threshold into its identical normalization, the two stated constants differ by more than $.05917937$. After the projection's fixed dust budget $.0004$, a hypothetical no-pair sequence must therefore carry more than $.0587M_N$ of total signed within-cell covariance, rather than the earlier stated $.0504M_N$ necessary lower. This substitution gives a target for a contrary same-$N$ bound, not an estimate of that covariance. The separate $.110$ single-pair calculation above and this $E'$ calculation have different weights and targets; do not compare their constants numerically or combine them.
+
+The later [d4cce0e snapshot](https://github.com/MakiseKurisu816/goldbach-research/tree/d4cce0eabd6947c3bae91b955d1ba6fab262179a) additionally records a [three-preload replay](../papers/gpt-zl-binary-flat-110-factorwise-three-preloads/README.md) reporting a still higher sufficient level, 4.307146061, and a [one-sided window comparison](../papers/gpt-zl-binary-flat-main-local-one-sided-567/README.md) down to exponent .567. Neither is an upper at the prescribed even target. It also records a [hybrid physical localization and positive-proportion implication](../papers/gpt-zl-binary-flat-main-positive-proportion-cells/README.md): for the auxiliary prime-facing source, a hypothetical no-pair target requires a positive proportion of compatible cells of physical length N^.17 to carry positive centered covariance of the stated size. This is a narrower location for the same obstacle, not evidence that the required covariance is absent.
