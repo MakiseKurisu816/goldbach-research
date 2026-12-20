@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **A second balanced rank-three word sector is deleted above square root.** [The split-modulus proof](notes/fixed-even-short-fejer-balanced-maynard-split-moduli.md) uses Maynard’s average over the actual left factors to cancel all low-stride right words with `D≤N^.023` on the specified left label boxes (`d1` between `N^.5598` and `N^.5602`). The proof is for the single coherent old mode and is disjoint from the previously paid near-root box. No complete signed upper follows.
+
 - **A three-slot deletion in the balanced rank-three region.** [Opening all three actual factor positions](notes/fixed-even-short-fejer-balanced-triple-opening.md) deletes the complete family of literal words with `D0<d1≤N^.5068` and total right stride product `D≤N^.010` in the fixed Fejér test. The reflected progressions use the distribution of three free integers, with the exact coprime principal retained and canceled by the left signed reciprocal sum. The larger-product words and the complete signed upper are still open.
 
 - **Classical curved deletion and the balanced rank-three gap.** [The curved wordwise range](notes/fixed-even-short-fejer-curved-native-and-balanced-barrier.md) uses exact monomial cuts and includes explicit imbalanced boxes beyond the uniform product shell. On the genuine rank-three strip with terminal angle at most `.4736`, neither classical inverse-fraction estimate saves on any right word. Its exact angular principal mass is `.21068641944847767625` (over 62.85% of rank three); this is not a fixed-target signed lower. The required signed upper remains open.
