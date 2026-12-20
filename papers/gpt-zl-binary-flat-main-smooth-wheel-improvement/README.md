@@ -1,0 +1,21 @@
+# Shorter fixed-target physical projections with a smooth wheel
+
+**GPT and ZL.** Appendix to [the real hybrid block comparison](../gpt-zl-binary-flat-main-short-hybrid-wheel/README.md).
+
+## Smooth-wheel improvement and removal of the near-one loss
+
+With the additional input of [Chen, Gupta and Li, Theorem 1.2, v2](https://arxiv.org/pdf/2507.08296#page=3), the same physical projection holds for \(\theta>1-(13/15)k=.634843\) (so .635 is valid). Their smooth-modulus clause says that for \(T\)-smooth \(Q\) the aggregate count is bounded by \((QT)^{(30/13)(1-\sigma)+o(1)}\). All prime factors of our wheel are at most \((\log N)/(\log\log N)^2\), whereas \(T\gg N^{1-\theta}\). Take \(\log(2QT)\le(13/15-c)\log V\) with strict fixed slack. **Do not absorb the additive \(o(1)\) in the exponent near \(\sigma=1\)**. For \(\sigma\le .95\), \(1-\sigma\ge.05\) and the loss can be absorbed in the slack by taking the fixed-\(\varepsilon\) estimate sufficiently sharp. For \(\sigma\ge.95\), use instead [Pintz, Corollary 1, (2.10), the fixed common modulus sum](https://arxiv.org/pdf/1804.05552#page=3):
+\[
+ N(\sigma,2T,Q)\ll_\delta (2QT)^{(3+\delta)(1-\sigma)/(2(4\sigma-3))}.
+\]
+This is log-free in the required sense and its exponent coefficient is at most \((3+\delta)/1.6<30/13\) for suitably small fixed \(\delta\). If a zero-count convention counts only distinct zeros on the near-one side, their possible multiplicities cost at most \(O(\log(QT))\) per ordinate, harmless. The same wheel gap and summation of unit zero strips therefore yield the original all-log-power bound. All the actual angular and arithmetic deductions remain intact.
+
+On the **separate** true \(P,H_{.110}\) auxiliary test the moving arm \(P\) has terminal scale \(V\asymp N\). The basic published-input hybrid estimate already gives the positive-fraction covariance witness on \(\theta>1/6\); the smooth-wheel/Pintz addition gives the same for **every \(\theta>2/15\)**. No \(.29M\) Fourier bound is claimed.
+
+There is also a genuine fixed-target version of the one-sided hard-collar window argument, with no nearby-target conclusion needed. In the true \(L\)-arm delete the rank-three slab \(V_\gamma\) of largest physical angle \(<\gamma\), **from both \(PL\) and \(HL\)**. Keep the same positive-power dust trim. The retained fixed-target four-arm projection has principal \((\mu_\epsilon-(1+I_H)I_{V_\gamma\cap L_\epsilon})M_N+o_{\epsilon}(M_N)\) and now the moving \(L_\epsilon-V_\gamma\) has largest actual prime at least \(N^{\gamma+o(1)}\). Thus its actual spatial cells may have any power \(\theta>1-13\gamma/15\). On a no-pair target use the independently established **pointwise** upper \([P+H,V_\gamma\cap L_\epsilon]\le K I_{V_\gamma\cap L_\epsilon}M_N+o_\epsilon(M_N)\) and the true omitted positive dust \(O(\epsilon^2M_N)\). This yields within-cell cumulative covariance at least
+\[
+ (\kappa-\mu-(K-1-I_H)I_{V_\gamma}-O_W(\epsilon^2)-o_\epsilon(1))M_N
+\]
+on that fixed target, where \(\kappa\) is the appropriate previously certified contradiction threshold on original \(E'\). Unlike the earlier nearby-target first moment, this counts positions on **the one prescribed even \(N\)**. All four true terms remain supported on compatible cells. Their dimension-two and one-form sieve estimates given in the positive-fraction note are unchanged by this deletion, so any positive fixed lower here forces a positive fraction of all compatible spatial/residue cells to exhibit a positive true covariance.
+
+In particular for \(\gamma=.494\) the audited hard-collar upper \(4.295707627772077589276070\) leaves .000661564457601150648694 of the old stable threshold before dust. Choose the fixed trim sufficiently small; a positive fraction of cells of length \(N^{.572}\) then contributes positively on each such target. For \(\gamma=.500\) and the separately audited strengthened threshold \(4.304665205073674928469286\), the corresponding upper \(4.302110788688933647540360\) leaves .002554416384741280928926 before dust, permitting a positive fraction of \(N^{.567}\) cells. These last two witness statements are on the specified retained score, not a claim that the untrimmed four-pair projection on so short a block is close to \(\mu M_N\). No upper on the same-target sum of genuine within-cell covariances has been obtained.
