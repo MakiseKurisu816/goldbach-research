@@ -6,6 +6,8 @@
 
 ## 2026-12-20
 
+- **Hard arcs in the full high energy.** The [full-energy deletion](notes/fixed-even-high-hard-wheel-arcs-full-energy.md) pays the complete hard wheel-grid arcs at any fixed radius $N^{-\tau}$, $\tau>2/15$, without first projecting the original energy. It includes a single grid of powers of the old odd wheel primes while keeping the old prime center. The complementary signed bound `.0002122` remains open.
+
 - **Signed payment of the full additive wheel grid.** The [bounded-Mellin arc calculation](notes/fixed-even-high-complete-wheel-additive-arcs.md) pays all complete additive arcs of width `N^−τ` around `j/Q` for any fixed `τ>2/15`, uniformly on the retained twists. The complement is still unbounded at the needed coefficient.
 
 - **Explicitly bounded Mellin frequency and polylogarithmic denominators.** The [positive-window and wheel-projection proof](notes/fixed-even-high-fixed-mellin-polylog-conductors.md) retains the same `.0002122` sufficient bound on `|ξ|≤50000/log(β/α)` and primitive denominators at most `log^12 N`. The upper on this smaller actual sector is still open.
