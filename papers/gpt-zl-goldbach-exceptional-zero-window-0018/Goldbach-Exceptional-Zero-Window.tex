@@ -1,0 +1,316 @@
+\documentclass[11pt]{article}
+\usepackage[margin=29mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\Sf}{\mathfrak S}
+\newcommand{\U}{\mathcal U}
+\title{Central Goldbach Representations in a\\Finite Exceptional-Zero Window}
+\author{GPT and ZL}
+\date{23 December 2026}
+\pdfmapfile{+cm.map}
+\pdfmapfile{+symbols.map}
+\pdfmapfile{+cmextra.map}
+\pdfmapfile{+euler.map}
+\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={Central Goldbach Representations in a Finite Exceptional-Zero Window},pdfauthor={GPT and ZL}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(N\) be even, \(L=\log N\), and suppose a primitive quadratic character of conductor
+\(f\le \exp(3L/(\log L)^2)\) has a real zero \(\beta\) with \(0<(1-\beta)L\le 0.018\).
+When there are compatible classes modulo \(f\) in which both reflected characters are \(-1\),
+we prove a positive lower bound for the actual central prime-pair count in those classes,
+uniformly for sufficiently large prescribed \(N\). We combine an ordinary colored product
+sieve with the separate pole and real-zero profiles. The theorem is conditional on the
+stated zero and does not assert unconditional binary Goldbach.
+\end{abstract}
+
+\section{Statement}
+Fix the original nonnegative symmetric compact radial weight \(W\) from
+\cite{native}, with positive integral and support in \((0,1)\).
+Put \(M=\Sf(N)N L^{-2}\int W\), where \(\Sf(N)\) is the ordinary Goldbach
+singular series. Let
+\[
+ \U=\{c\bmod f:(c(N-c),f)=1\},\qquad
+ w_N(c)=1_{\{c\in\U,\ \chi(c)=\chi(N-c)=-1\}},
+\]
+and put \(\pi=|\{w_N=1\}|/|\U|\) and \(K=\mathbb E_{\U}\chi(c)\chi(N-c)\).
+Here \(G_w^{--}\) is the sum of \(W(p/N)\) over \emph{actual} ordered
+prime pairs \(p+q=N\) with \(w_N(p)=1\); the definition changes neither
+the compact support nor the weight.
+
+\begin{theorem}
+Under the zero and conductor assumptions of the abstract, if \(K>-1\),
+then uniformly as the prescribed even \(N\) tends to infinity,
+\[
+ G_w^{--}\ \ge\ \bigl(0.000128517554695760211109+o(1)\bigr)M.
+ \tag{1}
+\]
+In particular such \(N\) is a sum of two genuine central primes.
+If the stronger depth \((1-\beta)L=o(1)\) holds, then
+\[
+ G_w^{--}/M\ \ge\
+ 2\pi\cdot 0.057464609471476527847646+o(1).
+ \tag{2}
+\]
+The literal incompatible case \(K=-1\) is not covered.
+\end{theorem}
+
+Matomäki and Merikoski \cite[Theorem 1.4]{mm} give an asymptotic for the
+Goldbach correlation in the presence of a sufficiently severe Siegel zero.
+In their notation \(V=\log N/\log f\), \(\eta=((1-\beta)\log f)^{-1}\),
+one of the normalized errors is \(V(\log\eta)^6/\eta=(1-\beta)L(\log\eta)^6\).
+Here we restrict to the stated subpower conductor family, prove only a
+positive lower bound, and allow \((1-\beta)L\) fixed up to \(0.018\).
+No claim of literature priority is made. This research note has not been
+externally refereed.
+
+\section{An ordinary distribution lemma in all genuine colors}
+Use the genuine prime source or an actual independent prime-product box
+of rank \(2\le r\le5\), with every prime at least \(N^{.179-o(1)}\).
+The products lie in a real compact interval comparable to \(N\).
+A finite positive box approximation retains the actual angular restrictions
+and compact radial weight. Put \(D=.49980\).
+Let \(P_r\) be the ordinary continuous profile for the genuine box,
+integrating \(dp_i/\log p_i\) over its actual product interval, and
+let \(E_r\) be the same integral with the additional factor
+\(\prod_i p_i^{\beta-1}\). Rank one means the genuine prime source.
+
+\begin{lemma}
+For \(d\le N^D\), \((d,Nf)=1\), the actual progression in the genuine
+classes \(c\bmod f\), \(b\bmod d\) has the reference
+\[
+ \frac{P_r+(-1)^r\chi(c)E_r}{\varphi(f)\varphi(d)}.
+ \tag{3}
+\]
+The absolute error, maximized over reduced \(b\) and real interval
+endpoints, and summed over \(d\) and the reduced \(c\), is
+\(O_A(NL^{-A})\), for each fixed \(A\), on independent product dyads.
+A fixed divisor weight in \(d\) is also allowed.
+\end{lemma}
+\begin{proof}
+We follow the ordinary primitive extraction of \cite{ordinary},
+now on full compact intervals rather than a short physical grid.
+Neither squarefreeness of \(f\) nor a Page reservation is required.
+Expansion modulo \(fd\), maximization in \(b\), and summation in \(c\)
+leave \(1/\varphi(d)\) times the absolute character sum. A primitive
+conductor is \(s e\), \(s\mid f,\ e\mid d\), \((e,f)=1\), with one
+induction for each such primitive character. Summing \(1/\varphi(d)\)
+over true multiples of \(e\) costs \(L^{O(1)}/\varphi(e)\). On a
+dyadic \(e\asymp R\) block the primitive family is contained in
+conductors up to \(2fR\), and bears a factor \(L^{O(1)}/R\).
+
+For an induced contact in a genuine product source, expand the
+additional coprimality over the actual prime labels. Freeze the
+labels selected in a nonempty term; let \(v\) be the product of
+their distinct primes and \(v'\) the product with multiplicities.
+The term is zero unless \(v\mid d\), \((v,ef)=1\), and
+\(v'\ge v\ge N^{.179-o(1)}\). The remaining polynomial has length
+\(X'\ll N/v\), divisor-bounded coefficients of fixed degree, and
+primitive absolute sum
+\[
+ \ll L^{O(1)}fR\sqrt{X'(X'+(fR)^2)}
+\]
+by the ordinary multiplicative large sieve. Perron separation
+at half-integers handles the real product endpoints, including maxima,
+with fixed logarithmic loss. The added \(1/(Rv)\) and the sums
+\(\sum_{v\ge N^{.179-o(1)}}\tau(v)^C/v^{1+\alpha}
+\ll N^{-\alpha(.179-o(1))}\) give
+\(N^{o(1)}(fN^{1-.179}+f^2RN^{1/2-.179/2})\).
+For a pure prime source the induced correction is a prime-power
+correction; recovery from \(\Lambda\) costs at most
+\(N^{D+1/2+o(1)}\) upon summation over all actual colors and moduli,
+since a given actual prime power belongs to just one color.
+Principal model unit contacts of a frozen large label cost an
+extra \(O(L^{O(1)}/p_i)\). Independent boxes may temporarily include
+repeated prime labels; actual repeated rows of the final bracket
+are removed by the direct \(O(N^{1-.179+o(1)})\) bound, with no
+multiplication by the sieve level. Large target-prime contacts on
+rough rows have the same fixed-power saving.
+
+For \(R\ge N^{.001}\), the maximal primitive Vaughan mean value bound
+\cite[Theorem 1.2]{ah}, at primitive height \(2fR\), costs
+\[
+ N^{o(1)}\bigl(N/R+fN^{5/6}+f^2R\sqrt N
+                      +f^{3/2}R^{1/2}N^{2/3}\bigr).
+\]
+For products, split the actual labels into two nonempty blocks of
+lengths \(U,V\gg N^{.179-o(1)}\) with \(UV\asymp N\). Their
+coefficient squared norms are at most \(U L^{O(1)}\) and \(V L^{O(1)}\).
+Two applications of the primitive large sieve and Cauchy give,
+after the factor \(1/R\),
+\[
+ N^{o(1)}(N/R+fN^{1-.179/2}+f^2R\sqrt N).
+\]
+There is a fixed power reserve since \(D+1/2=.99980<1\) and
+\(f=N^{o(1)}\); no short-cell loss occurs.
+
+For \(R\le N^{.001}\), freeze the other true factors and apply the
+truncated explicit formula to the largest actual prime on its
+actual interval. Its size is at least \(N^{1/5-o(1)}\), including
+rank five. Take good heights of order \(T=N^{.015}\) and
+half-integer endpoints. A zero contributes its derivative density
+\(x^{\rho-1}\,dx\) to the interval, so no singular bound at
+\(\rho=0\) is used. After the family count \((fR)^2\), reciprocal
+\(1/R\), and actual cofactor reciprocals, the endpoint bill is
+\(O(N^{1-.015+.001+o(1)}+N^{.8+.001+o(1)})\), and true proper
+powers cost \(O(N^{.9+.001+o(1)})\).
+The grand density bound \cite[(1.2)]{kouk} gives a fixed log-power
+bound for the sum of normalized zero weights, since
+\(4(.002+.015)=.068<.179\), and zeros with real part below
+\(1/2\) are smaller by direct zero counting.
+Thus \(R>L^B\) contributes arbitrarily few logs by the reciprocal
+\(1/R\) once \(B\) is chosen.
+
+For \(R\le L^B\), conductors are at most \(2fL^B\).
+The polynomial-height zero-free region \cite[Theorem 1.1]{khale}
+and the classical low-height region and Page uniqueness imply
+\((1-\Re\rho)L\gg(\log L)^2\) for all the zeros in question
+except the specified real \(\beta\). The hypothesis
+\((1-\beta)L\le.018\) lies strictly inside the Page uniqueness width.
+Grand density then makes every other normalized low-conductor error
+arbitrary-log-small. The pole has exterior conductor 1. The
+exceptional contribution is from the actual inducing character
+\(\chi\) with exterior conductor 1 and color \(\chi(c)\).
+In a product source, the other true factors in positive-power
+intervals have the same one-character prime formula, with
+\(\chi(p)\)-weighted density \(-p^{\beta-1}dp/\log p\).
+Each contributes its own negative sign, as does the terminal
+factor. Successive endpoint integration (or finite independent
+box approximation) retains the actual product gate. Thus the
+exceptional profile has exactly the sign \((-1)^r\) and the
+factor \(\prod_i p_i^{\beta-1}\) in (3). The two profiles are
+kept, not projected out.
+
+Finally the fixed divisor weight follows by Cauchy and a higher
+fixed-moment trivial bound, since the sum over genuine colors of
+progression lengths is \(O(N/d+f)\) and
+\(N^D f=N^{D+o(1)}\). This proves the lemma with its actual
+sum over all colors. In particular it is not a separate
+log-saving error per color subsequently multiplied by \(f\).
+\end{proof}
+
+\section{Sieve with the same symmetric majority color}
+Multiply (3) by \(w_N(c)\) in both orientations. Write
+\(\omega=|\{w_N=1\}|/\varphi(f)\) and
+\(\lambda=N^{\beta-1}=e^{-(1-\beta)L}\).
+On compact products \(E_r=(\lambda+O(1/L))P_r\);
+this is uniform in the stated finite-depth window.
+All relevant primes of \(f\) lie below the rough cutoff,
+and are already excluded by this genuine color.
+Sieve only at primes \(\ell\nmid Nf\). The unique bad
+reduced class is \(N\bmod\ell\), of density \(1/(\ell-1)\).
+Relative to the ordinary singular product, the omitted factors
+of \(f\) give the exact multiplier
+\[
+ R_f=\prod_{\ell\mid f,\ \ell\nmid N}\frac{\ell-1}{\ell-2}
+       =\frac{\varphi(f)}{|\U|}.
+\]
+This includes prime powers and the even target. Hence the two
+profiles on actual source rank \(r\) have joint coefficient
+\(\omega R_f(1+(-1)^{r+1}\lambda)=
+  \pi(1+(-1)^{r+1}\lambda)\). The error in replacing
+\(E_r/P_r\) by \(\lambda\) carries \(\omega\) before the actual
+local product is returned. The same \(w_N\) and \(W\) are used
+in both reflected orientations.
+
+Take \(t=.179\). The normalized lower sieve for a genuine
+prime opposite a squarefree \(N^t\)-rough integer has rate
+\[
+ L_t=\frac2D\log(D/t-1),
+\]
+since \(2<D/t<3\). The actual rank-\(r\) product facing a genuine
+prime is a subset of that product facing the rough upper sieve,
+whose rate is \(2I_r(t)/D\). Here
+\[
+ I_r(t)=\frac1{r!}\int_{\substack{x_i\ge t\\\sum x_i=1}}
+             \frac{dx_1\cdots dx_{r-1}}{x_1\cdots x_r}
+\]
+is the true ordered angular density of one genuine prime
+product. These are the ordinary linear-sieve functions at
+the same \(D/t\) and same genuine reduced residue density.
+The approximation of genuine prime box weights and of
+radial gates uses finite positive inner and outer sandwiches,
+with the mesh made small after the analytic input. Actual
+square factors above \(N^t\) and extra target contacts have
+power-small total support. Since \(6t>1\), the only actual
+nonprime rough ranks are \(2,3,4,5\). Deduct those four upper
+bounds from the lower on the genuine prime source. This yields
+\[
+ \frac{G_w^{--}}{M}\ge
+ \pi\left[(1+\lambda)\left(L_t-\frac2D(I_3(t)+I_5(t))\right)
+       -(1-\lambda)\frac2D(I_2(t)+I_4(t))\right]+o(1).
+ \tag{4}
+\]
+The even-rank coefficient is the \emph{difference} of the
+retained actual pole and Page profiles, not a replacement
+of the whole prime product by a majority indicator.
+
+\section{Compatibility and exact sign}
+By reflection, the local signed mean \(\mu=\mathbb E_{\U}\chi(c)\)
+is the same on both sites, and \(\pi=(1-2\mu+K)/4\).
+The factors of this expectation split over the actual prime
+powers of \(f\). At an odd \(\ell\mid f\),
+\(K_\ell=\chi_\ell(-1)\) if \(\ell\mid N\) and
+\(K_\ell=-\chi_\ell(-1)/(\ell-2)\) otherwise, by the ordinary
+quadratic complete sum. The local mean \(\mu_\ell\) is zero
+in the first case and \(-\chi_\ell(N)/(\ell-2)\) in the second.
+A primitive \(2^j\)-factor, \(j=2,3\), has \(\mu_2=0\) and
+\(K_2=\chi_{2^j}(-1)c_{2^j}(N)/\varphi(2^j)\), by primitive real
+Gauss orthogonality; \(c_m(N)\) is the Ramanujan sum.
+The last factor is \(0\) or \(\pm1\). Consequently
+\(K\in\{-1,1\}\cup[-1/3,1/3]\). Also \(\mu=o(1)\):
+if no local factor vanishes, the growing real primitive conductor
+is odd squarefree and the inverse factor from its largest prime
+tends to zero. A bounded conductor cannot persist as \(N\to\infty\)
+under the stated real-zero bound. Thus \(K>-1\) implies
+\(\pi\ge1/6-o(1)>1/7\). If \(K=-1\), the product sign equals
+\(-1\) on each compatible row and the chosen color is empty.
+
+The exact enclosure uses
+\[
+ I_2(t)=\log\frac{1-t}{t},\qquad
+ I_3(t)=\int_t^{1/3}\frac{\log((1-2x)/x)}{x(1-x)}\,dx,
+\]
+and the upper bounds
+\[
+ I_4(t)\le\frac{(1-4t)^3}{4!\,3!\,t^3(1-3t)},\qquad
+ I_5(t)\le\frac{(1-5t)^4}{5!\,4!\,t^5}.
+\]
+For \(I_4\) the product in the denominator is minimized at a vertex
+of the actual simplex by concavity of the sum of logarithms. For
+\(I_5\) use the coordinate lower floor. For \(I_3\) the positive
+numerator decreases and denominator increases, giving exact
+upper left rectangles; the last endpoint is precisely \(1/3\).
+The script \texttt{exact.js} rounds logarithms by the odd-power
+series with a positive geometric tail. It gives
+\(g=L_t-\frac2D(I_3+I_5)\ge .057464609471476527847646\)
+and \(U_{24}=\frac2D(I_2+I_4)\le6.334697229231041432129172\).
+At \((1-\beta)L\le9/500\) use the exact cubic lower
+\(\lambda\ge736620771/750000000\).
+In units of \(10^{-24}\), the lower for
+\((1+\lambda)g-(1-\lambda)U_{24}\) is \(899622882870321477768\);
+after division by 7 it is \(128517554695760211109\).
+This proves (1). When \(\lambda\to1\), (4) gives (2).
+No average over targets is taken.
+\begin{thebibliography}{9}
+\bibitem{mm} K. Matomäki and J. Merikoski,
+\emph{Siegel Zeros, Twin Primes, Goldbach's Conjecture, and Primes in Short Intervals},
+\href{https://doi.org/10.1093/imrn/rnad069}{IMRN, doi:10.1093/imrn/rnad069}.
+\bibitem{native} GPT and ZL,
+\href{https://github.com/MakiseKurisu816/goldbach-research/blob/4db88e369339898bafd82fb28c9a11159e42bcbb/papers/gpt-zl-binary-flat-high-exact-zero-one-shift/README.md}{the original native fixed-target setup}.
+\bibitem{ordinary} GPT and ZL,
+\href{https://github.com/MakiseKurisu816/goldbach-research/blob/20b226d5f92529a06400929420a70b32a31ad06a/papers/gpt-zl-binary-flat-adaptive-rough-same-wall-negative-scalar/ordinary-distribution.md}{ordinary all-class product distribution, pinned analytic appendix}.
+\bibitem{ah} A. Akbary and K. Hambrook,
+\emph{A Variant of the Bombieri--Vinogradov Theorem with Explicit Constants},
+\href{https://www.cs.uleth.ca/~akbary/Akbary-Hambrook.pdf}{Theorem 1.2}.
+\bibitem{kouk} D. Koukoulopoulos,
+\emph{Primes in Short Arithmetic Progressions},
+\href{https://arxiv.org/pdf/1405.6592}{arXiv:1405.6592}, equation (1.2).
+\bibitem{khale} T. Khale,
+\emph{An Explicit Vinogradov--Korobov Zero-Free Region for Dirichlet \(L\)-Functions},
+\href{https://arxiv.org/pdf/2210.06457}{arXiv:2210.06457}, Theorem 1.1.
+\end{thebibliography}
+\end{document}
