@@ -58,10 +58,29 @@ Rank two contributes .02092562346/.02120297989, rank three .03595621030/.0352416
 \]
 on genuine rows. The sifted \(U_{.2}\) comparison is from the proof of the same primary Proposition 4.1, using any smaller floor approaching \(19/96\); its genuine positive native rank-two tariff applies to the nonnegative right-hand defect. The latter directed integral is \(1591725603763296391859420/10^{25}\). Both use \(K=3.391366285\) in the actual \(M\) units. On rank three \(F_3\le20/27<.780\).
 
+## 3. Same actual stronger genuinely signed outside-by-outside coupled scalar
 
-Run `node prime-ordinary.js`, `node native-angular.js` and `node marked.js` for the exact long baseline, the original positive native angular debit, the whole supported selected gains and both affine stopping points.
+On the genuine native product source \(D_H^\pm\), the very same selected-divisor prices are valid in the **global** orientation. Use the ordinary global true weighted product distribution through .499990, as in the background actual high-rank product proof but without \(N/h\) loss: the retained large family term \(Q^2D\sqrt N\) has fixed positive margin .000010 (or omit the old wheel after global joining, since the genuine native right and rough left rows satisfy it). Low conductors use the actual fixed-rank terminal prime and ordinary Siegel–Walfisz at logarithmic conductors, with true exterior unit and repeated-factor contacts; no actual prime-specific per-cell normalization is imported from WZS. Inserting the actual supported \(D_H^\pm\) uses only genuine positive-labeled product boxes and their positive angular envelopes. The exact \(\rho=.048\) selected improvements all occur below .451990 and are unaffected by the separate right-shape angular cut.
 
-## 3. Exact companion self-correlation identity and scope
+As in the [unchanged two-arm cubic covariance proof](../gpt-zl-binary-flat-original-048-cubic-self-complete-outside/README.md), return the one-arm \(S_C\) against the true native source only through \(d\le N^{.498}\) with its literal source-relative ordinary bounds. The extreme \(d>N^{.498}\) uses the **same unscaled** independent positive true rough two-root charge at most .00000876M after freezing the actual d and allowing opposite \(|D_H|\le3/2\); neither the new marked sieve nor the original prime-side global tail is localized in a native bin. With the finer ordinary mesh and the actual selected interior gains, the per-angular-unit bounds on the truncated genuine \(S_C\) are now
+\([1.8420042456325412021377642,2.1293043106918077087621542]\). Before adding the unscaled true collar, these are not assertions about the actual complete \(S_C\) in a source box. Apply the true \(A\) per-unit brackets \(1\pm.00352\), upper for \(D_H^+\) and lower for \(D_H^-\) before subtracting. Directed complete in either orientation
+\([D,D_H],[D_H,D]\le(.14469319632974564723617569+o(1))M\).
+
+Now combine the **unchanged, genuine** complete \([D,D]/M\ge.7822275982587098491775482-o(1)\) from both true half roots, and **lower** native square \([D_H,D_H]/M\ge-.41724326336692066549981172-o(1)\) from its actual native opposite-sign pair upper, including both half-root tails. In the *exact* identity
+\[
+ [D_{\rm out},D_{\rm out}]=[D,D]-[D,D_H]-[D_H,D]+[D_H,D_H]
+\]
+the new genuine complete signed both-outside lower is therefore
+\[
+ [D_{\rm out},D_{\rm out}]/M
+   \ge .07559794223229788920538510-o(1).
+\]
+This replaces the earlier smaller lower on the identical composite-only scalar; it is not additive with it, with any overlapping one-outside condition, or with either original signed E ledger. The real prime-opposite term is unambiguously separate. No step proves that the actual prime term missing from a noG closure has the needed positive sign.
+
+Run `node prime-ordinary.js`, `node native-angular.js`, `node marked.js` and `node mixed.js` for the exact long baseline, the original positive native angular debit, the whole supported selected gains, and the complete native mixed update. The separate self-paper has its three exact pair-calibration replays.
+
+
+## 4. Exact companion self-correlation identity and scope
 
 Let \(R_C=P-S_C\), not the original \(R_U=P-A_U\). By the two orientations of the strongest actual prime lower and the accompanying exact self-square upper, the same prescribed target obeys
 \[
