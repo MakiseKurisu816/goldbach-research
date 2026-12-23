@@ -1,0 +1,57 @@
+# A genuinely giant active prime against a small active prime on the original short coprime cross
+
+**GPT and ZL** · December 23, 2026. Same original fixed even \(N\), native high, full physical \(h=N^{.15732}\), logarithmic starts, actual old wheel and \(S\). This cancels a signed selected **large** outer active-prime chart of the exactly coprime crossed representation, with genuine both-terminal free words. It does not bound the both-giant branch, the signed terminal parts without these true free slots, or the full covariance.
+
+Keep exactly the \(F_i\) of [the exact-coprime predecessor](https://github.com/MakiseKurisu816/goldbach-research/blob/e0b5d8452db5c7d8f452f6571f29660c808843f0/papers/gpt-zl-binary-flat-short-exact-coprime-primitive-conductors/README.md), with \((\rho_1,\rho_2)=(.001,.002)\), and \(f_i=b_i g_i\) coprime. The two genuine opened terminal words have one actual free integer each, \(m_i=A_i v_i\), with \(A_i\le N^{\alpha_i+o(1)}\) and the original actual BV weights, as in the [double-free terminal proof](https://github.com/MakiseKurisu816/goldbach-research/blob/48c6b3f5b96ee3cb4146be4e3939b805da3d82e8/papers/gpt-zl-binary-flat-short-coprime-both-terminal-typeI/README.md). Choose a literal active range
+\[
+ b_1\ge N^\gamma,\qquad b_2\le N^\beta,\qquad
+ C=\alpha_1+\alpha_2+\beta+\rho_1+\rho_2<\gamma/2                \tag{1}
+\]
+(with the original upper and lower active bounds retained). Then the entire actual signed cross on this selected large/small chart is \(o(S)\). For example, on true H2 least \(q_i\le N^{.18}\) and both genuine terminal Type-I words at cutoff \(N^{.005}\), \(A_i\le N^{.19}\). With \(b_2\le N^{.02}\), \(b_1\ge N^{.82}\), the true exponent is \(.19+.19+.02+.001+.002=.403<.410\).
+
+## 1. Live contacts and the exact split
+
+First do this on the genuine \(H\) rows, before opening the terminals. Pay \(b_2\mid n_1\) absolutely. If \(b_2\mid n_2\) too, the true nonzero \(r=n_2-n_1\) is a multiple of \(Qb_2\) and the n count is \(O(N/b_2)\); otherwise the opposite kernel carries its actual reciprocal \(O(1/b_2)\). Their total per prime is \(O(Nh/(Qb_2^2))\) times \(N^{o(1)}\), using the real old shift count and the proved absolute primitive and b harmonics; \(b_2>N^\kappa\) gives a fixed saving. Integer diagonals are \(N^{1+o(1)}=o(S)\) throughout. Keep the complete true exterior units on both high rows for
+\[
+                         F_0=b_2 g_1 g_2.
+\]
+For its \(g_i\) primes this already holds at the genuine high floor. Cross \(b_2\)-contact on \(m_1\) is small by the same actual old-shift count already proved in the both-free payment: with \(b_2\mid n_2\) the bad \(r\) lies in one class \(\pm N\bmod b_2\), costing \(O(h/(Qb_2)+1)\), and the other branch has the original reciprocal. The \(N/b\) cost of the extra \(+1\) is harmless over all b. Own high-row \(b_2\)-contact has zero coefficient from its exact difference. These deletions are absolute before splitting any terminal; they can be used with any genuine active-label masks under discussion.
+
+Split the actual first active difference
+\[
+             \mathcal B_{b_1}(n_1)
+                 =1_{b_1\mid n_1}-1_{b_1\nmid m_1}/\phi(b_1).
+\]
+In its divisor half the own \(b_1\mid m_1\) contact cannot occur by \((b_1,N)=1\); the opposite \(b_1\mid m_2\) contact costs \(o(S)\) by the same literal shift \(r\equiv\pm N\bmod b_1\) argument. In the reciprocal half the absence of either \(b_1\) unit flag costs \(o(S)\), since each actual high row has at most three genuine contact factors and their reciprocal is \(O(N^{-\gamma})\). Pay these separately on the original actual high inputs before opening. Then the giant reciprocal half is just the true harmonic \(-\sum_{N^\gamma\le b_1\le B_1,(b_1,NQ)=1}\log b_1/\phi(b_1)\), times the common log normalization. It has no remaining coefficient depending on positions or terminal labels. Because \(b_1\) exceeds all primes in \(F_0\), the actual coprime restriction places no further condition on this harmonic. The both-free double CRT proof applies at exponent \(C<1\), now without that giant modulus. Its nominal main cancels at the literal b₂ local factor, independently of the extra actual \(b_2\nmid n_1\) flag on the other position. Thus the entire reciprocal half is paid.
+
+## 2. Genuine long prime in the divisor half
+
+Use the literal \(n_1=b_1 k\) and freeze actual k; here \(b_1\) is a genuine prime summed over its actual interval, of scale \(T=N/k\gg N^\gamma\). Old unit \(n_1\) imposes \((k,Q)=1\), and \(b_2\nmid n_1\) imposes \(b_2\nmid k\) since the two actual prime labels are distinct. Each \(p\mid g_1\) is smaller than \(b_1\); on the retained unit rows the normalized primitive factor is exactly \(1_{p\mid k}-1/(p-1)\). Its own and opposite unit tests are still imposed; no prime on the second location has been averaged merely from this observation.
+
+After freezing the known terminal factors \(A_i\), the two true last slots are \((N-kb_1)/A_1\) and \((N-kb_1-r)/A_2\). They carry their actual real endpoint and angular restrictions. Preserve literal \((m_i,F_0)=1\) by finite inclusion–exclusion and expand the remaining primitive kernels, so \(d_i\mid F_0\). An impossible \(A_i\) with a prime shared with \(QF_0\) gives zero by the retained units. The real old compatibility follows from \(Q\mid r\), the actual \((k,Q)=1\), the fact that the giant prime does not divide Q, and the single forbidden root \(m_1\) at each old prime. Expand this last flag by its true \(d_Q\mid Q\) inclusion–exclusion; no sum over a separate old prime-BV estimate per class occurs. At fixed actual \(r\ne0\), \(Q\mid r\), the equality restrictions are
+\[
+ k b_1\equiv a_1\pmod{d_Q A_1 d_1},\qquad
+ k b_1\equiv a_2-r\pmod{A_2d_2}
+\]
+for literal CRT residues (inconsistent local terms give zero). Here \(a_1\equiv N\bmod d_Q A_1\) and \(a_2\equiv N\bmod A_2\). Put
+\[
+           M=d_Q[A_1,A_2][d_1,d_2],\qquad
+           e=(k,M),\qquad m=M/e .
+\]
+If the assembled residue is not divisible by e it is empty; otherwise \(b_1\) is in one genuine class modulo m. If that class is nonunit it has no actual giant prime because \(m\ll N^{C+o(1)}\ll b_1\). The terminal and real start weights have bounded variation in actual \(b_1\) at the true scale \(T\): use the verified start-Stieltjes step and substitute \(n_1=k b_1\), \(n_2=k b_1+r\), not a rounded center. Use the ordinary prime AP theorem for weighted genuine primes; passing from Λ proper powers costs \(O(M_{\max}\sqrt T\,L^C)=o(TL^{-A})\) at the strictly below-root modulus cap. The original excluded giant primes \(b_1\mid N\) are kept out: if convenient for BV, reinstate then immediately subtract their actual left-divisor support, \(O(N^{1-\gamma})\) positions since there are only \(O(1/\gamma)\) such primes, and real old-cell Cauchy and divisor moments pay it. Equivalently omit these individual primes directly. They are never averaged into a principal.
+
+With (1), \(m\le N^{C+o(1)}<T^{1/2-\epsilon}\). Apply ordinary weighted maximal-prefix prime Bombieri–Vinogradov (for example [the genuine ordinary theorem in Akbary–Hambrook](https://www.cs.uleth.ca/~akbary/Akbary-Hambrook.pdf), used only well below the root). The grouped modulus count is legitimate even if k shares \(A_i\) or small primitive primes. For fixed k and actual r, \(e\mid k\), \(M=e m\), so all frozen \(A_i,d_i,d_Q\) in M have at most fixed divisor-power multiplicity. Every small exterior prime absent from the modulus union M carries its true reciprocal from its own active/primitive kernel, except primes \(p\mid k\) in \(g_1\) whose choices are just bounded by a fixed power of \(\tau(k)\). Choices of \(e\mid k\), and the corresponding fixed divisor powers, are also \(\tau(k)^C\). The absent reciprocal labels are summed harmonically only in the error as in the preceding actual short proof. Thus the complete BV error at fixed k,r is \(O_A(T L^{-A}\tau(k)^C)\), with the positive margin ensuring uniform actual intervals. Sum k harmonically, retain only the true \(O(h/Q)\) shifts, and obtain \(o(S)\). No full old-class factor Q is lost.
+
+## 3. Average the returned prime main over the original shifts
+
+For each frozen term the actual ordinary prime main at a compatible reduced class has density \(1/\phi(m)\). Its real \(b_1\) integral as a function of r has supremum and total variation \(O(TL^C)\): at fixed \(b_1\), the true physical triangular/clipped-start weight has bounded variation in r and so do all exact fixed-terminal radial and angle gates. For fixed r, variation in \(b_1\) was used above. Thus a BV average over actual r residue classes gives their genuine finite densities with a floor error \(O(TL^C/\phi(m))\) per expanded term.
+
+Here all compatibility and reduced-class requirements are literal residue predicates on r. At each p in the actual modulus, consistency of the two positions is one congruence for r modulo their common power; solvability of \(k b_1\equiv a_i-\mathbf1_{i=2}r\) forces divisibility by the relevant \((k,q_i)\). If that does not settle all p powers, requiring the resulting \(b_1\) residue to be a unit is either a constant condition (first congruence) or exclusion of one actual r residue at the next prime power (second congruence). Open these finitely via inclusion–exclusion before averaging. This increases the number of monomials by only a fixed divisor power. The same grouped harmonic count as in §2 now bounds the total r floor by \(O(NL^C)=o(S)\): use \(T=N/k\), \(\sum_{m\le N^C}\tau(m)^C/\phi(m)\ll L^C\), and the actual \(\sum \tau(k)^C/k\). This estimate does not assume that b₁ and b₂ primes are independent locations.
+
+For the principal alone, combine the exact finite residue densities. Equivalently evaluate the genuine congruences by a uniform **unit** \(b_1\) on each prime-power coordinate of the common finite modulus and uniform r on its required old progression, then impose the displayed literal gates. This finite description is just the exact ordinary prime main \(1/\phi(m)\) together with the r density; it is not an assumption about a short prime pair. At the actual \(p=b_2\) coordinate, \(p\nmid k A_1A_2 Q g_1g_2\): the true cross mask ensures \(p\nmid k\), the genuine H unit flags give \((A_i,F_0)=1\), and the primitive factors are coprime. At this p, r is unrestricted before the local predicates. For every fixed unit b₁ at p, the other location \(n_2=k b_1+r\) is therefore uniform over all p residues when the genuine r density is summed. The own b₂ difference has exact mean
+\[
+               1/p-(p-1)/(p\phi(p))=0 .
+\]
+The retained \(m_1\)-unit and \(n_1\)-unit at \(p\) depend only on the unit b₁ and not on r; the \(m_2\)-unit is already counted in the b₂ expression. No other genuine primitive factor shares \(p\). Thus the entire \(p=b_2\) principal is zero, separately for every genuine label tuple. The exact contact conventions are essential for this identity.
+
+This completes both true terms of the active giant prime difference on the stated chart, with the original physical \(h\) and both actual free terminal words. If both active primes are giant there is not an independent small nonprincipal label at which to make this argument, and that genuine arithmetic branch has not been paid. No sum over different N, no synthetic prime set, and no full signed cap are introduced.
