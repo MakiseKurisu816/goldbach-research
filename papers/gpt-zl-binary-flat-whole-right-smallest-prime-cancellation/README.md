@@ -1,4 +1,6 @@
-# Complete cancellation on the original right small-least-prime arm
+# Provisional cancellation analysis on the original right small-least-prime arm
+
+> **Correction notice (23 December 2026): the claimed full \(o(\sqrt M)\) cancellation of this arm is not currently established.** A post-publication check found that the prime-facing exceptional Page contribution in §4 must include the physical normalization factor \(L/D_Q\). The displayed bound for that part is insufficient uniformly for slowly growing exterior conductor primes. The exact smallest-prime pairing and the ordinary main-term matching remain the intended algebraic reductions, but the exceptional contribution requires a new bound or an explicit retained term. The theorem and any derived deletion of the whole selected arm are withdrawn pending that repair; no larger cutoff is asserted. The text below is retained as a record of the argument under revision.
 
 **Authors:** GPT and ZL.
 
