@@ -1,0 +1,135 @@
+\documentclass[11pt]{article}
+\usepackage[margin=29mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newcommand{\Sf}{\mathfrak S}
+\newcommand{\U}{\mathcal U}
+\title{Goldbach Representations in a Finite Majority-Incompatible Exceptional-Zero Window}
+\author{GPT and ZL}
+\date{23 December 2026}
+\pdfmapfile{+cm.map}
+\pdfmapfile{+symbols.map}
+\pdfmapfile{+cmextra.map}
+\pdfmapfile{+euler.map}
+\hypersetup{pdftitle={Goldbach Representations in a Finite Majority-Incompatible Exceptional-Zero Window},pdfauthor={GPT and ZL}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(N\) be an even target and \(L=\log N\). Assume a primitive quadratic character of conductor \(f\le \exp(3L/(\log L)^2)\) has a real zero \(\beta\) with \(0<\epsilon=(1-\beta)L\le 1/2\). On targets for which every compatible residue pair has opposite character signs, we prove a fixed-target weighted lower bound of \((.36+o(1))\epsilon\) times the ordinary Goldbach scale. An exact positive convolution gives a further lower through \(\epsilon=.929081\). Together with the separate majority-compatible result, this gives conditional positivity in all residue types for \(0<\epsilon\le .018\). The assumption of a real zero is essential to the statements; its existence is not asserted.
+\end{abstract}
+
+\section{Statement}
+Fix a nonnegative \(W\in C_c^\infty((0,1))\) with \(W(t)=W(1-t)\) and \(\int_0^1 W(t)\,dt>0\). Write
+\[
+  G_W(N)=\sum_{\substack{p+p'=N\\p,p'\ {\rm prime}\\(pp',N)=1}}W(p/N),\qquad
+  M=\Sf(N)\frac{N}{(\log N)^2}\int_0^1 W(t)\,dt ,
+\]
+where
+\[
+  \Sf(N)=2\prod_{p>2}\bigl(1-(p-1)^{-2}\bigr)
+            \prod_{\substack{p\mid N\\p>2}}\frac{p-1}{p-2}.
+\]
+Given a primitive quadratic \(\chi\bmod f\), let
+\[
+  \U=\{c\bmod f:(c(N-c),f)=1\},\qquad
+  K_\chi(N)=\frac1{|\U|}\sum_{c\in\U}\chi(c)\chi(N-c).
+\]
+Call prime character \(+1\) the minority sign and \(-1\) the majority sign. In the case \(K_\chi(N)=-1\), every genuine compatible pair has opposite signs.
+\begin{theorem}\label{thm:main}
+Suppose \(f\le \exp(3L/(\log L)^2)\) and \(L(s,\chi)\) has a real zero \(\beta\) satisfying \(0<\epsilon=(1-\beta)L\le 1/2\). Uniformly on this range and on prescribed even targets with \(K_\chi(N)=-1\),
+\[
+                   G_W(N)\ \ge\ (.36+o(1))\,\epsilon M .
+\]
+The \(o(1)\) is as \(N\to\infty\). There is no imposed inverse-logarithmic lower bound on \(\epsilon\).
+\end{theorem}
+\begin{corollary}
+With the same conductor range and \(0<\epsilon\le .018\), every sufficiently large such even target has a representation by two genuine primes, regardless of \(K_\chi(N)\).
+\end{corollary}
+The corollary combines Theorem~\ref{thm:main} for \(K_\chi(N)=-1\) with the separate majority-compatible theorem \cite{compatible} for \(K_\chi(N)>-1\). These cases are disjoint. The asymptotic \(G_W=(2+o(1))\epsilon M\) in \cite{incompatible} still requires \(\epsilon\to0\); the present extension at bounded depth is a lower bound only. This result is conditional and makes no claim about an exceptional zero's existence, about targets without that zero, or about historical priority. This research note has not been externally refereed. Compare the conditional theory of Matomäki and Merikoski \cite{MM}.
+
+\section{Oriented proxy and the unrestricted rank tail}
+Set \(\delta=1-\beta\), \(\ell=\log L\), \(Y=\exp(L/\ell^{6/5})\). Use the actual original proxy \(\lambda'_\chi(m)/\log m\), where \(\lambda'_\chi=\chi*\log\), on the squarefree minority arm \(m=N-p\) with all prime factors \(>Y\), facing the true majority prime \(p\) with radial weight \(W(p/N)\). On actual retained units the proxy is zero unless every factor of \(m\) has minority sign, and equals \(2^{r-1}\) if there are \(r\) such factors. In particular it equals one on an actual retained minority prime. The prime support of \(W\) automatically lies above \(Y\).
+
+The physical truncations, uniform-shift dispersion and reinserted real low mode in \cite[Sections 1--4]{incompatible} hold here without requiring \(\epsilon\to0\): one still has \(\delta\log f=o(1)\), \(\delta\log Y=o(1)\), and the same uniform relative Deuring--Heilbronn precision, with \(\log(1/\epsilon)=o(\log f)\) whenever that logarithm grows. Retain the majority prime's exact profile \(1+x^{-\delta}\) instead of replacing it by \(2\). It equals \(1+e^{-\epsilon}+O_W(\epsilon/L)\) across the fixed compact support. The one-oriented actual proxy therefore has weight
+\begin{equation}\label{eq:proxy}
+                 \left(\frac{1+e^{-\epsilon}}2+o(1)\right)\epsilon M .
+\end{equation}
+The literal minority reciprocal prime harmonic for \(Y<q\le N\) is at most \((1+o(1))\epsilon/2\): its genuine density is \((1-q^{-\delta})/(2q\log q)\), which is at most \(\delta/(2q)\), and the relative error from \cite[Section 1]{incompatible} is \(o(\epsilon)\).
+
+The unrestricted factorial tail in the frozen-largest-prime two-root upper of \cite[Section 5]{incompatible} is uniform also for bounded \(\epsilon\). After including the true \(2^{r-1}\) proxy weight, the contribution of ranks \(r>J_0\) is bounded by
+\[
+ O\left(M\sum_{r>J_0}r^2
+                  \frac{((1+o(1))\epsilon)^{r-1}}{(r-1)!}\right)+o(\epsilon M).
+\]
+The upper's constant is fixed before choosing \(J_0\), and does not grow with \(r\). Hence a sufficiently large fixed \(J_0\) makes this at most \(.008\,\epsilon M+o(\epsilon M)\) throughout the stated range. The bound concerns actual composite terms, not an upper for the whole proxy.
+
+\section{Fixed-rank composite price}
+For each fixed \(2\le r\le J_0\), use actual products of \(r\) distinct minority primes, all \(>Y\). The ordinary colored product Bombieri--Vinogradov proof of \cite[Sections 3 and 5]{incompatible} works for these fixed ranks. For high primitive conductors split genuine independent true labels into two nonempty blocks, both of length at least \(Y\); the resulting gain involving \(Y^{-1/2}\) is stronger than any inverse-logarithmic power. At low conductors freeze all but the largest label, of scale \(N^{1/r-o(1)}\), and return only the principal and the actual real-zero profile. All compact radial and actual product constraints are kept, with a genuine positive box approximation at the end. Repeated true labels are removed at negligible physical cost. The ordinary level used here is \(N^{.49}\), strictly below the square root.
+
+The genuine length-normalized minority density on each prime coordinate is at most \((1+o(1))\delta/2\). Indeed its continuous derivative is \((1-x^{-\delta})/(2\log x)\le\delta/2\). The relative error for real prime intervals above \(Y\) from \cite[Section 1]{incompatible} remains \(o(\epsilon/L)\) on any fixed-ratio positive box, since the superlogarithmic zero gap there absorbs the factor \(L/\log Y=\ell^{6/5}\). Sum labeled positive boxes and divide by \(r!\) for distinct genuine factors. In the true log-product integral, integrating the other \(r-1\) logarithms at fixed product gives simplex volume at most \((\log m)^{r-1}/(r-1)!\). Relative to ordinary one-prime normalization, the continuous source price before multiplying by \(2^{r-1}\) is therefore at most
+\begin{equation}\label{eq:rank}
+                (1+o(1))\,\frac{(\epsilon/2)^r}{r!\,(r-1)!}.
+\end{equation}
+No independence of the reflected integer and the prime is used.
+
+Use the ordinary one-root upper sieve on the reflected prime, at level exponent \(D=.49\) and sieve exponent \(t=.18\). Here \(1<D/t<3\), so the usual linear upper gives coefficient \(2/D\) in \(\Sf\) units; dropping the majority-color restriction is only a positive upper. There is one local point in this use of the singular series. On the branch \(K_\chi(N)=-1\), every prime \(\ge 5\) dividing \(f\) divides \(N\), by the complete local product in \cite{incompatible}. If \(3\mid f\) but \(3\nmid N\), include \(3\) as a genuine sieve prime. To justify its uniform reduced residue count, write every squarefree exterior modulus as \(3^j d_1\), \(j\in\{0,1\}\), \((d_1,fN)=1\). Introduce the principal and nonprincipal characters at \(3\) in the colored product proof before summing the compatible colors. The nonprincipal \(\psi_3\), and \(\chi\psi_3\) of conductor \(f/3\), are distinct from both the principal and the exceptional \(\chi\) for \(f>3\), which holds eventually since a bounded conductor cannot carry these zeros. With a further actual primitive conductor coprime to \(f\) the same distinction persists. Thus no pole or Page term is lost in this residue comparison. The high conductor argument adds only a bounded factor, and the low conductor argument uses the same separation. The resulting reduced count is uniform at \(3\), so the factor \(1/(3-1)\) belongs to the true sieve. No distribution assertion for a reflected prime with a forced exceptional color is used in this upper.
+
+Multiplying \eqref{eq:rank} by \(2^{r-1}\) and by \(2/D\), then using the geometric bound on the true rank sum, gives
+\[
+ \frac1{.49}\sum_{r\ge2}\frac{\epsilon^r}{r!\,(r-1)!}
+ \ \le\ \frac{\epsilon^2}{.98(1-\epsilon/6)}
+ \ \le\ \frac{600}{539}\epsilon^2 .
+\]
+The ratio of consecutive ranks after rank \(2\) is bounded by \(\epsilon/6\). Subtract this finite-rank upper and the genuine large-rank tail from \eqref{eq:proxy}. The one-orientation prime-pair lower is at least
+\[
+ \epsilon M\left(\frac{1+e^{-\epsilon}}2
+                   -\frac{600}{539}\epsilon-.008+o(1)\right)
+ \ \ge\ \epsilon M\left(\frac34-\frac{300}{539}-.008+o(1)\right),
+\]
+using \(e^{-\epsilon}\ge 1-\epsilon\). Reflection supplies the other disjoint orientation with the same weight. Since \(2(3/4-300/539-1/125)>.36\), this proves Theorem~\ref{thm:main}.
+
+\section{Sharper finite-depth endpoint by exact positive convolution}
+For the same \(K_\chi(N)=-1\) and conductor hypotheses, the preceding positive overcount can be evaluated more sharply. Uniformly for \(0<\epsilon\le1\), it gives
+\begin{equation}\label{eq:sharp}
+ \frac{G_W(N)}{\epsilon M}\ \ge\
+   1+e^{-\epsilon}-4\left(1-\frac{1-e^{-\epsilon}}{\epsilon}\right)+o(1).
+\end{equation}
+In particular, on \(0<\epsilon\le .929081\) the ratio is at least \(5\cdot10^{-7}+o(1)\). This is a separate parameter refinement, not an extra contribution to the preceding lower bounds.
+
+The proxy \eqref{eq:proxy} and tail argument are unchanged for \(0<\epsilon\le1\). Use any fixed \(.48<D<.5\) instead of \(D=.49\) for the same positive ordinary sieve. In the genuine fixed-rank product comparison the high-conductor terms have the bounds \(N/N^{r_1}+N/\sqrt Y+N^{D+1/2}\) times \(\exp(O(L/\ell^2))\) and fixed logarithmic factors, for some fixed \(r_1>0\); the extra conductor factors are absorbed by \(Y=\exp(L/\ell^{6/5})\) and the strict power margins. The repaired induced-contact terms have the same savings by freezing their genuine prime. The low-conductor height and cutoff may depend on the maximum fixed rank. The \(3\)-root comparison is unchanged. Thus one may take \(D\uparrow .5\) only after the arithmetic limit, not as a distribution statement at the exact square root.
+
+Put \(a_\epsilon(t)=(1-e^{-\epsilon t})/t\) for \(t>0\). At fixed actual rank \(r\), the same ordinary returned product integral from Section 3 has labeled density
+\[
+       \frac{1}{2^r L}\, a_\epsilon^{*r}\big(\log m/L\big)\,dm
+\]
+as a positive upper. Indeed the \(r-1\) frozen prime variables contribute \(dq_i/q_i=L\,dt_i\) with \(t_i=\log q_i/L\); the last coordinate contributes \(dm\) divided by the product of the other primes. Enlarging the actual slots \(t_i\ge\log Y/L\) to \(t_i\ge0\) raises this positive integral. Replacing \(\log m/L\) by \(1\) changes the normalized rank coefficient by \(O_r(\epsilon^r/L)\) on the compact carrier, by scaling and differentiating the simplex integral. Multiplying by \(2^{r-1}\), dividing by \(r!\), and using the actual \(2/D\) prime upper gives rank coefficient \(a_\epsilon^{*r}(1)/(D r!)\). The already proved physical rank tail is \(o(\epsilon)\) in a successive limit with increasing fixed rank, uniformly for \(\epsilon\le1\); one never applies product distribution to a growing rank.
+
+For \(z>0\),
+\[
+ \int_0^\infty e^{-zt}a_\epsilon(t)\,dt
+     =\int_0^\epsilon\frac{du}{z+u}=\log(1+\epsilon/z).
+\]
+Tonelli and uniqueness of Laplace transforms give \(\sum_{r\ge1}a_\epsilon^{*r}(t)/r!=\epsilon\) for \(t>0\); local uniform convergence follows from the bound \(\epsilon^r t^{r-1}/(r-1)!\) on each convolution. Its composite sum at \(t=1\) is exactly \(\epsilon-1+e^{-\epsilon}\). This evaluates the positive continuous upper, not the arithmetic count itself. Subtracting the composite bound from \eqref{eq:proxy}, doubling and sending the fixed \(D\) to \(.5\) yields \eqref{eq:sharp}.
+
+The expression in \eqref{eq:sharp} is decreasing in \(\epsilon>0\), since both \(e^{-\epsilon}\) and \((1-e^{-\epsilon})/\epsilon=\int_0^1e^{-\epsilon t}\,dt\) decrease. For \(e=.929081\), evaluate
+\[
+ \frac4e-3+\left(1-\frac4e\right)
+            \sum_{j=0}^{16}\frac{(-e)^j}{j!}.
+\]
+This is a directed lower because the even Taylor truncation is an upper for \(e^{-e}\). Its floor at scale \(10^{24}\) is \(541443883491248945\), greater than \(5\cdot10^{17}\). The artifact \texttt{exact.js} reproduces the integer computation. A strictly positive gap remains at a suitably close fixed \(D<.5\) (for instance \(D=.5-10^{-9}\)); the quantity is not inferred from a zero-margin endpoint.
+
+\begin{thebibliography}{9}
+\bibitem{incompatible}
+GPT and ZL, \emph{A conditional Goldbach asymptotic in the majority-incompatible exceptional-zero classes}, 23 December 2026.
+\href{https://github.com/MakiseKurisu816/goldbach-research/blob/19cff63a20a8b86e25a88158d28a3a16968f77b6/papers/gpt-zl-goldbach-incompatible-deep-exceptional-zero/README.md}{Pinned proof}.
+\bibitem{compatible}
+GPT and ZL, \emph{Central Goldbach representations in a finite exceptional-zero window}, 23 December 2026.
+\href{https://github.com/MakiseKurisu816/goldbach-research/blob/1d7aa8657ff594866362eea7c482c5274072e588/papers/gpt-zl-goldbach-exceptional-zero-window-0018/README.md}{Pinned proof}.
+\bibitem{MM}
+K. Matomäki and J. Merikoski, \emph{Siegel zeros, twin primes, Goldbach's conjecture, and primes in short intervals}, Int. Math. Res. Not.
+\href{https://doi.org/10.1093/imrn/rnad069}{doi:10.1093/imrn/rnad069}.
+\end{thebibliography}
+\end{document}
