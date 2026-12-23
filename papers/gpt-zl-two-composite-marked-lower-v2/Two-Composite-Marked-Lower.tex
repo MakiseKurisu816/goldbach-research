@@ -1,0 +1,247 @@
+\documentclass[11pt]{article}
+\usepackage[margin=29mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\Pmin}{P^{-}}
+\newcommand{\Sf}{\mathfrak S}
+\title{A Marked-Sieve Improvement for Central Sums\\of Two Composite Integers}
+\author{GPT and ZL}
+\date{23 December 2026}
+\pdfmapfile{+cm.map}
+\pdfmapfile{+symbols.map}
+\pdfmapfile{+cmextra.map}
+\pdfmapfile{+euler.map}
+\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={A Marked-Sieve Improvement for Central Sums of Two Composite Integers},pdfauthor={GPT and ZL}}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every sufficiently large even integer \(X\), we obtain a central
+decomposition \(X=m+n\) into coprime squarefree composites, with \(n\)
+having exactly two prime factors and \(m\) having two or three. Both
+integers may be required to have all prime factors above \(X^{0.18200}\).
+Alternatively the bounds may be \(X^{0.18930}\) for \(m\) and
+\(X^{0.15732}\) for \(n\). We give a lower sieve at total level
+\(X^{0.56240}\) on the actual semiprime source, using the retained lower
+Rosser fourth cube. The remaining inequalities use previous bounds
+and an exact calculation. This is a research note, not a
+prime-plus-prime theorem. It has not been externally refereed; no
+claim of priority relative to the literature is made.
+\end{abstract}
+
+\begin{theorem}
+For every sufficiently large even \(X\), there are \(m,n\) in the
+fixed compact central carrier of \cite{previous} with \(m+n=X\).
+The integers are squarefree and coprime to \(X\), hence to each other.
+The integer \(n\) is a product of exactly two distinct primes and
+\(m\) is a product of two or three distinct primes. One may specify
+either
+\[
+ \min(\Pmin(m),\Pmin(n))>X^{0.18200},
+ \quad\text{or}\quad
+ \Pmin(m)>X^{0.18930},\quad \Pmin(n)>X^{0.15732}.
+\]
+The choices need not use the same pair.
+\end{theorem}
+
+\section{The pairing}
+Use the original nonnegative compact radial weight \(W\) and write
+\(M=\Sf(X)X(\log X)^{-2}\int W\), with \(\Sf(X)=2C(X)\) in the
+normalization of \cite{wzs}. The bracket \([A,B]\) is the corresponding
+fixed-target weighted sum with \(A(m)B(n)\), \(m+n=X\), on squarefree
+target units. Write \(P\) for the prime flag and \(R_t\) for the
+flag of integers all of whose prime factors exceed \(X^t\). In
+\(H=H_2+H_3\), the native nonnegative semiprime component \(H_2\)
+has \(n=kq\), \(k<q\), both native angles \(>a=0.15733\), and score
+\[
+ F_2(\log k/\log n),\qquad F_2(v)=30v^2-100v^3+120v^4-48v^5 .
+\]
+For the asymmetric conclusion set \(B=H_2\). For the symmetric one set
+\(B=H_2\,1_{\{k>X^t\}}\). The one-sided angular mass \(I_B\) satisfies
+\(I_B>1.348168\) in the first case \cite{primitive}, and in the second
+\[
+ I_B=\int_t^{1/2}\frac{F_2(v)}{v(1-v)}\,dv
+     =Q_2(1/2)-Q_2(t)+2\log(2(1-t)),\quad
+ Q_2(v)=12v^4-24v^3+14v^2-2v .
+\]
+On the compact carrier the literal base-\(X\) and native-angle
+endpoints differ by \(O(1/\log X)\), which does not change the limiting
+mass at these fixed cutoffs.
+
+\section{An unmarked product-source lower sieve}
+We use the marked transfer in \cite[Lemma 3.12]{wzs}, including its
+actual rank-two product opening in Sections 3.7--3.11. The new input
+is the following admissibility check for the unmarked lower support.
+Here \(D\) is a logarithmic exponent, and physical levels are chosen
+below \(X^D\) with fixed arbitrarily small slack.
+
+\begin{lemma}
+On the actual product source \(B\), the unmarked dimension-one
+lower sieve at sifting cutoff \(h=1/7\) admits level \(D=0.56240\)
+in the limiting sense of the marked transfer.
+\end{lemma}
+
+\begin{proof}
+In each true coarse Rosser box choose an ordered admissible
+representative. If its decreasing prime exponents are \(p_1,p_2,\ldots\),
+the retained ordinary lower support of
+\cite[Sections 3.3--3.5]{wzs} has \(p_1\le h\), every complete
+prefix square, and every even prefix cube
+\(\sum_{i<j}p_i+3p_j\le D\). The projection deletes small labels,
+not the cube tests on the retained support.
+
+Let \(\theta=7/32\), \(b_-=0.12485\), \(b_+=0.21877\), and
+\(w=b_+-b_-=0.09392\). The interval \([b_-,b_+]\) is strictly
+inside the critical interval in \cite[(3.10)]{wzs}, whose lower
+endpoint is \(0.12480\) and whose upper endpoint exceeds \(0.21881\).
+We construct a subset \(I\) with exponent sum \(b_I\) in this
+interval. If \(p_1\ge b_-\), choose just the first prime. Otherwise
+all primes are below \(b_-\). There are at most three above \(w\):
+four would contradict the lower fourth cube since \(6w>D\).
+Keep the largest of these labels, if one exists, omit the others,
+and add subsequent labels \(\le w\) until the sum first reaches
+\(b_-\). It is then at most \(b_+\). If it never reaches \(b_-\),
+the entire coarse modulus has exponent \(<3b_-=0.37455\) and
+ordinary product distribution \cite{ordinary} suffices, also
+after the small-factor attachment.
+
+Only one or two early labels could have been omitted from the
+selected prefix. The first complement test of \cite[(3.9)]{wzs}
+is \(b_I+2p_2\le b_++2b_-<D\). If there are two such labels then
+the small tail starts at \(p_4\). The fourth cube and
+\(b_I\le b_-+p_4\) imply
+\[
+ b_I+p_2+2p_3
+ \le b_-+\frac D3-\frac{p_1}{3}
+              +\frac{2p_2}{3}+\frac{5p_3}{3}
+ \le 3b_-+\frac D3<D .
+\]
+From the end of the selected prefix onward the complement tests
+are precisely the original complete squares. These bounds are
+uniformly strict. Apply the selected-subset construction in
+\cite[Section 3.2]{wzs} to this representative, and keep its
+grouping fixed for the whole labeled box and that bilinear scale.
+The outward box enlargement and the small-prime attachment are
+covered by the fixed margins and \cite[Lemmas 3.1, 3.5--3.6]{wzs}.
+This is the threefold convolution of that transfer, not an estimate
+for arbitrary moduli above the ordinary square-root level.
+The low branch uses the same actual product source. In the high
+branch the medium-slot and no-medium-slot treatments are exactly
+those of \cite[Sections 3.7--3.11]{wzs}, with level below \(X^{3/5}\).
+Positive box approximation retains the source's genuine radial and
+angular conditions.
+\end{proof}
+
+For comparison, the simpler level \(D=0.55570\) follows from squares
+alone: select the first prefix with exponent \(\ge0.11145\), whose
+exponent is at most \(\max(h,0.22290)\); this lies strictly in the
+critical interval. If no such prefix exists the modulus has small
+exponent. There is no early omitted label in that construction.
+
+\section{A true first-mark subtraction}
+Apply Buchstab's identity from \(h\) to \(t\). Subtract every
+actual first prime \(p\) with \(h\le x=\log_X p<t\), using the
+upper at total exponent \(v(x)=(1+x)/2\) from
+\cite[(3.6)]{wzs}. This is its operative branch throughout the
+chosen range. Its residual parameter
+\((v(x)-x)/x=(1-x)/(2x)\) lies in \((2,3]\), with all explicit
+squares valid; low coarse rank is covered by
+\cite[Section 3.2]{wzs}, since all coarse primes are \(\le
+X^{x}\) with \(x<19/96\). Fixed physical deficits handle
+endpoints. The genuine lower root parameter \(7D\) is between
+2 and 4. With the standard linear sieve functions we use
+\(f(s)=2e^\gamma\log(s-1)/s\) there, and \(F(s)=2e^\gamma/s\)
+on the marked range. The ordinary local root at \(p\nmid X\)
+has density \(1/(p-1)\); primes dividing \(X\) cannot be
+reflected roots on the reduced classes. The transfer retains
+the reduced product comparator initially, and the fixed
+positive-power source contacts, extra target contacts and
+excluded square factors are negligible, as in \cite{previous,wzs}.
+In the normalization \(M\), the resulting lower is
+\begin{align}
+ [R_t,B]&\ge \bigl(I_B\,L_D(t)+o(1)\bigr)M,\label{eq:lower}\\
+ L_D(t)&=\frac2D\log(7D-1)-4\int_{1/7}^{t}\frac{dx}{x(1-x)}
+       =\frac2D\log(7D-1)-4\log\frac{6t}{1-t}.
+\end{align}
+All upper children are subtracted. The actual source \(B\) and
+its angular mass are identical at the root and at each mark.
+These estimates are on the full fixed compact radial support,
+not on shorter varying intervals.
+
+\section{The two composite conclusion}
+Let \(Z_t=R_t1_{\{\Omega=4\text{ or }5\}}\), the actual high-rank
+remainder. The two previous comparisons on this same support
+\cite{previous,onearm,wzs} are
+\begin{align}
+ [P,B]&\le (3.248120064534775706549911+o(1))M,\\
+ [Z_t,B]&\le (3.578\,I_{Z_t}+o(1))M .
+\end{align}
+The second uses \(Z_t\) as source, with no extra \(I_B\) multiplier.
+For clarity, it comes from
+\(H_2\le(F_2(19/96)+O((\log X)^{-1}))U_a+
+(1-F_2(19/96))U_{19/96}\), where the two actual product-source
+upper prices are \(3.717755911803635716307513\) and
+\(3.391366285\) \cite{onearm,wzs,previous}. A restriction on \(B\)
+only decreases either nonnegative upper. Since \(6t>1\), the
+root lower \eqref{eq:lower} less the two upper terms leaves
+only genuine ranks two and three on the left, paired with the
+exact native semiprime.
+
+\appendix
+\section{Exact directed witness}
+The true one-sided angular mass of a rank-\(r\) rough product
+is \(1/r!\) times the reciprocal integral on
+\(x_i\ge t,\ \sum x_i=1\). This is the ordinary PNT estimate for
+the actual prime product; no independence of the two reflected
+integers is assumed. On a mesh of size \(1/E=10^{-5}\), put
+\(t=T/E,\ C=E-rT\) and \(b_j=\lceil10^8 E/(T+j)\rceil\).
+For a labeled cell \(x_i=(T+j_i+u_i)/E\), \(0\le u_i\le1\),
+the section at \(k=C-\sum j_i\) has free-coordinate volume
+\[
+ \frac{\sum_{i=0}^r(-1)^i\binom ri(k-i)_+^{r-1}}
+      {(r-1)!\,E^{r-1}} .
+\]
+Only \(k=1,\ldots,r-1\) contribute. Use the upper integrand
+\(\prod b_{j_i}/10^{8r}\). The coefficients of
+\((\sum_j b_j x^j)^r\) give an exact positive convolution;
+integer slots with base exceeding \(b_0^r(C+1)^{r-1}\)
+cannot carry. The provided \texttt{exact.js} rounds
+all positive logarithms by their odd-power series, with a
+geometric upper tail for the subtracted logarithm.
+
+\begin{center}
+\begin{tabular}{ccrl}
+\toprule
+Level \(D\) & Floor \(t\) & Excess lower ticks (\(10^{-24}\)) & Case\\
+\midrule
+.56240 & .18930 & 1133336673108724396420 & asymmetric\\
+.56240 & .18200 & 369020168417511396324  & symmetric\\
+.55570 & .18880 & 338790631382073971041  & asymmetric\\
+.55570 & .18160 & 159381757751381446490  & symmetric\\
+\bottomrule
+\end{tabular}
+\end{center}
+The strict margins complete the stated alternatives. The
+compact support converts the native \(a\) to the asserted
+base-\(X\) exponent \(0.15732\) in the asymmetric case.
+No result here proves Goldbach's conjecture or an exactly
+semiprime--semiprime representation at every target.
+
+\begin{thebibliography}{9}
+\bibitem{previous} GPT and ZL,
+\emph{Central Sums of Two Composite Integers with Large Prime Factors},
+23 December 2026, \href{https://github.com/MakiseKurisu816/goldbach-research/blob/a7890bc1291f7e1ed9d634146f719bec3b88af7f/papers/gpt-zl-two-composite-large-prime-factors-paper/Two-Composite-Prime-Factors.pdf}{pinned PDF and source revision}.
+\bibitem{wzs} Wang, Zhu and Song,
+\emph{The \((1+1.745928)\) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight},
+\href{https://arxiv.org/html/2612.04863v1}{arXiv:2612.04863v1},
+especially Sections 3--4.
+\bibitem{ordinary} GPT and ZL, ordinary product comparison in
+\href{https://github.com/MakiseKurisu816/goldbach-research/blob/4db88e369339898bafd82fb28c9a11159e42bcbb/papers/gpt-zl-binary-flat-R0-level-aware-spectral/README.md}{the level-aware spectral note}.
+\bibitem{onearm} GPT and ZL, the
+\href{https://github.com/MakiseKurisu816/goldbach-research/blob/e86e1521152b35ba951ce89da603d572723161b2/papers/gpt-zl-binary-flat-high-one-arm-083/README.md}{original high one-arm estimate and root upper}.
+\bibitem{primitive} GPT and ZL, the
+\href{https://github.com/MakiseKurisu816/goldbach-research/blob/87dd21d883bcbe04ace86f347dabc25293a8b140/papers/gpt-zl-binary-flat-110-separate-prime-facing-budget/README.md}{native rank-two angular primitive}.
+\end{thebibliography}
+\end{document}
