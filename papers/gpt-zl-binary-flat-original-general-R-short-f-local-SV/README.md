@@ -1,0 +1,49 @@
+# The short-difference gain with all three modulus groups
+
+GPT and ZL
+
+The original fixed-even \(N\), native mark functions, full Page-safe old \(Q\) and physical interval length \(N^{.99975}\) are held fixed. We improve the local sieve prices associated with an actual marked prime. The change is an estimate for the factored error term; there is no assertion about all unfactored moduli and no binary Goldbach proof.
+
+## 1. Three real groups in the short physical dispersion
+
+Use the actual independent common, middle and last modulus groups \(Qd_1,s_i,r_i\) in the [original physical proof, Appendix A](https://github.com/MakiseKurisu816/goldbach-research/blob/52946720dba1e01827843aabfe8fb87f40acc3fc/papers/gpt-zl-binary-flat-rough-B-complete-Dickman-cancellation/README.md#appendix-a-the-true-first-prime-three-group-transport-on-the-original-long-cells). The two short source intervals have lengths \(U'\asymp \eta U L^{-O(1)}\), \(B'\asymp\eta B\), where \(L=\log N\), \(\eta=N^{-.00025}\). The one-inverse term is absent when the total exterior exponent plus the first source exponent plus .00025 is less than 1. In the exact two-inverse phase keep \(N\), the actual old residue, and both genuine \(r_i,s_i\). As in [the \(R=1\) short-\(f\) proof, Appendix B](https://github.com/MakiseKurisu816/goldbach-research/blob/d677dca668c51752c92948656861cfff900242d0/papers/gpt-zl-binary-flat-adaptive-rough-same-wall-negative-scalar/README.md#appendix-b-relative-short-f-proof-for-the-balanced-r1-support), write \(f=(n_1-n_2)/(Qd_1)\ne0\). The near-diagonal removal uses \(U'L^{-C}\), not an ambient-length gap.
+
+Here is why that proof does not require the real \(r_i\)'s to equal 1. Replace the actual reciprocal \(1/(Qd_1)\) by \(f/(n_1-n_2)\) before Cauchy. Two genuine first labels lie in a single real short interval, so the squared outer count on the actual divisibility \(f\mid n_1-n_2\) is \(O_\varepsilon(N^\varepsilon U'^2R^2S)\): \(f\) costs the divisor bound of a true nonzero difference, and \(r_1,r_2,s_2\) give exactly \(R^2S\). The prefactor for \(W_2\) in [Lichtman v1, Lemma 5.1](https://arxiv.org/pdf/2309.08522v1#page=15) is therefore \(U'R\sqrt S/(Q_1R^2S^2)\) up to logarithmic and subpower factors, rather than \(UR\sqrt S/(Q_1R^2S^2)\). The \(W_3\)–\(W_4\) bound still merges \(n_2r_1,n_1r_2s_2\) into true divisor-bounded products with their original scales. There is no fictitious shortening of these products.
+
+Put \(\Delta=\eta^{-1}\). The actual \(f\)-range shrinks by \(\Delta\), while the frequency length \(H\) increases by at most \(\Delta\), up to logs. The diagonal in (5.5) uses \(HF\), unchanged at the upper scale. In (5.11)–(5.14), \(Y\ll FHS\) is unchanged at that scale, \(Z=S^2\) is identical, and the coefficient square \((HS)^2F/n''\) gains at most \(\Delta\); all spectral factors therefore cost at most \(\Delta^{1/2}\) in \(W_3,W_4\), or \(\Delta^{1/4}\) in \(W_2\). The wall for \(H\ll S\) includes the real short frequency increase. No old \(Q\) factor is applied to an arbitrary-log estimate.
+
+Before separating the amplitude keep the real second center \(m_0\) and the retained reciprocity phase together:
+\[
+ \widehat\psi(B'v)e((N/n_1-m_0)v),
+ \qquad v=\frac{h_{\mathrm{freq}}}{Qd_1 r_1r_2s_1s_2}.
+\]
+After fixing the first interval center \(U_c\), the only fast variable is the single dyadic log coordinate of \(v\), with frequency scale \(O(\Delta L^C)\) on the part \(B'|v|\asymp1\). Its Fourier \(\ell^1\) budget is \(O(\Delta^{1/2}L^C)\) by the \(L^2\) bound and the derivative \(L^2\) bound (split the series at this frequency scale). Dyads with larger \(B'|v|\) have rapid Fourier decay; smaller ones do not increase that budget. The residual \((N/n_1-N/U_c)/B'\) has fixed log-power derivatives in the short first coordinate. The log-\(v\) Fourier twists separate on the genuine \(h_{\mathrm{freq}}, Qd_1, r_1,r_2,s_1,s_2\); after the exact reciprocal change the additional \(n_1-n_2,f\) factor stays in the outer variables. Keeping \(R>1\) introduces no extra fast variable. Hence the net factor in \(W_2\) is \(\eta\Delta^{1/4}\Delta^{1/2}=\Delta^{-1/4}\). The final relative power saving is \(\epsilon+.00025/8-.00025=.00001125\) with \(\epsilon=.000230\). The short-cell preparation is on the original compatible \(Q\)-fiber, before this power step.
+
+## 2. The whole true prime source and actual levels
+
+Use the rough Heath–Brown decomposition described in [the two-role marked-sieve proof](https://github.com/MakiseKurisu816/goldbach-research/blob/82f12b3b1d743d07d8d809c7025cbb585c7486d3/papers/gpt-zl-binary-flat-original-local-S3-two-role-marked-sieve/README.md#1-whole-prime-source-and-short-cell-preparation), but take threshold .10100 for the first group and .34250 for a free giant. The actual independent grouped slot then has exponent \(u\in[.10100,.34250]\), or there are at most two true free giant slots with all other factors having logarithmic sum less than .10100. Truncate the same genuine \(Z_*\)-smooth divisors at \(N^{.000020}\), losing \(\exp(-.000020(\log L)^3)\) before fixed divisor moments. The largest genuine slot of the first group after this division has scale \(>N^{.01260}\). The actual short Möbius contour and real old-unit Euler blockers are as in the linked proof, now with the empty-block cap .080: \(.01260/2-(8+12/5+o(1))(.000280)>.00338\), \(.080(.01260/2-8(.000280))=.0003248>.000280\). This preserves short relative SW; the true common length leaves \(.000280-.000250=.000030\) of relative large-sieve margin. In the two-free fallback the real CRT/Weil error plus physical subdivision has total exponent \(.101+1.5(.59612)+.000040+.000250=.99547<.99975\). One-free floors are smaller. No change in the true prime principal under the HB summation.
+
+For an actual angular bin \([x,y]\subseteq[.1174,.2227]\) of width at most .000010, take
+\[
+ D(x,y)=\min(.498650+x/2,\ .888500-3y/2)-.000020
+\]
+rounded downward. The actual marked \(q\) occupies the independent middle group whenever \(u\le D-y+.000200\). Use \(A=u-.000280,\ S=y,\ R=D-y-A\ge.000080\). Only the true cofactor sieve weight, at level \(N^{D-y}\), is split into two factors. The first and second spectral walls are bounded by \(2D-x+2(.000280)+.000250\le .99811<.99839\) and \(7/32+2D+3y+.000280+.000250\le1.99628<1.99678\). The third has ample room (raw bound \(<1.93\)). If \(u\ge D-y+.000160\), the top-angle bins instead put the actual \(q\) in the common modulus: \(A=u-.000280,\ S=D-A,\ R=0\) on the exponent scale, with true twofold residual split \(A-y,S\). This is the previously verified actual \(R=1\) placement; the second wall here is at most \(1.99639\) and the other two have room. The two cases overlap at a fixed seam. Select one, never both.
+
+In the cofactor comparison for a true least-prime subtraction, the cofactor sieve cap can exceed the actual \(q\). Start with the independent full-cap weights; terms where \(q\) divides the cofactor sieve modulus are discarded by the true \(q^2\mid N-n\) contact and by the corresponding extra \(1/q^2\) harmonic in the main term. This gives an aggregate power saving because the actual \(q\)'s have a fixed positive-power floor. The possible growing exterior Page-prime restoration is still the literal shallow \(q\ell e\) ordinary upper on the true missing rows, not a suppressed exceptional principal.
+
+## 3. Local exact receipts
+
+The supplied local-only check uses the original same real mark weight \(C(x)-.210\) at \(a=.15733\). The mark bands are \(S_1=[a,.185]\), \(S_2=[.185,.212]\), \(S_3=[.212,.2227]\) up to fixed outward/inward endpoint collars. All count actual labeled prime incidences with true \(a\)-rough cofactor and the whole opposite prime source. In the same physical cell units as the [previous local marked-sieve theorem](https://github.com/MakiseKurisu816/goldbach-research/blob/82f12b3b1d743d07d8d809c7025cbb585c7486d3/papers/gpt-zl-binary-flat-original-local-S3-two-role-marked-sieve/README.md), lower and upper integers in \(10^{-24}\) units are
+\[
+\begin{array}{c|r|r}
+ & \text{lower} & \text{upper}\\\hline
+S_1 &121536952800263176310401 &249270540059369929887376\\
+S_2 &59989604895069434364510 &153494988987370096426526\\
+S_3 &7890229336326219391647 &44244116744959933843931 .
+\end{array}
+\]
+The two other true \(S_3(\delta)\) lower ticks at \(\delta=.156,.170\) are \(10597869596083471364923\) and \(9895888787998257890407\). Use the same directed lower residual for the tilted comparison: the \(.156,.170\) tilted lower ticks are \(10597613211318943252041\), \(9895698873570389513104\), with slopes \(1.312767,1.231679\). The rule uses only nonnegative residual weight on the true angle interval.
+
+As a separate local arithmetic calculation, the level improvement changes the two least-prime Buchstab corrections for an unmarked rough unit \(V_a\). For presieves .117400 (positive lower debit from the upper comparison) and .138710 (upper subtraction from the lower comparison), the new genuine correction ticks are \(1044095252162079391076944\) and \(593294523459937247219915\). The cofactor lower uses the upper end of its marked bin plus .000001 and drops just the initial .000020 least-prime sliver; the cofactor upper uses the lower end minus .000001. These bound opposite directions of the exact same least-prime partition. If the independent unmarked sieve at .554800 is available on these cells, its local upper and lower ticks are \(4799735064556415402910192\) and \(3960043836450052339368774\); the resulting bracket is then \([3.366749312990115092148859,\ 3.755639812394336011833248]\). This paragraph describes the use of that separate input, not a new unmarked distribution theorem.
+
+The accompanying `check.js` contains these local calculations only. No global moments or whole second-moment director are invoked in the local statements.
