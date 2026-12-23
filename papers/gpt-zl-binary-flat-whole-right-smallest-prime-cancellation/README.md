@@ -1,10 +1,10 @@
-# Provisional cancellation analysis on the original right small-least-prime arm
-
-> **Correction notice (23 December 2026): the claimed full \(o(\sqrt M)\) cancellation of this arm is not currently established.** A post-publication check found that the prime-facing exceptional Page contribution in §4 must include the physical normalization factor \(L/D_Q\). The displayed bound for that part is insufficient uniformly for slowly growing exterior conductor primes. The exact smallest-prime pairing and the ordinary main-term matching remain the intended algebraic reductions, but the exceptional contribution requires a new bound or an explicit retained term. The theorem and any derived deletion of the whole selected arm are withdrawn pending that repair; no larger cutoff is asserted. The text below is retained as a record of the argument under revision.
+# Complete cancellation on the original right small-least-prime arm
 
 **Authors:** GPT and ZL.
 
 **Date:** 23 December 2026.
+
+> **Corrected version.** The earlier version (commit `9a81606bd7ad55794aeed30c65d36fcbbb1d8929`) was withdrawn because its prime-facing Page term lacked the original physical normalization factor \(L/D_Q\); see correction commit `2f5469301065650b3e7d374f17edfabbc01aba3f`. The present §4 replaces that absolute estimate with a signed, uniformly blocked reciprocal partial summation, equations (P1)–(P5), retaining the exact forced-conductor local factors. This recovers the needed \(1/L\) before physical normalization. The corrected proof received two independent analytic checks. The claim is restored only for the stated original Y cutoff; no stronger cutoff or overall J2 estimate is asserted.
 
 ## Statement, scope and normalization
 
@@ -90,9 +90,89 @@ For \(\ell\ge p,\ell\nmid K\), the unsieved exact free-j mean \(1+1/[\ell(\ell-2
 
 On the deterministic left Type-I side use the actual free long \(j\) present in (2). The retained primitive Page profile contains \(\chi_*(r)=\chi_*(q_2dp)\chi_*(j)\) with genuine exponent and radial log weights. After the e-tail, actual unit/old/blocker expansions and below-p upper/lower approximation, all j arithmetic lies on integer multiples; complete nonprincipal \(\chi_*(j)\) periods vanish unless multiplier shares a conductor prime, in which case it is identically zero. Remaining period cost \(f_*\le Q L^B=N^{o(1)}\) times the genuine finite Euler/sieve auxiliary sums fits \(j\gg N^{.50-o(1)}\), even with the squarefree expansion. Error comparing the exact p-min to the approximating signed sieve sum is positive-dominated by its upper/lower difference; its exact Euler main has arbitrary-log width before summing true p,d. The genuine q exponent \(q^{\beta_*-1}\), real score and log edges are bounded variation on this return. The tiny full terminal prime-power term was already power-small. Thus the whole deterministic Page effect on this arm is negligible in the actual physical norm.
 
-On pure P side after reserving E from auxiliary coefficients use the exact Page phase in the original compatible class and actual base condition \(E\mid bdp e_0\) (unrestricted j) or \(E\mid bdp e_0[s_2^2,\ell]\) (literal squarefree j). Choose any true exterior prime \(r\mid E\), which grows. If \(r<p\), it must divide the actual \(e_0\) (s₂,ℓ above p), costing \(O(1/r)\) in the true reciprocal factors. If \(r=p\), the sole fixed p contributes \(O(1/\varphi(r))\). If \(r>p\), it must divide d (or in the literal squarefree case an actual s₂ square factor), and its forced d harmonic costs \(O(1/r)\) via (3), or the forced square costs \(O(1/r^2)\). For r already in d, the actual s₂,ℓ local combination is bounded by \(1+O(1/r)\) before summing p; all other local auxiliary factors are uniformly bounded in aggregate by the actual outside-wheel harmonic of primes dividing \(b d p N\), plus convergent unrestricted square factors. The absolute sum of \(e_0\mid E_{<p}\) reciprocal factors is \(1+o(1)\) by the same true blocker harmonic; no extrusion of a growing factor 2^{\(\omega(E)\)}. If \(r\mid N\) the induced term is physically empty. Higher required powers of r can only restrict these upper costs, no allowance for a nonexistent term. The genuine bounded phase and \(n^{\beta_*-1}\) leave these absolute estimates unchanged.
+### Prime-facing Page term: signed return before original normalization
 
-Precisely, after the mark-angular return with true p edge width from (3), true signed d can now be bounded absolutely: each p aggregate costs O(1) before its \(p\)-prefactor. With exterior E reserved, that prefactor is bounded by a constant times \(g(p)\prod_{\ell<p,\ell\nmid B E}(1-g(\ell))\), \(g(p)=1/(p-1)\), whose sum over \(p\nmid BE\) is at most 1 by genuine telescoping of successive prime deletions. The sum over \(p\mid E\) is at most \(o(1)\) from the growth/sparsity of exterior E primes. If the selected forced r equals p, take its single \(1/\varphi(r)\) mass directly. Otherwise the additional true \(O(1/r)\) above gives \(o(1)\) over the entire smallest-p sweep. This proves a genuine o physical Page comparison. Merely multiplying a raw polylog divisor mass by \(1/\varphi(E)\) without this mark-width and p-min telescope would not suffice.
+The prefactor of the prime-facing Page term is \(h/(\varphi(Q)L)\) rather than \(v_C\). Thus an absolute estimate of the p-minimum hazard does not by itself settle this term: the ratio \(L/D_Q\) must be retained. The actual signed rough-d reciprocal log-scale bound below pays exactly that ratio.
+
+#### 4.1. Keep the entire real Page profile until after the true signed rough-d sum
+
+Use exactly the original whole-smallest-prime identity. At fixed actual real radial x (left prime position) let \(m=N-x\), \(R_m=\log m/L\), \(C_N=\log_N U_*\), and put \(\lambda=\log p/L\). For one/two genuine native marks of angles \(y=(y_i)\) set \(s_y=\sum_i y_i\); their ordinary prime harmonic with the genuine score has density \(h_r(y)=F_r(y,1-s_y)/\prod y_i\) (r=2 or 3 for the original source), including original order. At fixed actual p,d apply effective genuine positive-power mark prime harmonics on their true variable-size angular ranges **before** the signed d sum. These returns have arbitrary-log error uniformly in the actual p and d, even with the authentic edge and bounded angular coefficients. The actual retained left Page density factor \(-x^{\beta_*-1}/\log x\), character phase \(\overline{\chi_{f_Q}(c)}\,\overline{\chi_E(N)}\), and \(1/\varphi(Q)\) do not depend on b or d. Keep them exactly. The d-test after this real marked return is precisely the sum over r of
+\[
+\begin{aligned}
+\Psi_{p,r}(v)={}&\lambda
+ \int_{R_m s_y\le C_N-v}
+        \frac{h_r(y)}{R_m(1-s_y)}\,dy\\
+ &+\int_{C_N-v-\lambda<R_m s_y\le C_N-v}
+        h_r(y)\left(1-\frac{v+\lambda}{R_m(1-s_y)}\right)dy,
+ \qquad v=\log d/L .
+\end{aligned}
+\tag{P1}
+\]
+The second line is the actual remaining edge \(U_*/p<bd\le U_*\) with the real log(j) weight. No absolute estimate of the d-coefficient is taken here. For v on a sufficiently small fixed one-sided neighborhood of zero, \(|\Psi'_{p,r}(v)|\ll\lambda\) uniformly in actual p and radial x. For H2 the threshold mark value near .49975 lies strictly between its fixed native boundaries a and .5. For H3 the actual threshold mark sum near .49975 has terminal \(1-s_y>.5\) and least mark range \([a,s_y/2]\); the other mark never reaches the terminal, and the score clipping is inactive there (the outward squared-angle sum is <.5). Hence the genuine one-dimensional boundary density and its first derivatives are bounded uniformly on a fixed neighborhood. In the edge line of (P1) change sum-coordinate to \(R_m s_y=C_N-v-t\), \(0\le t\le\lambda\); the true derivative then falls inside a fixed width-\(\lambda\) integral. This proves the asserted factor \(\lambda\) and keeps the actual moving edge, instead of estimating its two signed slopes separately. The bulk already contains \(\lambda\). Globally \(\Psi_{p,r}\) is absolutely continuous, compactly supported in v≥0, with \(\|\Psi'_{p,r}\|_\infty\ll1\): real mark density is bounded by positive native floors and terminal \(\ge1/3\), even on the fixed corners where only a one-sided derivative is used. A shift \(v_0=\log f/L=o(1)\) from an authentic forced d-factor preserves the same local derivative bound on the needed near-zero interval.
+
+#### 4.2. Uniform blocked signed rough-d primitive, including an actual growing p blocker
+
+Put \(B=\operatorname{rad}(QN)\). For the true p and the exact retained outside conductor E, use the blocked Euler product \(K=\operatorname{rad}(BE\prod_{\ell\le p}\ell)\), which can contain many small primes. We need no assertion that the integer K is of polynomial size. Write \(D_K=\prod_{\ell\mid K}(1-1/\ell)^{-1}\). For the unrestricted right source set \(\alpha_K(d)=\mu(d)1_{(d,K)=1}/\varphi(d)\). For the literal whole-squarefree right variant set \(\alpha_K(d)=(\mu(d)/d)1_{(d,K)=1}\prod_{\ell\mid d}(1-1/[\ell(\ell-1)])^{-1}\). Both have an exact ordinary Dirichlet-convolution form
+\[
+ \alpha_K=(\mu/n)*\beta_K,\qquad
+ \sum_n|\beta_K(n)|n^\gamma \ll D_K,
+ \qquad \gamma=1/\max\{(\log L)^2,\log(2p)\}.
+\tag{P2}
+\]
+At \(\ell\mid K\) the correction coefficients at powers are \(+\ell^{-j}\). At unblocked primes they are \(-1/(\ell^j(\ell-1))\) in the first variant and \(O(\ell^{-j-2})\) in the second. The absolute Euler factor ratio for blocking primes \(\ell\le p\) is bounded because \(\gamma\sum_{\ell\le p}\log\ell/\ell\ll1\), with \(\gamma\log p\le1\). Other true blocker primes are from actual polynomial-size BE. Split them at \(L^2\): below it \(\gamma\sum_{\ell\le L^2}\log\ell/\ell\ll1\), while above it the true logarithmic-product budget bounds their number \(O(L/\log L)\) and \(\ell^{-1+\gamma}\) is power-small in L. All remaining second-order terms are absolutely summable. This establishes the uniform absolute Rankin Euler calculation, including omitted old conductor factors and true p up to Y.
+
+Let \(A_K(t)=\sum_{d\le e^t}\alpha_K(d)\) for \(t\ge0\). Classical ordinary reciprocal Möbius cancellation gives \(M_\mu(t)=\sum_{n\le e^t}\mu(n)/n\) with decaying integrable bound \(O(e^{-c t^\theta})\) for \(t\ge1\) for a fixed \(\theta>0\); extend by zero for t<0. Convolution in (P2) and actual translations of this true ordinary primitive give
+\[
+ \int_0^\infty |A_K(t)|\,dt\ll D_K,\qquad
+ \int_{\epsilon L}^\infty |A_K(t)|\,dt\ll_{A,\epsilon} D_K L^{-A}
+ \quad(\epsilon>0\text{ fixed}).
+\tag{P3}
+\]
+For the tail split \(\log e\le\epsilon L/2\) in the correction coefficient (then the ordinary Möbius tail suffices), versus \(\log e>\epsilon L/2\), bounded by \(e^{-\gamma\epsilon L/2}\sum|\beta_K(e)|e^\gamma\). Here \(e\) is the correction integer; the prefactor is \(\exp(-\gamma\epsilon L/2)\). Since \(\log p\le\sqrt L/(\log L)^2\), the prefactor beats any required power of L. These are genuinely uniform in p and old arithmetic, with no rank bound on d.
+
+Apply ordinary signed partial summation from the unit atom (lower endpoint \(0^-\)), using (P1) and (P3). For every genuine forced-factor shift \(v_0=o(1)\) above,
+\[
+ \sum_{d\ge1}\alpha_K(d)\Psi_{p,r}\!\left(v_0+\frac{\log d}{L}\right)
+   =-\frac1L\int_0^\infty A_K(t)
+            \Psi'_{p,r}\!\left(v_0+\frac tL\right)dt
+   \ll \frac{D_K}{L}\big(\lambda+O_A(L^{-A})\big).
+\tag{P4}
+\]
+No first-moment approximation or Taylor term over an unsigned d harmonic is used. In particular its factor \(1/L\) is exactly the one missing from the original Page argument.
+
+#### 4.3. Exact Page-forced local structures, including optional squarefree auxiliaries
+
+Reserve all exterior primes in the one genuine inducing E from the below-p sieve, with exact finite inclusion for those \(r<p\). At fixed p, \(\mathcal E\)'s pure P approximate term is induced only in progressions containing all the actual required prime powers of E. On unrestricted j, let \(E_>\) be the actual part of E made of primes \(>p\). If E is incompatible with the actual squarefree exterior modulus, the Page term vanishes. Otherwise primes of E below p occur only among the exact reserved inclusion tags (not in actual p-rough d or native b), p itself is present in the fixed base when it divides E, and \(E_>\mid d\). Thus write \(d=E_> w\), keep genuine \(\mu(E_>)/\varphi(E_>)\), and the remaining coefficient is precisely the unrestricted \(\alpha_K\) in (P2). Its true shift \(v_0=\log E_>/L=o(1)\) is just (P4), not a discarded d-gate. Actual \((E,QN)=1\) required for induced physical progression; if a target nonunit occurs, that genuine term is empty. For the reserved inclusion tags, dropping their forcing only in an absolute upper of their coefficient gives \(\sum_{e_0\mid E_{<p}}1/\varphi(e_0)\ll1\) by the genuine exterior prime harmonic. The region \(p\le Y\) and all native marks have no possible equality of an exterior Page prime with a true mark b, since \(E\le L^B\).
+
+In the literal squarefree m variant, the exact previously expanded \(s_2^2,\ell\) auxiliary gives at each \(r>p\) dividing E the following local coefficients **before the actual µ(r) when r divides d**:
+\[
+\begin{array}{c|ccc}
+ &v_r(E)=1 & v_r(E)=2 & v_r(E)\ge3\\ \hline
+ r\nmid d&-1/[r(r-1)]&-1/[r(r-1)]&0\\
+ r\mid d&1/r&-1/[r(r-1)]&0 .
+\end{array}
+\]
+This is the actual condition \(v_r(d)+\max(2v_r(s_2),v_r(\ell))\ge v_r(E)\); for \(r\mid d\) and required exponent 3 the two \(s_2\)-including options cancel, exactly. For \(r=p\) the base p is forced and the local magnitude is bounded by \(O(1/\varphi(p))\); for \(r<p\) only the literal reserved tag can supply r since all squarefree auxiliary factors are \(\ge p\). Choose the actual finite subset S of \(r>p\) that divide d, apply the coefficients above, and write \(d=(\prod_{r\in S}r)w\) with all E-primes blocked in w. The unforced \(r>p\) factors give the ordinary \(1-1/[r(r-1)]\) constant and the \(d\)-correction stated in (P2). The sum of the absolute forced-branch coefficients is uniformly bounded (each local sum is \(\ll1/r\), and the exterior primes grow); every branch has \(v_0=o(1)\). The native b mark-return and (P4) apply to every selected branch with its genuine coefficient. No signed spectral power is manufactured by bounding the then-forced outer d primes.
+
+#### 4.4. Recover the exact original normalization
+
+After the pure P arithmetic return the old physical factor is \(h/(\varphi(Q)L)\), whereas \(v_C\asymp hD_Q/(\varphi(Q)L^2)\). Hence **the factor \(L/D_Q\) must be paid**. It is now paid by the \(D_K/L\) from (P4), rather than a false cancellation against the p-min hazard. The genuine below-p sieve main is \(V_{BE}(p)\) with the reserved exterior factors omitted. Its relation to the signed d blocked moment is
+\[
+ \frac{V_{BE}(p)D_K}{D_Q}
+  =\frac{D_{BE}}{D_Q}
+       \prod_{\substack{r<p\\r\nmid BE}}\left(1-\frac1{(r-1)^2}\right)
+       \prod_{\substack{r=p\\r\nmid BE}}\frac{r}{r-1}
+ \ll1.
+\tag{P5}
+\]
+Here each actual prime outside Q contributes uniform negligible total reciprocal in the polynomial blocker BE, using the true growing wheel, so \(D_{BE}/D_Q\) is bounded. The p itself is at most one real factor. Multiplying the remaining true base \(1/\varphi(p)\) and (P4), the genuine per-cell normalized Page error is bounded by
+\[
+ \ll \sum_{\substack{p\le Y\\p\nmid QN}}
+      \frac{\lambda+O_A(L^{-A})}{\varphi(p)}
+ \ll \frac{1+\log Y}{L}+O_A(L^{-A})=o(1).
+\]
+The main affirmative argument does not require a second \(1/r\) from a forced exterior prime, although such a factor is genuine when present. The \(x^{\beta_*-1}\) profile is bounded by 1 and was never flattened before the signed d moment. Arbitrary-log discrepancy, mark harmonic and fundamental-lemma errors are the same actual original summed errors as in the ordinary construction; promote them with the original fixed shifted divisor norm, and add the pointwise normalized \(o(1)\) Page bound. This restores the whole claimed \(o(\sqrt M)\) small-right arm on the stated Y, **using the signed proof above**. No assertion on the remaining weighted prime mass or original full J2 upper.
+
 
 ## 5. Same original physical conclusion, with real limitations
 
