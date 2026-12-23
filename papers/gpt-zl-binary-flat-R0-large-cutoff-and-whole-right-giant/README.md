@@ -40,7 +40,7 @@ Because \(A_i(c)=0\) whenever \(1<c\le U_i^{\rho_i}\), the nonzero support satis
 
 ## 2. The whole right-terminal chamber
 
-Use the family in §1 with the fixed choices \(\eta=.00005,\ \rho_R=1-\eta,\ \rho_L=.6\). On the left take the \(C^3\) nonincreasing cutoff
+Use the family in §1 with the fixed unbalanced reserve \(\xi=.008\) and choices \(\eta=.00005,\ \rho_R=1-\eta,\ \rho_L=.6\). On the left take the \(C^3\) nonincreasing cutoff
 \[
  \omega_L(t)=1-35s^4+84s^5-70s^6+20s^7,\qquad s=(t-.6)/.4
 \]
