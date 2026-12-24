@@ -1,0 +1,10 @@
+"use strict";
+const T=10n**28n;
+const H=2758983941685759850139002n*10000n;
+const J=-18083266026626589218172n*10000n;
+const P=-3276368167922854828097030910n;
+const Sb=15681106536947752208567869090n;
+const hi=3456665563838617100873n*10000n;
+const O=P+J-H-Sb-hi;
+if(O!==-46762713437632857601245370000n)throw Error("native HJ combined receipt");
+console.log(JSON.stringify({scale:String(T),H:String(H),J:String(J),native:String(J-H),O:String(O)}));
