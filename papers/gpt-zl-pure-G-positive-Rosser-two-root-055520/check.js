@@ -1,0 +1,20 @@
+"use strict";
+const B=1_000_000n, D=555200n,T=555700n,maxStride=555400n;
+const limLow=2n*T-B, selectedLow=111450n,selectedHigh=222900n;
+// theta=7/32: (1−(1+theta)T)/(3/2−2theta) and (2−2T−theta)/3.
+const u1Num=32n*B-39n*T,u1Den=34n,u2Num=57n*B-64n*T,u2Den=96n;
+const L=111100n,R=215500n,C=555201n,active=999980n,delta=2n*maxStride-B;
+const assert=(b,label)=>{if(!b)throw Error(label);};
+assert(T-D===500n&&limLow<selectedLow,"prime-facing lower critical");
+assert(selectedHigh===2n*selectedLow&&selectedHigh*u1Den<u1Num&&selectedHigh*u2Den<u2Num,"prime-facing upper critical");
+assert(D<3n*186000n&&D>186000n,"linear-sieve initial range");
+assert(7n*(R-L)>C,"fifth odd cube");
+assert(5n*(active-maxStride)>5n*L+3n*C,"four-label packing");
+assert(5n*(active-maxStride-30n)>5n*(L+10n)+3n*C,"inward packing including collar");
+assert(delta<L,"spectral diagonal");
+const spec=25n*(B-delta)-103n*R;
+assert(spec===33500n,"spectral raw margin numerator in 10^-6");
+const n=695000n,d=120409n;
+assert(n*D*D===d*4n*(B-D)*B,"rounded threshold exact");
+assert(1000n*n<5772n*d,"5.772 strict");
+console.log(JSON.stringify({primeCritical:[String(limLow),String(u1Num)+"/"+u1Den,String(u2Num)+"/"+u2Den],packingMaxTicksNumerator:String(5n*L+3n*C),activeMinimum:String(active-maxStride),spectralMargin:String(spec)+"/"+(32n*B),threshold:String(n)+"/"+d}));
