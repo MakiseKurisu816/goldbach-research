@@ -1,0 +1,10 @@
+"use strict";
+const Q=10n**28n;
+const primeLo=-3276368167922854828097030910n;
+const SbX=15681106536947752208567869090n;
+const SaX=3035690653404618602569083n*10000n;
+const high=3456665563838617100873n*10000n;
+const lower=2n*primeLo-SbX-SaX-high;
+const target=-1622494519905817167555199n*1000n;
+if(lower!==-52625316062478034061461490910n)throw Error("same-identity lower");
+console.log(JSON.stringify({scale:String(Q),primeLo:String(primeLo),SbX:String(SbX),SaX:String(SaX),high:String(high),lower:String(lower),gap:String(target-lower)}));
