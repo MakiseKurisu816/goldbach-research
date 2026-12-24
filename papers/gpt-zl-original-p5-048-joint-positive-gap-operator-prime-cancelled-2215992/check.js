@@ -1,0 +1,11 @@
+"use strict";
+const T=10n**24n,cn=347864449393237n,cd=85188000000000n,ce=(n,d)=>(n+d-1n)/d;
+const Vminus=[1298487844916297018923n,3300837401363913279n,46670450421302674n,5441560789429380n,99531910401n,13550n,336n].reduce((a,b)=>a+b,0n);
+const LS=1867498886631943772397005n,PSl=1869151299533792736699252n,IJu=1114286779543707121256672n,cu=ce(cn*T,cd);
+const tau=ce(2n*565n*5n*2314n**4n*T,1000n*48000n**3n*1000000n);
+if(tau>1465000000000000000n)throw Error("terminal tail");
+const delta=cu-LS,abs=ce(1176n*Vminus,100n)+1465000000000000000n;
+const pubPrime=cu-PSl+ce(4003n*Vminus,1000n),JupperPublic=ce(delta*IJu,T)+ce(115n*abs,100n);
+const out={Vminus:String(Vminus),tauExact:String(tau),delta:String(delta),abs:String(abs),pubPrime:String(pubPrime),JupperPublic:String(JupperPublic)};
+if(JSON.stringify(out)!==JSON.stringify({Vminus:"1301840794428403588543",tauExact:"1464799402544220197",delta:"2215992325665997252160445",abs:"15311112742478026201266",pubPrime:"2219551181464245187423136",JupperPublic:"2486858731713783646178907"}))throw Error("actual joint operator");
+console.log(JSON.stringify(out));
