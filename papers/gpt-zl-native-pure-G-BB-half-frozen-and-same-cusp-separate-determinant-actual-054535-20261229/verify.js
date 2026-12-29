@@ -1,0 +1,15 @@
+"use strict";
+const p=x=>x>0n?x:0n;
+const S=1000000n,DEN=128n*S;
+const a0=272540n,a1=272550n,b0=272540n,b1=272550n,t0=250n,t1=260n;
+const x0=a0+b0+t0,x1=a1+b1+t1,y0=x0,y1=x1,d0=x0+y0-S,d1=x1+y1-S,k0=x0+a0-y1,k1=x1+a1-y0,B0=b0+t0,B1=b1+t1;
+const base=-128n*B0+128n*d1+64n*k1+128n*p(S/4n-a0);
+const L=64n*p(2n*d1+k1-2n*a0)+14n*(a1-d0);
+const R=64n*p(d1+k1-a0);
+const sep=base+(L>R?L:R);
+const old=-128n*B1+128n*d0+64n*k0+64n*p(d0+k0-a1)+14n*(a0-d1);
+if(x0<=545300n||x1>545400n||a0<=d1||k0<=0n||sep!==-51200n||old!==2470600n)throw Error("wall");
+if(2n*(a0+b0)!==1090160n||6n*a0<=S||2n*a0<=S/2n||S-t1<=999700n)throw Error("physical disjointness");
+const cap=499800n, capReserve=S/2n-cap;
+if(capReserve!==200n)throw Error("half cap");
+for(const [n,v] of Object.entries({x0,x1,d0,d1,k0,k1,B0,B1,base,L,R,sep,old,DEN,capReserve,relativeHalfReserve:capReserve/2n}))console.log(n,v.toString());
