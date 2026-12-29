@@ -1,0 +1,18 @@
+"use strict";
+const S=1000000n, D=128n*S, scale=n=>128n*n;
+const ck=(v,msg)=>{if(!v)throw Error(msg)};
+const fmin=(a,b)=>a<b?a:b, max=(a,b)=>a>b?a:b;
+const rho=499800n, jCap=374770n,b=48000n;
+const L=91000n,U=272750n,C=545400n;
+const minAlpha=L-(2n*C-S), minKap=rho+L-C;
+const first=[3n*C-1750000n,C-625000n,C-S+3n*U/2n].map(v=>scale(v)+14n*U);
+const second=[2n*C-1125000n,2n*C-1500000n+3n*U/2n].map(scale);
+ck(rho-jCap>L && 2n*U>C && 2n*b>=L && 2n*L<=U,"actual eligibility");
+ck(2n*b*S-3n*b*b>(S+b-2n*jCap)**2n,"enclosing giant angle");
+ck(minAlpha>0n && minKap>0n && first.every(v=>v<0n) && second.every(v=>v<0n),"narrow");
+const CU=565000n,LU=131000n,UU=236000n;
+const firstU=scale(3n*CU-1750000n)+14n*UU,secondU=scale(2n*CU-1250000n+UU/2n);
+ck(4n*CU-2n*S>UU && LU-(2n*CU-S)>0n && rho+LU-CU>0n && firstU<0n && secondU<0n,"whole wide");
+const seam=scale(-500000n+3n*U/2n+400n)+14n*U;
+ck(seam<scale(-60000n),"true soft seam");
+console.log(JSON.stringify({den:String(D),minimumNarrow:[minAlpha,minKap].map(String),first:first.map(String),second:second.map(String),wide:[firstU,secondU].map(String),seam:String(seam)}));
