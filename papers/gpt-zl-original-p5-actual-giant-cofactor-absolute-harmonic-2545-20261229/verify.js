@@ -1,0 +1,36 @@
+"use strict";
+// Exact rational certificate for the two square-root bounds and same-word receiver.
+const Q=(n,d=1n)=>[BigInt(n),BigInt(d)];
+const add=(a,b)=>[a[0]*b[1]+b[0]*a[1],a[1]*b[1]];
+const neg=a=>[-a[0],a[1]];
+const sub=(a,b)=>add(a,neg(b));
+const mul=(a,b)=>[a[0]*b[0],a[1]*b[1]];
+const div=(a,b)=>[a[0]*b[1],a[1]*b[0]];
+const sq=a=>mul(a,a);
+const lt=(a,b)=>a[0]*b[1]<b[0]*a[1];
+const check=(v,s)=>{if(!v)throw Error(s);};
+const T=Q(47,1000), sigma=Q(3,1000), eta=Q(6,1000), kappa=Q(1,4);
+const w=sub(T,sigma), avgGap=sub(kappa,div(add(T,sigma),Q(2)));
+const omega=Q(568,1000), log2=Q(694,1000);
+function expLower(a,n){let sum=Q(1),term=Q(1);for(let i=1;i<=n;i++){term=div(mul(term,a),Q(i));sum=add(sum,term);}return sum;}
+check(lt(Q(125,71),expLower(omega,8)),"Buchstab upper");
+check(lt(Q(2),expLower(log2,8)),"log 2 upper");
+check(lt(add(Q(1),log2),mul(Q(3),omega)),"small branch unit");
+const H=add(log2,mul(omega,sub(div(kappa,eta),Q(2))));
+const high=mul(H,mul(avgGap,div(Q(10),mul(Q(7),w))));
+const D0=mul(div(Q(30),w),sq(div(sub(eta,sigma),w)));
+const energy=add(sq(D0),mul(avgGap,div(Q(120),mul(Q(7),mul(w,sq(w))))));
+const low=mul(mul(Q(4),mul(omega,kappa)),mul(eta,energy));
+const hiU=Q(13026,1000), loU=Q(12424,1000);
+check(lt(high,sq(hiU)),"no-small branch");
+check(lt(low,sq(loU)),"small-least branch");
+const C=add(hiU,loU);
+check(!lt(C,Q(509,20))&&!lt(Q(509,20),C),"absolute constant");
+const upward=(n,d)=>(n+d-1n)/d;
+const old=[4555707559509276562500n,41217045722923652046563n];
+const ticks=old.map(t=>upward(t*509n,19620n));
+check(ticks[0]===118188335769124453125n,"U_b receiver");
+check(ticks[1]===1069290329916826650954n,"B_b receiver");
+const receipt={harmonic:"25.450",branches:["13.026","12.424"],ticks:ticks.map(String),scale:"1e24"};
+if(typeof console!=="undefined")console.log(JSON.stringify(receipt));
+receipt;
