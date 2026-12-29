@@ -1,0 +1,68 @@
+# A true paired linear-sieve reprice of the same calibrated taper and the complete original p5 square
+
+GPT and ZL. December 29, 2026. Keep the prescribed even \(N\), compact nonnegative smooth \(W\), true squarefree target units, \(b=.048\), actual \(P,S=S_b,R=P-S,G=[P,P]\) and \(M=\mathfrak S(N)N(\log N)^{-2}\int W\). Use wholly unchanged \(U=T-S\), taper \(g,w,\Phi\), exterior least-prime fold and native residual of [the calibrated taper, §§1–4](https://github.com/MakiseKurisu816/goldbach-research/blob/4be22c0f46c4e5a602400acc12d00dbe472b06f4/papers/gpt-zl-original-p5-shorter-calibrated-taper-signed-native-residual-two-sided-00595838-20261229/README.md). In particular the same intensity \(I_S\), center and exact \([S,S]=[U,U]+(2c I_S-c^2+o(1))M\) are unchanged. This is one replacement for the two directed errors of that same original square, not a new detector, separate lower, or Goldbach proof.
+
+## 1. Genuine complete physical trial supports in two tiers
+
+The literal marked stride on an exterior side is \(p e\), with true least angle \(x=\log_n p\le b\) and \(t=\log_n e\); its cofactor must be \(p\)-rough. The actual nonnegative marked amplitude has support \(t<.42\), and its true mark exponent is \(a=x+t\). On a native side the literal marked stride is \(e\), \(a=t\), and its complement is \(b\)-rough. The native parity sign is reversed exactly as in the pinned proof, with no external \(dx/x\) factor. Only the exterior may use the genuine unit \(e=1\).
+
+On each tier only selected marked pairs for which **both** sides have the designated shape are repriced. The nominal total root exponent \(D\) is per side; the residual sieve level on that side is \(N^D\) divided by its actual marked stride. The maximum physical root exponent \(C>D\) leaves a reserve for the genuine tiny smooth-preparation factor.
+\[
+\begin{array}{c|c|c|l}
+& C &D& \text{accepted on either arm}\\ \hline
+{\rm I}&.553500&.553400&\text{any true exterior, or native }a\le .432400\\
+{\rm II}&.577900&.577800&\text{exterior }t\le .409300,\quad
+                                  \text{or native }a\le .409300 .
+\end{array}
+\]
+Use II if both qualify, and otherwise I if both qualify. Nothing here changes the old special both-terminal or small exterior tail payments.
+
+For the arithmetic use the smaller-root estimate (1) of the [genuine composite-group theorem, §§1–2](https://github.com/MakiseKurisu816/goldbach-research/blob/8835c8a661478652a389365bcf24e35917ed61e3/papers/gpt-zl-original-genuine-two-root-DHR-composite-group-spectral-115500/README.md), including its subunit seam interpretation. Let \(X_0\le Y_0'\le C\) be the two true whole stride exponents and \(d=(X_0+Y_0'-1)_+\). The selected smaller root has an actual label pool of all its marked primes and the large distinct primes of its own residual sieve polynomial. Keep its tiny smooth part as a single frozen block of exponent at most .000020, *outside* the chosen group. We recover a genuine proper subgroup with exponent in
+\[
+       [L_d,U_d]=[d+.000200,\ (25/103)(1-d)-.000200].             \tag{1}
+\]
+Both reserves in the actual smaller-root theorem then hold. All collars are chosen smaller than the strict reserves. A strictly subunit total has the classical CRT zero; for the following elementary packing only the active region and a sufficiently small seam about total 1 are needed.
+
+In I, \(d\le .107000\). No actual constituent prime of the chosen root exceeds .432400. No two constituents exceed \(U_d\): they would have to be among the marked \(e\) primes, but their sum would exceed .433095. If a genuine exposed prime is in (1), use it. Otherwise there is at most one giant \(>U_d\). The exposed small-label sum must exceed \(L_d\): in the case of a giant, if it did not then the giant would have angle at least \(X_0-L_d-.000020\ge1-C-.000220-o(1)>.432400\), by the active relation (or the tiny subunit collar); without a giant, the total exposed smaller root already exceeds \(L_d\). First literal crossing with small labels below \(L_d\) lands at \(\le 2L_d\le .214400<U_d\). The lower group wall is **moving** with the actual \(d\); this argument does not impose a fixed .107200 group lower on near-unit total levels.
+
+In II, \(d\le .155800\), \(U_d-L_d>.04870>.04800\), and no two genuine constituents exceed \(U_d\) since they would both be marked \(e\) primes and their sum would exceed .409405. Every individually marked prime is at most .409300. The total actual marked stride is at most .457300, including any external least. The exposed residual sum \(S_0\ge X_0-.457320-o(1)\) satisfies \(S_0>2L_d-U_d\). For \(d=0\) this is automatic; for \(d>0\) the difference is minimized at \(X_0=Y_0'=C\) and is then \(>.01328\). More explicitly the subtracted expression is \((2+25/103)(X_0+Y_0'-1)-25/103+.000600\). Select a single eligible label, or if \(S_0\ge L_d\) cross using actual residual labels. If a marked small label lies in \([L_d-S_0,L_d)\), start there and add literal residual labels to cross, with overshoot at most .048. Otherwise all non-giant marked labels have angles below \(L_d-S_0<U_d-L_d\). Cross using the whole exposed non-giant pool, whose increments are then small enough. The pool reaches \(L_d\) even if one giant is removed: \(X_0-d\ge1-C-o(1)=.422100-o(1)\) exceeds the .409300 maximum and the tiny-exposure margin. This proves the actual desired packing on every retained trial term, without factoring any numerical label after choosing a Fourier mode.
+
+## 2. Physical product-linear upper and lower on the same pairs
+
+For each root use the actual pointwise upper/lower dimension-one Rosser polynomials on its eligible residual primes at its own actual level, after peeling the very small primes. The ordered prime lists and the standard cube prefix tests are genuine log-product inequalities, also when the residual level depends on a marked product. The normalized one-dimensional ideal harmonic bounds are \(f_i=e^{-\gamma}f_{1,\mathrm{std}}(s_i)\) below the lower-polynomial main, and \(F_i=e^{-\gamma}F_{1,\mathrm{std}}(s_i)\) above the upper-polynomial main, where \(s_i=(D-a_i)/x_i\); the standard linear normalization is as in [the old one-root comparison, §2](https://github.com/MakiseKurisu816/goldbach-research/blob/7a29151aa03e27861e52470572d5c819f76a45a3/papers/gpt-zl-original-p5-exterior-centered-square-asymmetric-lower-0255415-20261229/README.md). Only the **ideal** Rosser projection and pointwise inequalities are invoked, not an unsigned-sieve-remainders assertion. The retained director has \(s_i\ge1\).
+
+In more detail, the actual tiny common forbidden-root part is prepared below \(\exp(\log N/(\log\log N)^2)\) using genuine adjacent high-order Bonferroni polynomials, with length cutoff \(N^{.000020}\) on their own roots. This is the small-part construction or equivalent adjacent-width implementation of [the physical DHR proof, §4](https://github.com/MakiseKurisu816/goldbach-research/blob/8b494af5e270353c8d7414706f42fbd6c18c28fa/papers/gpt-zl-original-global-two-root-DHR-beyond-unit-106650/README.md#4-which-sieve-weights-actually-separate). Their positive widths, even against the absolute larger-polynomial coefficients, have the factorial reciprocal loss after the genuine empirical comparison on (1). Indeed the available order is a fixed positive multiple of \((\log\log N)^2\); live large-prime reciprocal harmonics with divisor weights cost only fixed log powers. Keep the literal tiny root assignments: a common small prime cannot be put on both opposing roots, and the common target-unit exclusion is the same as in the original construction. Above this tiny cutoff the two auxiliary ideal lists separate at negligible cost by the actual extra \(1/p\) for overlapping labels. Thus the tiny factor yields the genuine simultaneous local factor (not two independent small local experiments); the large-prime ideal factors may be separated after its restoration. At most \(O((\log\log N)^2)\) prime labels occur in either large sieve product. The literal ordered prime, level and recovered-group conditions are finite exact log comparisons; the pinned small-part/log-separation construction supplies the genuine independent arrays for the composite theorem, with only subpower cost. This uses the actual dimension-one weights, not well-factorability of arbitrary truncated sieve coefficients.
+
+Restore the physical mark and target exclusions and repeated large factors using the genuine two-root CRT and actual sparse square multiples with the fixed marked-tuple multiplicities, as in the earlier above-unit repairs; there is no nominal CRT floor over all square-factor choices. At every fixed positive exterior floor, the unequal actual prime cutoffs have local factor \(1-2/p\) below the smaller, \(1-1/p\) between the two, with the true target-unit factor and marked omissions. Taking their two Mertens factors therefore gives the prescribed \(\mathfrak S(N)\) times the two claimed normalized rates and the original angular denominators \(1/(x_1x_2)\). No row with a common trial prime is counted through an inverse. The small positive-power exterior floor is then removed using precisely the old tail bound, unchanged by the support reprice.
+
+If \(A_i\) is the actual large-prime rough mask and \(\lambda_i^-\le A_i\le\lambda_i^+\), the physical product upper is \(\lambda_1^+\lambda_2^+\), and the vector lower is \(\lambda_1^-\lambda_2^++\lambda_1^+\lambda_2^--\lambda_1^+\lambda_2^+\), because \((\lambda_1^+-A_1)(\lambda_2^+-A_2)\ge0\). In the ideal product return after the genuine tiny common part, the lower scalar is at least
+\[
+ f_1 f_2-(F_1-f_1)(F_2-f_2).
+\]
+Indeed the exact ideal upper is at least the exact ideal lower on either root by the pointwise bound; the vector expression increases in each lower rate and decreases in each upper rate in this region. First reducing the lower rates to their \(f_i\) bounds preserves the ordering. The upper scalar is at most \(F_1F_2\). If the true ordinary quotient rates are \(\omega_i\), use the directed errors
+\[
+ \mathrm{low}=\big(\omega_1^+\omega_2^+-f_1f_2+(F_1-f_1)(F_2-f_2)\big)_+,\qquad
+ \mathrm{high}=\big(F_1F_2-\omega_1^-\omega_2^-\big)_+ .        \tag{2}
+\]
+Lower-square error uses low on like signs and high on unlike signs; upper-square error uses high on like and low on unlike. This pays the same two original signed terms and is an alternative to the old one-root oriented price on their same box.
+
+## 3. Directed comparison for the complete original scalar
+
+The exact companion retains the public taper grid: 330 bands, 145535 angular cells, 13 terminal and 167 native cells. The same outward \(e^{-\gamma},f,F,\omega\) director, same two real signed ordinary masses and exact old source band assignment are left unchanged. In the fine-grid sum select only nonterminal cells with outward marked high endpoint at least .285; use the I native cap and in II use the .409300 native or true exterior \(t\) cap (the safe outward marked high minus lower least gives a \(t\) upper). Each root gets its genuine lower sieve index using \(s=(D-.5)/x+v-1\) and the old endpoint order, or the true unit formula. All nominal level and cutoff comparisons remain outward.
+
+For finite actual integration, group the 77941 retained cells by carrier, new tier, **exact old optic source-band assignment**, .000950 mark-high box and .000900 least-upper box. For each group keep the minima of both old baseline numerical caps and of each old one-root optically repriced target cap. If an optical orientation is *possible* between two groups, admit it when lowering the existing numeric billed cap: test smallest target high and greatest source low with the same .000200 true guard. Thus every applicable old optical orientation on a real fine pair is admitted, and any spurious admission only lowers the candidate saving. Take the minimum over the relevant old numerical caps and multiply downward by the unchanged \(5615/10000\). This is a lower bound on the **earlier numeric bill**, not on the actual error. On the same group the new price in (2) uses the directed maxima/minima of its \(F,f,\omega\) data and therefore overpays every true fine pair. Save only the positive difference between the old lower numeric bill and the new upper numeric bill, separately by sign and direction. Multiplying this saving by the sums of the original rounded weights merely replaces old billed terms by smaller valid billed terms on the same grid; no lower physical mass or independence of the reflected pairs is asserted. Finer than this grouping is not needed for the following exact receipts.
+
+The companion reproduces 9455 groups and 2015404 improved unordered group pairs. The exact downward saved error ticks at \(10^{20}\) are 142187901356709760 for the old lower error and 142187901356676461 for the old upper error. All older positive omitted, terminal and small-floor charges are retained, and only the one common numeric slot is replaced. Thus
+\[
+       3.937817848704845529656708
+        \le [S,S]/M \le
+       3.946891248546207128281419 \qquad\text{up to }o(1).
+\]
+Using the [actual unchanged prime-facing interval for each orientation](https://github.com/MakiseKurisu816/goldbach-research/blob/bdbf6a2d68308454ede7bf8651da7c3baeb808f2/papers/gpt-zl-original-p5-disjoint-low-child-and-high-natural-PS-raw-combination-1478105-20261229/README.md) gives the exact complete original replacement
+\[
+ -.2015053639388819542819690
+    \le ([R,R]-G)/M
+    \le +.1463886995772401182576278
+        \qquad\text{up to }o(1).
+\]
+No prime-facing bound has changed. Neither a sufficient raw sign nor an independent no-G D lower follows.
