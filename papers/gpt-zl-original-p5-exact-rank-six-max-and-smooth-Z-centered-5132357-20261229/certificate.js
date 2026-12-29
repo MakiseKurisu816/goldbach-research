@@ -1,0 +1,16 @@
+"use strict";
+const S=10n**30n,M=10n**24n;
+const h=2047193930481378745697345n,m=1482664013833624366242955n,j=862379030531895879072280n;
+const p=3340543462117505273199098598622n,i=3211815197973306753877877816268n;
+const Z=h+2n*m+j,C=Z*(S/M)+2n*(p-i)-S;
+const d=1000000n*337561n,g=d-2n*988596n*337561n+250000n*1000000n;
+const need=(a,b)=>{if(a!==b)throw new Error(String(a)+" != "+String(b));};
+need(Z,5874900988680523357255535n);need(C,5132357516968920395897976564708n);
+need(g*42195125000n,-9982738589n*d);
+need(27n*44928n,26n*46656n);
+if (5n*64n**2n*(4n*1733n*37n-100000n)*10n >= 9n*6n*100n*60n*100000n) throw Error("rank four envelope");
+const choose=(n,k)=>{let x=1n;for(let a=1;a<=k;a++)x=x*BigInt(n-a+1)/BigInt(a);return x;};
+const poly=k=>Array.from({length:k+1},(_,i)=>[0,1,2].reduce((acc,a)=>acc+(-1n)**BigInt(a)*choose(5,a)*choose(k,i)*BigInt(5-2*a)**BigInt(k-i)*(BigInt(2*a)**BigInt(i)-BigInt(2*a-10)**BigInt(i)),0n));
+const p5=poly(5),p3=poly(3),expected=[0n,1152000n,-3408000n,-288000n,192000n,1152000n];
+p5.forEach((x,k)=>need(48n*x-2000n*(p3[k]??0n),expected[k]));
+console.log("J6 max 26/27; Z square lower",String(Z),"center lower",String(C),"G coefficient gain 9982738589/42195125000");
