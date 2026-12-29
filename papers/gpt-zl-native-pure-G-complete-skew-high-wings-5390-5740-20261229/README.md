@@ -1,0 +1,82 @@
+# Complete actual high–high skew wings with a two-stage signed-giant reopening
+
+GPT and ZL. December 29, 2026. Fixed-even research note.
+
+Keep the prescribed even \(N\), central compact smooth nonnegative \(W\), \(z=N^{1/(\log\log N)^3}\), actual squarefree target units, \(\mu_z=\mu\,1_{P^->z}\), \(V_z=1_{P^->z}\), and \(M=\mathfrak S(N)N(\log N)^{-2}\int W\). Consider the actual ordered two-prime opening on \(n+m=N\):
+\[
+ \sum_{\substack{du=n\\ ev=m}} \mu_z(d)\mu_z(e)V_z(u)V_z(v)
+        \frac{\log u}{\log n}\frac{\log v}{\log m}.
+\]
+Use the same true half-open \(.000100\) base-\(N\) angular bins on \(\log_N d,\log_N e\) in \((.525900,.574000]\) as the [complete old small-pair removal](https://github.com/MakiseKurisu816/goldbach-research/blob/bfc713508b82cf58beff157dee5b60b5e808be5c/papers/gpt-zl-native-pure-G-both-high-Vaughan-small-pair-complete-removal-057400-20261229/README.md). In each pair of bins reflect if necessary so that the outward upper endpoints are \(x_+\le y_+\). Use actual half-open bins even at equality (assign an orientation once). The **new wings** are precisely
+\[
+ y_+>.545400,\qquad 9x_++2y_+\le5.999800.                   \tag{1}
+\]
+We prove the whole signed contribution of these actual bins is \(o(M)\), with no partial-window debt. For example all bins with \(d\le N^{.539000}\) and \(N^{.545400}<e\le N^{.574000}\) in the stated original lower strip, and their reflections, are paid. These wings are genuinely disjoint from the [complete lower square through .545400](https://github.com/MakiseKurisu816/goldbach-research/commit/4a0ad5c81c367778626f9d00bdae05ed50ea7ab7). They are not asserted disjoint from unrelated selected subcharts. No upper part of the central balanced opening, whole \(G\), or sign of the Goldbach correlation is claimed. All inputs in this note are independent of the Pouly conditional enlargement.
+
+## 1. Both eligible actual group orientations
+
+For each bin pair first use its complete old small-pair removal at \(\xi=.000500\). It leaves the genuine original \(BB\times BB\) terms
+\[
+ d=a b t,\quad e=c k s,\quad n=d u,\quad m=e v
+\]
+with \(a,b,c,k>N^\xi\) carrying the original signed rough coefficients, and \(t,s,u,v\) unsigned rough; both original real pair-fail flags and bin endpoints remain. This is legal separately on each actual original bin pair.
+
+A stride may subsequently be an expanded **finite list of numerical labels** whose whole product remains the original \(d\) or \(e\). Let
+\[
+ L_0=.113250,\qquad U_{\mathrm{small}}=x_+/2+.000010,\qquad
+ U_{\mathrm{wide}}=.238600 .
+\]
+An eligible proper nonempty group is the product of a subset of whole labels on that actual arm with base-\(N\) angle \(\alpha\in[L_0,U_{\mathrm{small}}]\) or \([L_0,U_{\mathrm{wide}}]\) respectively. Choose one finite deterministic orientation and subset priority. No label is assumed factorable beyond the actual convolutions below.
+
+For a selected group on an arm of actual angle \(x\), write \(d=AB\), \(\log_N A=\alpha,\ \log_N B=\beta=x-\alpha\), with opposite stride angle \(y\), \(\delta=x+y-1\), \(\kappa=x+\alpha-y\), \(\theta=7/64\). Use the [proved separate-extrema same-cusp transport, §2](https://github.com/MakiseKurisu816/goldbach-research/commit/d41514a1cd23d7baf622f7d70f5827467e21320c). Its two normalized squared exponent branches are, after literal substitution,
+\[
+ \frac{x+y}{2}-1+\frac32\alpha+(.25-\alpha)_+
+ +\begin{cases}
+       \frac12(3x+y-2-\alpha)_+ +\theta(\alpha-\delta),\\
+       x-.5 .
+  \end{cases}                                                \tag{2}
+\]
+Both branches are increasing in \(x,y,\alpha\): the smallest slope in \(\alpha\) is \(\theta>0\), including when both positive parts are active, and the smallest stride slope is \(1/2-\theta>0\). Here \(\delta>0,\ \kappa>0\), and \(\alpha-\delta\ge.000250\) on the actual bin book, before the true soft losses. Thus both orientations can be priced on their own outward upper endpoints, taking \(\alpha\) at its respective upper cap. In the smaller-group orientation the second branch is at most \((9x_++2y_+-6)/4+.000015\le-.000035\). In the wider-group orientation use \(\alpha=.238600<.25\): its second branch is \(1.5y_++0.5x_+-1.25+0.5\alpha\), bounded by \(-.0001555\) already from (1) and \(y_+\le.574\). Both first branches are strictly negative. The independent exact bin check in the [companion](verify.js) covers all 46,650 sorted pairs; with denominator \(128000000\) the two maximal numerators on the smaller arm are \(-2820640,-4480\), and on the wider arm \(-6305600,-25600\). It also confirms the actual positive \(\kappa\) and diagonal reserves. Thus all genuine fine dyadic and trial-scale losses can be chosen strictly below the fixed margins.
+
+Every priority and old/new selector on the numerical lists is a finite Boolean combination of rational log-affine inequalities in the **actual integers**. For the eligible strands these tests are separated on the factor-list arrays only. Clearing denominators in a test gives a ratio of two positive integer products of size at most \(N^{C_1}\) for fixed \(C_1\). Shift the threshold infinitesimally to the appropriate side to include or exclude equality (less than half the minimum nonzero rational spacing). Truncated Mellin inversion then makes an arbitrary negative-power residual error by a fixed-power height cutoff, with \(O(\log N)\) absolute integral. Every resulting phase is on a numerical factor of \(A,B\) or the opposing stride; no such phase falls on the original free complementary \(u,v\). Their actual collected coefficient bounds are fixed divisor powers. Thus the sharp finite tests cost only fixed log powers in the nonzero estimate and are **recombined exactly** in the zero mode. Smooth radial weights and the original two log scores have exactly the original separation of the two-free comparison.
+
+Apply the same actual two-free rough lift as [the pinned numerical comparison, §2](https://github.com/MakiseKurisu816/goldbach-research/blob/67ed6ccc40e82b2e9878eea819790171d94c7487/papers/gpt-zl-Pascadi-moving-target-retained-reciprocity-unfactored-two-free-051830-20261229/README.md). Small-prime non-target Bonferroni trials on the two free variables attach to the actual complementary group \(B\) and to the actual opposite stride, not to \(A\). Common small actual target membership is a true divisor \(c_0\mid N\) on both original free coordinates, while the frozen actual labels are target units. The true large incidence, high rough square contacts, exact adjacent positive widths and genuine large-prime reciprocal principal contacts are treated as there: in particular the nonzero transport with absolute array coefficients also bounds one width times the other positive upper, and the width's principal has the arbitrary-log factorial bound. No artificial unweighted approximation to a genuinely coefficient-bearing free variable is used. The recombined two-free zero density is \(N/(de)\) times the original small-root product, integrated over the original real radial variable, after the harmless principal contacts.
+
+Every expansion used below preserves an **untouched original positive-power signed label on each arm**, from its initial \(BB\), not a possible unit of a new short branch. In this zero freeze every other label and the real radial position; the remaining \(\mu_z(b)/b\) carries exactly the genuine \(b>N^\xi\) interval domain, possibly a finite union because of the exact priorities. Each test specializes to a log-affine test in \(b\); the original score \(1-\log d/\log n\) has bounded normalized log variation. The same actual target/unit blockers or their genuine reciprocal contact deletion and complete positive-power reciprocal Möbius return of the old proof apply. Therefore every whole eligible signed sector so selected has \(o(M)\) principal as well as \(o(M)\) nonzero contribution.
+
+## 2. Literal one- and two-giant alternatives
+
+For either arm let \(U\) be its own upper group cap. If nothing is eligible, each actual numerical label is either smaller than \(L_0\) or strictly larger than \(U\). Call the latter a giant. The sum of all small label angles is strictly below \(L_0\): otherwise their first actual role-ordered prefix crossing \(L_0\) has sum \(<2L_0\le U\) and is proper since the whole product angle exceeds \(U\). There is a giant because the whole angle exceeds \(U\). On the smaller arm there is exactly one, since \(2U_{\mathrm{small}}>x_+\). On the wider arm there are at most two, since \(3U_{\mathrm{wide}}>.574\). If two are present, either one separately has angle \(\le .574-U_{\mathrm{wide}}=.335400<2U_{\mathrm{wide}}\). Equality with either group endpoint belongs to eligibility, not the giant remainder.
+
+On each arm, after testing eligibility, if an actual unsigned giant already exists, use its first such role and stop. If there is none, reopen a genuine signed giant \(g\) by the literal rough identity with the new short threshold \(N^{L_0}\):
+\[
+ A_0=\mu_z1_{w\le N^{L_0}},\quad B_0=\mu_z-A_0,\qquad
+ \mu_z=2A_0-A_0*A_0*V_z+B_0*B_0*V_z.                       \tag{3}
+\]
+This follows from \(\mu_z*V_z=\delta_1\); \(2A_0(g)\) vanishes on a giant. The new labels are actual ordered \(g_1,g_2,T_1\) with \(g=g_1g_2T_1\). All original role tests on \(g\) are retained as tests on the actual product. The two new signed coefficients and the genuine \(V_z(T_1)\) have exactly the signs of (3).
+
+In the short-short branch, if the larger expanded list is still ineligible, the new unsigned \(T_1\) is a giant. Otherwise all three labels replacing \(g\) would be small (the two short signed labels are at most \(L_0\), with equality eligible), and their sum \(>U\) would contradict the proved total-small-angle bound. In the long-long branch each signed child has angle \(>L_0\). If \(\log_N g\le2U\), its smaller child is eligible. This pays all smaller-arm long-long branches, and all wider-arm long-long branches when two giants were present. The only further case is the wider arm originally having a single signed giant: if its first long-long expansion remains ineligible, then the two new signed children are both \(>U_{\mathrm{wide}}\), with no other giant. Reopen either one in fixed role order again by (3). That child has angle \(<.335400<2U_{\mathrm{wide}}\), so a second long-long branch is eligible and an ineligible short-short branch has an actual unsigned giant. This ends every branch after at most one smaller-arm and two wider-arm reopenings.
+
+The untouched original label assertion is valid even in the two-giant case. If no signed label is reopened both original \(B\)'s are intact. If two original giants are signed, choose one, and a second reopening cannot occur. If the unique original giant is signed, the other original \(B>N^\xi\) is never touched, because only a child of that same giant can be reopened. Expanded leaves are literal signed arithmetic identities; an original \(d,e\) summand is not counted as belonging to multiple branches in addition to those signed identities.
+
+## 3. The remaining actual four-free sector
+
+After the finite priority has removed every leaf with a real eligible group on either arm, both arms have an actual **unsigned** giant. Name their selected original/new numerical variables \(\tau,\sigma\). Freeze all their other actual list labels, with genuine products \(K,B\). Then the remaining equation is
+\[
+ n=K\tau u,\qquad m=B\sigma v,\qquad n+m=N,\qquad
+ \log_N(KB)< L_0+.574000-U_{\mathrm{wide}}=.448650.          \tag{4}
+\]
+The smaller-arm complement has total angle \(<L_0\) since its giant is unique. The wider-arm complement is allowed to contain a **second giant**, signed or unsigned, and its total is bounded by the original .574 minus the chosen unsigned giant's true angle \(>U_{\mathrm{wide}}\). This is the reason (4) does not rely on a false single-giant convention on the wider arm. Both selected unsigned giants, and the original two genuinely unsigned \(u,v\), have fixed positive-power scales.
+
+Use [the physical crossed-cusp four-free half-level theorem, §2](https://github.com/MakiseKurisu816/goldbach-research/blob/21190cfd9ebd1ab42ce55d57c7fcd974094537c0/papers/gpt-zl-original-four-free-cross-cusp-hecke-product-mean-half-20261229/README.md), with its exact rough memberships/zero factors as in the [previous pure \(BB\) application, §1](https://github.com/MakiseKurisu816/goldbach-research/commit/d41514a1cd23d7baf622f7d70f5827467e21320c). Every new frozen label and every true non-target rough trial is a target unit; the two opposite actual target memberships and complete one-unit auxiliary sum on the left are unchanged. The true non-giant nonzero error is at most \(N^{-.025675+\mathrm{soft}}\) relative to its actual divisor volume by (4), and the direct giant branch and one-zero modes retain the strict true scales. The actual rough widths and sparse genuine square contacts are paid exactly by that proof, using absolute fixed divisor powers before restoring the signed principal. Small trial contacts are never discarded as if already rough.
+
+All original giant/reopening/priority selectors involving a remaining free \(\tau\) or \(\sigma\) become finite interval bands on its **own** selected free slot after freezing the other true labels; the old pair-cap constants were fixed in the original bin. This includes gates on a reopened original parent, whose actual product is affine in its descendant logs. The opposite arm's reflected selectors use only its own list. The original complementary \(u,v\) enter through the smooth original score and real radial weight; the genuine smaller-left free orientation and opposite direct/dual split are the ones actually used by the pinned theorem. At fixed true shorter left free variable, an endpoint on the other left free slot is an endpoint in the original real radial variable. For a small positive \(\nu\), a relative \(N^{-\nu}\) smoothing collar on a giant slot at a true endpoint \(T_0\) has, at fixed \(K\), the raw bound
+\[
+ \sum_{\tau\ \mathrm{in\ collar}}\#\{u:K\tau u\asymp N\}
+ \ll \frac{N}{K}\left(N^{-\nu}+T_0^{-1}\right);
+\]
+the same reflected estimate holds and every live \(T_0\gg N^{.238600-\mathrm{soft}}\). This follows directly by summing actual integer multiples. Actual frozen divisor harmonics and opposite multiplicity cost only soft powers, and the true principal has its corresponding reciprocal-volume collar. Thus the hard original free interval bands can be restored in the principal before its signed return; one never inserts large-frequency arithmetic phases into them.
+
+Finally select an untouched original small-arm \(BB\) label \(b>N^\xi\). In either true shorter-left orientation freeze that shorter free numerical variable \(w\), its actual individual trial, every left label other than \(b\), and the genuine radial position. Freeze the opposite shorter coordinate in the direct branch, or use both opposite free coordinates as the ordinary two-dimensional zero integral in the spectral branch. After genuine auxiliary-unit restoration the actual modulus is \(q=q_0b\); its two zero weights are respectively \(1/q\) with the true opposite shorter-unit test, or \(\varphi(q)/q^2\). If \(w=u\), the original \(\tau\) varies proportionally to \(1/b\) at fixed radial position. If \(w=\tau\), the original \(u\) varies proportionally to \(1/b\). Consequently every exact old or new priority and original bin condition is again log-affine in this returned \(b\), while the actual giant/shorter comparisons and log weight have bounded log variation. Its signed factor is \(\mu_z(b)/b\) with the same true large-prime blockers and, in the spectral zero, its ordinary extra totient local factors. The complete positive-power signed reciprocal return from the pinned pure \(BB\) proof applies in both actual zero branches separately; all remaining numerics and integrals have fixed log-power harmonic cost. This pays the final signed principal without equating the two genuinely different densities.
+
+Together with the exact original small-pair union, the eligible numerical strands and the finite signed identities (3), this exhausts the literal summands in (1), not only terms in one giant subevent. The new wings can be adjoined to the complete old lower square by their distinct original bins, without using any intersection estimate between two overlapping selected arithmetic masks.
