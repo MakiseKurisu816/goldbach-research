@@ -1,0 +1,11 @@
+"use strict";
+// All inputs are independently reproduced by the four directed companions.
+const qUp=1125272365066582062856642n;
+const tab=[29398625564227106555701n,67180787244545312n,53094217917317983563800n,77002098095108306883n,4447041786287906028102n];
+const rank2=29398574261375232649095n,hi=8163444130780352829108n;
+const low=tab.slice(1).reduce((s,t)=>s+t,rank2),I=low+hi;
+const up=(x,d)=>(x+d-1n)/d;
+const sw=up(3391366285n*I*1000000n,1000000000n),K=qUp*1000000n+sw;
+const out=[low,I,sw,K].map(String);
+if(out.join(",")!=="87016903243863475093192,95180347374643827922300,322791421080955341899029819656,1448063786147537404755671819656")throw Error("complete price");
+console.log(JSON.stringify(out));
