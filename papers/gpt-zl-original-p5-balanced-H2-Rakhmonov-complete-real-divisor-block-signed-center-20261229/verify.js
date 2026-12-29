@@ -1,0 +1,12 @@
+"use strict";
+const E=1000000n,Q=10n**24n,h=346000n,H=353000n,D0=500100n,D1=507300n,A=162000n,B=169000n,s=3n*B-D0;
+const Qn=4000000n-7n*H-2700n,Qd=9n*E,R=h-100n;
+if(2n*H-500000n>=9n*(500000n-H)||Qn-9n*B<=4500n||R-(D1-A)<500n)throw Error("literal Rakh two group margins");
+if(!(2n*B<D0&&4n*A>D1&&3n*B<D1&&s>0n&&s<B-A))throw Error("actual three-mark support");
+const z=E/2n-h,H2n=E**5n-20n*z**3n*E**2n+48n*z**5n;
+const Pn=3n*D0*s*s+s**3n,Pd=36n*B**3n;
+const In=4n*(H-h)*H2n,Id=E**6n;
+const num=Pn*In,den=Pd*Id;
+if(num*100000000n<=1076n*den)throw Error("strict genuine negative coefficient");
+const out={QgapNum:String(Qn-9n*B),QgapDen:String(Qd),Rgap:String(R-(D1-A)),psiAbsFloor:String(Pn*Q/Pd),I_lower:String(In*Q/Id),netNegativeMagnitudeFloor:String(num*Q/den)};
+console.log(JSON.stringify(out));
