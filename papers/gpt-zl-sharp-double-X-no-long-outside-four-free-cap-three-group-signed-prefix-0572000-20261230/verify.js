@@ -1,0 +1,15 @@
+"use strict";
+const D=1000000n,eps=20n,rad=500n,soft=100n;
+const l=[195000n,155000n,300000n,350000n],r=[180000n,190000n,202000n];
+const [q1,q3,q2]=r.map(x=>x+rad+soft);
+const aL=l[0]-rad-soft,aH=l[0]+rad+soft;
+const walls=[aL-eps-q1,D-8n*eps-2n*aH-q2-2n*q3,32n*(2n*D-15n*eps-aH-q1-5n*q2-2n*q3)-7n*D,32n*(2n*D-15n*eps)-46n*aH-32n*q1-146n*q2-78n*q3];
+const cb=(x,m)=>{if(!x)throw Error(m)};
+cb(walls.every(x=>x>0n),"all actual three-group walls");
+const freeL=D-r.reduce((a,b)=>a+b+rad,0n),freeH=D-r.reduce((a,b)=>a+b-rad,0n);
+cb(freeL===426500n&&freeH===429500n&&freeH+soft<430000n,"true numerical free exponent");
+const frozenLo=l[0]+l[1]+r[0]+r[1]-4n*rad;
+cb(frozenLo===718000n&&frozenLo>498000n,"actual disjoint complement");
+cb(l[0]+rad<200000n&&l[1]+rad<200000n&&r.slice(0,2).every(x=>x+rad<200000n),"real A0 intervals");
+cb(l.slice(2).every(x=>x+rad<430000n)&&r[2]+rad<430000n,"both no-long");
+console.log(JSON.stringify({aL,aH,q1,q2,q3,walls,freeL,freeH,frozenLo},(k,v)=>typeof v==="bigint"?v.toString():v));
