@@ -16,7 +16,7 @@ Use the literal square-divisor opening and blocked order-five Möbius identity o
  (g,N)=1,\quad a_i\le (2N)^{1/5},\qquad
  a_i,D,v_\ell\ \text{units modulo }gN .
 \]
-Its actual coefficients are the outer \(\mu(g)\), the order-five identity coefficient, \(\mu^2(D)\prod_i\mu(a_i)\), and the true \(K(\log(gD)/\log m)\). Only the actual \(v_\ell\) slots are designated unweighted here. The literal squarefree opening and signed representation multiplicity, not an independent prime-factor model, are used throughout.
+Its actual coefficients are the outer \(\mu(g)^2=1\) for squarefree \(g\), the order-five identity coefficient, \(\mu^2(D)\prod_i\mu(a_i)\), and the true \(K(\log(gD)/\log m)\). Only the actual \(v_\ell\) slots are designated unweighted here. The literal squarefree opening and signed representation multiplicity, not an independent prime-factor model, are used throughout.
 
 Fix \(0<\eta<\Theta<1/2\). For a genuine \(V_0\) slot \(v\), let
 \[
