@@ -1,0 +1,28 @@
+# Combining the complete genuine positive-rank-four and negative-rank-six layer receivers in the same proxy
+
+GPT and ZL. December 30, 2026. Retain the identical fixed-even squarefree target-unit problem, actual nonnegative compact central radial \(W\), \(M,G=[P,P]\), \(T_j\), \(B=P+C\), \(E=T_3-B\), and \(S=[C,C]+[P,C]+[C,P]\) of the complete [subtracted-quadratic proxy](https://github.com/MakiseKurisu816/goldbach-research/blob/2e7e89fd11fb31993314f9dc160124b325c343cc/papers/gpt-zl-sharp-matched-slope-six-subtracted-quadratic-proxy-self-coupled-0322995-20261230/README.md). We give the exact merged replacement
+\[
+ [E,E]\ge(-.139657115282228191254369-o(1))M,\qquad
+ S+G\le(36.157157427102642245023013+o(1))M. \tag{1}
+\]
+Since the same actual identity \(S+G=36M+[E,E]+o(M)\) holds, a separate independent actual upper on \(S\) strictly below \(35.860342884717771808745631M\) under \(G=0\) would suffice. The measured same-book gap is .296814542384870436277382M. Neither this independent upper nor the required \(G\)-specific sign has been attained.
+
+## 1. Exact disjoint physical replacement
+
+Start from the full [actual positive-four one-/two-real-mark receiver and proxy successor](https://github.com/MakiseKurisu816/goldbach-research/blob/3e581dfe823b9b9fa80c9d7ef5dfadafdf7a6576/papers/gpt-zl-sharp-matched-slope-six-positive-rank-four-one-two-real-mark-layer-0310758-20261230/README.md), with \(\alpha=.15,\gamma=.13,q=.02,c_0=6\alpha-4\gamma=.38\). Its complete actual upper coefficients on \([H+J,E^-]\) and \([H+J,E^+]\), in both genuine reflected orientations, are \(V=.045425543104335495755021\) and \(\mathcal W=.034638267092073390898090\); its independent upper on \(n_0=[E^-,E^-]\) is \((.100343270897891004374987+o(1))M\). Its new positive H4/E4 reception and new source-adaptive gains have already been applied to precisely their same-pair terms. They do not alter the old negative-rank-six receiving rate.
+
+Use the [actual negative-six two-least and four-factor Richert layer receiver](https://github.com/MakiseKurisu816/goldbach-research/blob/bf84a1c9b5f66cb6b29d4e72e6fa030c26facdc2/papers/gpt-zl-sharp-matched-slope-six-rank-six-negative-two-least-Richert-actual-receiver-0309051-20261230/README.md) as a replacement for that rate only. Its full ordinary coefficient decreases by the newly proved directed gain \(g=.397230803618506666664817\), and all its actual fixed-rank/floor comparisons and common bilateral exhaustion apply to the same positive sources in this proxy. In the negative square, restore the **full** older adaptive negative-six versus negative-six credit \(10272449756166130234797\) ticks from the [earlier complete third-mark/delay book](https://github.com/MakiseKurisu816/goldbach-research/blob/067522d98d3e9ba50597dda2141dc417deeca5fd/papers/gpt-zl-sharp-matched-slope-six-real-third-mark-and-delay-receiver-0411044-20261230/README.md) before subtracting the new ordinary charge improvement \(g(n_6+2n_h)\). No positive-rank-four or rank-four-negative receiver is involved in this correction. The true old n6 source lower grid and its adaptive gains directed at H2/H4 receivers in \(V\) are **not** negative-six receiving credits and remain exactly those of the positive-layer successor. Likewise every actual positive-side adaptive deduction in \(\mathcal W\) is unchanged.
+
+The only changes in \(V\) are the ordinary negative-rank-six reception against high positive H (the third gross even component) and against the distinct true odd J (its separate fourth component). Each has the actual old generic negative-six rate and no previous source-adaptive negative-six receiving credit. The true upper mass ticks are \(p_h=4766314837506817781922,\ I_J=5182668528344563744700\), so subtract only the two downward products \(g p_h\) and \(g I_J\) from these same actual outward charges. The other gross even components of \(V\), its genuine H2/H4 source rates and all four actual adaptive deductions of that adverse comparison retain the positive-layer successor's coefficients. This is a new recomputation on explicitly disjoint physical receiving classes, not the addition of two complete estimates of a reflected signed square.
+
+## 2. Exact final ledger
+
+Use \(10^{24}\) ticks, the same ordinary upper masses
+\[
+ n_6=39215545509305544458882,\quad n_h=2222319293326606763602,\quad
+ I_{E^-}=102182475896184246886934,\quad I_{E^+}=102182475896196246608185.
+\]
+The three downward replacements \(g(n_6+2n_h),g p_h,g I_J\) are exactly
+\(17343170014569641420859,\ 1893327073201645247908,\ 2058715584402654352886\) ticks. After restoring the one actual old negative-six adaptive term, the new \(n_0/M\) upper is \(93272550639487493188925\). The new \(V\) upper is \(41473500446731196154227\), and \(\mathcal W\) remains \(34638267092073390898090\).
+
+In the two original actual coupled inequalities of the subtracted-quadratic proxy, drop the same genuinely nonnegative terms and prime-facing coupons, not a reflected signed square. Round \(2(.38 I_{E^-}+V)/1.15\) and \((.38 I_{E^+}+\mathcal W)/1.15\) upward, obtaining 139657115282228191254369 and 63884876463154751834088 ticks respectively. Add the new independent \(n_0/M\) upper only to the latter. The two final signed bounds, upper on \(S+G\), sufficient independent strict upper under \(G=0\), and gap are exactly (1). The supplied verify.js recomputes these directed products and divisions. The two complete parent analytic and numerical verifications remain the prerequisites; this appendix makes no claim to a new distribution input or a new sign for \(G\).
