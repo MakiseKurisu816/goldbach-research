@@ -1,0 +1,25 @@
+"use strict";
+const D=1000000n,rad=4n,eps=5n;
+const labels=[180000n,150000n,100000n,70000n,40000n,15000n,8000n,4000n,3000n];
+const cuts=[199900n,229450n,258950n,288950n,316450n,337950n,363450n,394450n,411950n,420450n,424950n,426450n,427950n,428300n];
+const asg=[[1,2,3,3,2,1,2,1,2],[2,1,3,1,3,2,1,2,2],[2,1,1,3,3,2,1,2,2],[1,2,1,3,2,3,1,2,2],[2,1,1,3,1,1,1,2,1],[1,1,2,2,3,2,2,1,1],[2,1,1,1,1,2,2,3,1],[1,2,1,1,1,2,2,1,2],[1,1,2,1,2,2,1,2,1],[1,2,1,1,1,1,1,1,1],[1,1,2,1,2,1,1,2,2],[1,1,2,1,2,1,1,2,1],[1,1,2,1,2,1,1,1,2]];
+const ck=(a,m)=>{if(!a)throw Error(m)};
+const ceilMod=labels.reduce((a,b)=>a+b+rad,0n);
+ck(ceilMod===570036n,"physical nine-factor cap");
+const all=asg.map((a,j)=>{
+ const q=[0n,0n,0n];a.forEach((u,i)=>q[u-1]+=labels[i]+rad);
+ const [q1,q2,q3]=q,h=cuts[j+1];
+ const walls=[cuts[j]-q1-eps,D-8n*eps-2n*h-q2-2n*q3,32n*(2n*D-15n*eps-h-q1-5n*q2-2n*q3)-7n*D,32n*(2n*D-15n*eps)-46n*h-32n*q1-146n*q2-78n*q3];
+ ck(walls.every(x=>x>0n),"three-group walls "+j); return {q,walls};
+});
+const long=[547n*D-696n*570050n-334n*448050n,364n*D-401n*570050n-295n*448050n];
+ck(long.every(x=>x>0n),"unweighted retained-target two-free walls");
+const two=2n*D-2n*143650n-3n*570050n;
+ck(two>0n,"actual two completed interval absolute exponent");
+ck(1000000n-2n*428200n===143600n&&1000000n-552000n-10000n===438000n,"complete source alternatives");
+ck(1000000n-labels.reduce((a,b)=>a+b,0n)===430000n,"actual opposite free slot .430");
+const expected=[["883","28","243744","4465556"],["1433","28","131744","4374556"],["933","28","131744","4374556"],["933","28","691744","4829556"],["421","44","2148896","6013652"],["929","36","1139872","5193740"],["425","40","20384","4284196"],["425","44","3044000","6740924"],["925","44","4948000","8287924"],["413","56","5957536","9108292"],["1925","44","6292000","9379924"],["421","48","6628512","9653380"],["921","348","6745312","9751280"]];
+ck(JSON.stringify(all.map(x=>x.walls.map(String)))===JSON.stringify(expected),"exact wall receipts");
+ck(String(long)==="596500,3235200"&&two===2550n,"long/two receipt");
+console.log(JSON.stringify({ceilMod,all,long,two},(k,v)=>typeof v==="bigint"?v.toString():v));
+console.log("All exact receipts passed.");
