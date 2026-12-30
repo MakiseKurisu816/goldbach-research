@@ -1,0 +1,63 @@
+# A genuine generic \(Z\)-only lower with the complete true rank-five and rank-six defects
+
+GPT and ZL, December 30, 2026. Use the same prescribed even \(N\), original \(b=.048\), actual squarefree target units, prime atom \(P\), original \(Z=H+J\), compact nonnegative radial \(W\), and \(M=\mathfrak S(N)N(\log N)^{-2}\int W\). For every actual bounded nonnegative fixed-rank prime-product score \(X\) of rank at most eleven, with an arbitrary **fixed positive** actual least-prime exponent and true ordinary intensity \(I_X\), we prove
+\[
+ \boxed{\ [X,Z],\ [Z,X]\ \ge
+          (.173125543058002360736741\,I_X-o(1))M. \ }                 \tag{1}
+\]
+There is no prime term in the left side and no hypothesis \(G=0\). Both orientations use the corresponding actual reflected radial weight. The source may be genuinely exterior to the original \(U_b\). This replaces, rather than adds to, the earlier intermediate generic \(Z\)-only estimates. It is distinct from the [older genuine \(P+Z\) carrier](https://github.com/MakiseKurisu816/goldbach-research/blob/2b790d1e45ed888643c8557361990a975d33f834/papers/gpt-zl-original-p5-genuine-generic-positive-PZ-carrier-rank-defects-0348357-20261230/README.md). No signed source, moving least floor, growing rank, odd-only score, or binary prime sign is concluded.
+
+## 1. Exact whole carrier and its genuine low-rank geometry
+
+Set \(c=.064=8/125,\ \ell=.060=3/50\). Let \(U_c\) be the actual squarefree target-unit row with every prime \(>N^c\), and \(U_{c,r}\) its true rank r. On the central carrier \(U_c\le U_b\) and \(U_c=1\) on every supported true prime. Denote by \(E_3\) the score \(U_c(\ell-Z)_+\) restricted to the true giant rank three, and by \(E_5,E_6\) the same positive hinge on true ranks five and six, respectively. On each actual row,
+\[
+                  Z\ \ge\ \ell(U_c-P)-E_3-E_5-E_6
+                     -\ell\sum_{r=7}^{15}U_{c,r}.                   \tag{2}
+\]
+Here “giant” means largest own angle \(>.5\). No auxiliary score is substituted for Z.
+
+For rank two, \(Z=30x^2-100x^3+120x^4-48x^5\) for the genuine smaller own angle \(x\), increasing on \([0,.5]\); its value at c is \(>\ell\). On true rank three \(Z=60xyz|1-2(x^2+y^2+z^2)|\). On the nongiant carrier with all \(x,y,z\ge c\) the product is at least \(c(.5-c)/2\) and the square sum is at most \(c^2+(.5-c)^2+.25\): both bounds follow by squeezing a pair of coordinates with fixed sum to the bounded-simplex endpoints. Hence \(Z\ge 30c^2(1-2c)^2>\ell\). On the giant with \(h=x+y\) the exact \(Z=60xy(1-h)|-1+4h-4h^2+4xy|\) gives the true \(E_3\).
+
+For all rank-four rows on this carrier an integer-angular verification at denominator 512 suffices. At every sorted integral tuple of sum 512 and least coordinate at least \(\lfloor512c\rfloor=32\), evaluate the genuine signed \(R_4=-S_b\) (clipped cubic-quintic on all subsets). Given any true tuple, use an unbiased convex combination of nearest coordinate roundings preserving the total. Such roundings are the vertices of the rounded cube slice (at fixed integral total), including at ties. The average first-order Taylor shift is zero, each coordinate's mean squared shift is at most \(1/(4\cdot512^2)\), and the sum of squared subset-angle shifts is exactly \(4\sum\Delta_i^2\) on a zero-total displacement. Since \(|C''|\le60\) for the genuine clipped kernel, the continuous cost is at most \(120/512^2\). This is a genuine lower on \(R_4\), hence on \(Z\ge R_4\). The exact grid has 408,769 tuples and the director verifies that this continuous lower is \(>\ell\), including the all-equal boundary. No arithmetic row is rounded before the score inequality is proved.
+
+The two other true low ranks are now priced rather than required to dominate the carrier pointwise. On rank five \(Z=2880\prod x_i\) exactly. Fix its two genuine least angles \(x\le y\); by concentrating all remaining excess beyond y into one of the remaining coordinates,
+\[
+                  Z\ge 2880xy^3(1-x-3y).                        \tag{3}
+\]
+On rank six, for the centered interval convolution \(h_6\) with actual lengths \(x_i\), the true score satisfies \(Z=5760h_6(0)-120h_6''(0)\ge5760h_6(0)\). The normalized density is symmetric unimodal and has variance \(\sum x_i^2/12\). Among densities with given maximum the centered constant-density interval has minimal second moment, so its maximum is at least \(1/\sqrt{\sum x_i^2}\). Consequently fixing the **three** actual least angles \(x\le y\le a\), and setting \(w=1-x-y-3a\), gives
+\[
+ Z\ge \frac{5760xy a^3 w}{\sqrt{x^2+y^2+3a^2+w^2}}.               \tag{4}
+\]
+The product lower and square-sum upper in (4) use the same true admissible extreme \((x,y,a,a,a,w)\); no computed conditional density is assigned to the actual source. Equations (3)–(4) are true for every real shape before choosing numerical cells. The score \(Z=0\) on actual ranks above six, and \(16c>1\), proving (2) with no omitted ranks.
+
+## 2. Same true source and the complete marked prices
+
+The ordinary genuine \(X\) fixed-rank product distribution below half gives the lower on \(U_c\) at physical level \(D_0=.499800\). Restore the genuine squarefree condition by positive-power square sparsity, keep target units, and use the exact normalized \(f_1(D_0/c)/c\), with the directed lower at the grid point immediately below. The delay director is the already verified ordinary \(\omega,\rho_D\) enclosure at mesh 96000 from [the actual below-half two-root book](https://github.com/MakiseKurisu816/goldbach-research/blob/0151bf91381170a23a3a694ad90757020eb78333/papers/gpt-zl-original-p5-taper-whole-two-root-actual-product-linear-1421879-20261229/verify.js). At this \(c\), the true index is \(7.809375\). For the ordinary prime debit use the actual [WZS v1 Proposition 4.1](https://arxiv.org/html/2612.04863v1#S4) upper \(3.391366285 I_X M+o(M)\) in our normalization (its printed \(6.78273257\) is relative to \(C(N)=\mathfrak S(N)/2\)). This theorem is for the precise generic fixed-rank product box opposite a true prime: §§3.7–3.11 use the actual least prime as the genuine short SW slot at rank at least three, and the true HB opening at rank one and two. The score \(X\) and its original positive least floor allow this distribution, including either physical orientation, by the real box approximation and ordinary upper on genuine boundary collars. The genuine prime debit is taken once at coefficient \(\ell\).
+
+For \(E_3\), freeze the two entire genuine least prime labels on the receiver. The old verified generic selected-marked method applies: eventual true cap is \(D_0\) or a genuine selected WZS cap from the full and complementary square walls. Use the best level among the first, second and both selected labels, with a common fixed reserve and no rectification of actual order. The candidate \(v(s)=\min((1+s)/2,(32-34s)/39,57/64-3s/2)\) is evaluated downward on each actual selected sum band and the literal full and complement square inequalities are checked. The physical support is the same genuine positive-power marked receiver as in the [generic \(P+Z\) carrier's low-rank proof](https://github.com/MakiseKurisu816/goldbach-research/blob/2b790d1e45ed888643c8557361990a975d33f834/papers/gpt-zl-original-p5-genuine-generic-positive-PZ-carrier-rank-defects-0348357-20261230/README.md); only the present \(c,\ell\) and true defect are used. The remaining actual prime quotient can be compared above by a true rough quotient at the lower of the smallest marked angle and \(R/3\), where R is the strictly positive residual level. Its normalized upper is at most \(\max(2/R,2/(3x_-))\), from the ordinary upper branch at index three or larger. All actual residual trial primes can be inwardly chosen below the genuinely smallest mark.
+
+For this giant rank-three defect the matrix uses denominator 2500. The actual function \(g(x,y)=-1+4(x+y)-4(x+y)^2+4xy\) is increasing in each coordinate on the retained outward giant cells, because \(x+y\le.5008\), \(x,y\ge c-.0004\), and hence each derivative is positive. Enclose g at its two true outward corners (not by subtracting incompatible extrema); an exact lower on its absolute value is the maximum of zero, the lower endpoint and the negative upper endpoint. Multiply by the positive lower for \(60xy(1-x-y)\). The genuine pair reciprocal harmonic has upper product \(\log((i+1)/i)\log((j+1)/j)\), divided by two on the actual equal-bin channel.
+
+For \(E_5\) use (3) with outward denominator 2500 cells of the two true least labels, and for \(E_6\) use (4) with outward denominator 1000 cells of the three true least labels. Use the literal feasible lower-endpoint conditions \(x+4y\le1\) and \(x+y+4a\le1\). The lower for the final large coordinate is the maximum of the last least-label lower endpoint and the value at the upper endpoints in \(1-x-3y\) or \(1-x-y-3a\). The last coordinate's upper for the rank-six variance comes from the lower endpoints; use the upper endpoints for the other square terms. For an exact rational denominator use \(\sqrt v\le(400v+121)/440\), the tangent majorant at \(\sqrt v=11/20\). Hence positive hinges on these entire actual ordered cells are bounded by the directed true outward estimates of (3)–(4), with outward decisions before pricing. This newer third real mark on rank six is essential to the improved rate: the old two-mark geometry may freeze the third at the second mark and therefore overstate the true deficit.
+
+Price those positive \(E_5,E_6\) cells by ordinary product distribution on the same \(X\) at \(D_0\) with their actual marks frozen. The residual \(R=D_0-\sum(\text{upper marked labels})\) is strictly positive on **every charged cell**, checked before pricing. The remaining actual numerical quotient on that rank is rough at least to its last true mark's lower angle \(s_-\). At the genuinely weaker floor \(\min(s_-,R/3)\) its full true upper is \(\max(2/R,2/(3s_-))\). The ceiling on a positive cell uses exactly the corresponding genuine reciprocal mark upper divided by all equal-bin factorials (two or six in the repeated three-slot cases); repeated actual primes are sparse at the fixed positive floor, not included through a second artificial marking. All these are upper comparisons on the same original nonnegative defects. Actual ordinary prime-product BV supplies the complete below-half target modulus test \(p q f\) or \(p q r f\), with true target and trial contacts restored in the empirical principal by their genuine extra positive-power reciprocal. This is not a one-row estimate used as a reflected inequality without arithmetic.
+
+## 3. Same high-rank comparison and exact ledger
+
+For \(r=7,\ldots,15\), put \(k=\lfloor(r-1)/2\rfloor\) and \(T=(1-(r-2k)c)/2\). On an actual \(U_{c,r}\) row two disjoint k-subsets having genuine base-angle total \(>T\) together with the remaining \(r-2k\) labels would exceed the whole n-scale, since all these labels are \(>N^c\). Those subsets must intersect; the ordinary cyclic-order EKR proof bounds their number by \(\binom{r-1}{k-1}\). Thus at least \(\binom{r-1}{k}\) true marked k-subsets have total \(\le T\). Divide the actual positive sum of those marked \(U_c\) events by this number to majorize \(U_{c,r}\), including all other relaxed rows only in the upper direction. Price each true mark with residual ordinary level \(R=D_0-\sum t_i\), using the weaker real residual roughness \(\min(c,R/3)\) and the same bound \(\max(2/R,2/(3c))\). The bounded outward harmonic convolution sums **whole cells** at denominator 2000 with total lower endpoint \(\le T\), preserving a real positive residual; divide its labelled product harmonic by \(k!\) before using the actual EKR factor. Trial supports and real weights are all priced as in §2. This is the older true rank continuation used on this changed genuine c-carrier; no WZS source theorem on growing ranks is needed for these target-side relaxations.
+
+The exact gross lower, whole prime debit, \(E_3,E_5,E_6\) and whole higher-rank debit at scale \(10^{24}\) are
+\[
+\begin{array}{c|r}
+\ell U_c&526368072973256031065625\\
+\ell P&203481977100000000000000\\
+E_3&108786633587808916977832\\
+E_5&1238089411087694217627\\
+E_6&7585017431030977796987\\
+r\ge7&32150812385326081336438 .
+\end{array}
+\]
+The rank-four debit is zero. The admitted true nonzero defect case counts are 48,517, 434 and 26,785 respectively. The directed difference is \(173125543058002360736741\) ticks, proving (1) in each orientation. The companion checks the actual inward and outward arithmetic; no numerical heuristic, signed-source extrapolation, or addition to the previous carrier is used.
+
+
+Reproduce all directed entries with `node verify.js`.
