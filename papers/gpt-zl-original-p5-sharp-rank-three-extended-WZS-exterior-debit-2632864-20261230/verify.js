@@ -1,0 +1,15 @@
+"use strict";
+const S=10n**24n, R=(a,b=1n)=>[a,b];
+const add=([a,b],[c,d])=>[a*d+c*b,b*d];
+const sub=(a,[c,d])=>add(a,[-c,d]);
+const mul=([a,b],[c,d])=>[a*c,b*d];
+const ceil=([a,b])=>(a*S+b-1n)/b;
+const native=1792743755436079263303356n, Ie=R(139097680521841816753867n,S);
+const Qp=R(3809192926498283360909527n,S),Kchi=R(4083491212297941024557450n,S);
+const selected=R(18674988866319437723970052n,10n*S);
+const combined=R(4020000000000000000n,S);
+const high=mul(R(156n,100n),R(1301840794428403588543n,S));
+const K=sub(add(add(Qp,Kchi),combined),selected);
+const ext=add(mul(K,Ie),high);
+const cum=native+ceil(ext), D2=1109661019084973006403275n;
+console.log([ceil(K),ceil(ext),cum,cum-D2].map(String).join(" "));
