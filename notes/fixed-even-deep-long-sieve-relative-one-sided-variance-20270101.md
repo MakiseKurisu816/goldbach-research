@@ -124,6 +124,24 @@ Even the dyad-uniform upper in (UP-LIT) can be weakened. Let j range over the O(
 \]
 It suffices to bound the fixed-N weighted sum of literal upper excesses, each divided by R_j, by o(sigma² N/L²), or by k(gamma) sigma² N/L²+o with k(gamma)→0. The diagonal and mixed/BB errors remain negligible when summed this way, and the summed positive frontier error is O(e^-cu/gamma/gamma) sigma² N/L², since X_j H_j²/(R_j L)=N/L³. This is still a one-sided global condition at each fixed N; averaging over even N is not enough. It allows cancellation of excess between dyads, because the corresponding variance sum is nonnegative after the exact mixed/model subtractions. There is no need to posit an arbitrary-mask pointwise tuple theorem.
 
-## 5. Scope and next target
+
+## 5. Unconditional critical-scale bound and a counterexample anomaly
+
+The new variance is at least bounded unconditionally at the correct *order*, rather than at the old unsieved scale. Indeed, for distinct r,s perform the same ordinary dimension-at-most-three positive sieve as in Section 3 with d=1, simultaneously excluding actual output-prime divisors to N^kappa and x divisors up to y=N^gamma. This gives the true literal theta-theta weighted count at most C_kappa X J^lit_rs plus a power error. The positive frontier estimate upgrades it to C'_kappa X J^lit_rs for the U_y-weighted count. The proven mixed and model major subtraction and diagonal bounds therefore give
+\[
+ 0\le V_y(b)\ll_{\delta,\epsilon,u,\gamma} \sigma^2 XH^2/L
+\]
+for every fixed admissible gamma, unconditionally and on every fixed N. In particular the variance of the sum of E over actual rough x has the same order upper. This is a real saving of the factor L/log Z over the generic two-output upper at only the polylogarithmic x sieve. The unknown constant is not small enough to infer Goldbach; the underlying one-sided excess has not been shown to tend to zero.
+
+The exact reduction gives a useful conditional tolerance and contrapositive. Fix the cutoff f, I of length iota N, and delta,epsilon with the absolute omissions less than, say, 1/10 after normalizing by U=sigma|I|. Let C_* be a bound depending only on these fixed data for the total Cauchy estimate of Section 4, after normalizing the bounded slope weights. It is independent of gamma because U_y=1 on the actual long support. The ordinary divisor/model reduction then bounds
+\[
+ |1-F_1|\le 1/10+
+ C_*\left(\frac{L^2}{\sigma^2 N}\sum_j V_{y,j}/R_j\right)^{1/2}+o(1).
+\]
+For example, an upper bound of (1/(10 C_*))² on the parenthesized ratio yields F_1≥0.8 eventually. A fixed small relative weighted upper excess on U_y (with constant depending on gamma and the fixed geometry) also suffices, not necessarily an asymptotic upper. For the literal condition choose gamma fixed sufficiently small that the frontier gap is below half of this tolerance; a fixed positive remaining tolerance for the global literal excess then suffices. This assertion is about a quantitative sufficient condition and supplies no proof of that bound.
+
+Conversely if F_1=0 on a sequence of large even N, the parenthesized ratio has a strictly positive lower bound, for one of the actual three weight families and their retained dyads. Choose gamma sufficiently small, once and for all, so the total positive frontier gap is below half this bound. By the exact mixed/model and diagonal calculations, on every such N there is a genuine positive weighted literal increasing-pair upper excess, summed over these dyads with 1/R_j, of order at least c sigma² N/L², c>0. In particular some actual dyad and weight has upper excess ≥c' sigma² XH²/L. Thus any large strong Goldbach counterexample forces an explicitly located covariance anomaly of this pre-sifted prime-pair family. Neither this contrapositive nor the unconditional order bound excludes that anomaly.
+
+## 6. Scope and next target
 
 The actual hard-power rough x here is a *positive restriction*, not a substitution of rough indicators for true prime factors. The two outputs remain true theta-weighted primes, and their upper excess over the exact restricted local main is the only missing input. The proof avoids an unproved uniform error for long divisor functions and uses only standard positive sieve and ordinary BV for the mixed/model calculations. It removes the extra inverse-logarithm precision of the earlier target by changing the long-variable measure. No known near-Hardy–Littlewood average with precisely this fixed common intercept, actual slope weights, and hard pre-sifted long variable has been supplied; the conditional upper remains open. No general Goldbach proof or priority claim.
