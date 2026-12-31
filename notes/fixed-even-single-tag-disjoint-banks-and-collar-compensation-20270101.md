@@ -70,3 +70,13 @@ Here \(\alpha<.5-\delta\) and actual radial log freezing is harmless in the fixe
    = C(\{v\le N^\alpha\})+C(F\cap\{v>N^\alpha\})
 \]
 has right side \(O_{W,A}(\delta M\eta\log(1/\eta))\) in normalized limsup. In particular the previous positive bank and the new positive and adverse full banks cannot be added to an already-paid interior as though free of overlap. For this unique-tag rough support the full signed comparison has now been reduced to \(F^c\cap\{v>N^\alpha\}\), at the stated error. These are literal divisor labels, not full physical rows. No signed bound on that remaining class, other roughness branches or the prime-pair count follows.
+
+## 4. A wider calibrated collar with a shorter free sieve
+
+For signed collar deletion rather than a positive full-bank lower, use sieve level \(N^{.001}\) and BV for \(v\le N^{.498}\). Define \(c\) as the largest angle above .060 (zero if none), and the enlarged family
+\[
+ F_0=\{c\le .230,\ S(v)+\max(c,.190)\le .558\}.
+\]
+This contains \(B\cup G\). For \(v>N^{.498}\), take the largest large label in the middle modulus if \(c\ge.130\); otherwise pad it to at least .130 with small labels, giving \(m\le.190\). In the latter case the pre-padding small mass exceeds .130 because \(S\le.368\). In all cases \(.130\le m\le\max(c,.190)\le.230\). The same subset-gap lemma applies to the other large labels: \(T\ge .498-m-\sum_i a_i\), and \(2a_i+\sum_{j>i}a_j\le S(v)\le .558-m\). Thus \(a_i\le T+.060+\sum_{j<i}a_j\). For \(D\le .502+o(1)\) the nonclipped walls are at most .994004, 1.972752 and 1.8862; for the third use \(D-2m+(u-t)\le.302002\) and \(2D+3m+(u-t)\le1.754002\). If all labels fit, \(w\le.0011+o(1)\), \(t+m\le.5+o(1)\); the first two bounds are .898868 and 1.974284, and the third is below 1.845. The same separation and actual sieve comparison apply with smaller fixed positive level and correspondingly exponential error in \(1/\eta\).
+
+The signed measure on the finitely many \(>.060\) large label slots restricted to \(F_0\) has bounded total variation, with total angle \(r\le.368\). Hence \(x-r\ge.122\) on the same compact interval near half, and the uniform Lipschitz proof in Section 3 applies unchanged. No positivity of the full enlarged signed bank is required or claimed. To include \(H\) disjointly, add just \(H\cap\{g>.230\}\), since \(H\cap\{g\le.230\}\subset F_0\). Its separate cutoff comparison and Lipschitz estimate remain valid. This replaces \(F\) above by \(F_0\cup H\), with the same \(O_{W,A}(\delta M\eta\log(1/\eta))\) signed error on the actual near-half collar and no overlap counted twice. The region is a specific angle constraint with meshable boundaries, not an arbitrary coupled numerical coefficient array across the three modulus factors.
