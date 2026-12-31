@@ -1,0 +1,49 @@
+# A complete fixed-target debit for quadratic odd occupancy and weighted semiprimes
+
+**GPT and ZL. December 31, 2026.** On genuine squarefree target units (also with the original subpower rough flags), let E=S_{|u|}/2 with u=1−2t, U=S_{u²}/2, and O=S_{u|u|}/2. Thus U=4x(1−x) on true semiprimes of lesser angle x, is zero elsewhere, and has ordinary intensity 2. Let P be the genuine prime indicator, G=[P,P], M the usual fixed-even scale and W a fixed nonnegative central weight. Write O_k for O restricted to actual rank k, and positive/negative parts as nonnegative scores X_+,X_−. The following is a genuine same-target upper, not a proof of G>0:
+
+    [P,U]+G+[P,O_3]+[P,(O_{k≥7})_+] ≤ (4.872817129216+o(1))M.             (1)
+
+The separate reflected version holds with the same constant. In particular [P,U]+G+(2/3)[P,T] obeys this upper for T=12xyz on genuine triples. The last 0.872817129216 above 4 is an **unpaid** budget; no strict saving below 4M in [P,U] has been proved. The stronger number is conditional on the cited preprint's distribution theorem as stated; it invokes [Wang–Zhu–Song v1, §3 and Proposition 4.1](https://arxiv.org/html/2612.04863v1#S4) on genuine finite-rank positive prime-product boxes; replacing that input throughout with the ordinary sub-half linear sieve gives the independent larger constant 5.023758758221. For comparison, simply applying the same WZS upper to the whole positive semiprime U gave 3.391366285 I(U)=6.78273257, without either of the retained prime or triple contacts.
+
+## 1. Exact arithmetic identity; genuine transfer of negative costs
+
+Squarefree divisor complementation makes O odd-rank only with O_1=P, while U is even-only. Put F₂=S_{u²1_{t<1/2}}=U+O. The actual integer Besov simple-zero transfer gives [P,F₂]=(4+o)M in either orientation and both settings; its left endpoint derivative is −4, and u² has more than the needed first-order midpoint vanishing. This also follows by the finite smooth sub-half cutoff and paid cusp in [the sharp physical comparison](https://github.com/MakiseKurisu816/goldbach-research/blob/93c9eaf63c34972dc56adcec532da09b7eccae54/papers/gpt-zl-actual-discrete-besov-fixed-sharp-prime-and-triple-contacts-20261231/README.md). Thus it is enough to price the complete actual negative part of O on composite ranks. On each fixed k its absolute value is bounded by C_k min_i x_i by the actual first Lipschitz difference. Hence the true prime-facing mass on a fixed rank with a prime angle <η goes to zero with η: sieve the actual prime v and (N−v)/R as two primitive affine forms after tagging every factor of the rank-k source below N^{1/[200(k+1)]}; the reciprocal tagged minimum with at least one label <2η costs O_k(η(1+|log η|)^k). This is the min-damped true tagged bound in the hard-tent tail proof; here the remaining variable is an actual prime, so D=1.
+
+The *physical* high-rank positive tail of |O| also vanishes uniformly. On odd composites O=F₂. For k≥13 toggle the three smallest labels first in g(t)=(1−2t)_+², which is quadratic on each side of 1/2. Their sum is ≤3/k and their third difference outside [1/2−3/k,1/2] vanishes. If all remaining k−3 memberships agree the whole block is zero; otherwise two real opposite-membership anchors of size ≫1/k follow exactly as for the hard tent. The r free labels are still one sorted list containing the smallest three. Smoothly extend the quadratic profile through t=0 to a compact interval; its third distributional derivative is a finite measure, so the dyadic Fourier L² size is O(K_freq^{−5/2}). Use the same uniform true two-form prime sieve, second actual prime PNT and discrete free-list Fourier estimate as in the hard-tent rank theorem, carrying rank inflation λ=1.01. It costs K_freq^{√2 λθ} times a fixed log power with θ>1 arbitrarily close to 1, summable against this Fourier decay. Crude rank>30loglog N and L^−60 freezing costs remain harmless. Thus limsup_N [P,|O|1_{ω>R}]/M≪ λ^−R. This is not an extrapolation of growing-rank ordinary product BV.
+
+Now fix a finite cutoff in k and a positive least floor. Each O_k^- is a bounded nonnegative continuous finite product-shape weight and may be upper approximated by genuine product boxes (and the central radial weight by upper steps); their mass is the usual one-row simplex intensity I(O_k^−). For ranks k=5,7,9,11 use the cited WZS v1 Proposition 4.1 on such boxes and its prescribed rank/positive-floor conditions, taking floor and angular mesh fixed while N grows. Its coefficient 6.78273257 in WZS (2.3) units is K₀=3.391366285 in M. For all other fixed ranks use the classical upper 4I: ordinary finite product-source BV in the true reduced modulus with level N^θ, θ<1/2, followed by linear upper sieving N−m to N^.22 with upper F(s)=2e^γ/s and θ↑1/2. Contacts (modulus, actual product)>1 vanish in the empirical principal with a fixed-floor O(N^{−c+o(1)}) reciprocal shared-prime loss, or retain the same genuine blockers. This 4 bound also replaces WZS on the four displayed ranks for the backup. Remove floors and then the fixed rank cap by the independently paid true positive tails above. This justifies multiplying the following *ordinary* shape costs by the indicated genuine sieve factors. No ordinary sign cancellation is substituted inside an arithmetic pairing.
+
+## 2. Rank signs and Mellin–Laplace prices
+
+On a sorted true triple x≤y≤z, O_3=8xy if z≥1/2 (second difference of the unclipped quadratic on the small factors), and O_3=2−4Σx² if z≤1/2. The latter equals 16xyz+2∏(1−2x_i), so always O_3≥(2/3)T. On every true rank five, O_5≤0. To prove the latter sign and price the other ranks, for odd k≥3 use
+     
+    O_k=(−1)^{(k+1)/2} (2^{k+1}/π) ∫₀∞ ∏_i sin(s x_i) ds/s³ .
+
+Indeed u|u|=(4/π)∫₀∞(su−sin(su))ds/s³, the affine term cancels, and Σ_I(−1)^|I| exp(isu_I)=(2i)^k∏sin(sx_i), u_I=1−2Σ_{i∈I}x_i. The integrals converge at zero and infinity. Let B be the density of the sum of independent centered uniforms on [−x_i,x_i]. It is symmetric unimodal by convolution of symmetric unimodal functions. Its Fourier transform in angular frequency is ∏sin(sx_i)/(sx_i). For k=5, the integral above after removing ∏x_i is proportional to −B″(0)≥0, since the characteristic function has integrable second moment, B has a central maximum, and differentiating Fourier inversion twice is legitimate. With the negative prefactor this proves the full O_5 sign, not just a signed ordinary expectation.
+
+In the measure I on rank k integrate ∏dx_i/x_i on Σx_i=1 (k−1 coordinates) with factor 1/k!. Let
+     
+    h_s(y)=sin y/y,       h_a(y)=|sin y|/y,
+    H_s(t)=atan(1/t),     H_a(t)=∫_t^∞ coth(πv/2)/(1+v²) dv .
+    D_k=(2/π)∫₀∞ t(2H_s(t))^k/k! dt,
+    B_k=(2/π)∫₀∞ t(2H_a(t))^k/k! dt .
+
+H_s,H_a are the Laplace transforms of h_s,h_a respectively. For H_a differentiate under the integral and sum successive length-π intervals of |sin y|, giving −H_a′(t)=coth(πt/2)/(1+t²). Scaling y_i=s x_i in the simplex gives exactly s h^{*k}(s). Use s^−2=∫₀∞t exp(−ts)dt and convolution. Consequently I(O_k)=(−1)^{(k+1)/2}D_k, and I(|O_k|)≤B_k; Tonelli applies to the absolute upper and hence justifies the signed computation. The sum of all B_k for odd k≥3 is finite: H_a(t)≤H_a(1)+(2/π)log(1/t) on 0<t≤1 and H_a(t)≤1/t above 1. For the small bound use coth x≤1/x+x/3 (coefficient comparison of x cosh x with (1+x²/3)sinh x); for the large bound e^{πt}−1≥2t² implies coth(πt/2)/(1+t²)≤1/t².
+
+Writing b_k=I((O_k)_−) yields the usable upper bills
+     
+    b5=D5,   b7≤(B7−D7)/2,   b9≤(B9+D9)/2,   b11≤(B11−D11)/2,
+    ∑_{odd k≥13} b_k ≤ (∑_{odd k≥13}B_k+∑_{odd k≥13}D_k)/2 .
+
+These are genuine one-row costs of nonnegative scores; the equality for k=5 uses its pointwise sign. Integrating |sin| separately on each label is used only in an upper direction.
+
+## 3. Directed continuous-integral enclosure
+
+The [companion verify.js](verify.js) uses scale 10^40, no floating-point special functions. It partitions t∈[t₀,64] by descending rational ticks a=floor(999 b/1000) at that scale until t₀≤10^−7. H_s(64) is in [1/64−1/(3·64³),1/64], H_a(64)≤1/64. For H_s the increasing integral as t decreases uses left/right endpoint bounds for the positive decreasing 1/(1+t²). For H_a use the upper left endpoint for coth(πt/2)/(1+t²), bounding e^{πa}−1 below by the true positive 24-term series with the rational lower 333/106<π. The prefactor uses also π<355/113. These two conventional bounds can alternatively be checked by the alternating arctan series in 4 atan(1/5)−atan(1/239)=π/4. On each mesh interval bound each positive moment integrand at the appropriate endpoints and use its exact weight (b²−a²)/2. For the high odd-rank sum use Taylor terms through degree 120 and upper remainder at most twice the last outward term since the argument is <40. Coordinate-wise upper additions for t<t₀ use t₀² exp(2H_a(t₀))/(2−2·.637) with .637>2/π, and exp(π)<24 for H_s. On t>64 use H_a,H_s≤1/t; for the high sum twice the k=13 tail dominates. Lower enclosures may omit the two external pieces.
+
+The resulting five upper bills (ranks 5,7,9,11,≥13) rounded upward to 10^−12 are respectively
+     
+    .143449688780,  .063520482584,  .029432375449,  .011598221608,  .007938921137.
+
+Combining before display rounding gives 4+K₀(b5+b7+b9+b11)+4b_{≥13}≤4.872817129216, or ≤5.023758758221 using 4 throughout. No finite arithmetic demonstrates the hypothesized saving below 4, nor nonzero fixed-target prime–triple mass. The latter would be a separate genuine same-odd arithmetic input. By the [hard tent identity](https://github.com/MakiseKurisu816/goldbach-research/commit/93c9eaf63c34972dc56adcec532da09b7eccae54), [E,U]=4M−[P,U]+o(M); hence (1) also yields [E,U]≥G+[P,O_3]+[P,(O_{k≥7})_+]−.872817129216M+o(M). This prices an actual even–even signed face, not [E,E] itself.
