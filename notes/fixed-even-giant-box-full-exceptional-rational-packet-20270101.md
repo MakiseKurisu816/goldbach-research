@@ -124,3 +124,40 @@ The possible contribution is adverse only when \(\chi_*(-1)c_f(N)<0\) and the ra
  \ll_C (\log\log N)^2/\varphi(f/(f,N)).
 \]
 Consequently a missing conductor part growing faster than every power of \(L\) is negligible to arbitrary logarithmic precision; also \((1-\lambda)L\) above a sufficiently large fixed multiple of \(\log L\) makes the pole negligible. Neither restriction is asserted for all even targets. This completes an explicit evaluation of the full native giant-box rational packet rather than deleting an exceptional condition without proof. The high-conductor parity balance and complementary minor arcs remain unestimated. No proof of strong Goldbach or unconditional global lower bound is claimed.
+
+## 5. Sharper capacity of the exceptional term on the true native scale
+
+The artificial factor \(L^{O(1)}\) in the bound on \(K_N\) can be eliminated at a much shorter length. Let \(X=\exp(K\sqrt L\log L)\) with fixed sufficiently large \(K=K(C)\). Apply the same primitive theorem to the actual rough target-unit sum \(\sum_{n\le X}\mu(n)\chi_*(n)1_{P^-(n)>z,(n,N)=1}\). The exact blocker at \(ND=N\) and cutoff \(w\le\sqrt X\) give
+\[
+ \frac{X^\lambda H_N}{\lambda L'(\lambda,\chi_*)}+o(X/\sqrt L).
+\]
+Indeed the retained free endpoints of scales \(X/w\ge\sqrt X\) meet the theorem's inequalities for \(Q_0\); its error saving is an arbitrarily large inverse-log power by taking \(K\) large. The tilted blocker tails at exponents \(1-1/\sqrt L\) and \(\lambda-1/\sqrt L\) likewise lose only polynomial powers of \(L\) and gain \(L^{-K/2}\). On the other hand the absolute actual sum is at most the number of \(z\)-rough integers \(\le X\), namely \((e^{-\gamma}+o(1))X/\sqrt L\). For this upper estimate, truncate elementary inclusion-exclusion at \(20\log L+O(1)\); its rounding cost is \(z^{20\log L+O(1)}=o(X/\sqrt L)\) for large \(K\), and the Euler tail is an arbitrary inverse-log power. It follows that
+\[
+ \sqrt L\,|H_N/L'|\le(e^{-\gamma}+o(1))X^{1-\lambda},
+ \qquad
+ K_N\le(e^{-2\gamma}+o(1))N
+       \exp(-(1-\lambda)(L-2\log X)).
+\]
+The genuine native unsigned occurrence scale, by the [actual elementary CRT sieve](../papers/gpt-zl-actual-two-giant-cofactor-banks-total-variation-native-20261231/README.md), equals
+\[
+ A_N=(e^{-4\gamma}+o(1))\mathfrak S(N)N\left(\int V_1(x)V_2(1-x)dx\right)
+                      \left(\int v_1\right)\left(\int v_2\right)
+\]
+with positive overlap. This same unsigned scale holds for the complete Möbius sign used here, since each occurrence is a genuine squarefree row. The integral of \(G_1G_2(1-\cdot)\) is \((1+o(1))\) times the integral product on this scale.
+
+In the off-target part of \(T_N\), keep only even-rank positive terms to bound it from above. With \(s_0=\pi^2/24\), their absolute Euler sum is at most \(\cosh(s_0+o(1))\) by the elementary symmetric-sum bound \(s^k/k!\). The ordinary singular-series off-target product is at least \(\exp(-4s_0/3)\) since \(1/(p-1)^2\le1/4\) for odd \(p\). At a conductor prime \(p\), the ratio of the factor \(f c_f(N)/\varphi(f)^2\) to the corresponding singular local factor is of absolute size 1 when \(p\mid N\) (odd \(p\)), and \(1/(p-2)\) when \(p\nmid N\) (odd \(p\)); the even part has magnitude at most 1 by the primitive real conductor restriction and the Ramanujan formula. Thus the absolute exceptional main term relative to \(A_N\) is at most
+\[
+ (1.89+o(1))\exp(-(2-o(1))(1-\lambda)L)
+       \prod_{\substack{p\mid f,\ p\nmid N\\p\ \mathrm{odd}}}(p-2)^{-1}.
+\]
+Here \(\cosh(s_0)e^{4s_0/3}<1.89\). In particular the exception is \(o(A_N)\) whenever \((1-\lambda)L\to\infty\), and a single missing conductor prime \(p\ge5\) leaves at most \((.63+o(1))A_N\). This is a relative **unsigned occurrence scale** estimate, not an \(o(\mathfrak S(N)N/L^2)\) estimate.
+
+For an exception with \(f\le e^{C\sqrt L}\) and \((1-\lambda)L=O(1)\), there is a more exact statement if we enlarge the denominator cutoff once to \(Q'=e^{(C+1)\sqrt L}\), applying the proposition with that fixed exponent. The same exception lies in the enlarged exceptional region, and \(Q'/f\ge z\). At this new cutoff the Euler sum \(T_N\) extends to infinity with error \(O(e^{-c\sqrt L})\): take a Rankin exponent \(1/10\); the on-target product with tilted factors \(p^{1/10}/(p-1)\) is at most \(\exp(O(L^{1/5}))\) by splitting \(p\le L^2\) and \(p>L^2\); the off-target tilted product remains uniformly bounded since \(\lambda=1-O(1/L)\). The discarded tail is therefore exponentially small. The extra modification to off-target local weights above \(z\) also has total \(O(e^{-c\sqrt L})\). Hence
+\[
+ T_N=(1+O(e^{-c\sqrt L}))\prod_{p\nmid f}(1+c_p(N)/(p-1)^2).
+\]
+The signed arithmetic main coefficient relative to \(\mathfrak S(N)\) is now exactly, up to \(1+O(e^{-c\sqrt L})\),
+\[
+ \chi_*(-1)\epsilon_2(f,N)\prod_{\substack{p\mid f,\ p\nmid N\\p\ \mathrm{odd}}}\frac{-1}{p-2}.
+\]
+Here \(\epsilon_2=1\) if the 2-part of \(f\) divides \(N\), \(-1\) if \(v_2(N)=v_2(f)-1\), and zero otherwise; take \(\epsilon_2=1\) if \(2\nmid f\). Its modulus is at most \(1+o(1)\). Combining with the true short-scale bound on \(K_N\), saturation of the adverse unsigned scale within the enlarged rational packet is possible only for \((1-\lambda)L=o(1)\), no missing odd conductor prime \(\ge5\), and an adverse sign. This is a precise exceptional-sector limitation; it does not control the complementary minor arcs, whose full size at a fixed target is still unknown.
