@@ -110,3 +110,18 @@ Since these are actual nonnegative weights \(2\log_n q=1+2(\log_n q-.5)\), the f
     -e^{-2\gamma}\log(1+2\varepsilon_1)\log(1+2\varepsilon_2)\right|=0.}
 \]
 Only fixed positive admissible widths are used before the outer limit; endpoints at zero carry no mass by the cumulative formula (or one first bounds a small collar then lets its width tend to zero). This is a true joint factor distribution on actual rough composites at a fixed even target and a short-polynomial representation of the giant-prime flag. It does not regard the remaining cofactors as primes or claim that a positive prime-pair count follows.
+
+
+## 5. Single-limit native and subexponential rough floors
+
+The last two true giant-factor laws also hold with a moving floor \(z=e^{A\sqrt L}\), \(\eta=\log z/L\), or \(z=e^{(\log L)^3}\), at the same strict BC numerical level slack. Indeed ordinary PNT gives the prime reciprocal cumulative measure on \([\eta,1]\) with uniform error \(E\ll\exp(-c\sqrt{\log z})\) from \(dt/t\). Convolution expansion of the signed or unsigned rough Euler measures telescopes in cumulative norm with loss at most a fixed power of \(\eta^{-1}\): the total positive Euler mass is \(O(1/\eta)\), and replacing a local factor by its convolution exponential costs \(O(p^{-2})\) in variation. Repeated numerical labels and cross/target contacts similarly cost \(O(\eta^{-C}/z)\) at the principal. Each actual angular chart kernel in an individual variable has bounded variation (fixed linear cutoff inequalities and bounded affine ramp), so iterating this cumulative-norm comparison costs only \(\eta^{-C}E\), negligible to every fixed log precision for both these choices of \(z\). The same argument applies to the extra unsigned divisor mark \(A\) and to the moving collar inequalities: all nontrivial boundary variables have continuous limiting angular mass, and the finitely many unit atoms are treated exactly. Actual squareful rows of count \(O(N/z)\) with divisor-power weights are paid by Cauchy and ordinary fixed divisor moments, a negligible absolute error here.
+
+Freeze radial denominator \(L+\log(n/N)\) on a smooth radial mesh \(L^{-B}\), not the entire central support at once. Slips in the angular cutoffs have width \(O(L^{-B-1})\); the ensuing positive harmonic strip bounds are at most \(\eta^{-C}(L^{-B-1}+E)\), and the actual positive CRT comparison pays them with strict spare BC exponent. Mesh derivatives and dyadic count cost fixed log powers, which the strict power saving absorbs. Use a fixed small power rough sieve within the BC slack (sifting parameter proportional to \(1/\eta\)); its relative fundamental-lemma error beats all polynomial losses and the required normalizations. Thus the actual harmonic main from Sections 3–4 is uniform at both specified floors, and there is no interchange of unproved limits.
+
+In particular at \(z=e^{A\sqrt L}\) and fixed admissible \(\varepsilon_i>0\) the true unweighted giant-factor joint count is
+\[
+ \left(\frac{e^{-2\gamma}}{A^2}+o(1)\right)
+ \frac{N\mathfrak S(N)\int W}{L}
+ \log(1+2\varepsilon_1)\log(1+2\varepsilon_2).
+\]
+At \(z=e^{(\log L)^3}\) its scale is \(N\mathfrak S(N)\int W/(\log z)^2\) with the corresponding coefficient \(e^{-2\gamma}\) times the two logarithms. For fixed \(K_i\) in the narrowing angular collars \(\varepsilon_i=K_i\eta\), the same computation yields \((4e^{-2\gamma}K_1K_2+o(1))M\) at either floor. These are actual moving-floor fixed-target factor-pair asymptotics, still for composite carrier rows and not for genuine prime pairs.
