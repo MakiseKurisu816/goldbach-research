@@ -55,3 +55,18 @@ Combining with those errors gives
  +o_{\delta,K,U,H_0,W}(\mathfrak S(N)N).
 \]
 One may keep \(\delta,\kappa\) fixed and choose \(K,U,H_0\) sequentially. The remaining modes have both bounded residual conductor quotient and bounded absolute height, but may still have varying large original conductors, complex phases and unknown signs. The complementary smooth multiplier remains unpriced. This is a strict spectral reduction, not a positive lower bound or a proof of Goldbach.
+
+
+## 4. Consequences for the remaining character pairs and adverse branch
+
+For any fixed \(K,U,H_0\), a fixed finite set of Dirichlet \(L\)-functions of conductor \(\le U\) has no zeros in \(\beta\ge1-K/L,\ |\gamma|\le H_0\) for all sufficiently large \(N\), by nonvanishing on \(\Re s=1\), discreteness, and compactness. The trivial function has the separate ordinary main term, not a zero at its pole. Thus paired trivial–nontrivial terms vanish in the retained finite packet: the earlier product-conductor condition \(\operatorname{cond}(\chi\psi)\le U\) would force the nontrivial conductor to be \(\le U\). Apart from the ordinary–ordinary term, the remaining pairs have genuinely growing near-conjugate conductors.
+
+There is an independent conditional simplification in the very close real-zero case. Suppose a real exceptional zero \(\beta_*\) occurs for primitive conductor \(f_*\le Q=N^\kappa\), with \(b=(1-\beta_*)L\to0\). For any other primitive conductor \(f\le Q\), pass to the common modulus \(q=\operatorname{lcm}(f,f_*)\le N^{2\kappa}\). Induce the primitive characters; their extra Euler factors have no zeros near \(\Re s=1\). Since \(f_*\to\infty\), \(q>400000\) eventually, and \(b\to0\) places the exceptional zero inside the required exceptional zone. [Benli–Goel–Twiss–Zaman, arXiv:2410.06082v3, Corollary 1.1](https://arxiv.org/pdf/2410.06082v3#page=1) bounds every other zero of real part \(>1/2\) and \(|\gamma|\le T=\max(H_0,4)\) by
+\[
+ 1-\beta>
+ \frac{\log(1/[16(1-\beta_*)(10\log q+\log T+107)])}
+ {10\log q+\log T+107}.
+\]
+For large \(N\) the denominator is \(\le21\kappa L\). If \(16\cdot21\kappa b<e^{-21\kappa K}\), the bound ensures \((1-\beta)L>K\). Other zeros, including any nonreal zeros, then disappear from the retained bounded-height rectangle. This criterion holds eventually in the stipulated \(b\to0\) branch at fixed \(K,H_0\).
+
+Combining this with the finite product-conductor test, only ordinary–ordinary and exceptional–exceptional pair types survive that branch (the latter is retained only when the actual local coefficients and conductor quotient allow it). It is not valid to conclude the same in the complementary case where no very close real zero is present, nor does this bound control the complementary frequency range or the adverse branch on its potentially smaller \(bM\) scale.
