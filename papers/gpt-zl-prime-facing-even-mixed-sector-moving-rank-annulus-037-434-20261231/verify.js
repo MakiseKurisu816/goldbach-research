@@ -1,0 +1,6 @@
+"use strict";
+const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a;function Q(n,d=1n){n=BigInt(n);d=BigInt(d);if(d<0n){n=-n;d=-d}if(!d)throw Error("zero");let g=gcd(n,d);return[n/g,d/g]};
+const add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>Q(-a[0],a[1]),sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>Q(a[0]*b[1],a[1]*b[0]),pow=(a,n)=>Q(a[0]**BigInt(n),a[1]**BigInt(n)),gt=(a,b)=>a[0]*b[1]>b[0]*a[1];
+function K4(t){let A=[Q(2),mul(Q(2),t),mul(Q(15,2),pow(t,2)),mul(Q(80),pow(t,3)),div(mul(Q(800),pow(t,4)),sub(Q(4),mul(Q(2),t)))].reduce(add);return mul(div(mul(Q(2),pow(t,2)),pow(Q(49,100),2)),A)}
+function logBounds(t){if(!gt(t,Q(1)))throw Error("range");let z=div(sub(t,Q(1)),add(t,Q(1))),s=Q(0),v=z,z2=pow(z,2);for(let j=0;j<48;j++){s=add(s,div(v,Q(2*j+1)));v=mul(v,z2)}return[mul(Q(2),s),mul(Q(2),add(s,div(v,mul(Q(97),sub(Q(1),z2)))))]}
+for(const [t,c,cap,rate]of[[Q(37,200),Q(37,100),Q(967,1000),Q(566,100000)],[Q(199,100),Q(434,100),Q(20715000),Q(65,10000)]]){let logL=gt(t,Q(1))?logBounds(t)[0]:neg(logBounds(div(Q(1),t))[1]);let lower=add(sub(Q(1),mul(Q(2),t)),mul(c,logL));if(!gt(cap,K4(t))||!gt(lower,rate))throw Error("annulus");console.log("theta="+t.join("/")+"; c="+c.join("/")+"; 4K<"+cap.join("/")+"; exponent>"+rate.join("/"));}
