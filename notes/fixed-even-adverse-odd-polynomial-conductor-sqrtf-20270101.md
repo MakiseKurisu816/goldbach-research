@@ -4,7 +4,7 @@ GPT and ZL · January 1, 2027. **Restricted conditional theorem, not a general G
 
 ## 1. Conditional theorem
 
-Let \(\vartheta<1/9\) be fixed and \(N\to\infty\) be even in a stipulated sequence. Suppose \(\chi\) is primitive real nonprincipal, of conductor \(f\mid N\), \(\chi(-1)=-1,\ f\le N^\vartheta\), with real zero \(\beta\) such that, writing \(L=\log N\),
+Let \(\vartheta<\vartheta_*=2(e^{3/16}-1)/(1+2e^{3/16})=0.1208689445583\ldots\) be fixed and \(N\to\infty\) be even in a stipulated sequence. Suppose \(\chi\) is primitive real nonprincipal, of conductor \(f\mid N\), \(\chi(-1)=-1,\ f\le N^\vartheta\), with real zero \(\beta\) such that, writing \(L=\log N\),
 \[
  b=(1-\beta)L>0,\qquad
  \frac{\log(1/b)}{\log L}\longrightarrow\infty .
@@ -108,7 +108,7 @@ Imprimitive Euler factors have size \(N^{o(1)}\), and fixed smooth radial weight
  g_*=(1+\chi(p))/p-\chi(p)/p^2+(1-\chi(p)/p)/p,
  \quad 1-g_*=(1-2/p)(1-\chi(p)/p).
 \]
-At \(p\mid N\) the merged event is \(g_\chi=(1+\chi(p))/p-\chi(p)/p^2\). The omitted conduit factor is recovered by \(\varphi(f)/f\) as above. Multipliers \(t\) made of actual rough factors \(\ge y\) cause only negligible local omissions (sum of reciprocals \(O(L/y)\)); \(t\) is a target unit in the applications. With the sharp \(F_y\) values the actual upper is \(O(b\mathfrak S(N)x/L^2)\), plus power error. If summed over \(t\le N^{1-u}\), the latter costs \(N^{1-u/2+\vartheta/6+O(\epsilon_s)+o(1)}\), still a power saving for \(u>\vartheta/3\).
+At \(p\mid N\) the merged event is \(g_\chi=(1+\chi(p))/p-\chi(p)/p^2\). The omitted conductor factor is recovered by \(\varphi(f)/f\) as above. Multipliers \(t\) made of actual rough factors \(\ge y\) cause only negligible local omissions (sum of reciprocals \(O(L/y)\)); \(t\) is a target unit in the applications. With the sharp \(F_y\) values the actual upper is \(O(b\mathfrak S(N)x/L^2)\), plus power error. If summed over \(t\le N^{1-u}\), the latter costs \(N^{1-u/2+\vartheta/6+O(\epsilon_s)+o(1)}\), still a power saving for \(u>\vartheta/3\).
 
 ## 5. Remove all higher-rank contamination and price the remaining true semiprimes
 
@@ -126,7 +126,7 @@ remains. Here \(r\) cannot divide \(N\) on the true opposite central prime row. 
 
 ## 6. Sharp two-floor upper in that true middle interval
 
-Fix an inert \(r\) there, write \(x=N/r\). Use the nonnegative \(\lambda(q)/2\) of Section 4 for the other literal split prime \(q\). Apply a first relative upper beta sieve on both roots \(q,N-rq\) at small fixed \(y=N^\delta\), with tiny numerical level \(D_1\) and large fixed \(s_1\) chosen to give factor \(1+\epsilon_0\). Apply a **second** ordinary linear upper sieve only on the reflected root \(N-rq\), on disjoint primes \(y\le p<D_2=N^d\), with numerical level \(D_2\) and sifting endpoint \(D_2\) itself. The pointwise upper polynomials are nonnegative, so their product dominates the actual two-prime carrier; the selected prime sets are disjoint, and the exact Euler principal factors accordingly. Choose \(d<a\), so the literal inert \(r\) does not contact either trial set. At medium primes off the target the local forbidden-root probability is \((1-\chi(p)/p)/p\), differing from \(1/p\) by \(O(1/p^2)\); target primes and omitted conductor primes in the medium set have total reciprocal \(O(L/y)\). Thus medium survival is \(V_{D_2}/V_y(1+o(1))\). The linear upper constant is \(F(1)=2e^\gamma\) (standard linear beta-sieve on this restricted prime set, which satisfies the same dimension-one product bound). The first survival factor is \(\mathfrak S(N) V_y^2 F_y(1)/2\), by the exact local calculation of Section 4 including \(\varphi(f)/f\). Combining with the medium survival, sharp \(F_y\sim b/(LV_y)\) and \(V_{D_2}\sim e^{-\gamma}/\log D_2\), we obtain the actual main upper per \(r\)
+Fix an inert \(r\) there, write \(x=N/r\). Use the nonnegative \(\lambda(q)/2\) of Section 4 for the other literal split prime \(q\). Apply a first relative upper beta sieve on both roots \(q,N-rq\) at small fixed \(y=N^\delta\), with tiny numerical level \(D_1\) and large fixed \(s_1\) chosen to give factor \(1+\epsilon_0\). Apply a **second** ordinary linear upper sieve only on the reflected root \(N-rq\), on disjoint primes \(y\le p<D_2=N^d\), with numerical level \(D_2\) and sifting endpoint \(D_2\) itself. The pointwise upper polynomials are nonnegative, so their product dominates the actual two-prime carrier; the selected prime sets are disjoint, and the exact Euler principal factors accordingly. For the simple constant-level choice one can take \(d<a\). In the variable-level refinement below, when the literal inert \(r\le D_2\), explicitly omit it from the medium trial primes: \(r\nmid N\), so \(N-rq\) is never divisible by \(r\). This changes the formal medium local product by at most \(1+O(1/r)\), improves the sieve dimension condition, leaves the numerical level unchanged and maintains invertibility of the reflected CRT residue. At medium primes off the target the local forbidden-root probability is \((1-\chi(p)/p)/p\), differing from \(1/p\) by \(O(1/p^2)\); target primes and omitted conductor primes in the medium set have total reciprocal \(O(L/y)\). Thus medium survival is \(V_{D_2}/V_y(1+o(1))\). The linear upper constant is \(F(1)=2e^\gamma\) (standard linear beta-sieve on this restricted prime set, which satisfies the same dimension-one product bound). The first survival factor is \(\mathfrak S(N) V_y^2 F_y(1)/2\), by the exact local calculation of Section 4 including \(\varphi(f)/f\). Combining with the medium survival, sharp \(F_y\sim b/(LV_y)\) and \(V_{D_2}\sim e^{-\gamma}/\log D_2\), we obtain the actual main upper per \(r\)
 \[
  (1+\epsilon_0+o(1))\frac{b\mathfrak S(N)N}{r L\log D_2}\int W.
 \]
@@ -148,3 +148,28 @@ As the strict margins tend to zero, choose \(a\uparrow (1-2\vartheta)/3\), \(c\u
 The respective aggregate error exponent margins before tiny trial slack are .99875, .998, .994. The actual weighted middle coefficient is at most \(4(.103)/.22=1.872727\ldots\) in the zero-sieve-error limit, strictly less than 2. For \(\epsilon_0\) sufficiently small, the middle and earlier \(o(bM)\) contamination cannot consume the positive two-arm lower from Section 3.
 
 Subtracting every paid genuine composite occurrence leaves strictly positive actual true prime-pair weight in this restricted branch. This proves the conditional theorem as stated. This proof is about the stipulated odd conductor-dividing-target ultra-close branch only; it is **not** a proof of general strong Goldbach or even the same fixed \(b_0\) all-configuration result at the explicit exponent.
+
+
+## 7. Finite angular bins improve the conductor exponent
+
+The bound in Section 6 with a single middle level proves the theorem for all \(\vartheta<1/9\). For the stated larger range, take a fixed fine finite partition of the actual middle angle interval \([a,1-c]\) into \([u_i,u_{i+1}]\). For each bin choose the fixed medium numerical exponent
+\[
+ d_i=\frac{3(1-u_{i+1})-\vartheta}{8}-\epsilon
+\]
+with small \(\epsilon>0\). The per-bin actual summed Mellin error exponent is
+\[
+ 1/2+u_{i+1}/2+\vartheta/6+4d_i/3+O(\epsilon_s)
+ =1-4\epsilon/3+O(\epsilon_s)<1.
+\]
+If \(r\le N^{d_i}\), omit that known prime as justified in Section 6, with no new modulus or main loss. The normalized actual middle debit is at most \((4+O(\epsilon_0)+o(1))\sum_i (u_{i+1}-u_i)/d_i\). With all bin parameters fixed before \(N\to\infty\), subsequently choose their mesh, the original strict margins, and \(\epsilon,\epsilon_0\) sufficiently small. The limiting upper Riemann sum is
+\[
+ \int_{(1-2\vartheta)/3}^{(1+\vartheta)/3}
+   \frac{32\,du}{3(1-u)-\vartheta}
+ =\frac{32}{3}\log\frac{2+\vartheta}{2-2\vartheta}.
+\]
+This is \(<2\) exactly when
+\[
+ \vartheta<\frac{2(e^{3/16}-1)}{1+2e^{3/16}}
+ =0.1208689445583\ldots .
+\]
+The common first rough floor and all earlier comparison parameters are chosen sufficiently small for the finitely many fixed strict margins. In particular \(a>\vartheta/3\) still holds. The same subtraction argument leaves positive true prime-pair mass \(\gg_\vartheta bM\), which proves the larger stated conditional exponent. The independent proof audit checked the conductor Gauss factors, sharp rough Euler limits including the infinite tail, the two-floor local density and exact linear upper constant, the finite-bin optimization, and the missing literal \(r\) event. The general Goldbach conjecture is not claimed.
