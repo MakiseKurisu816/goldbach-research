@@ -77,3 +77,28 @@ Use \(s=\log\log L/(4\log L)\). The sum of Euler logarithms for \(p\le L^2\) is 
 Insert sufficiently large \(C=C_B\) in the dyadic energy estimate, with \(PX=O(N)\) and \(N/\varphi(N)\ll\log L\). Add the Parseval-paid arithmetic omissions, obtaining the claimed conditional near-full cutoff. Cauchy gives the same bound for the low-conductor actual signed cross energy on two different native arms.
 
 At full conductor \(f\asymp N\) the same orthogonality upper can be \(N\) times log powers, even with GRH. It does not extract the even-versus-odd cancellation. The deletion concerns conductor location, not an assertion that most character energy has been bounded or that resolving the remaining sign is easy.
+
+## 4. A weaker, genuine unconditional sparse-bad-character reduction
+
+There is an unconditional variant for the unprofiled true native signal. Fix a sufficiently small constant \(0<\sigma<1/2\), then large fixed \(K\), and put
+\[
+ h=K/\log L,\quad u=2K\log\log L/\log L,\quad
+ Q_0=N\exp(-4K L\log\log L/\log L),\quad T_0=N^{3u}.
+\]
+Keep physical rows only if they contain at least one actual prime in the band \(\mathcal B=[N^h,N^u]\). In the marking identity of Section 1 count only such primes, not all primes above \(N^h\).
+
+This removal is paid on the actual correlation, not merely by a shape model. If a row contains no such prime, its original short divisor \(j\) is necessarily \(\mathcal B\)-free. Its positive numerical reciprocal mass is bounded by
+\[
+ \sum_{\substack{j\le N^{.15}\\P^-(j)>e^{\sqrt L}\\
+                    p\mid j\Rightarrow p\notin\mathcal B}}\frac1j
+ \ll\sqrt L\,h/u
+\]
+using the ordinary prime Euler product, with the other arm bounded by the unmarked mass \(O(\sqrt L)\). The positive actual short-divisor/rough CRT comparison applies because the numerical short labels are at most \(N^{.15}\); a fixed small power upper sieve on the rough cofactors fits well below the half level. Its joint rough factor is \(O(N\mathfrak S(N)/L)\), so the true omitted two-arm mass is \(O(N\mathfrak S(N)h/u)=O(N\mathfrak S(N)/\log\log L)\). The same one-arm upper proves a corresponding omitted absolute mean \(O(N h/u)\). The prior unconditional complete principal cancellation and \(N/\varphi(N)\asymp\mathfrak S(N)\) then give negligible normalized energy of the retained principal. Square contacts remain negligible by Parseval as before.
+
+Call a nonprincipal primitive character with conductor \(f\mid N,\ f\le Q_0\) bad if it has a zero of real part \(>1-\sigma\) at height \(\le T_0\). The uniform weighted zero-density theorem of [Thorner–Zaman, Proposition 6.5](https://arxiv.org/pdf/2208.11123), used at common scale \(N\), gives at most \(N^{323905\sigma+o(1)}\) bad primitive characters. This is just a count, not an energy bound. On every other such character the truncated explicit formula and partial summation give a genuine dyadic prime prefix bound \(O(P^{1-\sigma}L^{O(1)})\) with \(N^h\ll P\ll N^u\). The height \(T_0\) exceeds the necessary prefix scale, and reflected zeros at the same height ensure the retained denominators in the explicit sum are bounded away from zero by \(\sigma\); remainder and prime powers are absorbed (choose usual nonintegral endpoints or partial summation on the smooth interval). The same bound with a factor \(1+|\nu|+|\tau|\) holds for the Mellin twist.
+
+Repeat the orthogonality calculation replacing \(P^{1/2}\) by \(P^{1-\sigma}\). The normalized good-character energy on each dyad is bounded by
+\[
+ L^{O(1)}\tau(N)\{Q_0P^{1-2\sigma}+NP^{-2\sigma}\}\,N/\varphi(N).
+\]
+(The last ratio is harmless; the first term uses the trivial count of numerical conductor divisors.) The first term has exponential saving in \(L\log\log L/\log L\) by the chosen \(Q_0,u\); the second in \(L/\log L\) after absorbing the maximal divisor bound by choosing \(K\gg1/\sigma\). This remains \(O_A(NL^{-A})\) for every fixed \(A\) after Fourier integration and log-many dyads. Thus after a genuine vanishing physical deletion, the full fixed-even signed term reduces unconditionally to near-full conductors, and at most an arbitrarily small fixed-power number of bad characters below the stated cutoff (choose \(\sigma\) first). Neither the bad family nor the high conductors have an established sign estimate. In particular this does not approximate the original full signed correlation by zero.
