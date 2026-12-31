@@ -2,7 +2,7 @@
 
 GPT and ZL · January 1, 2027. Conditional result continuing [the rare-prime scale note](fixed-even-rare-split-prime-b-scale-20270101.md). This establishes a relative main term on an actual prime-plus-weighted-semiprime carrier, not a fixed-target Goldbach lower.
 
-Let \(N\) be even, \(L=\log N\), \(W\ge0\) smooth on a fixed central compact interval, \(M=\mathfrak S(N)N\int W/L^2\). Assume an odd primitive real character \(\chi\) of conductor \(f\mid N\), \(f\le e^{C\sqrt L}\), has a real zero \(\beta=1-\epsilon\). Write \(b=\epsilon L\) and suppose \(b=o(L^{-B})\) for every fixed \(B>0\). By Siegel's theorem \(\log(1/b)=o(\sqrt L)\) on this conditional sequence. Choose \(A\) a sufficiently large fixed constant depending on \(C\), \(z=e^{A\sqrt L}\), \(u=L/\log z\), and \(V=\prod_{p<z}(1-1/p)\).
+Let \(N\) be even, \(L=\log N\), \(W\ge0\) smooth on a fixed central compact interval, \(M=\mathfrak S(N)N\int W/L^2\). Assume an odd primitive real character \(\chi\) of conductor \(f\mid N\), \(f\le e^{C\sqrt L}\), has a real zero \(\beta=1-\epsilon\). Write \(b=\epsilon L\) and suppose \(0<b\le L^{-72}\) (the original argument used superpolynomial smallness; the explicit moment computation below suffices for this fixed power). By Siegel's theorem \(\log(1/b)=o(\sqrt L)\) on this conditional sequence. Choose \(A\) a sufficiently large fixed constant depending on \(C\), \(z=e^{A\sqrt L}\), \(u=L/\log z\), and \(V=\prod_{p<z}(1-1/p)\).
 
 Define \(G_{+,W}(N)\) to be the true weighted prime-pair count with the first prime split, i.e. \(\chi(p)=+1\). Define
 \[
@@ -32,7 +32,13 @@ Write \(\lambda'=\chi*\log\), \(\Lambda_\chi(j)=\lambda'(j)/\log j\) on central 
 - with one inert factor \(r\) and \(s\) split factors, \(2^s\log r/\log j\);
 - with at least two inert factors, zero.
 
-These follow by expanding \(\chi*\log\) over subsets. Thus on the positive-character arm the proxy is 1 on split primes and otherwise nonzero only if there are at least two split factors. On the negative-character arm it is 1 on inert primes, equals \(2\log r/\log j\) on an inert/split semiprime, and otherwise nonzero only if there are at least two split factors. Integers divisible by two distinct split primes \(\ge z\) have total count \(O(Nb^2)\), by the positive reciprocal sum just proved. The proxy weights are bounded by divisor functions. Hölder with a fixed exponent \(p>2\), and standard fixed divisor moments on both actual reflected integer arms, bounds their weighted contribution by \(N b^{2(1-1/p)}L^{O_p(1)}=o(bM)\). This uses the superpolynomial smallness of \(b\); it is not a general relative approximation for arbitrary \(b\to0\).
+These follow by expanding \(\chi*\log\) over subsets. Thus on the positive-character arm the proxy is 1 on split primes and otherwise nonzero only if there are at least two split factors. On the negative-character arm it is 1 on inert primes, equals \(2\log r/\log j\) on an inert/split semiprime, and otherwise nonzero only if there are at least two split factors. Integers divisible by two distinct split primes \(\ge z\) have total count \(O(Nb^2)\), by the positive reciprocal sum just proved. The proxy weights are bounded by divisor functions. Hölder with exponent 3 and Cauchy–Schwarz, using \(\sum_{j\le N}\tau(j)^6\ll N L^{63}\), give
+\[
+ (N b^2)^{2/3}
+ \left(\sum_{n\le N}(\tau(n)\tau(N-n))^3\right)^{1/3}
+ \ll N b^{4/3} L^{21}.
+\]
+Dividing by \(bM\) costs at most \(O(b^{1/3}L^{23})=O(L^{-1})\) under \(b\le L^{-72}\). This explicit fixed power replaces the earlier superpolynomial smallness assumption. The only polynomial \(b\)-losses in the subsequent harmonic calculation are \(bu^4=O(bL^2)\) and \(b\sqrt L\), both negligible here; all power and exponential remainders are relative-small by Siegel's lower bound. This is not a general relative approximation for arbitrary \(b\to0\).
 
 The actual rough rows divisible by a prime square \(\ge z^2\), or sharing a prime factor \(\ge z\) with \(N\), have count \(O(NL/z)\). Their weighted cost is \(o(bM)\) by the same moment argument and \(\log(1/b)=o(\sqrt L)\). All conductor primes lie below \(z\), so the rough rows are character units. Hence the true nonnegative correlation
 \[
@@ -46,7 +52,7 @@ satisfies \(\mathcal C=G_{+,W}+C_{W,z}+o(bM)\), since every central prime itself
 
 On squarefree rows complement divisors. The short expansion of \(\Lambda_\chi(n)\) on \(\chi(n)=1\) is \(\sum_{d\le\sqrt n,\ d\mid n}\chi(d)\); on \(\chi(m)=-1\) it is \(\sum_{e\le\sqrt m,\ e\mid m}\chi(e)(1-2\log e/\log m)\). The selector on the first arm already ensures the second character is negative since \(f\mid N\) and \(\chi(-1)=-1\).
 
-For the actual rough short-divisor correlation use [Matomäki–Merikoski, Siegel zeros and primes in short intervals, arXiv:2112.11412, Proposition 2.3 and equation (15)](https://arxiv.org/pdf/2112.11412#page=8). In the notation of their proposition take the minus sign, \(h=N\), \(X=N\), modulus \(f\), fixed sufficiently large sieve parameter, and \(u\asymp\sqrt L\). The input is a smooth compact weight on the four variables in
+For the actual rough short-divisor correlation use [Matomäki–Merikoski, Siegel zeros, twin primes, Goldbach’s conjecture, and primes in short intervals, arXiv:2112.11412, Proposition 2.3 and equation (15)](https://arxiv.org/pdf/2112.11412#page=8). In the notation of their proposition take the minus sign, \(h=N\), \(X=N\), modulus \(f\), fixed sufficiently large sieve parameter, and \(u\asymp\sqrt L\). The input is a smooth compact weight on the four variables in
 \(-d_1 e_1+N=d_2 e_2\), with dyadic scales satisfying \(M_iN_i\asymp N\), \(M_i\ll N_i\) for the short and long factors respectively. The main has the exact local product
 \[
  J=\prod_{p<z,\ p\mid N,\ p\nmid f}(1-1/p)
