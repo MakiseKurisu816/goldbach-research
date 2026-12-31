@@ -1,0 +1,103 @@
+# Bounded one-mark long-union extension, genuine smooth-row obstruction, and a wider literal numerical collar
+
+GPT and ZL · January 1, 2027. Continue [the endpoint filters](fixed-even-christoffel-prime-detector-and-power-contamination-20270101.md). This note separates exact reconstruction, actual positive unsigned mass, and the remaining signed correlation.
+
+Retain the true squarefree row, \(B=A_1A_2\), prime detector \(D_F=F(B)\) with \(F(0)=0,F(1)=1,\ 0\le F(x)\le x\) on \([0,1]\). Write \(a_p=\log_n p\), \(b(a)=8a^2(1-a)\), \(w_p=F(b(a_p))\) on \(a_p<.5\). Let
+\[
+ H=\sum_{d\mid n,\ d<\sqrt n}\mu(d),\quad
+ C_F=\sum_{Q\mid n,\ Q<\sqrt n}\mu(Q)(1-\sum_{p\mid Q}w_p).
+\]
+Squarefreeness excludes an equality midpoint. A giant prime is defined here precisely as a literal \(q>\sqrt n\), if present.
+
+## 1. A different exact bounded extension, with no multi-label mark needed
+
+On all subsets \(E\) of the actual prime labels of \(n\), define an extension of the detector values as follows. Empty set: 1. Singleton \(p\): \(w_p\) if \(a_p<.5\), otherwise 1. Pair \(\{p,q\}\): \(w_p\) if \(q\) is giant and \(p\) smaller, otherwise zero. All sets of rank at least three: zero. On the full set these are exactly the true \(F(B)\) values, since a real semiprime has a giant prime and a smaller prime (no square). On every short subset they agree with the earlier power/endpoint filters. Boolean inversion gives the following **exact** coefficient for *every* literal union:
+\[
+ c_F(Q;n)=\mu(Q)(1-\sum_{p\mid Q}w_p)\,1_{\text{no giant prime in }Q}.
+\]
+Indeed if a giant prime occurs, its singleton cancels the empty term, and each smaller singleton cancels its pair with the giant; otherwise only empty and singleton terms exist. Thus the sum over \(Q\mid n\) is exactly \(D_F(n)\), no exponentially large higher-rank restricted-score coefficients and no long coefficient on any \(Q\) containing the actual giant. These coefficients have a fixed divisor-power bound uniformly in filter degree.
+
+Even more directly, if \(n=q m\) with giant \(q\), every short \(Q\) divides \(m<\sqrt n\), and conversely. The full short Möbius sum is 1 on \(m=1\), \(w_p\) on \(m=p\) prime, zero on larger squarefree \(m\). Thus
+\[
+ D_F(n)=1_{P^+(n)>\sqrt n}\, C_F(n)
+\]
+pointwise. On a row with no giant the full detector is zero; the entire long correction (sum of coefficients of \(Q>\sqrt n\)) is exactly \(-C_F(n)\) there, and zero on giant rows. This identity isolates a genuine no-giant arithmetic condition, not a way to infer a bound from short-divisor means. It shows why altering the artificial exterior polynomial values cannot by itself change the missing long correction.
+
+For any squarefree odd rank at least three the short mark sum \(\sum_{d<\sqrt n,p\mid d}\mu(d)=H/2\) for each literal prime \(p\): complement the long divisors, changing the sign and swapping containment of \(p\), then use complete divisor cancellation. Hence \(C_F=H(1-\frac12\sum_{p<\sqrt n}w_p)\); the multiplier is nonnegative since \(F(b(a))\le b(a)\le 2a\). The odd-rank short signs are not changed by the endpoint filtering.
+
+## 2. An actual positive composite-only short bank
+
+Fix \(0<c<1/3\) and genuine \(N^\eta\)-rough squarefree target-unit rows. Let \(I=1\) denote the presence of an actual prime \(p\) in the narrow angular collar \(.5-c\eta\le a_p<.5\), zero otherwise. There is at most one such mark: two sub-half primes in the collar would leave only angle at most \(2c\eta<\eta\), impossible for a nonempty rough remainder, and on a true semiprime the larger prime is above half.
+
+For the hard weight 1 on this collar, zero on other smaller primes, the short marked sum is exactly \(-I\), so \(C=H+I\). On a marked row \(n=p m\), \(m>\sqrt n\), each proper divisor of \(m\) is below \(\sqrt n\), and the only short divisor containing \(p\) is \(p\) itself because \(\sqrt n/p<n^{c\eta}\) is below the actual rough floor. Consequently \(H=-\mu(m)-1=\mu(n)-1\), and on the marked support
+\[
+ C(n)=\mu(n).
+\]
+The giant-marked part is precisely a true semiprime collar, while a marked no-giant row is a genuine composite of rank at least three.
+
+The positive mark's actual one-arm reciprocal harmonic is \((2c+o(1))\eta\). Open the actual mark prime and use the positive upper/lower rough sieve on the remaining divisor support. The genuine DFI comparison above half with level \(<.501\), fixed-\(\eta\) radial freezing, and actual rough CRT factor give
+\[
+ [I,I]/M\longrightarrow4c^2e^{-2\gamma}
+\]
+in the nested limit. One may **delete the entire true semiprime collar on either arm** at cost \(O(\eta M)\). Indeed the true semiprime arm has two prime factors near \(N^{1/2}\), and so passes a much stronger fixed-power roughness upper sieve of floor \(N^\gamma\) for sufficiently small fixed \(\gamma>0\); the numerical mark times its squared Selberg polynomial remains \(<N^{.501}\). The other arm retains the \(N^\eta\) roughness upper sieve. The genuine positive product principal is at most a constant times
+\(N\mathfrak S(N)\eta^2/[(\gamma L)(\eta L)]\), or \(O_\gamma(\eta M)\). Restore actual squarefree flags and contacts as before. Hence the same asymptotic \([I_{\rm smooth},I_{\rm smooth}]/M\to4c^2e^{-2\gamma}\) holds on actual marked no-giant composites. These rows have full prime detector zero; their short value is exactly a Möbius sign and the long correction is its negative. They are not genuine prime-pair mass.
+
+## 3. Absolute long mass persists for a smooth moving-degree filter
+
+This example is not an artifact of a discontinuous indicator. Use the monotone largest-root kernel \(S_k\) from the preceding note and choose, for a fixed integer \(m\ge3\),
+\[
+ F_{k,m}(x)=x^{s_k}S_k(x)^m .
+\]
+Degree is \(2mk+O(\log k)\), and both the endpoint width bounds and the actual geometric upper bounds remain valid (a pointwise smaller physical residual). The boundary profile in the matched limit \(k^2\eta\to\lambda>0\) is \(\Psi(2\lambda u)^m\), with \(\Psi\) the normalized survival function of that note, continuous at zero and \(\Psi(v)\ll1/(1+v)\). The last bound follows from its finite mean or directly from the exact mean \(1-r_k\).
+
+Let \(I_f\) be the actual collar mark with weight \(F_{k,m}(b(a_p))\). Write \(C=H+I_f-J_{\rm tail}\) by separating the other short marks. On every tagged row \(H=\mu(n)-1\) and \(0\le I_f\le1\), so \(|H+I_f|\ge I_f\). Its positive true joint bank gives
+\[
+ [I_f,I_f]/M\longrightarrow e^{-2\gamma}J(\lambda)^2,\qquad
+ J(\lambda)=2\int_0^c\Psi(2\lambda u)^m\,du\asymp1/\lambda
+\]
+for large fixed \(\lambda\). Exactly as in Section 2, the entire tagged semiprime contribution to this positive weighted joint count is \(O(\eta M)\).
+
+The tail is dominated by the corresponding positive numerical short-divisor mark polynomial. Its harmonic is bounded by
+\[
+ \int_\eta^{.5-c\eta}F_{k,m}(b(a))(1+(.5-a)/\eta)\,\frac{da}{a}
+        \ll_c \eta\lambda^{-m}+o(\eta).
+\]
+Indeed the unsigned rough cofactor reciprocal mass up to angle \(t\) is \(O(1+t/\eta)\) by the positive Euler upper. On \(a\ge.25\), put \(u=(.5-a)/\eta\); \(S_k(b(a))\ll \min(1,1/(\lambda u))\) by the exact-mean Markov bound, and \(\int_c^\infty(1+u)u^{-m}du<\infty\). On \(a<.25\) the factor \(b(a)^{s_k}\le(2a)^{s_k}\) and the same endpoint tail bound pay a negligible part. The actual positive short-polynomial comparison with \(I_f\) then bounds the two mixed absolute-tail correlations by \(O(M\lambda^{-m-1})+o(M)\). On the actual tagged no-giant composite pair the full detector is zero and hence its long correction is \(-C\) regardless of any extension preserving the short values. The elementary pointwise inequality
+\[
+ |C(n)C(N-n)|\ge I_f(n)I_f(N-n)
+        -I_f(n)|J_{\rm tail}(N-n)|-|J_{\rm tail}(n)|I_f(N-n)
+\]
+on these rows follows from the preceding absolute lower and nonnegativity. Thus
+\[
+ \liminf_{\eta\downarrow0}\liminf_{N\to\infty}
+ \frac{[|{\rm long}|,|{\rm long}|]}M
+ \ \ge e^{-2\gamma}J(\lambda)^2-O(\lambda^{-m-1})>0
+\]
+for every sufficiently large fixed matched \(\lambda\). The exactly calibrated short harmonic is the same collar integral up to \(O_c(\eta\lambda^{-m})\); the unmarked signed harmonic is factorial-small. The absolute long-long lower can therefore match the whole positive short principal up to a relative \(O(\lambda^{1-m})\) as \(\lambda\) increases. It is not permissible to pay that long part by an absolute \(o(M)\) error merely by sharpening the filter width.
+
+These conclusions also hold in a single limit with rough floor \(z=(\log N)^C,\ C\) fixed sufficiently large (e.g. \(1000\)), \(\eta=\log z/L\), \(k^2\eta\to\lambda\). Mark reciprocity now uses PNT only for actual primes near the square root, whose ordinary error beats polylogarithmic meshes. The unsigned tail cofactor bound uses Euler upper, not short reciprocal PNT at the small floor. Degree/weight variation is polynomial-log, the numerical rough sieve can have fixed small-power level and has exponentially small fundamental-lemma error; actual squareful rows \(O(N/z)\) are paid with Cauchy and fixed divisor moments (choose the stated large \(C\)), and target/label contacts have polynomial-\(L\) cost times \(1/z\). The unmarked signed harmonic for \(Q\) below the square root is negligible even without a moving Dickman estimate: \(\mu 1_{P^->z}=\mu*1_{z\text{-smooth}}\); truncate the actual smooth harmonic at a fixed small power of \(N\), use ordinary reciprocal Mertens cancellation on the long \(\mu\)-sum, and pay the smooth tail by Rankin exponent \(1/\log z\). This yields \(o(\eta L^{-A})\) for every fixed \(A\). Thus the stated physical obstruction persists uniformly at that moving floor. The missing step is a genuinely signed fixed-even Möbius correlation on the composite carrier, rather than an absolute small remainder.
+
+## 4. A genuine all-rank literal long numerical collar that is accessible
+
+The inaccessible absolute mass above coexists with a further accessible numerical extension of the literal short bank. Set \(\Delta=\eta^{.94}\), and consider every actual union of angle \(Q\le .5+\Delta\) on fixed-floor rough rows, now in the **bounded tent extension** of the endpoint filter rather than the simple one-mark extension. For any restricted subset \(E\subseteq Q\) of rank \(r\ge3\) and total angle \(s=.5+e\in(.5,.5+\Delta]\), full degree-\(j\) Möbius cancellation and complementation give
+\[
+ A_j(E)=(-1)^{r+j+1}2^j\sum_{R\subset E}\mu(R)(e-\sum_{p\in R}a_p)_+^j,\quad j=1,2.
+\]
+Only actual labels of angle at most \(\Delta\) can enter. Therefore \(|B_E|\le8\Delta^3 4^{\omega_{\le\Delta}(E)}\). Rank-two restrictions with both labels below half instead have \(|B_E|\le2\Delta\); one giant plus a tiny factor has value \(b(a_{\rm tiny})\ll\Delta^2\). Short multi-label \(B_E\) are zero exactly.
+
+Because the bounded tent extension \(\widetilde F_k\) has \(\widetilde F_k(t)\le |t|^v\) for any fixed \(0<v\le s_k\) (including exterior inputs since the extension is bounded by 1), one can estimate the literal inversion errors by genuine positive numerical Euler harmonics. For ranks \(\ge3\), sum over subsets before the Euler product:
+\(\sum_{E\subset Q}4^{v\omega_{\le\Delta}(E)}=(1+4^v)^{\omega_{\le\Delta}(Q)}2^{\omega_{>\Delta}(Q)}\).
+Thus the absolute error harmonic is
+\[
+ O(\eta^{-2}\Delta^{3v}(\Delta/\eta)^{4^v-1}).
+\]
+Take \(v=5/2\), giving exponent \(-2+7.5\cdot .94-31\cdot .06=3.19\) on \(\eta\), and for pairs use \(v=10\) with error \(O(\eta^{-2}\Delta^{10})\). These estimates are on the actual numerical coefficient sums by true reciprocal prime Euler products, enlarging tiny angular endpoints by a fixed factor if necessary. They justify replacing the bounded literal coefficients in this enlarged collar by
+\(\mu(Q)(1-\sum_{p\mid Q} f(a_p))\) with \(f(a)=F_k(b(a))\) below half and 1 above half, using the genuine positive rough-polynomial DFI comparison. The opposite approximate harmonic in absolute value is at most \(O(\eta^{-1}(1+\log(1/\eta)))\), and the joint rough factor costs \(\eta^{-2}\); hence both replacement errors, including their self-correlation, are \(o(M)\). All numerical moduli \(.5+\Delta+.0002<.501\) eventually; contact and radial errors are paid as in the previous comparisons. No rank cutoff or model independence is involved.
+
+For this enlarged literal bank the true signed harmonic is
+\[
+ \rho(.5/\eta+\Delta/\eta)
+ +\int_\eta^{.5}F_k(b(v))\rho(.5/\eta+\Delta/\eta-v/\eta)\frac{dv}{v}
+ +\int_{.5}^{.5+\Delta}\rho(.5/\eta+\Delta/\eta-v/\eta)\frac{dv}{v}.
+\]
+Indeed it is the unmarked signed Dickman harmonic plus one selected signed prime mark with its sign reversed in the coefficient. Since \(\Delta/\eta\to\infty\), the first two terms are \(o(\eta)\) uniformly even for very narrow filters \(F_k\le1\), by the Dickman tail. The last integral divided by \(\eta\) tends to \(2\int_0^\infty\rho=2e^\gamma\). Thus the actual bilateral principal of this extended literal bank is \((4+o(1))M\) in the nested fixed-floor limit, even if \(k^2\eta\to\infty\) where the original very short bank vanished. This pays a real extra numerical long collar just beyond half, but most importantly the last principal arises from the exact giant-singleton deletion, not a demonstration of full detector positivity. The long moduli **beyond** this collar remain unpriced and can cancel the entire bank. Neither this calibration nor the composite obstruction above is a proof of strong Goldbach.
