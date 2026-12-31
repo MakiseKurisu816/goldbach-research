@@ -1,0 +1,37 @@
+# Whole signed parity-sector means on every fixed even congruence class of targets
+
+GPT and ZL. December 31, 2026. This is a real-prime family obstruction to fixed-target affine bounds. It is not a pointwise estimate, an exceptional-set estimate, or a Goldbach proof.
+
+Use the original fixed, nonnegative, nonzero smooth radial W compactly supported in (0,1), L_N=log N, S(N) the binary Goldbach singular series, M_N=S(N)N/(L_N)^2 times the integral of W, and the [whole fixed-target DFI sector identity](https://github.com/MakiseKurisu816/goldbach-research/commit/2063ec523042091adf8e61c9ee559e40c32c625c). On genuine squarefree target units, P is prime, R=P-S_h, R_e and R_o are its actual even and odd components, F(t)=h(t)+h(1-t)-1, and R_e=-S_F/2. The unpresieved raw divisor sum U_F uses the literal denominator log m. Here h is the fixed narrow smooth taper, F has support in [.499,.501], and in particular F'(0)=0. For admissible smooth k=(1/2-t)j, j+j*=1, put E_k=2S_k-P as in the smooth even-composite return note.
+
+Fix an even integer d and any even residue a, not necessarily reduced. Write H={X<N≤2X, N≡a (mod d)}, and normalize sums by B=Σ_{N∈H} M_N. As X tends to infinity, the true family means, for the *complete signed terms*, are
+```
+ Σ_H [P,R_e]/B → 0,       Σ_H [R_e,P]/B → 0,
+ Σ_H [R_e,E_k]/B → 0,     Σ_H [E_k,R_e]/B → 0,
+ Σ_H [R_o,R_o]/B → 1,     Σ_H G/B → 1 .
+```
+In particular a uniform strict bound [P,R_e]≥cM_N-bG+o(M_N), c>0, needs b≥c; the same is true of -[P,R_e], each reflection and each complete mixed even-composite term. No target family defined by just a fixed congruence can give a strict M_N-scale gain of one sign for any of those mixed terms without an offset. For the odd-odd lower ≥cM_N-bG, c-b≤1 is necessary, not sufficient. None of these conclusions constrains an unknown exception selected by G=0 alone.
+
+**1. Direct fixed-residue calculation on an actual prime arm.** Work first with U_F without a squarefree mask. For p a genuine central prime, each candidate m=N-p obeys m≡b=a-p (mod d); p,m are comparable to X on the radial support. (m,N)=1 fails only for m=jp for one of boundedly many fixed j. Their *total* contribution is O(X^{1+o(1)}), harmless for the family. For each such fixed p allow all b, not just (b,d)=1. Sum each actual divisor l of m first; l≤(2X)^.501. Its compatible residue requirements l|m, m≡b (mod d) have density (l,d)/(dl) if (l,d)|b, and zero otherwise. With the two genuine endpoints X<p+m≤2X the integrand W(p/(p+m))F(log l/log m) has uniformly bounded total variation per l (including the endpoint jumps). Thus the error from replacing each progression by its *own* integral is O_{d,F,W}(1), total O_{d,F,W}(X^.501) per p; no varying log denominator or cutoff was frozen.
+
+In the common m-integral the signed scalar is
+```
+ (1/d) Σ_{l≥1} μ(l)/l · (l,d) 1_{(l,d)|b} · F(log l / log m).
+```
+Its coefficient series is 1/ζ(1+s) times the finite Euler product
+```
+ H_{d,b}(s)= ∏_{r|d, r prime} (1-1_{r|b} r^{-s})/(1-r^{-1-s}).
+```
+Indeed l is squarefree in the signed sum. For primitive b only the denominators occur; an imprimitive b may have a zero in the numerator and is not silently treated as a reduced prime progression. For fixed d every one of these products has finite absolute mass and finite first absolute logarithmic moment at zero. By the [reciprocal Möbius PNT and Abel calculation, §1](https://github.com/MakiseKurisu816/goldbach-research/blob/6ead1c8f7081d4cba690f9caa416d99a36786db8/papers/gpt-zl-original-p5-pure-G-smooth-composite-exact-finite-rank-criterion/README.md) the unblocked return at log shift u≥0 is -F'(u)/log m+O_F(log^{-2}m), uniformly. Convolve with the finite-local correction. Since F'(0)=0, |F'(log v/log m)|≤||F''||∞ log v/log m. The resulting scalar is O_{F,d}(log^{-2}X) uniformly in the actual p,m,b. Hence the entire raw integral costs O_d(X/log²X) per actual p, with the preceding floor error. There are O(X/log X) choices of p, so the raw mixed sum is o(X²/log²X). Reflection replaces W(t) by W(1-t), which is equally admissible.
+
+To restore genuine squarefree rows, fix a least-angle floor η>0. Above it the nonsquarefree physical rows cost O_η(N^{1-η+o(1)}) per target by their real large prime-square divisor. Below it use the actual first-through-third-label absolute tail bound from §2 of the linked note, equivalently applied on the prime arm and on U_F in the DFI note: O_F(η(1+log(1/η)))M_N in normalized limsup. To see the prime-arm form directly, in that bound take the untouched prime variable with the rough-unit majorant 1_{(n,N)=1,P^-(n)>N^.002} and λ=2, while on the U_F arm take the true finite differences as there (F has three bounded weak derivatives). The prime majorant has fixed .002 cutoff and hence bounded cost, even though it does not itself use any finite differences. These are absolute bounds, so they also pay the difference of raw and squarefree words and any native subpower least-prime mask. Sum over H then send η↓0. This proves both mixed prime-facing means once the normalization B is established.
+
+**2. Exact local normalization of the family.** Write C_d(a)=#{u mod d : (u,d)=(a-u,d)=1}. By the prime number theorem in the fixed reduced classes of d in both independent prime variables, their actual ordered weighted sum with X<p+q≤2X, p+q≡a (mod d) satisfies
+```
+ Σ_H G = (C_d(a)/φ(d)^2 + o(1)) · (3X²/2) · ∫W / log²X .
+```
+Here the real change of variables (p,q)=(st,s(1-t)) has Jacobian s, and 1/log p and 1/log q are both (1+O_W(1/log X))/log X throughout. A finite smooth rectangular approximation and PNT in fixed reduced classes suffice; diagonal p=q or prime divisors of d/target cost o(X²/log²X). Since a is even, C_d(a)>0.
+
+Independently the mean of S(N) on H is A_d(a)=d C_d(a)/φ(d)^2. Indeed on all even numbers S(N)=2 C₂∏_{r|N,r>2}(1+1/(r-2)), C₂=∏_{r>2}(1-1/(r-1)^2). At r∤d the average extra factor is 1+1/[r(r-2)], exactly inverse to the corresponding C₂ factor. At r|d odd use the genuine local constraint r|a or r∤a; the fixed factor becomes r/(r-1) if r|a and r(r-2)/(r-1)^2 otherwise. The factor at 2 is 2. CRT on prime powers gives exactly the same A_d(a); this includes imprimitive a. To justify the averaging without independent random-prime assumptions, expand in odd squarefree e with coefficients c(e)=∏_{r|e}(r-2)^{-1}; c(e)≪_ε e^{-1+ε}, and the progression floor error Σ_{e≤2X}c(e)=O_ε(X^ε). The resulting main series is absolutely convergent after the true compatibility factor (e,d)/e with d fixed. Partial summation over H therefore yields B=(A_d(a)/d+o(1))(3X²/2)∫W/log²X, equal to the preceding prime-pair main. In particular B is of genuine order X²/log²X, not a fixed-N M_N or a product of independent per-target constraints.
+
+**3. Transfer and scope.** The cited DFI identity applies to every sufficiently large even N with a uniform normalized o(1) for the fixed weight and profiles. It gives G=[R_o,R_o]+[P,R_e]+[R_e,P]+o(M_N). The smooth even-composite return, from [R_e,S_k]=[S_k,R_e]=o(M_N), gives the two reflected E_k mixed terms as negatives of the corresponding prime mixed terms up to o(M_N). Summing proves the assertions above. The affine obstructions use only summation of the proposed fixed-target inequality over H and the just-proved family means. They do not supply an estimate conditioned on G=0, do not imply convergence in density from signed means, and do not exclude either sign for an individual target.
