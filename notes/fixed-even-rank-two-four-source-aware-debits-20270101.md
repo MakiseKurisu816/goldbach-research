@@ -27,3 +27,41 @@ On the subset of real rank-two/rank-four pairs with rank-two angle \(\alpha\in[.
 In contrast the generic high-angle roughness price \(4d(U_4)\) on this same rank-four box is larger than .00132: already on the ordered subbox \(c_4\in[.39,.42]\), \(d=1-a-b_4-c_4\in[.42,.47]\), the score is at least .12 and \(a b_4 c_4 d\le.05\cdot.11\cdot.42\cdot.47\). This demonstrates a strict improvement on the prior upper budget in a specified physical region, not a comparison of actual unknown true counts.
 
 Neither manipulation invokes an independent distribution of both prime-product shapes. The joint arithmetic input is upper sieving of an actual reflected prime quotient or a rough quotient of a fixed short labelled product source by product BV. The remaining negative regions cannot be assigned the smaller prices without satisfying the corresponding physical shape constraints.
+
+
+## 3. Direct actual imbalanced rank-two/rank-four bound
+
+There is another comparison not requiring the entire rank-four source BV. Let \(c\) be the largest angle of the rank-four arm, \(b\) the least semiprime angle on the opposite arm, and \(0<\varepsilon<1/2\) fixed. On the real region \(b\le\varepsilon c\), on native rough squarefree target units,
+\[
+ \frac{[D_4,T_2]_{b\le\varepsilon c}}{M}
+ \le 4\log\frac1{1-2\varepsilon}
+  \left(\frac{\pi^2}3\log2-\frac32\zeta(3)\right)+o(1).
+\]
+The positive constant in parentheses equals \(0.4772774665\ldots\). For \(\varepsilon=.01\) this gives \(<.03857M+o(M)\), for \(.025\) \(<.098M+o(M)\). The two comparisons in this note are alternative upper prices when their regions overlap.
+
+To prove the bound, fix the three actual numerical nonmaximal distinct rank-four primes, product \(D\), and take the largest actual \(q\) as the variable of length \(X=N/D\). For the true opposite least prime \(p\) with \(p\le X^{\varepsilon+o(1)}\), the remaining prime is \(r=(N-Dq)/p\). In the reduced class \(q\equiv ND^{-1}\bmod p\) upper-sieve \(r\) to \(Z_p=R_p^{1/2}\), \(R_p=X^{1/2}L^{-B}/p\). Every real prime \(r\) in the central support exceeds this floor. All moduli \(pe\) in the sieve satisfy \(pe\le X^{1/2}L^{-B}\). At the contact \(\ell=p\) the condition \(p\mid r\) uses one lift modulo \(p^2\), of relative density \(1/p\); at \(\ell\nmid pDN\) the density is \(1/(\ell-1)\). At primes dividing \(DN\) divisibility is excluded by the target-unit condition. Since these outside prime labels exceed the native floor, the extra contacts cost \(1+o(1)\); omission of any target prime above \(Z_p\) also costs \(1+o(1)\). The linear sieve at \(s=2\) thus gives the actual upper on a radial bin \(I\)
+\[
+ (2+o(1))\,\mathfrak S(N)|I|/
+       [\varphi(p)\log X\log R_p]
+\]
+plus the ordinary prime progression errors. For fixed \(D\), the sum of those errors over \(p,e\) with their coefficient bounds is bounded by a fixed divisor-power-weighted maximal BV remainder at scale \(X\). Such a weighted bound follows from Cauchy–Schwarz with the trivial error bound \(O(X\tau(m)/m)\) and the divisor reciprocal moments. There is no multiplied error for the varying residue as the maximal theorem covers it. The outer harmonic sum of \(X=N/D\) is \(O(N(\log L)^3)\), so the errors are \(o(M)\) after choosing arbitrarily large log precision. Inverse-log radial and angle meshes and full-bin reciprocal PNT above the native floor evaluate the retained positive sums; the ordering and cutoff walls may be enlarged by \(O(\Delta+1/L)\) before taking the limit. Here \(\log X/L=c+o(1)\), \(\log R_p/L=c/2-b+o(1)\) and \(c\ge1/4\), leaving fixed denominator room for this mesh argument.
+
+Multiply the actual upper by the semiprime score \(2b\) and evaluate the positive least-prime harmonic sum: its integral is
+\[
+ (4/c)\int_0^{\varepsilon c}\frac{db}{c/2-b}
+       =(4/c)\log(1/(1-2\varepsilon)).
+\]
+The \(1/c\) is exactly the missing reciprocal angular density factor of the distinguished largest rank-four prime, not an extra penalty. Sum the other three ordered labels with factor \(1/3!\) and \(q\) maximal, giving the genuine angular intensity \(I_{1,4}(|E_4|)\). This is a transfer of a real upper bound, not an asymptotic assumption for the two sets of factors.
+
+For completeness the angular constant can be evaluated independently of the target. Let \(f(t)=(1-2t)_+\) and use the beta transform of [the singleton averaged rank-compensation note, section 2](fixed-even-singleton-averaged-rank-compensation-20261231.md) (the transform itself contains no target average). In the absolutely convergent neighborhood \(|\lambda|<1/2\) the corresponding rank series is
+\[
+ \sum_{k\ge1}\lambda^k I_{1,k}(S_f)
+   =\frac{2\sin(\pi\lambda)}{\pi}
+           \int_0^{1/2}\left(\frac{1-t}{t}\right)^\lambda dt.
+\]
+This also follows from the regularized two-color beta integral of checkpoint 82, by integration by parts. The coefficient of \(\lambda^4\) is
+\(\tfrac13\{\int_0^{1/2}\log^3((1-t)/t)\,dt
+   -\pi^2\int_0^{1/2}\log((1-t)/t)\,dt\}\).
+Under \(x=\log((1-t)/t)\) these two integrals are respectively \((9/2)\zeta(3)\) and \(\log2\) by the convergent alternating exponential series (or integration by parts). Since \(E_4\le0\) pointwise, \(I_{1,4}(|E_4|)=\pi^2\log2/3-3\zeta(3)/2\), proving the formula above.
+
+Finally the sign itself cannot be proved row by row: angular rank two has \(E_2=2b>0\), rank four has \(E_4=-4\min(a,(1/2-d)_+)\le0\). Choose distinct actual primes of sizes in fixed small relative intervals so one product has two angles tending to \((1/2,1/2)\) while the other has four angles tending to \((1/4,1/4,1/4,1/4)\), both products comparable to a common \(X\). The sum is a genuine unbounded even target, with squarefree mutually coprime central arms, and the hard-score product tends to \(-1\). Such choices follow from the ordinary prime number theorem on the individual fixed relative intervals. This rules out a pointwise positivity strategy even on actual fixed positive floors; it says nothing about the sign of the total correlation over any given target.
