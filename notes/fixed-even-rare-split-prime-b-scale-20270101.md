@@ -49,3 +49,20 @@ For three inert factors of angular sizes \(a,b,c>0\), \(a+b+c=1\), this equals \
 ## Status
 
 The small-factor support-rarity result in the companion Round 8 note and the finite generalized-zero packet reduction remain the unconditional reductions. The conditional estimate here clarifies the adverse branch's natural scale. Neither a lower bound for \(G_W(N)\) on that branch nor a positive general fixed-floor joint even-rank correlation is established.
+
+
+## 4. Actual higher-even-rank deletion at fixed positive floor
+
+The following extra conditional consequence needs only \(b\to0\), not superpolynomial smallness. Fix \(0<\eta<1/4\). On squarefree target units let \(p\) be a central reflected true split prime and \(n=N-p\) be \(N^\eta\)-rough with even rank at least four. Then
+\[
+ \sum_{\substack{p+n=N,\ p\ {\rm prime},\ \chi(p)=1\\
+                 P^-(n)>N^\eta,\ \mu(n)=1,\ \omega(n)\ge4}}
+ W(p/N)|E(n)|=o_\eta(bM),
+\]
+where the little-oh is along the conditional sequence.
+
+Indeed \(\chi(n)=-1\) and the rank is even, so there is an odd positive number of split prime factors of \(n\). Fix \(0<\varepsilon<\eta/4\). Consider occurrences of split factors \(q\in[N^\eta,N^{.5-\varepsilon}]\). For each actual \(q\), use rare split primes \(p\equiv N\bmod q\) and an upper linear sieve on \((N-p)/q\) at floor \(N^\zeta\) where \(\zeta=\min(\eta/2,\varepsilon/8)\), with level \(D'=N^{\varepsilon/2}\). Every retained physical quotient passes this sieve. Combined moduli \(qd\le N^{.5-\varepsilon/2}\) lie in the rare-prime BV range of Section 1; multiplicities of writing a combined modulus are bounded by its divisor function, so the weighted remainder is exponentially small and hence \(o(b^2M)\). The true principal upper per fixed tag is \(O_{\eta,\varepsilon}(bM/(q-1))\), with the usual target local product, by the dimension-one sieve. The exceptional prime distribution on every fixed positive-power interval yields reciprocal split-prime mass \(O_\eta(b)\) in the indicated tag range. Summing gives \(O_{\eta,\varepsilon}(b^2 M)\) occurrences. Rank is bounded by \(1/\eta+O(1)\); the hard score is bounded there by a fixed \(\eta\)-dependent constant, so this part is \(o_{\eta,\varepsilon}(bM)\).
+
+On every remaining row there is a split factor \(q>N^{.5-\varepsilon}\); there cannot be two such factors in a rank at least four with all other angles \(\ge\eta+o(1)\). Put \(t=\log_n q\ge.5-\varepsilon+O(1/L)\). If \(t\ge.5\), the hard score vanishes: every subset excluding \(q\) lies in its affine region and the full affine difference over the remaining factors is zero; every subset including \(q\) scores zero. If \(.5-\varepsilon+O(1/L)\le t<.5\), compare those two groups with the same affine/zero kernels; their pointwise discrepancies are at most \(2(\varepsilon+O_W(1/L))\). Thus the actual score has absolute value at most \(2^{1+\omega(n)}(\varepsilon+O_W(1/L))\). The entire rare split-prime/rough-arm population is \(O_\eta(bM)\) by Section 2, so this part costs \(O_\eta((\varepsilon+o(1))bM)\). First let \(N\to\infty\), then \(\varepsilon\downarrow0\).
+
+This leaves, at fixed positive roughness, the actual inert-small/split-large rank-two contamination and the prime contribution. A separate stronger but more restrictive relative proxy calibration is given in [the extreme exceptional-branch note](fixed-even-adverse-exceptional-relative-proxy-semiprime-20270101.md). Neither establishes a positive fixed-target prime-pair lower.
