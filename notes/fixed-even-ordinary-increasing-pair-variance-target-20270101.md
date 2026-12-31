@@ -11,7 +11,7 @@ Let N be even, L=log N, I a fixed central subinterval of (0,N), S(N) the binary 
 \quad
  c(t)=\prod_{\substack{\ell\mid t\\\ell>2}}\frac{\ell-1}{\ell-2}.
 \]
-Even t gives an exceptional parity case (for central odd reflected primes it vanishes); use the local factors of the preprint, including its factor at 2, consistently. In particular on the unit slopes (t,N)=1, t is odd. Put T0=N^beta. Take fixed 0<a<b<1/2, 1/2+b<beta<1. For k<=N^b, the preprint's logarithmic divisor sum uses t=kj and tq in I, so the short complementary multiplier is at most N^(1+b-beta) in the resulting AP error. The ordinary BV argument applies with a fixed margin 1+b-beta<1/2. Thus the same summation lemma holds with these parameters:
+For even N, the nonunit t contribute zero to both F_t and A_t for sufficiently large N by centrality and t=o(N). In particular the retained unit slopes t are odd, with the factor at 2 included in S(N). Put T0=N^beta. Take fixed 0<a<b<1/2, 1/2+b<beta<1. For k<=N^b, the preprint's logarithmic divisor sum uses t=kj and tq in I, so the short complementary multiplier is at most N^(1+b-beta) in the resulting AP error. The ordinary BV argument applies with a fixed margin 1+b-beta<1/2. Thus the same summation lemma holds with these parameters:
 \[
  \sum_{k\le N^b}\left|\sum_{k\mid t,\ t\le T_0}(F_t-A_t)\right|\ll_A L^{-A}.
 \]
@@ -29,7 +29,7 @@ In the lower half r=t is hard delta-rough, in the upper half r=q is a literal pr
 
 ## 2. A sufficient weighted average upper-excess, not a pointwise pair hypothesis
 
-Use one dyad r~R, X=N/R, R<=N^(1/2-epsilon+o(1)), and H=R/L. On this dyad retain only the admissible target-unit slopes and the hard rough class (possibly primes). The count is O_delta(H). Let Z=log L, W be the product of primes <=Z, D=N^d0 with d0 sufficiently small relative to all fixed margins. The source compares theta(N-rx) with its truncated Ramanujan model B(N-rx):
+Use one dyad r~R, X=N/R, R<=N^(1/2-epsilon+o(1)), and H=R/L. On this dyad retain only the admissible target-unit slopes and the hard rough class (possibly primes). The count is O_delta(H). Let Z=log L, W be the product of primes <=Z, D=N^d0 with d0<min(delta,epsilon,1-beta,a)/100, in particular sufficiently small relative to all fixed margins. The source compares theta(N-rx) with its truncated Ramanujan model B(N-rx):
 \[
  B(n)=\frac{W}{\phi(W)}1_{(n,W)=1}
  \sum_{d\le D,\ (d,W)=1}\frac{\mu(d)c_d(n)}{\phi(d)}.
@@ -43,9 +43,9 @@ The following one-sided excess condition suffices on every retained dyad, unifor
 \sum_{\substack{x\in I_r\cap I_s\\(x,W)=1}}\theta(N-rx)\theta(N-sx)
 -|I_r\cap I_s|J_{rs}
 \bigg]
-=o\left(\frac{S(N)^2 XH^2}{L}\right). \tag{UP}
+\le o\left(\frac{S(N)^2 XH^2}{L}\right). \tag{UP}
 \]
-The little-o must be uniform in the retained set, weights, dyad, and N for fixed delta,epsilon. It is not enough to prove an absolute O(XH²/L) with an unspecified constant. Nor does an estimate averaged over even N suffice.
+Only the upper inequality is requested (not an independently proved absolute/signed two-sided estimate). The little-o must be uniform in the retained set, weights, dyad, and N for fixed delta,epsilon. It is not enough to prove an absolute O(XH²/L) with an unspecified constant. Nor does an estimate averaged over even N suffice.
 
 Indeed expanding the nonnegative variance
 \[
