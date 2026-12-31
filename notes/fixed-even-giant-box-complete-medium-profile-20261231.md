@@ -1,0 +1,88 @@
+# Genuine moving-factor-profile law and isolation of the two residual signs in the actual giant box
+
+GPT and ZL · 31 December 2026. Keep the physical occurrence measure of the [unsigned native giant box](../papers/gpt-zl-actual-two-giant-cofactor-banks-total-variation-native-20261231/README.md), [proper sign moments](fixed-even-giant-box-proper-moments-and-density-one-20261231.md), and [typical-rank reduction](fixed-even-giant-box-typical-rank-20261231.md). Thus \(N\) is even, \(L=\log N,\ z=e^{\sqrt L}\), \(n=jr,\ m=ks,\ n+m=N\) are genuine squarefree native rough target units, with fixed smooth central \(W\) and angular weights \(v_1,v_2\) supported inside \((.86,.89)\), and \(j,k\in[N^{.10},N^{.15}]\) for large \(N\). The probability below is the actual expanded occurrence measure, normalized by its mass \(A_N\asymp\mathfrak S(N)N\).
+
+Fix any desired precision \(B>0\). One may choose a fixed sufficiently small \(\epsilon>0\) and \(y=N^{\epsilon/\log L}\). For each short pair \(j,k\), let the eligible universe be the primes \(z<p\le y\) not dividing \(jkN\). Write \(S\) for the two-arm labeled set of these actual primes dividing \(r\) or \(s\). A prime is never in both arms, by the real target-unit condition. For each possible \(j,k\) let \(S^*\) have the independent-per-prime trinary law: each eligible prime chooses the left or right label with probability \(1/p\), or neither with probability \(1-2/p\).
+
+**Theorem.** Uniformly over arbitrary bounded real tests \(|F_{j,k}|\le1\) of the entire labeled medium-prime set (allowing dependence on both numerical short labels and on \(N\)),
+\[
+ \begin{split}
+ \big|\mathbb E_{\rm actual}F_{j,k}(S)
+      -\mathbb E_{\rm actual\ short\ labels}\mathbb E_{S^*}F_{j,k}(S^*)\big|
+      &\ll_B L^{-B},\\
+ \mathbb E_{\rm actual}[\mu(r)F_{j,k}(S)]&=O_B(L^{-B}),\\
+ \mathbb E_{\rm actual}[\mu(s)F_{j,k}(S)]&=O_B(L^{-B}).
+ \end{split}
+\]
+This is a total-variation estimate for the **joint** medium-prime profile with the actual short-label distribution, not merely finitely many rank moments. Either full cofactor sign alone is balanced even against arbitrary such joint tests. No analogous assertion for both full signs together is obtained.
+
+## 1. Approximate arbitrary joint profiles with growing degree
+
+Take \(T=\lceil C_B\log L\rceil\) large, and \(\epsilon(C_B+1)<.04\) so a product of at most \(T+1\) eligible primes is \(\le N^{.04}\) for large \(N\). For a fixed pair \(j,k\) use exact subset Möbius inversion on the finite universe of valid labeled sets. Define
+\[
+ c_{j,k}(D)=\sum_{C\subseteq D}(-1)^{|D\setminus C|}F_{j,k}(C),\quad
+ Q_T(S)=\sum_{\substack{D\subseteq S\\|D|\le T}}c_{j,k}(D).
+\]
+Each coefficient is bounded by \(2^{|D|}\). If \(t=|S|\le T\), inversion gives \(Q_T(S)=F_{j,k}(S)\). Otherwise, for \(h\le T\),
+\(\binom{t}{h}\le\binom{t}{T+1}\binom{T+1}{h}\),
+so the error is bounded by \((1+3^{T+1})\binom t{T+1}\). This is a positive next-layer occurrence test on the real integers.
+
+Write a selected label set \(D\) as the pair of genuine squarefree products \(d\mid r,e\mid s\), with primes in the eligible universe and \((d,e)=1\). The exact congruences are \(n\equiv0\bmod jd,\ n\equiv N\bmod ke\). The native Bonferroni CRT estimates of the parent giant-box note apply to these moduli, which are coprime to every sieving prime. The numerical principal is \(1/(de)\) times the exact unmarked short-label principal, with the original radial/angular functions retained by bounded-variation partial summation. Neither a separate sieve-model replacement of a sign nor a separability assumption on \(c_{j,k}(d,e)\) is used.
+
+Take the native Bonferroni orders \(C'_B\log L+O(1)\) high enough: the Euler product tail saves arbitrary log powers and the per-modulus discrepancy is \(N^{o(1)}\). Summing this discrepancy over \(j,k,d,e\) and these smooth numerical sieve divisors costs at most \(N^{.30+.04+o(1)}\); coefficients \(2^{\omega(de)}=L^{O_B(1)}\) at the marked levels cause no power loss. The absolute reciprocal coefficient budget in this comparison is bounded by \(\prod_{z<p\le y}(1+4/p)=L^{O(1)}\). All physical squarefree and unit flags restore with arbitrary-log precision: their bad native rows number \(O(N e^{-c\sqrt L})\) up to log powers, and the marked occurrence expansion at any \(n\) is bounded by fixed powers of \(\tau(n)\tau(N-n)\) (even allowing all subset marks), so Cauchy and fixed divisor moments suffice.
+
+For the positive next layer, its principal times the error factor is bounded in normalized mass by a constant times
+\[
+ \frac{(6\sum_{z<p\le y}1/p)^{T+1}}{(T+1)!}\ll_B L^{-B-10},
+\]
+by Mertens, \(\sum_{z<p\le y}1/p\le\frac12\log L+O(1)\), and sufficiently large \(C_B\). The same tail holds in the exact trinary principal. Thus both remainders cost arbitrary inverse-log precision. The base distribution of \(j,k\) may be restored from its CRT principal to the actual base measure with arbitrary inverse log errors in total variation, because the base arithmetic discrepancies can also be summed over all pairs with arbitrary bounded masks. The trinary law has the principal of every selected set exactly \(1/(de)\). Combining these facts proves the first assertion for arbitrary joint tests.
+
+## 2. Insert one actual full sign
+
+The same polynomial truncation is valid under multiplication by \(\mu(r)\), with unchanged absolute tail. For each retained pair \(d,e\), write \(r=d r'\). Its true left sign and flags are exactly
+\(\mu(d)\mu(r')1_{(r',D_0)=1}\),
+where the support of \(D_0\) consists of the primes dividing \(jdN\) and all primes \(\le z\). The opposite squarefree flag can be dropped with the preceding sparse-row bounds; \(n\) a target unit implies \(m\) a target unit. Expand its native rough flag through the same Bonferroni layers into the actual squarefree low-prime label \(t_0\mid m\). The next-layer error is still arbitrary-log-small by the true CRT absolute upper; the extra harmonic weights have fixed log powers and the total rounding exponent is \(.34+o(1)\).
+
+Use the exact blocker convolution
+\[
+ \mu(r')1_{(r',D_0)=1}=(\mu*h_{D_0})(r'),\qquad
+ h_{D_0}(w)=1_{\{p\mid w\Rightarrow p\mid D_0\}} .
+\]
+As in the parent single-row proof, the shifted harmonic mass \(\sum_w h_{D_0}(w)/w^{1-1/\sqrt L}\ll L^{C}\) uniformly over the retained numerical factors: below \(z\) Mertens applies with bounded tilt, and additional prime factors of \(jdN\) have negligible reciprocal contribution above \(L^2\). Rankin makes the tail \(w>N^{.01}\) arbitrary-log-small, also on actual rows: sum the floor \(N/(jdw)\) over the left tuples with mark weights \(2^{\omega(d)}\), then use Cauchy and the fixed divisor multiplicities in \(n,m\) for the other labels. This avoids a sum of uncontrolled rounding errors for many large blockers.
+
+With \(w\le N^{.01}\), fix \(j,d,w\). The free \(\mu(u)\), \(r'=wu\), runs in the unique reduced residue class \(N\overline{jdw}\) modulo \(q=ke t_0\) whenever compatible. If the inverse does not exist there is no term since the prescribed target is a unit. All such moduli are at most \(N^{.19+o(1)}\), whereas the free length is \(N/(jdw)\ge N^{.80}\). For each modulus \(q\), the decomposition weights of \(k,e,t_0\) cost fixed divisor powers; the arbitrary \(c_{j,k}(d,e)\) is bounded by \(2^{\omega(d)+\omega(e)}\), so its \(d\) weight can be retained outside and its \(e\) weight absorbed in the divisor price. No separation across \(j,k,d,e\) is required for this **absolute sum of one-row progression errors**. All actual radial and angular weights have uniformly bounded variation in the free variable. The same [weighted Möbius–Bombieri–Vinogradov maximum](https://doi.org/10.1016/j.aim.2019.04.055) as in the parent gives arbitrary inverse-log savings, with the coprime mean controlled by ordinary Möbius PNT and the blocker convolution there. Summing over the outside \(j,d,w\) harmonic weights loses only fixed log powers. This proves the second assertion of the theorem; the third follows by reflection. With two actual full signs, the other sign remains a variable weight on the progression, and this BV proof does not apply.
+
+## 3. An exact residual-sign reduction
+
+Let \(U,V\) count medium primes in \(r,s\). Under the theorem their two parities have the trinary expectations \(\prod(1-2/p)\) and joint product \(\prod(1-4/p)\), up to arbitrary inverse-log errors. Omitted eligible primes dividing \(jkN\) cause only \(O(L/(z\log z))\) relative change, uniformly. In particular individual parity bias is asymptotic to \((\log z/\log y)^2\), joint to \((\log z/\log y)^4\), when \(B\) is chosen large. More importantly, define \(r_{>y}\) and \(s_{>y}\) to be the cofactors after removing their actual medium factors (no small factors \(\le z\) occur). The individual signs \(\mu(r_{>y})=\mu(r)(-1)^U,\ \mu(s_{>y})=\mu(s)(-1)^V\) are also balanced against arbitrary tests of the two **full** medium profiles and both short labels, by absorbing the appropriate parity into \(F_{j,k}\). The remaining rank of either large cofactor is at most \((\log L)/\epsilon\). Still unpriced is the simultaneous signed product of both residual cofactors with its true medium parities and short-label parities. The true full Walsh moment \(\mathbb E[\mu(n)\mu(m)]\) belongs to precisely this missing joint law. Conditional single-sign balance is not conditional two-sign independence.
+
+## 4. An opposite-parity example on the genuine arithmetic occurrences
+
+On the same physical giant-box integers with \(4\mid N\), replace the four sign functions by the completely multiplicative odd real character \(\chi_4\). All four labels are odd. Then the full sign product is \(\chi_4(n)\chi_4(N-n)=-1\) on every row, **exactly**. Nevertheless every nonempty proper Walsh moment is \(O_B(L^{-B})\) for arbitrary fixed \(B\).
+
+Indeed the two reduced classes \(n\equiv1,3\bmod4\), appended to the true numerical congruences of the native CRT sieve, have identical principals: remove the prime 2 from the low sieve, and the step is \(4jk\) (or \(4jkde\) with medium marks). Their weights agree to arbitrary log precision after summing the same rounding errors and restoring the true squarefree flags. Thus \(X=\chi_4(n)\) is balanced even with an arbitrary bounded short-label mask. Put \(J=\chi_4(j),K'=\chi_4(k)\); the long signs are \(XJ,-XK'\). Each character using an odd power of \(X\) cancels by the mod-4 comparison. If it uses an even power and is neither constant nor the full product, at least one short character is nontrivial. For that short label use its largest-prime decomposition \(j=j'p\). Fix \(j',k\), sum the largest prime \(p>z\) using the ordinary PNT for the two fixed mod-4 prime classes and reciprocal partial summation against the bounded-variation true angular weight. This gives arbitrary log savings in its harmonic sum. The omitted contacts dividing \(kN\) or \(j'\) are negligible since every contact exceeds \(z\) (the largest label requirement already excludes repeats). Sum the other harmonic weights at log cost. The same proof permits arbitrary bounded masks of the short ranks, because the rank is constant as the largest prime varies. It does not assert that \(\chi_4(j)\) cancels conditional on \(j\) itself.
+
+The broad typical-rank restrictions of the preceding genuine rank concentration delete \(o(A_N)\), so the same physical example on that retained block still has all proper signs \(o(1)\) and full sign product \(-1\). This is a comparison with a different multiplicative sign function on the very same actual fixed-target integer occurrences, not a counterexample for the true Möbius function or for Goldbach. Its purpose is to show that genuine support, multiplicativity and the proper marginal/typical-rank information alone do not force favorable full joint parity. The missing residual joint law in Section 3 must be demonstrated for the actual Möbius signs.
+
+
+## 5. Fixed-power medium profile: a genuine bounded-rank residual reduction
+
+A fixed-power version is even more relevant for the remaining joint moment. Fix small \(\delta>0\), now \(y=N^\delta\), and define \(S\) and the trinary profile \(S^*\) exactly as before at this new cutoff, retaining the native floor \(z\). There are absolute \(c,C>0\) (with fixed box weights understood) such that the three conclusions of the theorem hold in normalized limsup with error \(C e^{-c/\delta}\) instead of \(O(L^{-B})\), taking \(N\to\infty\) first for each fixed \(\delta\). In this version the two large residual cofactors \(r_{>y},s_{>y}\) have rank at most \(1/\delta\) on every actual row, and each sign is still balanced to the stated exponential error against all bounded profiles. The simultaneous product is not proved balanced.
+
+**Exponentially rare large selected product.** Put \(\kappa=\lambda=.03\), \(Z_S=\sum_{(p,\mathrm{side})\in S}\log p/L\), and \(h=\lfloor\kappa/(2\delta)\rfloor\). Its fixed \(h\)-th moment can be computed with absolute \(o_\delta(1)\) error in the trinary principal by expanding repeated prime marks into distinct true divisor labels (at most \(h\)), whose product is \(\le N^{h\delta}\le N^{.015}\). The same native CRT absolute sum as in Section 1 applies, with harmonic budgets fixed powers of \(L\) and no nontrivial prime distribution input. Uniformly over \(j,k\), the trinary law satisfies
+\[
+ \mathbb E_*\exp(Z_{S^*}/\delta)
+ =\prod_{p\ {\rm eligible}}\left(1+\frac{2(e^{\log p/(\delta L)}-1)}p\right)
+ \ll 1,
+\]
+because \(e^t-1\le(e-1)t\) on \([0,1]\) and \(\sum_{p\le N^\delta}\log p/p\ll\delta L\). Hence its \(h\)-th moment is at most \(C h!\delta^h\). Markov and the actual moment comparison show the normalized limsup of the genuine tail \(Z_S>\kappa\), and the trinary tail, are at most \(C(h\delta/\kappa)^h\ll e^{-c_1/\delta}\). Thus restrict to \(de\le N^\kappa\) for the exact selected profile.
+
+**Price each entire retained profile.** Fix genuine \(j,k,d,e\) with this cap. Keep all the native rough flags. Conditional on the selected constraints \(n=0\bmod jd,\ n=N\bmod ke\), excluding every remaining eligible medium prime from both sides is an ordinary sieve of dimension at most two; each unused off-target prime has exactly two forbidden classes in the progression parameter. At primes already in the profile the opposite root is impossible by the target-unit condition, and the other excluded primes dividing \(jkN\) are absent from the eligible set. Use the ordinary dimension-two fundamental lemma, at level \(N^\lambda\), for these finite exclusions; its density hypothesis is uniform by Mertens, omissions only decrease the dimension product, and its upper and lower relative errors are \(O(e^{-c_2\lambda/\delta})\) for \(s=\lambda/\delta\) large. (For a statement of the fundamental lemma in this general form see [Tao's sieve notes, Lemma 17](https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/).)
+
+The numerical sieve label \(a\) factors into the actual left and right forbidden-root labels \(a_1,a_2\), with disjoint primes, giving exact CRT strides \(jd a_1, ke a_2\). All sums, including the native Bonferroni expansions, have rounding cost \(N^{.30+\kappa+\lambda+o(1)}\), while the absolute harmonic coefficient and assignment budgets are fixed log powers. The squarefree and unit flags restore on the native rows with the same sparse divisor-weighted error. For each retained profile its numerical principal upper and lower bracket is within the stated relative error of
+\[
+ A^0_{jk}\frac1{de}\prod_{p\ {\rm eligible},\,p\nmid de}(1-2/p),
+\]
+where \(A^0_{jk}\) denotes the base giant-box CRT principal. These are exactly the trinary probabilities times the base principal; summing all these relative errors costs no count-of-profiles factor. The sum of the absolute residual arithmetic discrepancies tends to zero in normalized mass by the preceding modulus and harmonic budgets, and \(A^0_{jk}\) can again be replaced by the actual base distribution. This proves the fixed-power total variation assertion for arbitrary tests.
+
+**One full sign conditional on the entire fixed-power profile.** For an arbitrary bounded signed profile test, truncate to the same cap using its true mass bound. Replace the exclusion indicator by the upper sieve; its excess on the actual native rows is nonnegative and costs \(O(e^{-c_2\lambda/\delta})\) after summing the retained profiles as just proved. Crucially the native flags remain applied during this replacement. Under the \(a=a_1a_2\) expansion, impose the exact left sign and flags with the blocker convolution for the support \(\{p\le z\}\cup\{p:p\mid jd a_1 N\}\). Opposite squarefreeness restoration, its native Bonferroni layer \(t_0\), and the physical large-blocker \(w>N^{.01}\) tail are handled exactly as in Section 2, with fixed divisor multiplicities and harmonic budgets. For fixed \(j,d,a_1,w\) the free Möbius length is at least \(N^{.85-\kappa-\lambda-.01}=N^{.78}\); the right modulus \(k e a_2 t_0\le N^{.15+\kappa+\lambda+o(1)}=N^{.21+o(1)}\). Thus the weighted maximal Möbius BV comparison is strictly within its range. The arbitrary bounded profile coefficient and sieve coefficients are allowed because, after fixing the outside labels, the decompositions for each right numerical modulus cost fixed divisor powers; radial angular weights remain bounded variation. The outside harmonic sum costs log powers and the progression discrepancy is \(o_\delta(1)\) in normalized mass. Reflection gives the second sign. Absorb the parity of the selected profile as a bounded multiplier to pass to the large-residual signs. This proves the fixed-power version without presuming any independence of the two residual signs.
