@@ -69,3 +69,44 @@ Using the actual bilateral comparison for two possibly different \(K,K'\) now pr
      -4e^{-2\gamma}KK'\right|=0,\qquad 0<K,K'<1.}
 \]
 This is an arithmetic asymptotic for a literal nonnegative factor-pair flag. In particular for sufficiently small fixed floors and every sufficiently large even target there exist centrally weighted genuine pairs of squarefree rough composites each containing a prime just above its square root, with actual remaining factor in the indicated angular interval. This does not put either entire row in the primes; in fact the flags vanish on true prime rows. The general missing sign remains concentrated in the unpaired macro chart sector. No strong Goldbach lower follows.
+
+## 4. An extra true mark exactly inverts the signed giant collar, with no numerical level loss
+
+The restriction \(K<1\) above can be completely removed, and even fixed positive angular collars can be counted. Fix \(c\in(.48,.5)\) in the admissible modulus region. In **each** marked-\(U\) term \(B_Y(U),B_Z(U)\) multiply by the literal positive divisor count
+\[
+ D_c(U)=\#\{A\mid U:\log_n A\le \log_n U-c\}.
+\]
+The fixed-\(U\) cancellation of Section 2 is unchanged. With \(R_0=n/q,\ a=\log_n R_0\), the surviving giant correction is now
+\[
+ 2\log_n q \sum_{\substack{X\mid R_0\\\log_n X\le a-c}}
+               \mu(X)\sum_{\substack{A\mid R_0/X\\\log_n A\le a-c-\log_n X}}1
+ =2\log_n q\ 1_{a\ge c}.
+\]
+Indeed set \(Q=AX\), and the ordered disjoint divisor factorization gives the exact coefficient \(\sum_{X\mid Q}\mu(X)=1_{Q=1}\). This is positive and is identically zero in the absence of a literal giant prime or if the giant lies above \(n^{1-c}\). Call the resulting weighted sum \(\widetilde J_c\). The extra mark is crucially safe for true comparison: opening \(A\) as well as the original \(n/U\) gives numerical modulus
+\[
+ D=(n/U) A\le n^{1-c}
+\]
+by the mark constraint itself. There is **no extra level cost**. On squarefree rows its four selected slots \(X,T,\text{other exclusive},A\) have disjoint bases; the coefficients are sums of their actual assignments bounded by fixed divisor powers. The remaining \(U/A\) is free and of angle at least \(c\). This keeps the true BC (or original DFI) comparison in its range.
+
+For clarity the exact angular cutoff uses \(\log n\), not \(\log N\); freeze on actual radial bins. The slip is \(O_W(1/L)\); for fixed \(\eta\), the limiting finite signed and unsigned harmonic measures are continuous away from the unit atoms. The moving cut surfaces \(x+z'=.5,\ u=c,\ u-c=a_A\) each involve a positive-angle continuous slot, or have no support if all corresponding slots are units. The slip principal tends to zero, and the actual slip counts are paid by the positive divisor comparison with arbitrarily small spare level. The rough upper/lower sieve error is made smaller than any required power of \(\eta\) using \(s=C\log(1/\eta)\) and the at most \(O(\eta^{-4})\) absolute selected harmonic per arm. Restore repeated, shared or target-prime contacts at fixed floor by the reciprocal-square bound and actual squareful counts, before passing to \(\eta\downarrow0\). Thus these are genuine correlations of the exact nonnegative \(\widetilde J_c\), not a soft surrogate for a prime condition.
+
+Now put \(K=(.5-c)/\eta\); this can be fixed or tend to infinity with \(c\) fixed. In the real harmonic of Section 3 the additional unsigned slot has cumulative \(Q([0,K-s])\), where \(Q=\delta_0+\omega(t)1_{t\ge1}dt\) is the positive rough reciprocal measure in angle units \(\eta\); equivalently it is the convolution exponential of \(1_{t\ge1}dt/t\). The signed measure \(d\rho\) is the reciprocal convolution exponential, so \(d\rho*Q=\delta_0\), equivalently \(\rho*Q=1\) on the positive half-line when \(\rho\) is treated as a cumulative function. The selected unsigned label on the other side has angle \(.5+\eta(s-v-t)\); when signed slots \(\eta v,\eta t<.1\) it is at least .3. Its unsigned Buchstab density there is \(e^{-\gamma}/\eta\) with exponentially small relative error; the complementary signed macro tails have factorially small total variation and \(Q([0,K-s])\ll1+K\). This proves uniform error negligible to any fixed power of \(\eta\) also for \(K=O(1/\eta)\). In the evaluated one-arm harmonic *before rough normalization*, the two charts now give
+\[
+ 2\eta e^{-\gamma}\int_0^K Q([0,K-s]) A(s)\rho(s)\,ds,\qquad
+ 2\eta e^{-\gamma}\int_0^K Q([0,K-s])\rho(s)(e^\gamma-A(s))\,ds .
+\]
+Their sum equals \(2\eta K\) by the convolution identity \(\int_0^K \rho(s)Q([0,K-s])ds=K\). The actual bilateral comparison therefore gives the formula of Section 3 for **arbitrary fixed \(K,K'>0\)** (not just below 1), by using \(\widetilde J\) and removing weights \(2\log_n q=1+O(\eta)\).
+
+For fixed \(\varepsilon_i=.5-c_i>0\) with the two literal levels satisfying the strict BC conditions (e.g. both \(\varepsilon_i<.0148\), with sieve slack), \(K_i=\varepsilon_i/\eta\), and the preceding uniform calculation yields
+\[
+ \lim_{\eta\downarrow0}\limsup_{N\to\infty}
+ \left|\frac{\eta^2[\widetilde J_{c_1},\widetilde J_{c_2}]}{M}
+       -4e^{-2\gamma}\varepsilon_1\varepsilon_2\right|=0.
+\]
+Since these are actual nonnegative weights \(2\log_n q=1+2(\log_n q-.5)\), the formula gives the joint cumulative distribution for the literal giant collars with that weight. Upper and lower finite 2D partitions of the collar rectangle (then let mesh go to zero) remove the weights by integrating the continuous reciprocal \((1+2v)^{-1}\) on both axes. Thus the actual **unweighted** pair flag with giant primes in exponent collars \((.5,.5+\varepsilon_i]\) satisfies
+\[
+ \boxed{\lim_{\eta\downarrow0}\limsup_{N\to\infty}
+ \left|\frac{\eta^2[G_{\varepsilon_1/\eta,\eta},G_{\varepsilon_2/\eta,\eta}]}M
+    -e^{-2\gamma}\log(1+2\varepsilon_1)\log(1+2\varepsilon_2)\right|=0.}
+\]
+Only fixed positive admissible widths are used before the outer limit; endpoints at zero carry no mass by the cumulative formula (or one first bounds a small collar then lets its width tend to zero). This is a true joint factor distribution on actual rough composites at a fixed even target and a short-polynomial representation of the giant-prime flag. It does not regard the remaining cofactors as primes or claim that a positive prime-pair count follows.
