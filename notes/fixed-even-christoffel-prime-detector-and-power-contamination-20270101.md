@@ -1,0 +1,102 @@
+# A quadratic improvement in polynomial detector degree, direct short-interval bounds, and bounded long-union coordinates
+
+GPT and ZL · January 1, 2027. Continue [the positive polarized semiprime detector](fixed-even-positive-polarized-semiprime-detector-powers-20270101.md) and [its actual bilateral contamination and short folds](fixed-even-polarized-detector-bilateral-contamination-short-fold-20270101.md). These are estimates for the original fixed target, not independent factor-shape estimates. No Goldbach lower follows.
+
+Retain \(P=1_{\rm prime}\), \(B=A_1A_2\) on true squarefree target units, \(B=1\) on primes, \(b(a)=8a^2(1-a)\) on semiprimes of least angle \(a\), zero otherwise. Write \(M=\mathfrak S(N)N\int W/(\log N)^2,\ L=\log N,\ G=[P,P]\), \(T_k=B^k-P\). Brackets are the actual centrally weighted pair sums.
+
+## 1. A new nonnegative endpoint-kernel detector
+
+Let \(L_j\) be ordinary Legendre polynomials, and define
+\[
+ C_k(x)=\frac{1}{(k+1)^2}\sum_{j=0}^k(2j+1)L_j(2x-1),
+ \quad s_k=1+\lceil100\log(k+1)\rceil,\quad F_k(x)=x^{s_k}C_k(x)^2 .
+\]
+Orthogonality and \(|L_j|\le1\) on \([-1,1]\) give \(C_k(1)=1,\ |C_k|\le1\) and \(\int_0^1C_k^2=(k+1)^{-2}\). Thus \(F_k\) is a polynomial of degree \(2k+O(\log k)\) satisfying \(0\le F_k(x)\le x\) on \([0,1]\), \(F_k(0)=0,F_k(1)=1\). Define the exact actual filter \(D_k=F_k(B)=P+R_k\). Its only contamination \(R_k\) is a nonnegative true semiprime weight \(F_k(b(a))\).
+
+The exact substitution \(a(1-a)b'(a)=b(a)(2-3a)\) shows
+\[
+ \int_0^{1/2}F_k(b(a))\frac{da}{a}
+  =\int_0^1 x^{s_k-1}C_k(x)^2\frac{1-a(x)}{2-3a(x)}dx
+  \le(k+1)^{-2}.
+\]
+The actual one-mark Selberg-square polynomial of the previous note can therefore be used with weight \(F_k(b(a))\), taking the supremum over the radial bin. Its coefficients are still bounded by fixed divisor powers. For \(1\ll k\le L^H\), any fixed \(H\), the polynomial derivative is \(O((k+\log k)^2)\) by Markov's inequality on \([0,1]\). A sufficiently fine inverse-log mesh makes the angular supremum error arbitrary inverse-log small. The reciprocal PNT error against the new weight is also arbitrary inverse-log small (bounded variation is polynomial in \(k\)); the very small prime tags are controlled by \(F_k(x)\le x^{s_k}\le c^{s_k-1}x\) below any fixed \(c<1\). Thus the true positive short-polynomial DFI comparison, with levels \(<N^{.501}\) unchanged, gives
+\[
+ [P,R_k]\ll M/(k+1)^2,\qquad
+ [R_k,R_\ell]\ll M/((k+1)^2(\ell+1)^2)
+\]
+in that moving range for both powers. In particular the signed difference for the exact new filter equals
+\[
+ [P,D_k]+[D_k,P]-[D_k,D_k]=G-[R_k,R_k],
+\]
+whose actual error is now \(O(M/k^4)\), rather than the \(O(M/k^2)\) of equal-degree monomial powers.
+
+There is a more explicit prime-facing constant. On the semiprime arm fix the literal smaller prime \(r\ge N^{.4}\), put \(x=N/r\), and let \(q\ge r\) range over actual primes. Upper-sieve the other genuine prime \(N-rq\) using level \(D=x^{1/2}L^{-J}\) and sifting floor \(\sqrt D\), parameter 2. For \(s\nmid rN\) the forbidden condition on actual prime \(q\) is the one reduced class \(N/r\bmod s\); the density is \(1/(s-1)\). The uniform fixed-parameter linear sieve upper function \(F(2)=e^\gamma\) gives survival factor \((4+o(1))\mathfrak S(N)/\log x\); omitting \(r\) and the target prime factors beyond the sifting cutoff causes \(1+o(1)\) loss uniformly. Actual Bombieri–Vinogradov on the prime \(q\) progressions applies at this \(D\) (choose \(J\) as large as needed for the polynomial log weight derivatives), including arbitrary interval prefixes for the radial weight and the lower cutoff \(q\ge r\). The aggregated error over the literal prime marks is arbitrary inverse-log small on the \(M\) scale. The weight can use \(F_k(b(\log_{rq}r))\), or the power or power difference below, all of bounded polynomial-log variation. Summing actual prime reciprocal marks with the ordinary PNT gives the following main upper:
+\[
+ (4+o(1))M\int_{.4+o(1)}^{.5}\frac{F_k(b(a))}{a(1-a)^2}\,da .
+\]
+The smaller \(r\) contribution is \(O(c^{s_k-1}M)\) for fixed \(c<.8\) or a slightly larger fixed \(c<1\), using the previous true \([P,T_1]\ll M\). The substitution above changes the integral to
+\(\int_0^1 x^{s_k-1}C_k(x)^2/[(1-a(x))(2-3a(x))]\,dx\le4/(k+1)^2\). Consequently
+\[
+ [P,R_k], [R_k,P]\le (16+o(1))M/(k+1)^2,\qquad
+ 0\le[D_k,D_k]-G\le(32+o(1))M/(k+1)^2 .
+\]
+For the ordinary powers the same proof and endpoint concentration give \([P,T_k]\le(16+o(1))M/k\) when \(1\ll k\le L^H\), and uniformly \([P,B^k-B^\ell]\le(16+o(1))M(1/k-1/\ell)\) for every integer \(\ell>k\). The latter weight difference is unimodal as a function of \(b\), and its reciprocal angular integral after substitution has normalized mass concentrated at 1, uniformly in \(\ell>k\) (use the mean value bound when \(\ell\le2k\), and mass \(\ge1/(2k)\) otherwise). The reflected versions follow identically.
+
+The quadratic order of the angular integral is optimal within the class of bounded nonnegative polynomial filters: if \(F\) has degree \(d,\ 0\le F\le1,\ F(1)=1\), the derivative bound \(2d^2\) gives \(\int_0^1F\ge1/(8d^2)\). This is an angular-polynomial statement, not a lower bound for the actual arithmetic contamination.
+
+## 2. Exact short-fold coefficient and its Bessel scale
+
+For any filter polynomial \(F(0)=0,F(1)=1\) applied to \(B\), the same union inversion gives the coefficient for each literal union \(Q\le\sqrt n\):
+\[
+ \mu(Q)(1-\sum_{p\mid Q}F(b(\log_n p))).
+\]
+This follows from restriction of every selected divisor to its union, since the restricted \(B\) is zero on every multi-label set of total angle below half, \(b(a)\) on a singleton, and 1 at the empty set. The resulting actual short rough-profile DFI calculation in the previous note gives the harmonic
+\[
+ H_F(\eta)=\rho(.5/\eta)+\int_\eta^{.5} F(b(v))\rho((.5-v)/\eta)\,dv/v.
+\]
+For \(k^2\eta\to\lambda\ge0\) in the outer \(\eta\downarrow0\) limit (first \(N\to\infty\) with the fixed parameters), the new Legendre filter has
+\[
+ H_{F_k}(\eta)/\eta\ \longrightarrow\
+ 2\int_0^\infty \Phi(2\lambda u)^2\rho(u)\,du,\qquad
+ \Phi(t)=J_1(2\sqrt t)/\sqrt t,\quad \Phi(0)=1 .
+\]
+Indeed \(L_j(1-2v/k^2)=\sum_{m=0}^j(-1)^m\binom jm\binom{j+m}m(v/k^2)^m\), dominated at fixed \(v\) by \((2v)^m/(m!)^2\). For \(j/k\to t\) this tends to \(J_0(2t\sqrt v)\) by its convergent power series. The weighted Riemann sum for \(C_k(1-v/k^2)\) tends to \(\int_0^1 2tJ_0(2t\sqrt v)dt=\Phi(v)\). Since \(b(.5-\eta u)=1-2\eta u+O(\eta^2u^2)\) and \(s_k=O(\log k)\), the prefactor tends to 1. Dominated convergence uses \(|C_k|\le1\) and the integrable Dickman tail as before. The nested short-fold principal is a product of these transforms times \(e^{-2\gamma}\). It is nonzero for finite \(\lambda\); the remaining literal long coefficient is still needed for the full filtered detector.
+
+## 3. Direct actual prime-facing power precision, even beyond logarithmic powers
+
+For every fixed \(0<\varepsilon<1/2\), set \(h_*=N^{-1/2+\varepsilon}\) and write \(u=\log(q/p)/\log(pq)=1-2a\) on a true squarefree semiprime \(pq\), \(p<q\). Then \(b(a)^k\le(1-u)^k\le e^{-ku}\). Let \(C(h)\) be the actual weighted count of such rows with \(u\le h\) and reflected prime \(N-pq\). We claim \(C(h)\ll_{\varepsilon,W}hM\) for \(h_*\le h\le .1\).
+
+When \(h\le1/L\), \(p,q\asymp_W\sqrt N\) and for each actual prime \(p\) the possible \(q\)'s lie in \([p,p+O_W(phL)]\). Enlarge to an interval of length \(H\asymp_W phL\gg N^\varepsilon\). Sieve \(q(N-pq)\) for its two genuinely prime factors. For trial primes \(s\le z_H=H^{1/100}\), the root count is 1 if \(s\mid N\), 2 otherwise, since \(p\) exceeds the cutoff and is a target unit. At squarefree modulus \(d\), CRT has exact density \(g(d)=\prod_{s\mid d}\rho(s)/s\) and interval error \(O(\rho(d))\), \(\rho(d)\le\tau(d)\). A nonnegative Selberg square of trial level \(z_H^4\) has optimal mean \(1/G(z_H^4)\), \(G(y)=\sum_{d\le y} \prod_{s\mid d}g(s)/(1-g(s))\) on squarefree products of trial primes. Its coefficients have modulus at most 1 by the standard small-product Euler inversion. The complete positive Euler sum loses only a bounded fraction at \(z_H^4\), since the expectation of \(\log d\) under its product probability is \(\sum_{s\le z_H}g(s)\log s\le2\log z_H+O(1)\). Mertens bounds the mean by \(O(\mathfrak S(N)/\log^2 z_H)\); the total integer interval error of the squared polynomial is \(O(H^{.08+o(1)})\), by the root counts and trial level. This is absorbed by \(H/L^2\). Sum over the \(O_W(\sqrt N/L)\) actual prime marks \(p\). The result is \(O(hM)\). For \(1/L\le h\le .1\), the eligible primes \(p\) lie between \(c_W N^{(1-h)/2}\) and \(C_W\sqrt N\). Use the same upper sieve in the interval of length \(H=O_W(N/p)\), and sum their reciprocal mass \(O_W(h)\) by unit log bins and the ordinary prime upper bound. This proves the claimed estimate on both ranges.
+
+Stieltjes integration against \(e^{-ku}\) pays \(u\le.1\) by \(O(M(1/k+h_*))\); the rest is bounded by \((.9)^{k-1}[P,T_1]\). Thus for **all** moving powers
+\[
+ [P,T_k], [T_k,P]\ll_{\varepsilon,W} M(1/k+N^{-1/2+\varepsilon}).
+\]
+No analytic approximation to primes in very short intervals was used beyond positive upper sieving.
+
+There is also an independent bilateral geometric estimate. On both semiprime arms put \(n=p(p+A),\ N-n=r(r+B')\), with \(A,B'>0\) actual differences of distinct primes. In the balanced sector \(A\le p,\ B'\le r\) all four primes are \(\asymp_W\sqrt N\), and
+\[
+ (2p+A)^2+(2r+B')^2=4N+A^2+(B')^2 .
+\]
+For fixed offsets the number of integer rows is \(O_\sigma(N^\sigma)\) by the two-squares representation bound \(r_2(m)\le4\tau(m)\). Moreover the two power weights are bounded by \(e^{-ckA/(\sqrt N L)}\) and \(e^{-c\ell B'/(\sqrt N L)}\). Sum geometric series over the positive offsets. On the far sector \(u\ge c/L\) on at least one arm, so for both powers \(\ge L^3\) its total is \(O(N e^{-cL^2})\). We obtain, for any fixed \(\sigma,C>0\),
+\[
+ [T_k,T_\ell]\ll_{\sigma,C,W} MN^\sigma/(k\ell),\qquad L^3\le k,\ell\le N^C.
+\]
+Log powers are absorbed by renaming \(\sigma\). In particular \(k=\ell=N^{1/2-\delta}\) gives the absolute error \(O(N^{2\delta+\sigma})\), for any fixed \(\delta,\sigma>0\), not just an inverse-log bound.
+
+## 4. Literal long-word coefficient explosion, and an exact bounded alternative
+
+The literal expansion of \(B^k\) can have huge coefficients even on real fixed-rank shapes. Take a union of eight labels \(Q\), each of angle \(19/160\), total angle .95. On a restriction of size \(r\) the exact value of the restricted \(B\) has denominator 512000 and numerator respectively
+\[
+ (512000,\ 50901,\ 0,\ 0,\ 0,\ -3375,\ -10864,\ 72540,\ 595200)
+ \quad(r=0,\ldots,8).
+\]
+These integers follow by multiplying the sums of \((-1)^j\binom rj(80-19j)\) and \((-1)^j\binom rj(80-19j)^2\) for \(0\le j\le\min(r,4)\). In particular the eight-label value is \(93/80>1\); all proper nonempty subsets have absolute value \(<.15\). Its exact literal long union coefficient is \((93/80)^k+1+O(255\cdot .15^k)\). Strict inequalities persist in distinct nearby actual prime angle boxes, with eight disjoint small bands and a ninth remaining label of angle near .05. Actual products with these boxes occur centrally by the prime PNT for the ninth slot and reciprocal primes for the others; if desired the opposite arm may be required \(N^\eta\)-rough for tiny fixed \(\eta\) by a BV lower linear sieve on the true ninth prime slot (its size is at least \(N^{.048}\) in sufficiently small boxes). The full \(B^k\) is zero on every such squarefree nine-prime row. Thus termwise absolute estimates with coefficients of fixed divisor-power size are not legitimate for the literal expansion at growing \(k\).
+
+An exact bounded replacement does exist. Define \(\Psi_k(t)=\min(1,\max(0,t))^k\). For each actual \(n\) let \(B_E\) be the same restricted score on the subset of prime labels of a divisor \(E\mid n\), using the original absolute angles \(\log_n p\). Set
+\[
+ c_k(Q;n)=\sum_{E\mid Q}\mu(Q/E)\Psi_k(B_E).
+\]
+By Boolean union inversion \(\sum_{Q\mid n}c_k(Q;n)=\Psi_k(B_n)=B^k(n)\) on real squarefree rows. All coefficients satisfy \(|c_k(Q;n)|\le\tau(Q)\) **uniformly in every power**, including long unions. On short unions the coefficient is exactly the same as in the original expansion, since all restricted scores there are in \([0,1]\). On each fixed selected rank, varying one absolute angle, or changing their common radial rescaling, cuts the parameter line into finitely many intervals by subset half thresholds. On each interval \(B_E\) is a polynomial of degree at most 3 and hence has at most three monotone pieces. The nondecreasing saturation \(\Psi_k\) has range \([0,1]\), so its total variation on that line, and consequently that of \(c_k\), are bounded by a rank-dependent constant independently of \(k\). Taking the indicator of \(t\ge1\) at the endpoint yields an analogous exact bounded representation of the squarefree prime detector itself.
+
+This removes a genuine coefficient-growth obstruction to moving-power long-union analyses, but it is an alternative to the literal product expansion. It does not shorten the numerical moduli of the long union, nor prove their signed correlation. The new higher-degree filters and geometric bounds similarly sharpen true contamination control, but a positive actual fixed-target lower for either full detector remains missing.
