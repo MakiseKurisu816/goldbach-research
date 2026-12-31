@@ -112,3 +112,39 @@ Consequently the weighted L² triangle identity yields
        =o((\sigma^2 XH^2/L)^{1/2}).
 \]
 The complete Type I contribution is removed at the *actual* critical variance scale, not asserted small merely from one-prime BV. It is enough to price compound Type II covariance, a signed composite-only sequence (on every actual prime n the TII polynomial is zero). No variance estimate for this sequence follows from the calculation.
+
+## 4. Eliminate even the short selected Type II bank
+
+Choose any fixed theta0<1/2, with theta0>2a0 if the bank is to be nonempty (a0=.20 is a convenient choice). Split by actual product D=d ell:
+\[
+ S_{\theta_0}(n)=R_{Z_0}(n)\!\sum_{\substack{d,\ell>U_0,\ d\ell\mid n\\d\ell\le N^{\theta_0}}}\mu(d)\Lambda(\ell),\qquad
+ T_{\mathrm{long}}=T_{II}-S_{\theta_0}.
+\]
+The cutoff on the selected numerical product is sharp, independent of x/r. Choose the output blocker cap omega>0 and deep x sieve exponent u sufficiently small, now with
+\[
+ \max\{2(\theta_0+\omega),\,\theta_0+\omega+\rho\}+u<1
+\]
+with fixed slack. The same actual blocker truncation proof works for every fixed omega>0. The numerical D,E caps are N^(theta0+omega), so the complete double short-bank actual CRT comparison holds with power margin. All selected d,ell primes exceed Z0; the same harmonic local factorization in Section 2 holds. Its independent one-arm harmonic main is superlogarithmically small:
+\[
+ \sum_{U_0<\ell\le N^{\theta_0}/U_0}
+ \frac{\Lambda(\ell)R_{Z_0}(\ell)}{\ell}
+ \left(M_Z(N^{\theta_0}/\ell)-M_Z(U_0)\right)
+ =O_A(L^{-A}).
+\]
+The inner endpoint is uniformly at least U_0, a fixed power, and the outer Lambda sum is O(L). This is the **actual signed selected product** coefficient. It follows, using the true paired local comparison and negligible diagonal, that V_y(S_theta0)=o(sigma² XH²/L). Therefore
+\[
+ |\sqrt{V_y(\theta-B)}-\sqrt{V_y(T_{\rm long})}|
+       =o((\sigma^2 XH^2/L)^{1/2}).
+\]
+Only the covariance of the part where **both** selected products exceed N^theta0 is now needed, for any fixed theta0<1/2 approaching 1/2 by suitable smaller fixed levels. This is a stronger localization than removing ordinary Type I alone.
+
+There is also an exact complementary identity. Let v=n/(d ell) in the surviving long sector, so v<n/N^theta0≤N^(1-theta0). Put M=n/v>N^theta0>U_0². The standard convolution mu*Lambda(M)=−mu(M)log M subtracts the two disjoint excluded small ends:
+\[
+ T_{\rm long}(n)=R_{Z_0}(n)\sum_{\substack{v\mid n\\v<n/N^{\theta_0}}}
+ \bigg[-\mu(n/v)\log(n/v)
+ -\sum_{\substack{d\le U_0\\d\mid n/v}}\mu(d)\Lambda(n/(vd))
+ -\sum_{\substack{\ell\le U_0\\\ell\mid n/v}}\Lambda(\ell)\mu(n/(v\ell))\bigg].
+\]
+This is literal complementary-divisor switching, but the remaining free factors now carry genuine mu or Lambda signs. It is not an unsigned-free numerical CRT polynomial at the short complementary level. On squarefree n the v=1 term has the explicit common parity −mu(n) times the sum of log q over actual q>U_0 dividing n with n/q>U_0. Thus approaching a half cutoff in the selected product has not automatically eliminated the long parity obstruction.
+
+This localization is unconditional with fixed power margins in the chosen parameters. The remaining long compound variance is unproved; no lower for a true prime pair is inferred from the centering.
