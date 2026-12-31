@@ -6,6 +6,14 @@
 
 ## 2026-12-31
 
+- **Actual small-factor profile deletion in signed total variation.** [Complete small-prime profiles and joint count tests](notes/fixed-even-small-prime-profile-signed-tv-20261231.md) extend the preceding exponential signed cutoff to arbitrary bounded actual profile masks (one-arm total variation, bilateral separated tests) and the full joint count total variation. The proof uses a Meixner subset approximant and a bidisk analytic moment argument; the opposing isolated prime component is still not paid.
+
+- **Actual prime-facing finite-rank single-tag reduction.** [Second-order deletion with a prime opposite](notes/fixed-even-prime-facing-small-factor-linearization-20261231.md) controls two or more genuine tiny factors at fixed rank by `O_K(M delta^2 (1+log(1/delta))^(K-4))`, and isolates the exact one-small-factor cofactor half-divisor Möbius sum with a second-order error. The same note gives improved bilateral absolute finite-rank floor bounds. The surviving signed prime-facing sum is not evaluated.
+
+- **Exact quadratic angular model energy and a distinguishing boundary mark.** [Laplace convolution identity](notes/fixed-even-angular-quadratic-energy-boundary-mark-20261231.md) proves that the normalized hard half tent uniquely minimizes short-kernel even-rank model energy at one. It exhibits a specific marked quadratic statistic that would distinguish opposite-parity and independent models, if its genuine joint arithmetic counterpart were proved. This is a model result only.
+
+- **Actual giant box: all four ranks concentrated in typical windows.** [Fixed-target rank reduction](notes/fixed-even-giant-box-typical-rank-20261231.md) proves a short-label Chernoff bound, arbitrary fixed inverse loglog-power long-label tail bounds, and limiting joint normal moments for the two long ranks using genuine CRT marks. The full four-sign product inside the remaining block is not determined.
+
 - **Exponential signed deletion on the genuine hard-half square.** [Fixed power floor with a discrete orthogonal-polynomial approximation](notes/fixed-even-hard-score-exponential-signed-floor-20261231.md) gives a normalized signed error `O_{r,W}(exp(-sigma log(r)/delta))` on restricting both actual arms to least prime above `N^delta`, for fixed `delta` and `sigma<.014`. It also prices the doubly marked E product and the E–A cross, while the prime-facing marked E terms remain open. No uniform moving-floor or Goldbach lower is claimed.
 
 - **A folded-union parity obstruction.** [Selected union shape tests](notes/fixed-even-folded-union-shape-parity-obstruction-20261231.md) prove that arbitrary integrable finite products of the indicated short kernels and marks with a positive residual angular margin cannot distinguish the opposite-parity comparison model from the independent model. This is a model barrier, not an arithmetic bound.
