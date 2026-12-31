@@ -100,3 +100,16 @@ An exact bounded replacement does exist. Define \(\Psi_k(t)=\min(1,\max(0,t))^k\
 By Boolean union inversion \(\sum_{Q\mid n}c_k(Q;n)=\Psi_k(B_n)=B^k(n)\) on real squarefree rows. All coefficients satisfy \(|c_k(Q;n)|\le\tau(Q)\) **uniformly in every power**, including long unions. On short unions the coefficient is exactly the same as in the original expansion, since all restricted scores there are in \([0,1]\). On each fixed selected rank, varying one absolute angle, or changing their common radial rescaling, cuts the parameter line into finitely many intervals by subset half thresholds. On each interval \(B_E\) is a polynomial of degree at most 3 and hence has at most three monotone pieces. The nondecreasing saturation \(\Psi_k\) has range \([0,1]\), so its total variation on that line, and consequently that of \(c_k\), are bounded by a rank-dependent constant independently of \(k\). Taking the indicator of \(t\ge1\) at the endpoint yields an analogous exact bounded representation of the squarefree prime detector itself.
 
 This removes a genuine coefficient-growth obstruction to moving-power long-union analyses, but it is an alternative to the literal product expansion. It does not shorten the numerical moduli of the long union, nor prove their signed correlation. The new higher-degree filters and geometric bounds similarly sharpen true contamination control, but a positive actual fixed-target lower for either full detector remains missing.
+
+## 5. Bounded tent extension of the *new* endpoint kernel
+
+The same long-fold repair works for the more efficient Legendre filter, not merely for the monomials. Off the actual physical interval \([0,1]\) the polynomial extension of \(F_k\) has no intrinsic arithmetic significance. At the above eight-label shape the restricted score \(93/80>1\) makes its literal folded polynomial coefficient exponentially large as well (Legendre growth for \(2x-1>1\), unlike its uniform bound on \([-1,1]\)). Instead choose the exact bounded continuous extension
+\[
+ \widetilde F_k(t)=
+ \begin{cases}F_k(t)&0\le t\le1,\\ F_k(2-t)&1<t\le2,\\0&\text{otherwise.}\end{cases}
+\]
+It is nonnegative and at most 1 everywhere, Lipschitz \(O((k+\log k)^2)\). The reflected taper above 1 is optional: it keeps weights localized near the restricted-score level 1 instead of assigning full weight to every score above 1. Set
+\[
+ d_k(Q;n)=\sum_{E\mid Q}\mu(Q/E)\widetilde F_k(B_E).
+\]
+The exact arithmetic identity \(\sum_{Q\mid n}d_k(Q;n)=D_k(n)\) on every squarefree \(n>1\), the uniform \(|d_k|\le\tau(Q)\), and the original short-union coefficient all follow directly from inversion. Thus the quadratic improvement in detector degree and all stated actual short/Bessel calibrations can coexist with bounded long coefficients. Fixed-rank angular and radial regularity follow from the piecewise polynomial restricted \(B_E\) and the Lipschitz bound, at most polynomial in \(k\). In the large-score example the extension evaluates \(F_k(2-93/80)=F_k(67/80)\) rather than a growing exterior Legendre value. It is crucial that the bounded coefficient representation is a new choice of extension, not an estimate of the exploding original word expansion. No numerical long-modulus comparison or sign estimate follows without new arithmetic.
