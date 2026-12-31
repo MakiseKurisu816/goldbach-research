@@ -70,3 +70,32 @@ There is an independent conditional simplification in the very close real-zero c
 For large \(N\) the denominator is \(\le21\kappa L\). If \(16\cdot21\kappa b<e^{-21\kappa K}\), the bound ensures \((1-\beta)L>K\). Other zeros, including any nonreal zeros, then disappear from the retained bounded-height rectangle. This criterion holds eventually in the stipulated \(b\to0\) branch at fixed \(K,H_0\).
 
 Combining this with the finite product-conductor test, only ordinary–ordinary and exceptional–exceptional pair types survive that branch (the latter is retained only when the actual local coefficients and conductor quotient allow it). It is not valid to conclude the same in the complementary case where no very close real zero is present, nor does this bound control the complementary frequency range or the adverse branch on its potentially smaller \(bM\) scale.
+
+
+## 5. Near-conjugate bounded-twist pair repulsion
+
+There is also a genuine two-zero restriction that does not require a real exceptional zero. Take a retained pair \(\chi,\psi\) with \(q_0\le Q=N^\kappa\), bounded heights \(\gamma_i\), and \(b_i=L(1-\beta_i)\). Suppose the primitive product \(\xi\) inducing \(\chi\psi\) is nonprincipal of conductor \(\le U\), and the character inducing \(\chi\overline\psi\) is nonprincipal as well. Then along any such sequence
+\[
+ \liminf (b_1+b_2)\ \ge\
+ \frac{2(\sqrt2-1)^2}{1.25\,\kappa}
+   =\frac{0.2745\ldots}{\kappa}.
+\]
+This does not apply to conjugate diagonal pairs or to identical characters.
+
+To prove it, induce both characters to the common modulus \(q_0\). For \(\sigma=1+a/L\), \(a>0\), use the nonnegative summand
+\[
+ \Lambda(n)n^{-\sigma}
+  (1+\Re[\chi(n)n^{-i\gamma_1}])
+  (1+\Re[\psi(n)n^{-i\gamma_2}]).
+\]
+Its expanded sum is the corresponding combination of logarithmic derivatives of the zeta function and the characters \(\chi,\psi,\chi\psi,\chi\overline\psi\), the latter two with coefficient \(1/2\). For a primitive nonprincipal \(L(s,\omega)\) at bounded height, the usual completed logarithmic derivative gives an upper bound for \(-\Re L'/L\) of \(\tfrac12\log\operatorname{cond}\omega+O_{H_0}(1)\), less the positive zero summands \(\Re(\sigma+it-\rho)^{-1}\); dropping other zeros is an upper bound. In particular each designated zero contributes \(-L/(a+b_i)\). The extra Euler factors of an induced character cost \(O(\log\log q_0)\), since \(\sum_{p\mid q_0}\log p/(p-1)\ll\log\log(3q_0)\). The bounded-conductor nonprincipal product \(\xi\) has a uniformly bounded logarithmic derivative on the stipulated compact segment near \(\Re s=1\). The remaining nonprincipal product contributes at most \(\tfrac14\log q_0+O_{H_0}(1)\). The untwisted principal pole contributes \(L/a+O(1)\). Nonnegativity therefore implies
+\[
+ {1\over a+b_1}+{1\over a+b_2}\le {1\over a}+1.25\kappa+o(1).
+\]
+For \(\bar b=(b_1+b_2)/2\), convexity gives the same upper for \(2/(a+\bar b)\). Optimizing \(a=(1+\sqrt2)\bar b\) in a convergent subsequence (and taking a fixed small \(a>0\) if the limiting \(\bar b=0\)) yields the claimed restriction.
+
+If one of the cross characters is instead principal, its actual contribution after dividing by \(L\) is bounded above by the pole factor
+\[
+ \frac12\,\frac{a}{a^2+L^2(\gamma_1\pm\gamma_2)^2}+o(1),
+\]
+rather than its previous conductor term. The sign corresponds to the product or the conjugate product. Thus unmatched-height principal cross terms give no pole in the limiting inequality, while zero pairs at matching heights genuinely can evade that version of the repulsion. The conclusion restricts the surviving finite-mode configurations and gives exponential suppression through the actual fixed-floor slot factors \(e^{-b_i\lambda_i}\), \(\lambda_i\ge\delta\). It is not a statement that the full nonprincipal pair sum is nonnegative, and no such estimate is inferred for the complementary integral.
