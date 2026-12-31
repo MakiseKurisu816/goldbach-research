@@ -72,3 +72,33 @@ The harmless log factors can depend on \(A\). Here \(PX\asymp N\), \(X\ll Ne^{-h
 Thus the full actual native signal on all the good characters in this range has normalized energy \(O_B(NL^{-B})\) unconditionally. The bad family has cardinality \(O_D(N L^{-D})\) for every desired fixed \(D\), including the small conductors if desired. The principal can separately be removed by the original unconditional low-conductor estimate. This is a deletion of good-character energy, not a claim that most energy lies in the good family.
 
 Finally a localized proper-conductor identity cannot simply recover the missing signed target: restricting both radial supports to width \(<f/2\) around complementary centers makes mod-\(f\) signed orthogonality select only the desired target, but unsigned Parseval on such an interval is exactly the actual squared norm, since residues are distinct. Replacing the \(1/\varphi(N)\) normalization by \(1/\varphi(f)\) removes precisely the leading conductor-divisor saving, and the sharp localization costs Fourier derivatives. Neither this observation nor either good-family reduction settles the remaining true signed spectral parity.
+
+## 4. Successive disjoint real mark bands: reduce the lower-conductor family to quasi-polylog many low-height near-one-zero characters
+
+The subpower family of Section 2 can be further reduced on a signal with a second, disjoint literal prime mark band. Choose
+\[
+ \delta=(\log\log L)^{-1},\quad c=.05,\qquad
+ \mathcal B_2=[N^\delta,N^c],
+\]
+so the first physical band \(\mathcal B_1=[N^h,N^u]\) lies strictly below this second one eventually. Keep rows that meet both bands. The omitted actual signed correlation is bounded in absolute value by \(O(N\mathfrak S(N)(h/u+\delta/c))=o(N\mathfrak S(N))\) by the same genuine positive short-divisor comparison: absence of either band forces every original short divisor in the signal to be free of that band, reducing its reciprocal mass accordingly. In the first-band prime mark expansion the second-band flag is kept on the actual cofactor (the bands are disjoint), so the already proved first-stage good-character estimate still applies, with the same divisor-power bounds. Let \(\mathcal S\) be the remaining subpower family of distinct inducing characters modulo \(N\), as in Section 2.
+
+Now on this very same retained signal mark an actual prime in \(\mathcal B_2\), with the exact reciprocal mark count, keeping the \(\mathcal B_1\) flag on its actual cofactor \(m\). Each dyad now has cofactor range \(X\asymp N/P\gg N^{.95}\). For distinct target characters \(\chi,\psi\) in \(\mathcal S\), their product is nonprincipal modulo \(N\); primitive Pólya–Vinogradov and imprimitive prime-divisor inclusion–exclusion bound the off-diagonal cofactor Gram matrix entry \(\sum_{m\le X}\chi(m)\overline{\psi(m)}\) by \(O(\sqrt N\,\tau(N)\log N)\). Because \(|\mathcal S|=N^{o(1)}\), the matrix's row-sum bound gives operator norm at most \(2X\) for large \(N\). Thus for the arbitrary actual cofactor coefficients from the Fourier separation,
+\[
+ \sum_{\chi\in\mathcal S}\left|\sum_{m\le X}b_m\chi(m)\right|^2
+      \le 2X\sum_{m\le X}|b_m|^2\ll X^2 L^3.
+\]
+This uses ordinary orthogonality of distinct actual sparse characters in a long cofactor, not independence of prime labels.
+
+For any fixed required log precision choose large \(D_1>0\), set
+\[
+ \sigma_2=\frac{D_1\log L}{\delta L},\qquad
+ H=L^{C_{D_1}/\delta}
+\]
+with \(C_{D_1}\) a sufficiently large fixed constant. Consider those primitive inducing characters in \(\mathcal S\) with no zero \(\Re\rho>1-\sigma_2\) at height \(\le H\). The actual prime prefixes on each second-band dyad \(P\ge N^\delta\) are \(O(P L^{-D_1+O(1)})\), as follows directly from the truncated explicit formula. Take dyadic *differences* of the real endpoints \(\psi(x,\chi)-\psi(P,\chi)\), half-integer endpoints if needed and permissible truncation height comparable to \(P\). The origin Laurent constant cancels. Each zero term \((x^\rho-P^\rho)/\rho\) is bounded by \(O(P^{\Re\rho}\min(1,1/|\Im\rho|))\), using the integral form below unit height (so there is no spurious inverse denominator at a near-zero mirror) and the endpoint bound above unit height. The ordinary zero count gives \(\sum\min(1,1/|\Im\rho|)\ll L^2\) in this height range. Zeros left of \(1-\sigma_2\) therefore contribute \(O(P L^{-D_1+O(1)})\). The remaining zeros have height \(>H\) and \(\Re\rho>1-\sigma_2\); the uniform weighted zero density [Thorner–Zaman Proposition 6.5](https://arxiv.org/pdf/2208.11123) at common scale \(N\) bounds their count, over all conductors \(\le N\) and heights \(\le N\), by \(N^{323905\sigma_2}=L^{323905D_1/\delta}\). Their contribution \(O(P L^{323905D_1/\delta}/H)\) is negligible by choice of \(C_{D_1}\). Explicit formula remainder, prime powers and the excluded target primes are negligible on this fixed positive-power or moving \(P\ge N^\delta\) scale. Partial summation, including Mellin twists, retains the bound with its standard \(1+|\nu|+|\tau|\) multiplier.
+
+Combine these individual real prime prefix bounds with the sparse cofactor Gram estimate and the same bounded Fourier integrations and log-many dyads. For the retained doubly marked signal the normalized energy of all those \(\mathcal S\)-characters without such a close low-height zero is \(O_B(NL^{-B})\), by taking \(D_1\) large enough; the factor \(P^2 X^2/\varphi(N)\) is \(O(N\log L)\). The remaining characters below the Section 2 cutoff \(Q_0\) must therefore belong to a family of size at most \(L^{O_{B}(1/\delta)}=\exp(O_B(\log L\log\log L))\), whose zeros obey
+\[
+ (1-\Re\rho)L<D_1\log L\log\log L,\qquad
+ |\Im\rho|\le \exp(C_{D_1}\log L\log\log L).
+\]
+In particular the broad empirical subpower family is replaced by a quasi-polylogarithmic low-height near-one-zero family, at an additional genuine vanishing actual correlation deletion. The argument covers neither the sign/energy within this greatly reduced family nor the near-full conductor sector. It does not assert that the remaining zeros are real, exceptionally close on the rare scale, or a proof of Goldbach.
