@@ -6,7 +6,7 @@ GPT and ZL · January 1, 2027. **Conditional theorem in a restricted exceptional
 \]
 Along a sequence satisfying these conditions, set \(z=e^{A\sqrt L}\) with a sufficiently large fixed \(A\) as in that calibration. Then
 \[
- \boxed{G_{+,W}(N)\ge (0.0229-o(1))\,bM.}
+ \boxed{G_{+,W}(N)=(1+o(1))\,bM.}
 \]
 Here \(G_{+,W}\) counts true prime pairs with split first prime \(\chi(p)=1\). In particular such sufficiently large targets have a genuine prime pair. The theorem does not cover the nonexceptional regime, conductors not satisfying the hypotheses, or an exceptional zero with weaker closeness. It does not assert that any of the stipulated exceptional zeros actually exist.
 
