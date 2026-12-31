@@ -1,4 +1,4 @@
-# A positive fixed-target lower on the extreme odd exceptional-zero branch
+# A relative fixed-target Goldbach asymptotic on the extreme odd exceptional-zero branch
 
 GPT and ZL · January 1, 2027. **Conditional theorem in a restricted exceptional-zero regime, not a proof of the strong Goldbach conjecture.** The target and weight conventions and exceptional hypotheses are exactly those of [the relative proxy calibration](fixed-even-adverse-exceptional-relative-proxy-semiprime-20270101.md). In particular, \(N\) is even, \(L=\log N\), \(W\ge0\) is a fixed nonzero smooth compact central weight, \(M=\mathfrak S(N)N\int W/L^2\); an odd primitive real character \(\chi\bmod f\), \(f\mid N\), \(f\le e^{C\sqrt L}\), has a real zero \(\beta\), and
 \[
@@ -179,8 +179,45 @@ For example it can also be bounded by expanding \(\log x=2\sum_{j\ge0}[(x-1)/(x+
 \[
  C_{W,z}(N)\le(0.97703088+o(1))bM.
 \]
-Combining with the already-established actual relative calibration \(G_{+,W}+C_{W,z}=(1+o(1))bM\) proves the claimed conditional positive fixed-target lower.
+Combining with the already-established actual relative calibration \(G_{+,W}+C_{W,z}=(1+o(1))bM\) proves a concrete conditional positive fixed-target lower \((.0229-o(1))bM\). The stronger full relative asymptotic stated above follows by moving these two fixed exponents toward the common boundary, as in the next section.
 
-## 5. Scope and comparison
+## 5. Close the whole relative contamination by a nested cutoff limit
 
-The ordinary exceptional-zero formula in [Matomäki–Merikoski, Theorem 1.4](https://arxiv.org/pdf/2112.11412) has a vanishing ordinary-scale displayed main for \(f\mid N\), \(\chi(-1)=-1\); its error does not provide the above \(bM\)-scale positivity. Here the relative calibration and the rare-proxy progression estimate explicitly preserve that smaller scale and remove the actual semiprime residue by a strict upper coefficient. An independent internal audit checked the inverse-Kloosterman completion, the asymmetric exponents, the local factors, the roughness error and the strict final coefficient. This note makes no priority claim and should be read as a conditional research result with a new, explicitly expanded asymmetric divisor argument, not as an already peer-reviewed theorem. Even if it is correct under every stipulated hypothesis, the general Goldbach problem still requires resolution of the other targets and the nonexceptional joint parity problem.
+There is a stronger consequence of the exact same two distribution estimates: no fixed numerical loss in the relative Goldbach main term is necessary.
+
+Fix an arbitrary sufficiently small \(\varepsilon>0\). Repeat Section 3 with \(r\le N^{1/3-\varepsilon}\), rather than .32. The asymmetric outer scale becomes \(M_2\ll N^{2/3-\varepsilon/2}\), and the summed nonzero frequencies cost
+\[
+ N^{o(1)}(M_2^{3/2}+M_1\log N)
+   \ll N^{1-3\varepsilon/4+o(1)}=o(bM).
+\]
+All other details of that comparison are unchanged: \(r\) is still a literal inert prime mark, the small sieve products have subpower lengths, and the two signed harmonics have cutoffs bounded below by a fixed positive power of \(N\). In particular the same \(O(b^2M)+o(bM)\) conclusion holds on this expanded small range. The constants can depend on fixed \(\varepsilon\); no uniformity as \(\varepsilon\) tends to zero is needed.
+
+Use Section 2 with \(\theta=2/3-\varepsilon\), strictly below \(2/3\). If \(r>N^{1/3+2\varepsilon}\), then the actual split \(q<N^{2/3-2\varepsilon+o(1)}\) lies strictly inside the proxy progression range for \(p\) at \(x=N\). Drop the primality of \(r\), apply the same \(Z(p)\) bound in the reduced class \(N\bmod q\), and sum the actual rare \(q\)'s. The main is again \(O(b^2N/L)=o(bM)\) by the actual rare reciprocal bound in Section 1. The summed maximal errors are \(o(bM)\) for this fixed \(\varepsilon\).
+
+The only remaining interval is
+\[
+   1/3-\varepsilon\le t=\log_N r\le 1/3+2\varepsilon.
+\]
+Apply the same true upper linear sieve at level \(x^\theta\), \(x=N/r\), on the positive rare \(q\) proxy. The coefficient for this intermediate interval is now
+\[
+ \frac{2}{\,2/3-\varepsilon\,}
+  \int_{1/3-\varepsilon}^{1/3+2\varepsilon}\frac{dt}{1-t}
+  =\frac{2}{\,2/3-\varepsilon\,}
+      \log\frac{2/3+\varepsilon}{2/3-2\varepsilon}
+  =O(\varepsilon).
+\]
+The interval is contained in a fixed positive-power \(x\)-range for sufficiently small \(\varepsilon\); the uniform arithmetic approximation from Section 2, with its strictly positive fixed power saving for each such \(\theta\), applies there. Thus for every sufficiently small fixed \(\varepsilon\),
+\[
+ \limsup_{N\to\infty}\frac{C_{W,z}(N)}{bM}
+  \le\frac{2}{\,2/3-\varepsilon\,}
+      \log\frac{2/3+\varepsilon}{2/3-2\varepsilon}.
+\]
+The residual is nonnegative. First let \(N\to\infty\) along the prescribed exceptional sequence, then \(\varepsilon\downarrow0\). This proves \(C_{W,z}(N)=o(bM)\). The earlier actual relative proxy calibration gives
+\[
+ \boxed{G_{+,W}(N)=(1+o(1))bM}
+\]
+for **every** target along the stipulated extreme branch, replacing the conditional density-one version of that calibration. For symmetric \(W\) the full ordered weighted prime-pair count is consequently \((2+o(1))bM\); for general \(W\) apply the same result to the reflected weight for the other orientation. The conditional branch theorem is strict at a fixed target and makes no claim for the ordinary no-exception case.
+
+## 6. Scope and comparison
+
+The ordinary exceptional-zero formula in [Matomäki–Merikoski, Theorem 1.4](https://arxiv.org/pdf/2112.11412) has a vanishing ordinary-scale displayed main for \(f\mid N\), \(\chi(-1)=-1\); its error does not provide the above \(bM\)-scale positivity. Here the relative calibration and the rare-proxy progression estimate explicitly preserve that smaller scale and remove the actual semiprime residue at the relative scale by a nested cutoff limit. An independent internal audit checked the inverse-Kloosterman completion, the asymmetric exponents, the local factors, the roughness error and the strict final coefficient. This note makes no priority claim and should be read as a conditional research result with a new, explicitly expanded asymmetric divisor argument, not as an already peer-reviewed theorem. Even if it is correct under every stipulated hypothesis, the general Goldbach problem still requires resolution of the other targets and the nonexceptional joint parity problem.
