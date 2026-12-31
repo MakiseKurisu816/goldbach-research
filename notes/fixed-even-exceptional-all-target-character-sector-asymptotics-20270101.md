@@ -99,3 +99,28 @@ All moduli and numerator units are actual; the positive upper sieve never assume
 ## 6. What this establishes, and what it does not
 
 The local classification shows that a positive ordinary main is bounded below on every nondegenerate local configuration (also implied by the published MM theorem). In the degenerate configurations it is instead the genuinely smaller and now positive cross main of size \(bM\) that proves conditional existence. The expanded result thus covers all local targets in this very close exceptional-zero regime. These arguments have been internally cross-checked in the continuation round; they remain research notes, not peer-reviewed publication. No inference is possible for ordinary targets or absent/less extreme exceptional zeros. The balanced genuine all-split positive semiprimes are one concrete remaining obstruction to simply removing the closeness condition: one-sided quotient sieving alone gives a coefficient \(2\log2>1\) on the relative scale in that band, not a vanishing debit. The general fixed-target signed correlation remains open.
+
+## 7. Independent fixed-floor harmonic evaluation and an improved large-inert-tail upper
+
+The moving cutoff in Section 2 is sufficient, but not necessary. The following independent argument gives the same two harmonic asymptotics for the original fixed-exponent subexponential floor \(z=e^{A\sqrt L}\), already for \(b\to0\) with \(f\le e^{C\sqrt L}\), from the genuine rare-prime harmonic bound. It avoids any appeal to the \(bu^4\) term of MM Lemma 2.4.
+
+Set \(\epsilon_0=1-\beta=b/L,\ \sigma_0=1+1/\log f,\ \sigma_*=1+c/L\), where \(c\to\infty,\ c=o(\sqrt L)\). The standard completed Dirichlet \(L\)-function logarithmic derivative on the real axis expresses \(L'/L(\sigma)\) as the sum of kernels
+\[
+ K_\sigma(\rho)=\frac{\sigma-\Re\rho}{(\sigma-\Re\rho)^2+(\Im\rho)^2}
+\]
+over its nontrivial zeros minus the conductor and gamma terms. At \(\sigma_0\) the kernels are nonnegative, and \(|L'/L(\sigma_0)|\le-\zeta'/\zeta(\sigma_0)=O(\log f)\), hence \(\sum_\rho K_{\sigma_0}(\rho)=O(\log f)\). By the classical zero-free region with at most one exceptional real simple zero, any other zero of height at most 1 has real part at most \(1-c_0/\log f\). For \(\sigma\in[\beta,\sigma_*]\), which lies below \(\sigma_0\) eventually, its kernel is at most a fixed multiple of the kernel at \(\sigma_0\): the two numerator distances are positive and comparable. For zeros of height greater than 1 the same bound holds in absolute value, since \(|\sigma-\Re\rho|\le3(\sigma_0-\Re\rho)\) and \(\sigma_0-\Re\rho\le2\). Removing the exceptional pole therefore gives
+\[
+ \left|\frac{d}{d\sigma}\log\frac{L(\sigma,\chi)}{\sigma-\beta}\right|\ll\log f
+\]
+on that interval, with continuous extension at \(\beta\). The quotient is positive, by the real Euler product above 1 and absence of another intervening real zero. The logarithmic derivative of the finite rough Euler factor is \(O(\log z)\) there, by the ordinary prime harmonic and \(\epsilon_0\log z=o(1)\). Consequently \(K(\sigma)=F(\sigma)/(\sigma-\beta)\) has logarithmic derivative \(O(\sqrt L)\). The change from 1 to \(\sigma_*\) alters it by a \(1+o(1)\) factor.
+
+At \(\sigma_*>1\), the genuine Euler products satisfy
+\[
+ \zeta_{\ge z}(\sigma_*)F(\sigma_*)=
+ \prod_{p\ge z}\{(1-p^{-\sigma_*})(1-\chi(p)p^{-\sigma_*})\}^{-1}=1+o(1).
+\]
+Indeed on inert primes the local logarithm is \(O(p^{-2\sigma_*})\); on split primes up to \(N\) its sum is \(O(b)\) by the established rare-prime harmonic; beyond \(N\) the absolute sum is \(O(\int_1^\infty e^{-cu}du/u)=o(1)\) by ordinary Chebyshev partial summation. Conductor primes lie below the floor. Also \(\zeta_{\ge z}(\sigma_*)\sim (L/c)V_z\), since \((c/L)\log z=o(1)\) and \(\zeta(1+c/L)\sim L/c\). Thus \(K(\sigma_*)\sim V_z^{-1}\), whence \(F(1)\sim b/(LV_z)\) and \(F'(1)=K(1)+\epsilon_0 K'(1)\sim V_z^{-1}\). This supplies an independent harmonic proof for the whole fixed-cutoff argument; it does not remove the genuine higher-rank debit for the theorem at weaker \(b\).
+
+The large-\(r\) step of Section 5 can also be strengthened independently. Keep the actual large inert quotient \(r=(N-p)/q\) prime by upper-sieving it at divisor level \(N^\varepsilon\), sifting floor \(N^{\varepsilon/2}\). For an actual split prime \(q\le N^{2/3-2\varepsilon+o(1)}\), a selected squarefree sieve divisor \(\ell\) of \(r\), omitting primes dividing \(qNf\), imposes \(p\equiv N\bmod q\ell\); these reduced moduli lie strictly below \(N^{2/3}\). The proxy AP main is its residue-subset main divided by \(\varphi(q)\varphi(\ell)\), with dimension-one density \(1/(s-1)\) at each permissible sieve prime \(s\). Restrict \(p\) mod \(f\) to split classes with \(N-p\) a unit, so the extra omitted conductor-prime Euler factor is canceled as in Section 5. Omitting the one actual prime \(q\) costs at most a bounded factor since \(q\ge z\). The upper-sieve survival then costs \(O_\varepsilon(\mathfrak S(N)/L)\). The summed maximal AP errors are negligible: a modulus \(q\ell\) is counted at most \(O(L)\) times, one per possible literal prime mark \(q\), and the AP error has arbitrary fixed log precision. The main summed over these actual rare tags is \(O_\varepsilon(bN\mathfrak S(N)/L^2)\sum_{q\in S}1/(q-1)=O_\varepsilon(b^2M)\). This eliminates the large-inert-tail \(bL\) loss, even if \(b\to0\) slowly. The currently dominant \(bL\) restriction is instead the actual higher-rank contamination in Section 3.
+
+Both alternatives preserve the conditional scope stated at the outset.
