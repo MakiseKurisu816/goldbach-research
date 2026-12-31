@@ -125,3 +125,32 @@ In particular at \(z=e^{A\sqrt L}\) and fixed admissible \(\varepsilon_i>0\) the
  \log(1+2\varepsilon_1)\log(1+2\varepsilon_2).
 \]
 At \(z=e^{(\log L)^3}\) its scale is \(N\mathfrak S(N)\int W/(\log z)^2\) with the corresponding coefficient \(e^{-2\gamma}\) times the two logarithms. For fixed \(K_i\) in the narrowing angular collars \(\varepsilon_i=K_i\eta\), the same computation yields \((4e^{-2\gamma}K_1K_2+o(1))M\) at either floor. These are actual moving-floor fixed-target factor-pair asymptotics, still for composite carrier rows and not for genuine prime pairs.
+
+
+## 6. Actual complete small-factor profile law on the raw giant carrier
+
+An additional genuine conditioning is possible, without assuming independence of the remaining larger factors. Work at native \(z=e^{A\sqrt L}\), \(\eta=A/\sqrt L\). Put \(\delta=L^{-1/4}\), \(\kappa=.0005\), and use fixed raw giant collars \(\varepsilon_1,\varepsilon_2=.01\) (or any fixed positive widths \(\le .01\)). For each true rough squarefree target-unit row define its complete actual small numerical profile
+\[
+ B(n)=\prod_{\substack{z\le p\le N^\delta\\p\mid n}}p .
+\]
+Restrict to \(B\le N^\kappa\); the omitted raw rows have count \(O(N\exp(-\kappa/\delta)L^{O(1)})\) by ordinary positive Rankin at exponent \(1/(\delta L)\) on this complete product, and the literal raw giant weights are at most 2. For squarefree profiles \(B,C\) in this cap, denote actual weighted raw giant pair counts restricted to \(B(n)=B,B(N-n)=C\) by \(G_{B,C}\). Then the following total-variation statement concerns actual complete profiles, not separately conditioned independent prime probabilities:
+\[
+ \boxed{\ \sum_{B,C}\left|
+ G_{B,C}-
+   1_{(B,C)=1}\frac{4\varepsilon_1\varepsilon_2\, e^{-2\gamma}M}
+                                {\delta^2 BC}\right|
+       =o(M/\eta^2).\ }
+\]
+The sum includes target-unit profiles only. The same formula allows arbitrary bounded joint masks on these actual profile values (not on the larger remaining prime labels).
+
+For the proof start from the exact raw giant polynomial of Section 4. For a fixed profile \(B\), discard every monomial containing a prime of the medium band outside \(B\) and strip the forced overlap with \(B\); the remaining numerical selected label \(E\) has all primes \(>N^\delta\). Open \(B E\), and impose exact absence of the omitted smaller primes on \(n/B\) by an upper/lower sieve of level \(N^{.0005}\), omitting the bases of \(B\) and the target primes already imposed by the unit restriction. The forced powers are harmless on the true squarefree rows, with repeated contacts paid separately. With the extra literal \(A\) mark already priced in Section 4, the numerical cap is \(.51+.0005+.0005+o(1)=.511+o(1)\) per arm. The strict balanced BC exponent margin \(1-(.15+1.65\cdot .511)> .0068\) absorbs even the absolute sum over \(N^{2\kappa}=N^{.001}\) pairs of profile-specific power errors; choose a target-unit large-divisor tail cutoff exponent larger than .001 and smaller than the available margin. Radial bins as in Section 5 have log costs only.
+
+The stripped coefficient over \(E\) is bounded by fixed divisor powers in \(E\) times \(C_0^{\omega(B)}\): there are only finitely many selected slots in the original representation, and each forced prime has only finitely many assignments. The weighted absolute harmonic sum over profiles is thus bounded by
+\[
+ \sum_B \frac{C_0^{\omega(B)}}B
+    \ll(\delta/\eta)^{O(1)}
+\]
+by ordinary positive prime Euler products. The remaining opened labels have reciprocal mass \(O(\delta^{-C_1})\) for a fixed \(C_1\). Consequently the fundamental-lemma error \(e^{-c/\delta}\) and radial/restoration errors are negligible in the aggregate actual comparison, using positive bounds on the absolute selected coefficients before the substitution. Large cross-contact primes \(>N^\delta\) have negligible reciprocal-square mass even with these harmonic budgets. For \((B,C)>1\) the actual target-unit pair is impossible. For disjoint profiles the exact local forcing of a medium prime on one arm changes its baseline rough factor \(1-2/p\) by the ratio \((1/p)/(1-2/p)=1/(p-2)\); their product over \(BC\) is \((1+o(1))/(BC)\) uniformly in the given cap since every prime exceeds \(z\).
+
+It remains to calibrate the stripped signed array's one-arm harmonic. This can be done independently by the exact raw giant identity, without taking a new model for the small-profile-conditioned signal. Count a single true row with profile \(B\) directly as \(n=qB m\), \(q\) a literal giant prime in the given collar, \(m\) rough above \(N^\delta\). The actual free cofactor length is at least a fixed multiple of \(N^{.489}\) since \(q\le N^{.51+o(1)}\), \(B\le N^{.0005}\). On a radial bin the direct one-arm rough sieve with fixed small power level and ordinary prime reciprocal PNT for \(q\), including its weight \(2\log_n q\), give the main \(2\varepsilon N e^{-\gamma}\int W/(\delta L B)\) uniformly in \(B\), with relative negligible errors. The target-unit primes up to the sieve floor cancel their omitted local factors, while higher contacts are negligible. The one-arm ordinary CRT count of the stripped raw polynomial has the same factor \(N e^{-\gamma}\int W/(\delta L B)\) times its harmonic \(H_B\). Summing the absolute errors after dividing this factor in \(1/B\)-weighted norm uses the Euler bounds above and the available power margins (bin-specific calibration holds for the corresponding fixed radial centers). This gives
+\(\sum_B|H_B-2\varepsilon|/B=o(\delta/\eta)\), since \(\sum_B1/B\sim\delta/\eta\) by the ordinary prime Euler product and the same profile cap tilt. Also \(\sum_B|H_B|/B=O(\delta/\eta)\). The two-arm genuine BC main now factors into \(H_BH_C\) times the exact medium local product; its weighted \(L^1\) difference from \((2\varepsilon_1)(2\varepsilon_2)\) is \(o((\delta/\eta)^2)\). Multiplying the baseline rough factor \(e^{-2\gamma}M/\delta^2\) proves the stated TV estimate, including the negligible cross/profile cap omissions. No independence of the large residual primes or of their sign parity is inferred from this complete **small** numerical profile law. All resulting raw giant rows remain composites, so this law still does not establish the prime-pair lower.
