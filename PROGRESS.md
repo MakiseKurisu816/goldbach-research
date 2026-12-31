@@ -4,6 +4,14 @@
 
 **Status: No proof of the strong Goldbach conjecture is claimed.** This log distinguishes checked intermediate results, claims in the literature, and open steps. We make no claim of priority.
 
+## 2026-12-31
+
+- **Exponential signed deletion on the genuine hard-half square.** [Fixed power floor with a discrete orthogonal-polynomial approximation](notes/fixed-even-hard-score-exponential-signed-floor-20261231.md) gives a normalized signed error (O_{r,W}(e^{-\sigma\log r/\delta})) on restricting both actual arms to least prime above (N^\delta), for fixed \(\delta\) and \(\sigma<.014\). It also prices the doubly marked E product and the E–A cross, while the prime-facing marked E terms remain open. No uniform moving-floor or Goldbach lower is claimed.
+
+- **A folded-union parity obstruction.** [Selected union shape tests](notes/fixed-even-folded-union-shape-parity-obstruction-20261231.md) prove that arbitrary integrable finite products of the indicated short kernels and marks with a positive residual angular margin cannot distinguish the opposite-parity comparison model from the independent model. This is a model barrier, not an arithmetic bound.
+
+- **Stronger sign laws in the actual giant cofactor box.** [Proper moments and density-one full sign law](notes/fixed-even-giant-box-proper-moments-and-density-one-20261231.md) improve the uniform patterned-law error to \(O(1/\log N)\), with eleven proper moments arbitrary-log-small, and show full sign cancellation off an arbitrary-log-thin exceptional set. The full four-sign moment at a prescribed even target remains open.
+
 ## 2026-12-20
 
 - **Balanced rank-three deletions with genuine primes retained.** [The actual prime-anchored bilinear estimate](notes/fixed-even-short-fejer-balanced-two-true-primes.md) pays a selected unopened prime-triple strip, and separately a more central right Type-II word with two actual prime slots retained and stride at least `N^.180`. The two angle regions are disjoint and each uses the specified left factor chart in the coherent fixed Fejér test. The complete signed upper remains open.
