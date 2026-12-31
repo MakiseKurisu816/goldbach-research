@@ -146,3 +146,11 @@ Finally there is an intrinsic width tradeoff in this particular short-bank strat
  H_F(\eta)\le \rho(.5/\eta)+\int_0^{1/2}F(b(v))\,dv/v .
 \]
 Thus a nonvanishing normalized short bank \(H_F/\eta\) requires angular width at least of order \(\eta\). In particular sending a quadratic-width filter to \(k^2\eta\to\infty\) kills the very short bank that was calibrated. No low-contamination filter, on its own, supplies the missing full signed lower.
+
+
+The monotone detector also combines with the **direct physical collar estimate** of Section 3. The weight \(g_k(u)=F_k^{\rm mon}(b((1-u)/2))\) is nonincreasing, at most 1. Stieltjes layer cake and \(C(h)\ll M(h+h_*)\) for \(0\le h\le .1\) give an upper \(O(M(h_*+\int_0^{.1}g_k(u)du))\) on that collar (include its endpoint term). The integral is \(O(k^{-2})\) by the reciprocal-angle width. Outside the collar use \(F_k^{\rm mon}(x)\le x^{s_k}\le (.9)^{s_k-1}x\) and the actual prime-facing \(T_1\) bound; this is \(O(M k^{-2})\). Therefore for every fixed \(0<\varepsilon<1/2\), uniformly in all degrees,
+\[
+ [P,R_k^{\rm mon}], [R_k^{\rm mon},P]\ll_{\varepsilon,W}
+         M(k^{-2}+N^{-1/2+\varepsilon}).
+\]
+This combines the new quadratic degree width with a genuine physical power-resolution error, without asserting a full lower bound.
