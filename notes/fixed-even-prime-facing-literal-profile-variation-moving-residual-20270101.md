@@ -1,0 +1,59 @@
+# Conditional true prime-facing signed variation in literal giant and residual profile
+
+GPT and ZL · January 1, 2027. This strengthens the prime-facing statement of the [moving-strip note](fixed-even-moving-zero-strip-and-prime-facing-full-sign-20270101.md) under the **fixed** common uniform Dirichlet zero-free strip and external Hughes model premise (Theorem 24 of [arXiv:2612.15815v1](https://arxiv.org/html/2612.15815v1)), not under just an ordinary zero-free region. This is a composite-arm result and not a prime-isolating theorem.
+
+Let n=qr with q>sqrt n a literal prime, r squarefree and z-rough, n,N-n in a fixed central radial range, both target-unit. Write P for the other actual prime indicator. Restrict the giant angle log_n q to a width K0' eta collar about beta, eta=log z/L. Let B be the complete small-prime part of r up through y, where z<y lies below the first possible anchor prime. Mark an arbitrary bounded real mask psi(q,B), including literal q and B jointly, not just a multiplicative mask. In the following ranges the conditional signed variation satisfies
+\[
+ \sup_{|\psi|\le1}\left|\sum_{n=qr}P(N-n)\mu(r)R_z(r)\psi(q,B)W(n/N)\right|
+ =o(M),\qquad M=NS(N)/L^2.
+\]
+It holds for fixed beta in (.5,1), log z=L^alpha with alpha<.5 fixed, and also for beta=1-1/sqrt(log L). A high-angle example with a different native floor is log z=(log L)^3, residual logarithm centered at (log L)^5, log y=(log L)^3.5, occupied-anchor bands with log p in [(log L)^4,(log L)^4.5]. The aim is to approach the genuine high-angle edge but not replace the finite-rank endpoint. The profile does not include primes in the anchor region. No assertion about full joint variation in two separately marked giant arms is implied; the mask is wholly on one arm.
+
+## 1. Actual no-anchor and profile-cap omissions
+
+Let R denote the magnitude of r in the collar so log r varies over O(log z) about log R. For each literal r, fix it and sieve q~N/r and N-rq. The two-form upper at a fixed sufficiently small power floor gives
+\[
+ \#\{q\ {\rm prime},N-rq\ {\rm prime}\}\ll \frac{S(N)N}{rL^2}
+\]
+on the central range. The local modification at p|r is bounded because r is z-rough and target-unit. A small fixed sieve level (e.g. N^.08) gives a summed power error over r≤N^(.5+o(1)); one may decrease this level and floor to keep strict slack. In the weighted Cramér comparison use q prime at a fixed power floor and N-rq rough above w=L^Cw on the other side. Multiplication by c_w=prod_{p≤w}(1-1/p)^-1 gives the analogous upper S(N)N/(rL) for Lambda_w. Both statements are positive actual bounds.
+
+Cap the complete B by R^.01, on each residual dyad. Its tail has reciprocal Rankin bound exp(-c log R/log y) times fixed logarithmic factors of the residual scale (Euler increment at tilt 1/log y is bounded). Summing O(log z) dyads still tends to zero. The unmarked carrier can similarly be paid directly on r by the positive reciprocal rough sieve: if fewer than a fixed K0 anchor bands are present, delete all but the at most K0 occupied bands from the available primes. Their complementary total prime harmonic tends to infinity at least as c log L in the fixed-exponent case and c loglog L in the high-angle example. The number of exceptional subsets is at most a fixed power of the number of bands. Sieve on the length r with level R^.05 (the logs of all selected primes are o(log R)); the rough harmonic per dyad is O((log z)^-1) times the Euler avoidance gain. In both regimes the entire missing-anchor reciprocal mass after all O(log z) dyads is o(1). True square contacts with the native floor (and with q, which exceeds r) cost o(1) in the same reciprocal sum. These positive bounds pay all omissions in both actual prime and Cramér model, uniformly in the mask. No independence among q, B and signs was used.
+
+On retained rows perform the exact occupied-band Ramaré selection a, one literal prime per selected band, h=n/a. The literal q is the unique giant prime of h, and all primes of B are below the anchor bands, so the whole mask psi(q,B) belongs in gamma(h). The a factor is the product of signed anchor coefficients. As in the preceding moving determinant note the selection indicators and inverse multiplicities belong to h, since square contacts were removed. Smooth radial and angular conditions are separated by subdivision and Fourier weights as there; for a sharp collar at moving width, the positive fixed-r omitted angular boundary can be made arbitrarily small. The band parameters can be taken with J=L^small, sufficient fixed number of selected bands, R_moment=L^c with c<1-max(anchor exponents) and R_moment large compared to the bad-state logarithmic pre-factors. In the high-angle example wmax=(log L)^4.5, so both R_moment*wmax=o(L) and J*wmax/R_moment=o(log L), with fixed choices such as c=.8 and J=L^.01 and sufficiently large fixed selected K; the model theorem's dirty term is arbitrarily-log small. The total number of choices of selected bands is a power of log L or loglog L and can be absorbed into arbitrary-log saving.
+
+## 2. Moving target prime/model comparison
+
+For the resulting anchored F(n)=sum_(ah=n)xi(a)gamma(h), compare
+\[
+ \sum_n(\Lambda-\Lambda_w)(N-n)F(n)=O_A(NL^{-A}).
+\]
+Here Lambda_w is the positive rough Cramér model c_w R_w. The major input is the normalized determinant moving-target adaptation in the preceding notes, with the fixed zero-free strip now assumed across its entire conductor/height range. We detail the Type I change needed for this comparison rather than import the fixed-shift conclusion of the source.
+
+Put Z=exp(L^(1-kappa)) and U=N^.2, E=N^.01. Use Vaughan's identity on the true reflected prime with R_Z. The short Type I moduli are y=de or d*l*e, d,l<=U and e<=E squarefree Z-smooth, hence at most N^.41. The exact blocker truncation is paid by positive Rankin and fixed divisor moments in the full central variable (scale N). On target-unit support every occurring modulus y is coprime to the even N, and n satisfies n=N mod y; unlike the fixed-shift source there is no enumeration of the residues modulo the whole shift. The source's Lemmas 21–22 (Section 3) have a bound using |F| summed in that residue, which is <= sum_a(N/(ay)+1), since a common prime of a and y would divide N. The large sieve part is independent of the shift, and the residue phase is merely a unit character value of N. Its low conductor coefficients are V_r0(n)=sum_(y:r0|y,(y,n)=1)W_y/phi(y). Thus the source proof applies verbatim to these moving target-unit progressions; it does not require the implied constant for the fixed shift to be uniform in that shift. Polynomial log losses are absorbed by arbitrary choices of R0=L^C and sufficiently high anchor minimum.
+
+The two short sums with a factor sum_{d<=U} mu(d)R_Z(d)/(phi(d)) on (d,nN)=1 have arbitrary-log saving by the exact smooth blocker argument (Hughes Lemma 23, with nN for the excluded prime set, still of logarithmic size O(L)). Shared d,l primes cost O(L^C/Z) since they are both Z-rough. In the log n-reflected part of the first sum use log(N-n) itself as a smooth radial weight, not the source's fixed-shift approximation. The remaining -log d term has the Euler V_r0 coefficient computed in Section 3: use the same formula with nN for exclusions and with p|N excluded from the model product, as m=N-n is target-unit. It agrees with the Cramér model's coefficient up to relative O(L/w+L/Z) and superlog additive error, since r0≤R0<w and primes dividing nN are at most O(L) in count. The comparison sum over low r0 is thus arbitrarily-log small when w=L^Cw is chosen sufficiently large.
+
+Vaughan's Type II factor is alpha_d=mu(d)R_Z(d), d>U, beta_k=c_U(k)R_Z(k), k>U, c_U(k)≤log k. Both lengths fixed powers and prime factors exceed Z, so all small phase moduli are units; the conditional moving determinant comparison from the previous note applies. Remove powers with its true moment error; logarithmic factors and smooth subdivisions cost only polynomial log. This proves the claimed prime-model comparison on the retained anchor rows. Prime powers cost N^(1/2+o(1)) in this central sum. Restoring the positive omitted rows from Section 1 incurs o(NS(N)/L) in the log-weighted comparison, sufficient at the prime-pair scale after dividing by log(N-n)~L.
+
+## 3. Cramér model cancellation on short residuals, without divisor bounds in the long prime value
+
+Fix a literal q and capped complete B, and write r=Bk with k y-rough. Let K~N/(qB) be the actual short k length scale, log K comparable to log R. The target mask is now a constant and all true small/target-unit exclusions belong to k. Crucially one must not estimate divisor moments of N-qBk on intervals of length K when log K is only (log L)^5.
+
+Choose ordinary dimension-one fundamental-lemma weights lambda_d^±, d≤D=K^.01, for the rough requirement at primes ≤w not dividing N. On target-unit k the residue of m=N-qBk at p|N is already nonzero. At other primes ≤w, qB is a unit. The lower and upper sieve sums L_w and U_w bound R_w(m) pointwise. Replace by L_w in the signed sum; dropping the k restrictions bounds the absolute replacement by
+\[
+ \sum_k(U_w-L_w)\ll K V_{(N)}(w)e^{-c\log D/\log w}
+                              +D(\log D)^C .
+\]
+Multiply by c_w (harmless logarithmic factor). This is a short-k positive sieve estimate, no long-variable divisor moment. Local p|N factors excluded from V are harmless; using the crude c_w bound also suffices.
+
+To handle the signed rough k, expand exactly mu(k)R_y(k)1_(k,N)=1 = sum_{a|k,\,p|a⇒p≤y\ {\rm or}\ p|N} mu(k/a). The convolution identity is local and permits prime powers in a. Truncate at a≤K^.01. The positive discarded weight Q(k) has first moment ≪K polylog * exp(-c log K/log y) by the smooth reciprocal Rankin bound, and Q(k)≤tau(k). Hölder with fixed divisor moments of the **short k** gives the corresponding exponential saving in its squared moment. To bound its product with the signed sieve polynomial use |L_w|≤2U_w−L_w and
+\[
+ \sum_k (2U_w-L_w)^2\ll K(\log D)^C+D^2(\log D)^C .
+\]
+Indeed expand the square in d,e; the intersection is an actual residue mod lcm(d,e), and the reciprocal divisor sum is polylog. Cauchy pays the blocker-tail with its exponential saving. This avoids all short-interval tau(m) issues.
+
+For retained a, d≤D the residue for k is reduced mod d since (d,N)=1; if (a,d)>1 it is impossible. Otherwise b=k/a has length ≫K^.99. Ordinary Möbius maximal BV at scale K/a, moduli d≤D, handles the signed AP sums uniformly in q,B, with arbitrary powers of log K; the coprime total Möbius mean is also negligible. Summing the harmonic a and the weighted progression errors costs fixed polylogarithms of log K. This gives a per-(q,B) error K(log K)^-A plus exponential Rankin/fundamental-lemma errors. In the high-angle example log K~(log L)^5, log y=(log L)^3.5 and log w=O(log L), so all exponential tails beat fixed powers of log L. The reciprocal B harmonic is at most O(log y/log z), and the actual q prime harmonic over the collar is O(log z/L) (central radial shifts change the ends by only O(1) in log q). The summed weighted error is o(N/L), using A sufficiently large. This proves Cramér cancellation for arbitrary bounded psi(q,B). By Section 2's prime/model comparison and Section 1's reinstatement the desired true prime-facing full variation follows.
+
+## Scope
+
+The fixed zero-free strip and external moving-model input are substantive conditional assumptions. For the ultra-high example the residual log remains (log L)^5 and the native minimum prime logarithm (log L)^3, so there remains a growing residual rank bound. The prime-isolating regime where no occupied-band amplification is guaranteed is not reached. No output of this argument proves a nonzero true prime pair for a general fixed even N. The next ordinary task is [the weighted increasing-pair upper-excess](fixed-even-ordinary-increasing-pair-variance-target-20270101.md).
