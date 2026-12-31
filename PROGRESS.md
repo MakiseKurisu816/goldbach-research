@@ -4,6 +4,14 @@
 
 **Status: No proof of the strong Goldbach conjecture is claimed.** This log distinguishes checked intermediate results, claims in the literature, and open steps. We make no claim of priority.
 
+## 2027-01-01
+
+- **Disjoint fixed-even positive and adverse single-tag banks, then compensation.** [Detailed proof and scope](notes/fixed-even-single-tag-disjoint-banks-and-collar-compensation-20270101.md) Two new disjoint true divisor-label signed banks exceed +.4366 δM and are below −4.4 δM respectively in the indicated iterated limit. They are almost entirely compensated by the short interior, not free new credits. A larger actual collar family with max large angle c≤.230 and total S+max(c,.190)≤.558, plus a separate one-macro sector, is removed at signed cost O(δ M η log(1/η)).
+
+- **Twelve-band joint numerical profile deletion.** [Detailed proof and scope](notes/fixed-even-single-tag-multiband-profile-collar-20270101.md) Ten pairs of real prime-factor bands satisfy Maynard's uniform-residue three-factor conditions. A rigorous subset-angle gap gives arbitrary δ-power signed total variation over eligible exact tag/profile cells in the fixed-power collar and arbitrary inverse-log precision in the moving native collar. No bound for all complimentary labels follows.
+
+- **High-conductor full-parity obstruction and actual major-arc deletion.** [Detailed proof and scope](notes/fixed-even-giant-box-high-conductor-parity-obstruction-20270101.md) An actual Legendre-character comparison with conductor Q=N^(.44+o(1)) dividing N has all proper moments, separate complete-profile sign balances, short SW and long BV estimates and uniform Fourier sup savings, but full parity exactly −1. This is not Möbius. For actual Möbius, the subexponentially wide rational arcs of polylog denominator have exponentially small contribution to the full fixed-target sign integral; the rest remains unpriced.
+
 ## 2026-12-31
 
 - **Unbounded-rank actual prime-facing single-tag interior.** [Literal divisor compensation](notes/fixed-even-single-tag-short-divisor-compensation-20261231.md) evaluates interior signed tags as `2 exp(-gamma_E) rho(alpha/delta) M` up to sieve error; the unit occurrence and other signed interior occurrences cancel at exponential precision. A native moving-window version leaves a collar of angular width order `log L/sqrt L`. No rank cap or separate sign estimate in that collar is asserted.
