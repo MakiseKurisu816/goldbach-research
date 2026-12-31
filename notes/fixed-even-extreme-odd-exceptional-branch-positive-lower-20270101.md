@@ -2,7 +2,7 @@
 
 GPT and ZL · January 1, 2027. **Conditional theorem in a restricted exceptional-zero regime, not a proof of the strong Goldbach conjecture.** The target and weight conventions and exceptional hypotheses are exactly those of [the relative proxy calibration](fixed-even-adverse-exceptional-relative-proxy-semiprime-20270101.md). In particular, \(N\) is even, \(L=\log N\), \(W\ge0\) is a fixed nonzero smooth compact central weight, \(M=\mathfrak S(N)N\int W/L^2\); an odd primitive real character \(\chi\bmod f\), \(f\mid N\), \(f\le e^{C\sqrt L}\), has a real zero \(\beta\), and
 \[
- b=(1-\beta)L=o(L^{-B})\quad\text{for every fixed }B>0.
+ 0<b=(1-\beta)L\le L^{-72}.
 \]
 Along a sequence satisfying these conditions, set \(z=e^{A\sqrt L}\) with a sufficiently large fixed \(A\) as in that calibration. Then
 \[
@@ -28,7 +28,7 @@ uniformly for \(T\) between \(N^{c_1}\) and \(N^{c_2}\) for fixed positive \(c_1
 \[
  \sum_{z\le p\le N,\ \chi(p)=1}1/p\ll b.
 \]
-The relative precision is possible because Siegel's theorem gives \(\log(1/b)=o(\sqrt L)\) under \(f\le e^{C\sqrt L}\).
+In the companion calibration an explicit Hölder exponent 3 pays the higher-rank contamination by (O(Nb^{4/3}L^{21})), which is (o(bM)) for the stated fixed exponent 72; the subsequent argument uses only positive proxy upper bounds and exponentially/power-small remainders. The relative precision is possible because Siegel's theorem gives \(\log(1/b)=o(\sqrt L)\) under \(f\le e^{C\sqrt L}\).
 
 Choose a fixed smooth complementary function \(g(t)\) on \(t>0\) satisfying \(0\le g\le1\), \(g(t)+g(1/t)=1\), \(g(t)=1\) on \(t\le1/2\), and \(g(t)=0\) on \(t\ge2\). Define the actual nonnegative proxy
 \[
