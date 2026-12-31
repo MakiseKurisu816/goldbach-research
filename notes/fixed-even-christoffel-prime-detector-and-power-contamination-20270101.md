@@ -154,3 +154,10 @@ The monotone detector also combines with the **direct physical collar estimate**
          M(k^{-2}+N^{-1/2+\varepsilon}).
 \]
 This combines the new quadratic degree width with a genuine physical power-resolution error, without asserting a full lower bound.
+
+
+There is an equally direct **bilateral** improvement for this monotone endpoint filter, with no power floor at all. For \(a\ge .5-u\) on a squarefree semiprime, \(p<q\) and \(u\le1/L\) imply \(p,q\asymp_W\sqrt N\) and the positive integer gap \(A=q-p\le C_W uL\sqrt N\). Counting numerical \(p\) and positive gaps gives at most \(O_W(NLu)\) actual central rows, with no additive endpoint term because the gaps are positive integers. For \(u\ge1/L\) the same bound is trivial. Integrating the monotone filter against this collar count gives the true unweighted radial mass \(\sum_n R_k^{\rm mon}(n)\ll_W NL/k^2\). In the two-sided near-balanced region, fixed positive gaps \(A,B'\) have the two-squares constraint of Section 3, so the double collar count is \(O_{\sigma,W}(MN^\sigma u v)\) for every \(\sigma>0,\ u,v\le1/L\) (absorb \(L^4\) in the exponent). Two monotone layer-cake integrations on the near region, including the cutoff atoms, give \(O(MN^\sigma/(k^2\ell^2))\). On a far arm \(a\le .5-1/L\), note that \(S_k(x)\le(1-r_k)/(1-x)\) by Markov for the exact \(Q_k^2\)-probability; hence \(F_k^{\rm mon}(b(a))\ll L/k^2\) uniformly. Multiplying this supremum by the other arm's true total mass \(O(NL/\ell^2)\) pays the far terms at the same bound. Thus for arbitrary \(k,\ell\ge1\), with constants depending only on \(W,\sigma\),
+\[
+ \boxed{[R_k^{\rm mon},R_\ell^{\rm mon}]\ll_{\sigma,W}\frac{MN^\sigma}{k^2\ell^2}.}
+\]
+This bound uses actual squarefree gap geometry rather than applying a sieve below its valid interval scale. It is an upper estimate, not a new proof of positive prime-pair mass.
