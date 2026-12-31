@@ -45,7 +45,7 @@ where \(\chi_0\) denotes the principal character modulo \(f\). Conductor primes 
 
 ## 2. Actual proxy progression distribution past one half
 
-Let \(x\) lie in a fixed positive-power range of \(N\), here \(N^{.49}\le x\le N^{.7}\), and \(w\) be fixed smooth supported in a positive compact interval. For any fixed \(\theta<2/3\), \(A_1>0\), write
+Let \(x\) lie in a fixed positive-power range of \(N\), here \(N^{.49}\le x\le N\), and \(w\) be fixed smooth supported in a positive compact interval. For any fixed \(\theta<2/3\), \(A_1>0\), write
 \[
  X_Z=\tfrac12 V F(1)x\int w .
 \]
@@ -150,7 +150,7 @@ Both arguments are at least a fixed positive power of \(N\); hence \(H_g=F(1)+O(
 
 ## 4. Three disjoint actual residual ranges and a strict coefficient
 
-For \(r>N^{.505}\), the split prime \(q\) satisfies \(q\le N^{.495+o(1)}\). Mark the true \(q\le N^{.496}\), and use the genuine rare split-prime BV on \(p\equiv N\bmod q\) from [the rare scale note](fixed-even-rare-split-prime-b-scale-20270101.md), with a dimension-one upper sieve on \((N-p)/q\) at level \(N^{.0015}\) and floor \(N^{.0005}\). The actual prime \(r\) passes. The combined modulus \(qd<N^{.498}\). The rare main mass is \(O(bM/(q-1))\), and the weighted BV remainder is \(o(b^2M)\), because exponential accuracy beats the Siegel lower bound for \(b\) and writing a modulus as \(q\) times a sieve divisor has at most divisor-function multiplicity. Sum the real split tags with their reciprocal harmonic mass \(O(b)\). This gives \(O(b^2 M)+o(bM)\).
+For \(r>N^{.505}\), the split prime \(q\) satisfies \(q\le N^{.495+o(1)}\). Drop the primality of \(r=(N-p)/q\) only in this positive upper bound. Use the same positive \(Z(p)\) and the progression estimate (1) at \(x=N\), \(w=W\), reduced class \(p\equiv N\bmod q\), for each actual split tag \(z\le q\le N^{.496}\) coprime to \(N\) and \(f\). The semiprime weight is at most 2. The summed errors are \(o(bM)\) by arbitrary fixed log-power precision in (1); the principal is \(O(bN/L)\sum_{\chi(q)=1,q\ge z}1/(q-1)=O(b^2N/L)=o(bM)\), since \(bL\to0\). No quotient sieve or additional rare-prime BV is needed in this tail.
 
 For the middle **actual** range \(N^{.32}<r\le N^{.505}\), fix the real inert prime \(r\) and put \(x=N/r\). The prime \(q\) is in a central compact interval of scale \(x\), with weight \(w(q/x)=W(1-q/x)\) and \(\int w=\int W\). The actual split-prime requirement is bounded above by the positive \(Z(q)\). The other genuine prime \(p=N-rq\) passes the upper linear sieve of level \(x^\theta\), \(\theta=.65\), with sifting floor \(x^{\theta/2}\). At primes \(\ell\nmid rN\) the condition \(p\equiv0\bmod\ell\) is the single reduced class \(q\equiv N r^{-1}\bmod\ell\), so the local density from (1) is \(1/(\ell-1)\). Omit all primes dividing \(rN\), which also ensures coprimality to \(f\). The dimension-one sieve at parameter 2, \(F(2)=e^\gamma\), gives principal upper factor
 \[
