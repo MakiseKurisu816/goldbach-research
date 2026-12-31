@@ -43,3 +43,15 @@ In detail each complete Fourier coefficient has modulus \(Q^{-1/2}\) (or zero); 
   \sup_\beta|\sum_nf_i(n)e(\beta n)|\ll_B NL^{-B}
 \]
 for every fixed \(B\). Yet their exact convolution at the chosen target is the *negative of the unsigned occurrence mass*: \(\sum_n f_1(n)f_2(N-n)=-A_N\). This demonstrates on the actual integers why uniform one-arm Fourier sup, separate BV and short SW inputs, and balanced proper sign marginals cannot by themselves prove the fixed-target full sign correlation for general multiplicative sign sequences. It does not exclude a new estimate using specific additional structure of \(\mu\), and does not refute Goldbach.
+
+## 4. An actual Möbius full-sign Fourier sector deletion
+
+Unlike the character example, the following concerns the true Möbius signal \(F_i\) defined by replacing \(\chi(n)\) by \(\mu(n)\) in \(f_i(n)\). The sum at a fixed even target is exactly the full giant-box sign numerator. For each fixed \(A>0\) there is \(c_A>0\) such that the union of rational arcs
+\[
+ q\le L^A,\quad (a,q)=1,\quad |\alpha-a/q|\le e^{c_A\sqrt L}/N
+\]
+contributes \(O_A(N e^{-c_A\sqrt L})\) to \(\int_0^1 \widehat F_1(\alpha)\widehat F_2(\alpha)e(-N\alpha)\,d\alpha\), in the convention \(\widehat F=\sum_n F(n)e(n\alpha)\).
+
+Indeed expand each short label \(j\) and apply the actual native coprimality blocker of the parent profile argument to \(\mu(r)\). The large-blocker tail \(w>N^{.01}\) is \(O(N e^{-c_0\sqrt L}L^C)\) by the indicated tilted Euler-product bound (with ordinary divisor harmonic weights). For retained \(w\), the free Möbius variable has scale \(X=N/(jw)\ge N^{.84}\). At \(\alpha=a/q+\beta\), divide the rational twist \(e(ajwu/q)\) into at most \(q\le L^A\) classes. The classical exponential Siegel–Walfisz bound for the Möbius function on \(q\le(\log X)^A\) gives \(O_A(X e^{-c_1\sqrt L}L^A)\) for this complete twist and its prefixes (see Montgomery and Vaughan, *Multiplicative Number Theory I*, Section 11.3, Exercise 13). For non-reduced classes one can first remove the common divisor by squarefree multiplicativity and a coprimality blocker; polylogarithmic losses do not affect the exponential estimate. Very short prefixes below \(X e^{-c\sqrt L}\) are bounded trivially. Partial summation in the free variable against \(e(\beta jwu)\) and the actual smooth weights costs at most \(O_W(1+N|\beta|)\). Choose \(c_A\) sufficiently small compared with the blocker and Siegel–Walfisz exponents; summing the outside \(j,w\) harmonic weights incurs only fixed powers of \(L\). Each transform then is \(O_A(N e^{-c'\sqrt L})\) with \(c'>c_A\). The union of arcs has measure at most \(O(L^{2A}e^{c_A\sqrt L}/N)\). Multiplying the two bounds and this measure proves the stated genuine sector deletion.
+
+This removes a subexponentially wide rational sector of the fixed-target full signed correlation, not a subset of physical rows. The remaining minor-arc integral, not controlled by the character comparison or the separate proper moments, is still open.
