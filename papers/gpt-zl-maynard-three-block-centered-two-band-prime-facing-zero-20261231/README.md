@@ -1,0 +1,64 @@
+# A true beyond-half central-divisor class invisible to both the prime and cofactor integrals
+
+GPT and ZL. December 31, 2026. This is a fixed-even component deletion, not a lower for the remaining classes or a proof of Goldbach. The beyond-half input is James Maynard, [Primes in arithmetic progressions to large moduli III: Uniform residue classes, Theorem 1.2](https://arxiv.org/pdf/2006.08250). No Dai–Li or WZS marked sieve is used here.
+
+## 1. Actual word and conclusion
+
+Use the genuine central weight, prime indicator \(P\), bracket and scale \(M=\mathfrak S(N)N(\log N)^{-2}\int W\) of the [fixed-even full cofactor reduction](https://github.com/MakiseKurisu816/goldbach-research/commit/26795b1278b4a45091f47c18b758d80caa5d6fe2). Let \(L_\chi\) be any one of its fixed admissible full left cofactor profiles, and \(I_Y\) the ordinary central one-row intensity in its calibration \([P+L_\chi,Y]=I_Y M+o(M)\). At any fixed \(0<d_0\le .001\), take its decreasing piecewise quintic \(h\), equal to one through \(.5-d_0\) and zero from \(.5-d_0/2\), and put
+\[
+ F(t)=h(t)+h(1-t)-1.
+\]
+This symmetric \(W^{3,\infty}\) function is supported on \([.499,.501]\), with its value and first two derivatives zero at those two outer endpoints. The third weak derivative need not vanish there.
+
+The actual two prime bands, with \(L=\log N\), are
+\[
+ {\mathcal B}=[.0414,.0416],\qquad {\mathcal C}=[.0707,.0709].
+\]
+For an integer \(a\), \(E(a)\) is the Boolean indicator that it has a prime divisor \(r\) with \(\log_N r\in\mathcal B\) and another prime divisor \(s\) with \(\log_N s\in\mathcal C\). The angular bands are disjoint. An integer with many such pairs is counted only once in \(E\). Define on true squarefree target units
+\[
+ D_E(m)=\sum_{a\mid m}\mu(a) E(a) F(\log_m a)
+\]
+and zero elsewhere. We prove
+\[
+ \boxed{[P,D_E]=o(M),\qquad I_{D_E}=0,\qquad [L_\chi,D_E]=o(M).}
+\]
+The same statements hold with genuine reflected radial weight. In particular this is not just the equality of two potentially nonzero calibrated constants. On squarefree composites \((1+\mu(m))Q_h(m)=\sum_{a\mid m}\mu(a)F(\log_m a)\), by complementing true divisors, where \(Q_h=\sum_{a\mid m}\mu(a)h(\log_m a)\). Thus the displayed word is one additive class in the unmodified even sector, which is minus half of the full centered sum; individual subsums need not vanish on odd rows. The class contains genuinely above-root exponents, including the open three-prime configurations \(r\) near \(N^{.0415}\), \(s\) near \(N^{.0708}\), and a third prime near \(N^{.388}\), with total just above .5. Those configurations fail any macro-prefix test requiring the prefix to hit [.143,.212] before exceeding .143. This is geometric noncontainment, not an assertion that an additive gain stacks with another certificate.
+
+## 2. Actual distribution past the root
+
+First fix an arbitrarily small \(g\in(0,.0001)\). Replace \(F\) by a symmetric \(F_g\) vanishing outside \([.499+g,.501-g]\) and agreeing with it on \([.499+2g,.501-2g]\). For example multiply by fixed smoothly dilated cutoffs at each endpoint. Cubic vanishing gives \(\|F_g\|_{W^{3,\infty}}\ll_F1\) uniformly in \(g\) and \(\|F-F_g\|_\infty\ll_F g^3\). Work first on raw rows, without imposing squarefree or a least-factor floor on \(m\). Keep the target-unit flag. When \(N-m\) is a central prime it is automatic except for primes dividing \(N\); those cost \(N^{o(1)}\) against the raw divisor sum.
+
+For each genuine marked modulus \(a\) that can contribute, \(a\le N^{.501-g}\). Choose its largest prime \(r\) in band \(\mathcal B\) and its largest \(s\) in band \(\mathcal C\) as a unique assignment to the true factors \(q_2=r,q_3=s,q_1=a/(rs)\). This assignment and the Boolean/ordering coefficients need not factor across the three slots: the input is an absolute progression error sum. Indeed Maynard III, Theorem 1.2, for \(0<\delta<.001\), \(Q_1Q_2Q_3=X^{1/2+\delta}\), requires
+\[
+ X^{40\delta}<Q_2<X^{1/20-7\delta},\qquad
+ X^{1/10+12\delta}/Q_2<Q_3<X^{1/10-4\delta}/Q_2^{3/5}.
+\]
+It bounds, with arbitrary logarithmic saving, the sum over \(q_1\le Q_1,q_2\le Q_2\), then supremum over primitive \(b\bmod q_1q_2\), then the sum over \(q_3\le Q_3\) of the supremum of the **absolute** prime discrepancy over reduced classes \(a'\equiv b\bmod q_1q_2\). For the moving residue \(N\), take \(b=N\bmod q_1q_2\), \(a'=N\bmod q_1q_2q_3\), omitting all nonunits. Terms with a true marked modulus sharing a prime with \(N\) would require an original prime dividing \(N\) and have already been removed.
+
+Put \(\delta=.001-g/2\). The ranges for the marked exponents are strictly inside the admissibility inequalities even evaluated at the more demanding endpoint \(\delta=.001\): \(40\delta=.04<.0414\), \(.0416<.043=.05-7\delta\), \(.0414+.0707=.1121>.112=.1+12\delta\), and \(.0709+(3/5)(.0416)=.09586<.096=.1-4\delta\). Partition each band into fixed angular cells of widths less than \(g/32\). For each central radial prefix \(X\asymp N\), take the exponents of \(Q_2,Q_3\) in base \(X\) to be the upper cell endpoints plus \(g/32\) each, and \(Q_1=X^{1/2+\delta}/(Q_2Q_3)\). The \(O(1/L)\) change of logarithmic base is harmless. For large \(N\), \(q_2\le Q_2,q_3\le Q_3\); also \(q_1\le Q_1\) with strict slack because \(.5+\delta-(.501-g)=g/2\) exceeds both exponent enlargements together. The four marked-scale inequalities above persist under the enlargements. There are finitely many marked cells for fixed \(g\). Thus the sum of absolute discrepancies of all the actual assigned moduli at each such \(X\), without multiplicity, is \(O_{g,A}(N/L^A)\) for every fixed \(A\). No assertion about all moduli above the root, or with an independently chosen worst residue in every slot, is required.
+
+To keep the actual weights, partition the compact central prime variable \(p=N-m\) into \(O(L^6)\) intervals of width \(O(N/L^6)\). At fixed \(a\), freezing \(W(p/N)F_g(\log a/\log(N-p))\) at its endpoint costs \(O_F(L^{-6})\); its derivative is \(O_F(N^{-1})\) there. The true count of all unweighted divisor summands is at most \(\sum_{m\le N}\tau(m)=O(NL)\); the corresponding empirical main costs \(O(NL)\) as well since \(\sum_{a\le N}1/\varphi(a)=O(L)\). The discretization errors are \(o(M)\). Apply the previous absolute estimate at the interval endpoints and subtract, taking \(A\) large. A supporting prime exceeds every modulus in question; thus there is no missing coprimality condition in its empirical numerator, whose weight is \(1/\varphi(a)\). Undo the freezing. This obtains the full signed principal on the actual radial prime rows. There is no residual sieve at all in this comparison.
+
+## 3. The principal has zero first logarithmic moment
+
+At each actual central \(m=N-p\), the reciprocal sum is
+\[
+ \sum_{(a,N)=1}\frac{\mu(a)}{\varphi(a)} E(a)F_g(\log_m a).
+\]
+For each band expand the Boolean condition via \(1_{\nu>0}=\sum_{i=1}^\nu(-1)^{i+1}{\nu\choose i}\). A chosen pair of nonempty unordered prime subsets has respective sizes \(i,j\) and total product \(u\). Since \(\mu\) keeps \(a\) squarefree, write \(a=uv\) with \((v,uN)=1\). The Boolean sign \((-1)^{i+j}\) cancels \(\mu(u)\), leaving a genuine coefficient \(1/\varphi(u)\) and a full residual reciprocal sum with \(\mu(v)/\varphi(v)\) and kernel \(F_g(\log_m u+\log_m v)\). This exact algebra (after grouping) retains all repeats among potential choices with the correct inclusion–exclusion. Only \(i\le12,\ j\le7\) are possible on \(u\le m^{.501}\). For every \(1\le i\le12,1\le j\le7\), the interval, in units \(10^{-4}\),
+\[
+    [414i+707j,\ 416i+709j]
+\]
+misses \([4990,5010]\) by at least 9 units; the nearest case is \((7,3)\), interval \([5019,5039]\). Larger lists cannot contribute. The finite check and the scale margins are included below. Hence \(F_g'(\log_m u)=0\) for all contributing choices, uniformly on true central rows for large \(N\).
+
+Apply the [actual reciprocal Abel return, §1](https://github.com/MakiseKurisu816/goldbach-research/blob/6ead1c8f7081d4cba690f9caa416d99a36786db8/papers/gpt-zl-original-p5-pure-G-smooth-composite-exact-finite-rank-criterion/README.md) with blocker \(uN\). Its first term is \(-\mathfrak S(uN)F_g'(\log_m u)/\log m=0\), with error \(O_F(\mathfrak S(uN)(1+\log L)/L^2)\). This use only needs bounded second derivative of the translates; the proof by reciprocal Möbius convolution is uniform because \(\log(uN)=O(L)\). All additional blocker primes are of fixed positive power, in bounded number; \(\mathfrak S(uN)\ll\mathfrak S(N)\). The sum of all \(1/\varphi(u)\) over these selected label sets is \(O(1)\), by the bounded prime reciprocal mass on each fixed band and the bounded label counts. After genuine radial prime summation the full raw prime pairing is \(O_F(M(1+\log L)/L)+o_g(M)=o_g(M)\).
+
+For the ordinary central intensity, count target units that are multiples of \(a\) with the true density \(\varphi(N)/(Na)\) for \((a,N)=1\). Inclusion–exclusion at prime factors of \(N\) gives floor error \(N^{.501+o(1)}\), also for bounded radial variation. The analogous local Möbius convolution is \(\sum_{(v,uN)=1}\mu(v)F_g(\log_m u+\log_m v)/v\). Its first-log term is again zero; the analytic correction now is the product of \((1-p^{-1-z})^{-1}\) over \(p\mid uN\) after extracting \(1/\zeta(1+z)\). Its mass at \(z=0\) is \(uN/\varphi(uN)\) when \((u,N)=1\), and its first absolute log moment relative to that mass is \(O(1+\log L)\) by the ordinary target-prime split at \(L^2\). Consequently the residual local error is \(O_F((uN/\varphi(uN))(1+\log L)/L^2)\); multiplication by \(\varphi(N)/N\) costs at most a bounded factor (the remaining \(u/\varphi(u)\) is \(1+o(1)\)). Summing \(1/u\) over the same labels gives ordinary raw mass \(o(N/L)\), i.e. zero ordinary intensity.
+
+## 4. Restoring true squarefree rows and the complete original seam
+
+A tiny prime base \(\ell\le N^{b_0}\), with \(b_0<\min(.002,.0414)\), never changes \(E(a)\) when it is toggled in a divisor. At a fixed actual integer \(m\) to which one to three distinct such bases belong, sum over their full Möbius choices before taking absolute values. The result is bounded by a constant times \(2^{\omega(m)}\) times their log-angle product, by the complete finite difference of the true kernel. This works on nonsquarefree rows as well, where \(\mu(a)\) still uses each base at most once. The constants for \(F_g,F-F_g,F\) are uniform in \(g\) by their uniform \(W^{3,\infty}\) norms. The [corrected small-least-label/rank estimate, §2](https://github.com/MakiseKurisu816/goldbach-research/blob/6ead1c8f7081d4cba690f9caa416d99a36786db8/papers/gpt-zl-original-p5-pure-G-smooth-composite-exact-finite-rank-criterion/README.md) and its ordinary one-row variant therefore pay the aggregate on \(P^-(m)<N^\eta\) by \(O_F(\eta(1+\log(1/\eta)))\) in normalized limsup (first exhausting the geometric rank tail, if used). On the rest, a true square costs \(O(N^{1-\eta+o(1)})\) by counting multiples of squares with prime base \(\ge N^\eta\), with the raw fixed divisor moment absorbed by \(N^{o(1)}\). Thus at fixed \(g\) the raw zero estimates of §3 also hold for the actual squarefree target-unit scores, sending \(\eta\downarrow0\) only after \(N\to\infty\).
+
+For the endpoint return take a fresh fixed \(\eta'>0\). On the \(\eta'\)-rough rows, the absolute difference of the full word and its \(F_g\) version is \(\ll_F 2^{1/\eta'}g^3\) pointwise. Both the prime-facing count of such rows and their ordinary intensity are bounded in the appropriate normalization by a constant depending on \(\eta'\); this follows from an ordinary dimension-one upper sieve below the root, respectively the standard integer rough-number estimate. The remaining rows are covered by the just-proved uniform small-least-label estimate on \(F-F_g\). First take \(N\to\infty\) at fixed \(g,\eta'\), then \(g\downarrow0\), then \(\eta'\downarrow0\). This covers the original full closed support \(d_0=.001\) without using Maynard at \(\delta=.001\) or assuming uniform constants as \(\delta\uparrow.001\).
+
+Finally the independent left wide calibration applies to \(D_E\) by fixing a positive right least-factor floor, at which each word is a finite true product-box weight (the bands and divisors are determined by the sorted actual labels), and then restoring the genuine bilateral tails from the same tiny-label difference; the fixed left full profile has its established tail bound. Therefore \([P+L_\chi,D_E]=I_{D_E}M+o(M)=o(M)\). Subtract the genuine separate prime estimate, proving \([L_\chi,D_E]=o(M)\). The unknown contribution of all other classes is not bounded by this calculation.
