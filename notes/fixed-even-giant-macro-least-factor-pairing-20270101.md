@@ -61,3 +61,10 @@ In the unique-tag setting the tag \(p\) belongs to this pool whenever \(c\) is n
 If \(c\ge.5\), the composite score is zero. If \(.5-\eta L/\log n\le c<.5\), the second largest angle is at least \(\eta L/\log n\), so the premise holds and only the empty subset in the last sum contributes. Consequently \(E(n)=-4\min(a,.5-c)\le0\) on every such actual even-rank row. Rank two with a unique tiny tag cannot be in this endpoint sector. More generally with \(c+r_1\ge.5\), if at most one non-tag label of the pool has angle smaller than \(.5-c\), the displayed alternating sum is nonnegative before multiplication by \(-4\). Thus a strictly positive hard whole-row score in this sector requires at least two further actual small factors below the gap to the half. 
 
 This last identity is a **whole-row** restriction. It cannot be subtracted from a previously calibrated occurrence subtotal without treating its matching short-divisor part on those same rows. The paired collar and whole-row sign results are distinct tools, not two additive credits. The remaining genuine signed middle giant collar and full prime-facing lower bound are still open.
+
+A simpler identity removes the condition on the sum of the two largest angles. Write \(n=pqh\), \(c=\log_n q\), \(v=\log_n h=1-a-c\), \(h>1\). The centered complement law for the ramp gives \(g_a(c+t)+g_a(v-t)=2a\) exactly. Hence
+\[
+ E(n)=\sum_{D\mid h}\mu(D)\{g_a(\log_n D)-g_a(c+\log_n D)\}
+ =-(1+\mu(h))\sum_{D\mid h}\mu(D)g_a(c+\log_n D).
+\]
+If \(h\) contains at most one prime smaller than \(\sqrt n/q\), the alternating sum at the end is either \(g_a(c)\) or \(g_a(c)-g_a(c+\log_n r)\), both nonnegative. Thus on a genuine row with \(q\in[N^{.4},\sqrt n]\), positivity of the entire score requires \(\mu(h)=1\) *and at least two other prime factors of \(h\) smaller than \(\sqrt n/q\)*. These are actual row restrictions; as above they may not be subtracted as independent credits from already-calibrated occurrence banks.
