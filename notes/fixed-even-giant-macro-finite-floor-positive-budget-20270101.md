@@ -132,3 +132,40 @@ The elementary bounds \(H_{100}>5.1873\), \(\log101<4.6152\) give \(\gamma>.57\)
 A small further improvement at large \(a/\eta\): put \(C_\rho(r)=\int_0^\infty\rho(x)\rho(x+r)dx\). Then \(\mathcal J(\lambda)=2\int_0^\lambda(\lambda-r)C_\rho(r)dr\). For \(0\le r\le1\), the identity \(2(I_2-C_\rho(r))=\int_0^r\rho^2+\int_0^\infty(\rho(x)-\rho(x+r))^2dx\ge r\) implies \(\mathcal J(\lambda)\le\lambda^2(I_2-\lambda/6)\). Concavity of the square root in the remaining window integral gives the coefficient bound \(2(.426)(.444)(\delta/\eta)\sqrt{1.45-(\delta/\eta)/8}\), in particular \(<.436\) at equal floors.
 
 These are positive whole-row estimates under the real opposite-prime count. To use them in a full Goldbach lower budget one must rebuild the signed complementary banks on the same retained rows; the existing literal short-occurrence credits cannot simply be subtracted again. Other sectors and the remaining true joint parity are unresolved. No proof of strong Goldbach is claimed.
+
+## 6. Direct literal giant collar upper compatible with the original short-divisor comparison
+
+The finite-floor calculation can also be used directly for the true complementary **literal** collar, which is more useful for combining with the earlier matched short-divisor payment. Keep the separated floors and tag window as above, the literal lower cutoff \(N^\alpha\), \(\alpha=.5-w\), \(w\to0\) with \(w\gg\eta\) (so eventually \(w_n=.5-\alpha L/\log n\ge a\)). Now \(q\) is a genuine macro label of a nonzero literal half-divisor occurrence, with \(.4\le c=\log_n q\le.5\), not necessarily the physical largest prime of \(n\). Each occurrence has at most one such label. Write \(n=pqh\) as before. The actual macro's collar subtotal on the row is
+\[
+ C_q(n)=-S_F(h),\qquad F(t)=g_a(c+t)1_{c+t>\alpha L/\log n}.
+\]
+If \(t_0=u-w_n\ge0\), with \(u=.5-c\), then \(F(t)=f(t)-2a\,1_{t\le t_0}\); otherwise the subtracted term is absent. This is the exact sharp lower step. We prove a bound on the positive part of this **assembled macro occurrence subtotal**, not on arbitrary positive divisor terms separately.
+
+On \(u\ge\varepsilon_0\), \(t_0\ge\varepsilon_0/2\) eventually, and the same four-color expansion as Section 1 uses untouched residual angle at least .39. The inner signed Abel integral for \(F\) is \(B_1(x)-B_2(x)\), where
+\[
+ B_1(x)=2\int_{(u-a-x)_+}^{u-x}\rho(t/\eta)\,dt\quad(x\le u),\qquad
+ B_2(x)=2a\rho((t_0-x)/\eta)\,1_{x\le t_0}
+\]
+and each is nonnegative (the first is zero for \(x>u\)). Their square is at most \(B_1^2+B_2^2\). In the first energy term the shared measure is concentrated near \(u\) as before; in the second it is concentrated near \(t_0\) in the same sense, with squared integral \(4a^2\eta I_2\). Replacing both relevant positive harmonic densities by \(e^{-\gamma}/\eta\) produces only rapid error relative to \(a^2/\eta\), since both centers are bounded away from zero. We get
+\[
+ I_{v,\eta}(S_F^2)\le4e^{-2\gamma}\eta
+                [\mathcal J(\lambda)+\lambda^2 I_2]+o(a^2/\eta).
+\]
+The signed mean is negligible here without a largest restriction: use the atom-inclusive \(M_F(v)\) calculation as in Section 2 and the integral
+\(\int F\,dR_\eta=2\int_{u-a}^u\rho(t/\eta)dt-2a\rho(t_0/\eta)\), both factorial-small relative to \(a\) for the interior centers. The total shape mass is \(J_\eta(v)=(e^{-\gamma}+o(1))/\eta\). Thus
+\[
+ I_{v,\eta}((-S_F)_+)
+   =\tfrac12(I_{v,\eta}|S_F|-I_{v,\eta}S_F)
+   \le e^{-3\gamma/2}\sqrt{\mathcal J(\lambda)+\lambda^2 I_2}+o(\lambda).
+\]
+For \(u<\varepsilon_0\), both inner integrals have at most \(2a\) magnitude at their possible atoms and continuous squared integrals \(O(a^2\eta)\) by the same Dickman mass bound; this gives a uniform \(O(a^2/\eta)\) energy and \(O(a/\eta)\) absolute-score upper, including when the step is absent. The endpoint integrated contribution is \(O(\varepsilon_0\delta/\eta)M\).
+
+Use the same actual coefficient 4 from the prime-sequence upper sieve in Section 4, with \(q\) now the designated macro occurrence label and not required to be maximal. It is still of power scale \(N^{.4}\) or larger. The angular comparison for the sharp step is legitimate: a step wall \(c+\log_n D'=\alpha L/\log n\) depends on the tag and the complementary pool to \(D'\). If the complement is empty then its left side is \(1-a>.5\), outside the wall. Otherwise fixing all but one complementary angle confines that variable to a mesh-width collar of the wall; there are at most exponentially many subset walls in the bounded log rank, absorbed by the same arbitrarily fine log mesh and factorial rank bounds. This accounts for the jump rather than applying unsupported Lipschitz estimates to it. The arithmetic positive upper sums over genuine macro labels, and uniquely counts their attached literal terms.
+
+Since \(\int_{.4}^{.5}dc/c^2=.5\), \(\mathcal J(\lambda)\le I_2\lambda^2\), and \(\int_{\delta/2}^{\delta}(a/\eta)\,da/a=\delta/(2\eta)\), the resulting actual bound is
+\[
+ \frac1M\sum_{n,q\ \mathrm{as\ above}}W(n/N)P(N-n)(C_q(n))_+
+ \le \left(e^{-3\gamma/2}\sqrt{2I_2}+o(1)\right)\frac{\delta}{\eta}
+ <(.726+o(1))\frac{\delta}{\eta}.
+\]
+With the refinement \(\mathcal J(\lambda)\le\lambda^2(I_2-\lambda/6)\), Jensen on the fixed tag window at \(\delta=\eta\) gives the smaller bound \(<.710 M\). For the native small-tag interval of Section 5, the direct literal collar bound is \(<(1.452+o(1))(1-1/A)M\). These follow from the same verified constants. Unlike the whole-row estimate, this section prices the **literal giant macro part of the complementary collar** itself, so it can be combined with already matched short-interior cancellation as disjoint occurrence pieces, if all other selectors and floors are kept identical. The whole-row .456 result is separate and not another credit. There still remain non-giant or other unpriced selectors and the full sign problem at a fixed target; this bound does not complete Goldbach.
