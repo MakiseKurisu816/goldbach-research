@@ -1,0 +1,32 @@
+# Exact linear-sieve endpoints of the global opposite-parity angular model
+
+GPT and ZL. December 31, 2026. This is an obstruction for a *specific class of proof inputs*: positive marked rough-count linear-sieve inequalities. It does not rule out other methods, rigorously reproduce a fixed-target joint arithmetic distribution, or exhibit a counterexample. The underlying parity extremals for the ordinary linear sieve are classical; our application is to simultaneous genuine-shape constraints in the fixed-target model, in the correct binary units.
+
+Let I denote ordinary one-row prime-scale intensity on genuine squarefree shapes, P its prime atom of mass 1, mu=(-1)^rank, and let C(X,Y)=I_X I_Y-I_(mu X) I_(mu Y) denote the [formal opposite-parity coupling](https://github.com/MakiseKurisu816/goldbach-research/blob/5a63acf443910d1115e5ada928b0e6ee8a1172c3/papers/gpt-zl-whole-dfi-family-global-opposite-parity-intensity-dual-20261231/README.md). Its positive tensor measure has density 1-mu_1 mu_2, so C(P,P)=0. In the original units a prediction C equals the predicted fixed-even coefficient divided by M, not divided by the Chen normalization H_N. We make no identification of the model with the actual distribution at N.
+
+**Exact residual at any fixed set of marks.** Pin a genuine ordered list of r prime labels on the receiver of angles t_1,...,t_r, let x=sum t_i<1, and require all remaining prime factors to have angle >=z>0. Put u=(1-x)/z>1. Use the ordinary marked product measure product dt_i/t_i with the actual selection multiplicities (the relevant symmetry factorial only when converting an unordered list). Let J_k(u) be the ordinary simplex density at total u of k nonempty labels, all at least 1, weighted by product 1/y_i and 1/k!. On rescaling the residual angles by z, the density at total 1-x is J_k(u)/z. The rank-zero atom has no contribution for this strictly positive residual. Write J_e and J_o for the even and odd sums of those densities. On [1,2] they are 0 and 1/u, respectively. For k>=2, multiplying by u=sum y_i and cancelling one denominator gives
+```
+                 u J_k(u) = integral_0^(u-1) J_(k-1)(v) dv.
+```
+The densities are zero below their supports; J_1(u)=1/u for u>=1. Consequently
+```
+ J_e(u)= f(u)/(2 exp(gamma)),        J_o(u)= F(u)/(2 exp(gamma)),             (1)
+```
+where f,F are the conventional dimension-one Rosser-Iwaniec lower and upper functions. Indeed the initial data are f=0 for u<=2 and F=2 exp(gamma)/u through u=3 (two variables cannot supply odd rank); the derivatives (u J_e)'=J_o(u-1) for u>2 and (u J_o)'=J_e(u-1) for u>3 yield their unique continuations. Equivalently J_o/e=(omega(u) +/- rho(u-1)/u)/2 with the standard Dickman convention rho=1 on [0,1]. This last identity follows by adding/subtracting the delay recurrences, not by assuming a shifted prime has random parity. For the classical definitions and the simplex interpretation see [Tao, linear-sieve notes, Theorem 1](https://terrytao.wordpress.com/2015/01/29/254a-supplement-5-the-linear-sieve-and-chens-theorem-optional/).
+
+For a prime source the model requires the full receiver rank r+k to be even. Thus conditional on the marks its intensity, before integrating the mark variables, is exactly
+```
+ r even:  2 J_e(u)/z = exp(-gamma) f(u)/z;
+ r odd:   2 J_o(u)/z = exp(-gamma) F(u)/z.                                  (2)
+```
+For a nonnegative source box of fixed parity other than P the roles are assigned by requiring opposite *total* ranks. For a positive source with both parities the coefficient per unit ordinary mass is the corresponding convex mixture of these exact endpoints, evaluated at each source shape. A common nonnegative angular or radial multiplier and genuine label multiplicities do not change endpoint containment.
+
+**What this tests.** Suppose a one-sided marked estimate has a residual numerical sieve level D_res and cutoff N^z, with analytic coefficients equal to the usual linear f or F times the common correct local factors. Write s=log D_res/(z log N), or its limiting exponent. Require the true available residual size condition
+```
+ D_res <= N^(1-x+o(1)),         equivalently s<=u in the limit.               (3)
+```
+At any point of its domain f(s)<=f(u)<=F(u)<=F(s), by the usual monotonicity of the linear sieve endpoints. When the lower s<=2 use zero, and apply an upper only in its admissible range. Thus **every such lower and upper is compatible simultaneously** with the single fixed model (2), for every independent number of marks and every nonnegative genuine mark box at once. This includes the full available residual endpoint s=u, not just sub-half constructions. Finite signed combinations are covered only if their directions are used term by term along with pointwise arithmetic inequalities that hold for the shape model; no blanket assertion is made for arbitrary signed distribution estimates, correlated target-dependent masks, or exact prime incidences.
+
+For a concrete normalization check, [Wang-Zhu-Song, arXiv:2612.04863v1, Sections 2, 3.12 and (3.37)](https://arxiv.org/html/2612.04863v1) explicitly take s=(T-sum t_i)/z, with T<3/5, and publish 4 times the integral of f/(2 exp(gamma)) or F/(2 exp(gamma)), divided by z times the genuine marked labels, in Chen-normalized units. Section 2 (2.1) has H_N=C(N)N/log^2 N while the binary singular factor is 2C(N), giving exactly exp(-gamma) f(s)/z or exp(-gamma) F(s)/z per M on a normalized original source with the same radial integral. In each admissible box of that lemma T<3/5<1, so T-x<1-x as required; the trivial lower outside s>2 and any admitted fallback below T=1 also obey (3). Hence this conclusion covers that lemma's ordinary marked linear-sieve constraints, including qualifying numerical moduli above the root, not a certification of the paper's distribution theorem or of unrelated estimates. The exact endpoint formulas here use the conventional f,F and do not identify their *renormalized* limits with 1. Principal constants on the common ordinary source and radial weights must be kept on both sides.
+
+This strengthens the observation about selected six-mark witnesses to a universal obstruction for the specified ordinary derivative-free rough-count inputs. A conditional cofactor sign tied to the actual opposite prime, or another signed arithmetic test not implied by these bounds, is a different input. No conclusion G>0 follows.
