@@ -92,3 +92,23 @@ For each row and marked tag apply the bijection \(d\mapsto b/d,\ e\mapsto e\) to
  \sum_{n=pb}W(n/N)P(N-n)\mu(b)Q_B(n,p).
 \]
 An independent-sign prediction would cancel the latter term; forcing opposite parity, \(\mu(b)=-1\) on these prime-facing rows, doubles the short signed subtotal. The factor of two is now a literal reflected-prime signed statistic, not merely a choice of sieve constant. Other parts of the quadratic expansion are not covered; the sign and size of the new partner and the full strong Goldbach lower are still open.
+
+## 5. Third disjoint bank: actual giant label up to .396 using Maynard III
+
+To cross the constraint of the preceding Lichtman assignment, use instead \(\tau=.020\), tag \(\delta<.00001\), free-cofactor sieve level \(N^{.00002}\), and \(\chi=1\) up to .500005 and zero above .500025 (with the same \(\phi,\psi\)). Restrict \(U\) to exactly three large labels \(b_1,c_1,d_1>\tau\) in the coupled angular region
+\[
+ .025\le b_1\le.046,\qquad
+ .103-b_1\le c_1\le.098-.6b_1,\qquad
+ .481-b_1-c_1\le d_1\le.499-b_1-c_1.
+\]
+All other labels are at most \(\tau\); the large labels are automatically distinct and ordered, with \(.3646\le d_1\le.396\). This shape is disjoint from both previous banks because its giant label exceeds .36.
+
+Apply [Maynard III, Theorem 1.2](https://arxiv.org/pdf/2006.08250) with \(\kappa=.0002\). Put the genuine \(b_1,c_1\) primes in \(q_2,q_3\). Fine exponent cells of width at most .00002, cap slack .000005, give \(q_2\) lower exponent above .008 and cap below .0486, \(q_2q_3\) angle above .1024, and \(c_1+.6b_1<.0992\), with margin by the specified region. The tag, giant label, remainder of \(U\), and sieve factor are in \(q_1\); total exponent \(\le .500055+o(1)\) leaves more than .00009 of margin for its cap, since \(Q_1Q_2Q_3=X^{.5002}\) for actual central prime prefixes \(X\asymp N\). Sharp numerical pair and shape masks and all colored coefficients are allowed by the absolute progression error as in the [joint profile deletion](fixed-even-single-tag-multiband-profile-collar-20270101.md). The weight split, factorial colored harmonic budget and restoration argument is unchanged, other than the smaller fixed positive sieve level; its error still tends to zero in the same iterated limit. In particular the selected large label up to .396 is in a genuine moving-target prime modulus, not an unverified larger-modulus theorem.
+
+Sections 3–4 now apply unchanged, with shared density \(\Phi_3(x)=\int_{\mathcal R}\rho((x-b_1-c_1-d_1)/.020)\,db_1dc_1dd_1/(b_1c_1d_1)\), where \(\mathcal R\) is the displayed region. The interval \(x\in[.5-a,.5]\) has remaining angle in \((0,.020)\), so \(\rho=1\) exactly. Thus
+\[
+  2\Phi_3(.5)=2\int_{\mathcal R}\frac{db_1dc_1dd_1}{b_1c_1d_1}
+  \ge \frac{2\cdot .018}{.396\cdot .083}
+       \left(.4(.046-.025)-.005\log(.046/.025)\right)>.0058.
+\]
+Here the inner interval has width .018, \(d_1\le.396,\ c_1\le.083\), and \(\log(1.84)<.62\) by the positive exponential series. The exact long-union complement identity still holds. The third genuinely disjoint short signed quadratic bank therefore has a substantially larger certified coefficient, but the long signed prime-facing bank and all remaining square terms are not evaluated.
