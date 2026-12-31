@@ -113,3 +113,36 @@ It is nonnegative and at most 1 everywhere, Lipschitz \(O((k+\log k)^2)\). The r
  d_k(Q;n)=\sum_{E\mid Q}\mu(Q/E)\widetilde F_k(B_E).
 \]
 The exact arithmetic identity \(\sum_{Q\mid n}d_k(Q;n)=D_k(n)\) on every squarefree \(n>1\), the uniform \(|d_k|\le\tau(Q)\), and the original short-union coefficient all follow directly from inversion. Thus the quadratic improvement in detector degree and all stated actual short/Bessel calibrations can coexist with bounded long coefficients. Fixed-rank angular and radial regularity follow from the piecewise polynomial restricted \(B_E\) and the Lipschitz bound, at most polynomial in \(k\). In the large-score example the extension evaluates \(F_k(2-93/80)=F_k(67/80)\) rather than a growing exterior Legendre value. It is crucial that the bounded coefficient representation is a new choice of extension, not an estimate of the exploding original word expansion. No numerical long-modulus comparison or sign estimate follows without new arithmetic.
+
+
+## 6. Monotone alternative with quadratic width for arbitrarily moving degrees
+
+A second endpoint filter avoids the oscillatory derivative cost even for super-logarithmic degrees. Let \(r_k\) be the largest zero in \([0,1]\) of \(L_{k+1}(2x-1)\), let \(Q_k(x)=L_{k+1}(2x-1)/(x-r_k)\), a polynomial of degree \(k\), and put
+\[
+ S_k(x)=\frac{\int_0^xQ_k(t)^2dt}{\int_0^1Q_k(t)^2dt},\qquad
+ F_k^{\rm mon}(x)=x^{s_k}S_k(x),\quad 0\le x\le1.
+\]
+This polynomial of degree \(2k+1+s_k\) is monotone, nonnegative, at most \(x\), and takes values 0,1 at the two endpoints. Orthogonality \(\int_0^1 (x-r_k)Q_k(x)^2dx=0\) follows because it is the shifted degree-\(k+1\) Legendre polynomial times a degree-\(k\) polynomial. Consequently
+\[
+ \int_0^1 F_k^{\rm mon}(x)\frac{dx}{x}\le
+ \int_0^1 S_k(x)dx=\frac{\int_0^1(1-x)Q_k(x)^2 dx}{\int_0^1 Q_k(x)^2dx}
+ =1-r_k .
+\]
+This variational width is \(O(k^{-2})\): the convergent Legendre series of Section 2 at \(K=k+1,\ x=1-v/K^2\) tends locally uniformly to \(J_0(2\sqrt v)\), including its derivative. Positivity before its first positive simple zero and the change of sign there show
+\(K^2(1-r_k)\to v_0=j_{0,1}^2/4=1.445796\ldots\).
+No uncontrolled coefficient growth has been used.
+
+The monotone reciprocal-angle weight allows exactly the uniform bin argument for monomial powers in the previous round, using the real supremum over each radial bin and a mesh of arbitrary inverse-log precision. Its integral is bounded by \(1-r_k\); the PNT error for a monotone bounded weight is uniform, even in moving \(k\). Thus, denoting the actual semiprime residual of \(F_k^{\rm mon}(B)\) by \(R_k^{\rm mon}\), for every fixed \(D>0\),
+\[
+ [P,R_k^{\rm mon}]\ll M(k^{-2}+L^{-D}),\quad
+ [R_k^{\rm mon},R_\ell^{\rm mon}]\ll M(k^{-2}+L^{-D})(\ell^{-2}+L^{-D})
+\]
+uniformly in arbitrary moving powers. The same true prime-facing BV bound gives the explicit upper \((16+o(1))(1-r_k)M+O_A(ML^{-A})\) for large \(k\) (for logarithmically bounded \(k\) the error is small relative to \(k^{-2}\)). The tiny-tag bound uses \(x^{s_k}\), as before. The tent extension of Section 5 applies unchanged.
+
+For the matching short-fold boundary calibration put \(K=k+1,\ v_k=K^2(1-r_k)\). On compact sets, \(K^{-2}Q_k(1-v/K^2)\to q(v)=J_0(2\sqrt v)/(v_0-v)\), with removable value at the zero, by the locally uniform differentiated Legendre series. The \(Q_k^2\)-normalized probability in the coordinate \(v\) has mean *exactly* \(v_k\) by the orthogonality identity. Its mass beyond any \(R>0\) is therefore \(\le v_k/R\). Local convergence of the unnormalized scaled densities together with this uniform mass-tail bound proves convergence of their normalizations to \(\int_0^\infty q(v)^2dv\), finite and positive. Hence \(S_k(1-v/K^2)\to\Psi(v)=\int_v^\infty q(y)^2dy/\int_0^\infty q(y)^2dy\). For \(K^2\eta\to\lambda\) the short harmonic ratio tends to \(2\int_0^\infty\Psi(2\lambda u)\rho(u)du\), positive at every finite \(\lambda\). This filter trades the sharp Christoffel constant for uniform control of arbitrarily moving degrees.
+
+Finally there is an intrinsic width tradeoff in this particular short-bank strategy: for any bounded nonnegative filter \(F\) as above,
+\[
+ H_F(\eta)\le \rho(.5/\eta)+\int_0^{1/2}F(b(v))\,dv/v .
+\]
+Thus a nonvanishing normalized short bank \(H_F/\eta\) requires angular width at least of order \(\eta\). In particular sending a quadratic-width filter to \(k^2\eta\to\infty\) kills the very short bank that was calibrated. No low-contamination filter, on its own, supplies the missing full signed lower.
