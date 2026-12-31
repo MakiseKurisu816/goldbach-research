@@ -1,0 +1,21 @@
+'use strict';
+// GPT and ZL. Verify rational ceilings for the entire marked cofactor.
+const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a;
+const F=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n)a=-a,b=-b;const g=gcd(a,b);return [a/g,b/g]};
+const add=(x,y)=>F(x[0]*y[1]+y[0]*x[1],x[1]*y[1]), sub=(x,y)=>add(x,F(-y[0],y[1]));
+const mul=(...xs)=>xs.reduce((x,y)=>F(x[0]*y[0],x[1]*y[1]),F(1));
+const div=(x,y)=>F(x[0]*y[1],x[1]*y[0]),sq=x=>mul(x,x);
+const lt=(x,y)=>x[0]*y[1]<y[0]*x[1],ck=(test)=>{if(!test)throw Error('unsafe bound')};
+const k=F(9525,10000), eta=F(6,1000), sig=F(3,1000), T=F(47,1000), w=sub(T,sig);
+const v=sub(k,mul(add(sig,T),F(1,2)));
+const D0=mul(div(F(30),w),sq(div(sub(eta,sig),w)));
+const noSmall=mul(add(F(694,1000),mul(F(568,1000),sub(div(k,eta),F(2)))),v,div(F(10,7),w));
+const marked=mul(F(4),F(568,1000),k,eta,add(sq(D0),mul(v,div(F(120,7),mul(w,w,w)))));
+const a=F(51982,1000), b=F(49232,1000);
+ck(lt(noSmall,sq(a))); ck(lt(marked,sq(b)));
+const H=add(a,b), floor=F(48,1000), sc=10n**24n, old=10n**20n;
+const ceil=x=>(x[0]+x[1]-1n)/x[1];
+const U=ceil(mul(F(sc),div(H,mul(F(2),floor)),F(21727100608n,old)));
+const B=ceil(mul(F(sc),div(H,mul(F(2),floor)),F(425034190918n,old),F(183,1000)));
+ck(U===229071537597720000n); ck(B===820057514554387992n);
+console.log('H:',H.map(String).join('/'),'U ticks:',String(U),'B ticks:',String(B));
