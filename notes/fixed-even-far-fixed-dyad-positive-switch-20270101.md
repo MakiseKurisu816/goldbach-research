@@ -162,3 +162,29 @@ All residual arguments are large, so the uniform Buchstab upper .562 gives a swi
 There is **no prime-output correction** in this marked measure, since the literal q0 is a proper divisor of central n. Squareful errors are negligible as before. Subtract low and stripe from the exact residual-log conservation (only logs of primes of \(n/q_0\)) to get the unique literal q above .501. The directed scaled values in units \(H/Y\) are total 516377730498864, low 235253200000000, stripe 277849018822588, net 3275511676276, at denominator \(10^{15}\). Thus this true fixed-dyad marked composite giant has log lower \(\ge .003 H/Y\) in the fixed parameter limit. Source exponent .7499 is strictly below the far split wedge ceiling .75, and the mark is literal and fixed, though the rough floor here is .0001 rather than .08.
 
 Neither witness proves an absolute deficit bound within one prime unit, an exact .08-floor fixed-dyad result, or the full signed \(w_h\) cancellation. The strong Goldbach conjecture is still open in this research.
+
+
+## 6. Larger output floor on a farther unmarked fixed dyad
+
+The source rectangle at \(\kappa=.7499\) in Section 5 also permits, **without** the additional q0 mark, a much larger explicit fixed output floor. All source quantities here are those of this unmarked \(\kappa=.7499\) rectangle; they are not the .548 rectangle or the marked measure. Choose
+\[
+ Y=.019,\qquad b=.4378,\qquad e=.0621,\qquad
+ E=.2497,\qquad \beta_0=.501.
+\]
+The low modulus cap remains .4999, and the switched cap \(.2501+.2497=.4998\) is unchanged. The actual output convolution in the switched stripe has p angle in [.4378,.501], with the further factor literally Y-rough. In particular p exceeds both t and e in the switched congruence, and all contact arguments in Section 3 apply unchanged. Prime-output upper subtraction is required on this unmarked measure.
+
+The lower total \(\bar f(.499/Y)\ge\bar f(6.2375)\) is valid. The low sieve argument \(e/Y=3.26842105\ldots\) has directed upper \(\bar F\le621261768132719/10^{15}\). Every switched residual Buchstab argument is at least \((1-.501)/.019>26\), so the established .562 upper applies. With source prime log bound \(.750L\), the switched main coefficient is at most \(2(.750)(.562)(.501-.4378)/.2497\). In units \(P_0/Y\), the exact extended directed verifier gives
+\[
+ \begin{array}{lr}
+ \text{total lower}&561402185800027\\
+ \text{low upper}&260184428493983\\
+ \text{switched stripe upper}&213366439727674\\
+ \text{prime-output upper}&76190000000000\\ \hline
+ \text{net lower}&11661317578370 .
+ \end{array}
+\]
+All entries have denominator \(10^{15}\). Thus on this separate actual unmarked far fixed dyad,
+\[
+ \boxed{\mathcal L(G_{.501,.019})\ge .01 P_0/.019}
+\]
+for sufficiently large N. This is a larger fixed-floor witness strictly within the far wedge \(\kappa<.75\), by the same ordinary positive switch, and not an assertion at floor .08 or at \(\kappa=.548\).
