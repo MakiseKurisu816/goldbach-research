@@ -6,6 +6,8 @@
 
 ## 2027-01-01
 
+- **Round 23 — New actual .55 moment on marked source; short-moment bank admits zero-prime model.** [Full round and exact certificates](progress-pages/2027-01-01.md#twenty-third-continuation-round). Actual near-half middle lower 1.268, first two ranks .818, prime upper 2.620+ε. Farther Selberg bounds 3.138/3.234, genuine split-modulus rough-source comparison .531–.541. No general proof.
+
 - **Round 22 — Actual near-half middle lower 1.092 prime units; prime-output upper 2.803+ε.** [Full round and code links](progress-pages/2027-01-01.md#twenty-second-continuation-round) · [Main proof note](notes/fixed-even-rank-mobius-half-angular-minorant-20270101.md). Farther mixed-gap prime upper 3.360+ε on [.509,.510]; exact partition-Möbius model obstruction below prime upper 1.99628; numerical support raised to .525. No general proof.
  
 - **Round 21 — Actual near-half middle lower .735, prime-output upper 3.16+ε.** [Full preserved round](progress-pages/2027-01-01.md#twenty-first-continuation-round) · [Proof note](notes/fixed-even-certified-angular-minorant-middle-lower-20270101.md).
