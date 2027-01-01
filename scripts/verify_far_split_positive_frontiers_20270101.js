@@ -24,3 +24,27 @@ for(let q=52;q<=90;q+=2)for(let b=20;b<=164;b+=2){for(let a=b;a<=164;a+=2){
 }}
 console.log({count3,sum3:String(sum3),combined:String(sum+sum3)});
 assert(count3===1778,"grid3");assert(sum3===11949843510019697882536n,"lower3");assert((sum+sum3)*10000n>152n*S,"combined lower");
+
+// Directed normalized linear-sieve Fbar,fbar recurrence for far hard-floor log tag comparison.
+{const D=10000n,C=10n**15n,ceil=(a,b)=>(a+b-1n)/b;
+let lF=[],uF=[],lf=[],uf=[],pLF=[0n],pUF=[0n],pLf=[0n],pUf=[0n];
+for(let i=0;i<=46126;i++){
+ let I=BigInt(i)+D;
+ lF[i]=(2n*C*D+(i>=20000?pLf[i-10000]-pLf[10000]:0n))/(I+1n);
+ uF[i]=ceil(2n*C*D+(i>=20000?pUf[i-9999]-pUf[10000]:0n),I);
+ lf[i]=i>=10000?pLF[i-10000]/(I+1n):0n;
+ uf[i]=i>=10000?ceil(pUF[i-9999],I):0n;
+ pLF[i+1]=pLF[i]+lF[i];pUF[i+1]=pUF[i]+uF[i];pLf[i+1]=pLf[i]+lf[i];pUf[i+1]=pUf[i]+uf[i];
+}
+let rough=lf[46125]*1000n/80n,res=rough*910n/1000n;
+let upper=0n,vals={};
+for(let j=800;j<=4329;j++){
+ let E=4490-j-1;
+ // s=E/800, interval starts at floor(D*(s-1)).
+ let term=E>=800?ceil(uF[Math.floor(10000*(E-800)/800)],800n):ceil(2n*C,BigInt(E));
+ upper+=term;
+ if([4299,4319,4329].includes(j))vals[j]={upper:String(upper),net:String(res-upper)};
+}
+console.log("sieve",String(lf[46125]),String(rough),String(res),vals);
+assert(res-upper>0n,"positive .433 cutoff");
+}
