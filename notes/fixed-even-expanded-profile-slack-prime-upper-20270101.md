@@ -59,3 +59,27 @@ From the pointwise inequality, the normalized actual prime weight is at most the
     prime output upper < (2.474 + ε) P0
 
 for the same genuine normalized near-half source and nested parameter interpretation, where P0 is its prime principal and ε is any fixed positive tolerance. The same correction also strengthens the **separate** existing middle-giant minorant. Indeed compare the two source coefficient JSONs: all nonsingleton, rank, Möbius and full-profile terms coincide, and the direct prime-upper score differs from the [middle minorant](../scripts/combined_bank_middle_minorant_20270101.json) by −1 plus the sum of the angles of every factor in the numeric bins (the singleton coefficient difference is 1000 times its milliangle bin lower endpoint and its centered slope difference is 1000). On all the calibrated no-giant cells above, this difference is exactly 0 at T=1 and O(1/log N) on actual profiles. Hence their negative-slack correction is also valid for the middle minorant, separately from its prior high-endpoint subtraction. Its previous directed lower 1.378211 plus 0.031364804 gives the conservative actual middle giant log lower **>1.409 P0**. These are parallel improvements to two distinct inequalities, not two credits to the same bound. The correction does not directly price the general q>.525 middle giant bank. The hard unanchored absolute-scale sector and the full signed Goldbach correlation remain open.
+
+## Disjoint short-anchor slack: prime upper below 2.470 and middle lower above 1.413
+
+A second exact correction uses only complete profiles with a literal short factor in the milliangle cell [80,81] (the endpoints are treated as usual by limiting intervals). This entire short interval falls inside the **original moving-numerator Fouvry** auxiliary-SW range [ .0034,.08135 ] in [the R20 five-rank reduction](fixed-even-nearhalf-all-tag-fouvry-five-rank-core-20270101.md). The source modulus p_s k remains ≤N^.5015 and the true target is N. For each such complete-profile box put one literal short prime in the short factor, the rest of the literal profile in the long arbitrary divisor-bounded coefficient, and apply Fouvry to both the positive source numerical approximation and its nonnegative gap, just as in the direct FR profile law. Other factors are real prime factors in independent separated boxes; if there are multiple short anchors choose the first eligible label (or partition its position). The calibration is therefore of the complete profile, not merely of a short-divisor moment or the marginal of the anchor. This argument covers both giant and no-giant complete profiles. It needs no enlarged set of moduli.
+
+Use the same original combined-bank direct prime-upper score D and H=1000 sorted simplex cells at ranks K=2,3,4. Now retain only cells containing a factor in [80,81], and **exclude every cell counted by the preceding expanded near-balanced grouping correction**, using exactly the same integer subset-interval criterion. Allow a literal giant cell index ≥525 as well; the other labels then lie in the numeric bins. The giant contributes to the rank and reciprocal density but to no selected word or centered selected weight, since its own index is outside the certificate bins. Its half-Möbius statistic is −1 because every short half divisor consists of a subset of the remaining primes. For the other labels and for profiles without a giant compute the exact directed affine maximum just as before. This gives disjoint positive slack, including on the actual middle giant carrier.
+
+The independently executed [short-anchor verifier](../scripts/verify_disjoint_short_anchor_slack_20270101.js) returns:
+
+| Rank | New disjoint cells | Positive slack cells | Directed numerator, denominator 10^18 |
+| --- | ---: | ---: | ---: |
+| 2 | 1 | 1 | 1039412238325281 |
+| 3 | 716 | 714 | 686455943352592 |
+| 4 | 96806 | 96806 | 2365049628232558 |
+
+The additional directed numerator is 4090917809910431, and the combined numerator of the two disjoint corrections is exactly 35455722254622382, at scale 10^18. In particular the old prime upper <2.505 improves to
+
+    prime output upper < (2.470 + ε) P0.
+
+For the separate middle minorant, its target on a giant profile is the logarithmic angle q of the actual giant. The score identity established above gives Dprime−Dmiddle=−q when T=1 and a label is outside the numeric bins, since the sum of angles within those bins is 1−q. Thus the available slack q−Dmiddle is exactly −Dprime, which licenses the same correction on the giant cells. On no-giant cells the former identity still applies. The correction increases the lower for all relevant giant tags before the unchanged previously priced high-endpoint subtraction, and therefore the separate old directed middle lower 1.378211 increases to
+
+    middle giant log lower > 1.413 P0.
+
+Use the same finite radial adjustment and boundary-shell treatment as above. These two inequalities apply on the original normalized selected source, and do not establish the original absolute signed-error condition. No further correction based on the same cells is claimed.
