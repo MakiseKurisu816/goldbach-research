@@ -64,3 +64,32 @@ Consequently in the exact original bilateral identity one may write
 Take \(s=t\) large fixed first if an arbitrarily small displayed filter error is desired. The already proved Fourier small-factor and independent high-rank deletions apply directly to both \(D\) factors (fixed \(s,t\)); hence one may subsequently choose the two-arm finite rank and rough floor, and discard squareful rows. This is not an exchange of an infinite rank limit with a moving cutoff.
 
 On the retained true composite-composite squarefree rows, formula (5) involves only products of the two differences \(Q_{2s}-2Q_s,\ Q_{2t}-2Q_t\), each a difference of positive **literal-prime marked** cofactor weights. This lets one seek direct same-target calibration of four nonnegative joint sums with an exact dilation subtraction, or exploit arithmetic cancellation specific to those positive products. It does not allow their independent principal values to be substituted. Rank-two n has \(D_s(n)\le0\) because for one remaining prime \(2(1-e^{-x})-(1-e^{-2x})=(1-e^{-x})^2\); mixed ranks can have either sign. Higher ranks and actual same-target opposite-sign correlation remain open. No strong Goldbach proof is claimed.
+
+
+## 3. An asymmetric single-positive-product variant (mixed derivative normalization)
+
+The CRT/cross-BV calculation in the bilateral centering note also allows independent real signed admissible filters with \(f(0)=g(0)=1\) but arbitrary first derivatives \(a=f'(0),b=g'(0)\) when these are fixed. The two cross mains are \(1-a\) and \(1-b\), in units \(U\), and the \(B_f B_g\) main is \((1-a)(1-b)\). This follows from the same Euler product and derivative computation before imposing the value-zero derivative condition. The resulting exact bilateral baseline is
+\[
+ F_1=1-ab+U^{-1}\sum_{(n,N)=1}S_f(n)S_g(N-n)+o_{f,g}(1).
+ \tag{6}
+\]
+The original constant 1 is therefore retained if only **one** of the two derivatives is zero. The Fourier envelopes and two-arm deletions use \(f(0)=g(0)=1\), not their derivatives; all cutoff supports and other conditions of the original short-divisor theorem are unchanged.
+
+In particular choose on the first positive axis the single exponential \(e^{-s x}\), extended from a fixed scaled Schwartz function as in section 1, and truncate by the same \(\chi\) below half. Its derivative at zero is \(-s\), not zero. On the other arm choose any fixed independent admissible \(g\) with \(g'(0)=0\). Formula (6) has constant 1 exactly. Removing only the first truncation costs \(O_{g,I}((1+s)^M e^{-b_1s})\) by the same Fourier cutoff bound and genuine two-weight Henriot upper. Thus
+\[
+ F_1=1+U^{-1}\sum_{(n,N)=1}(\Lambda(n)-Q_s(n))\,S_g(N-n)
+ +O_{g,I}((1+s)^M e^{-b_1s})+o_{s,g,I}(1).
+ \tag{7}
+\]
+After the independently chosen two-arm rank and rough-floor deletions and squareful omission, this is
+\[
+ F_1=1-U^{-1}\sum_{\substack{\text{actual composite-composite}\\
+ \mu^2(n)=\mu^2(N-n)=1,\ P^-(n),P^-(N-n)>N^\delta\\
+ 2\le\omega(n),\omega(N-n)\le K}}
+ Q_s(n) S_g(N-n)
+ +O_{g,I}((1+s)^M e^{-b_1s})+O_{s,g,I}(\delta)+O_{s,g,\lambda,I}(\lambda^{-K})+o(1).
+ \tag{8}
+\]
+All terms retain the original fixed target and actual literal factors; \(\Lambda-Q_s=0\) on literal primes exactly. Unlike the two dilation differences in (5), the first factor in (8) is a single nonnegative marked product with a fixed sign. For a monotone \(g\in[0,1]\), the second arm's actual semiprime score is nonpositive, hence favorable in this lower-bound identity. The adverse target becomes an upper of the actual positive-weighted partner signed score, not a literal-prime marginal. A uniform upper strictly below 1 with error margin would imply eventual central Goldbach positivity. No such upper has been proved.
+
+The mixed normalization is essential: choosing a single decaying exponential on **both** arms would give baseline \(1-st\) for positive parameters \(s,t\), not 1, and cannot prove positivity merely because both composite factors are negative. Nor is it legal to use a nonflat one-arm exponential in the earlier scalar \(F_1=1+T_f\) identity without evaluating its changed ordinary baseline.
