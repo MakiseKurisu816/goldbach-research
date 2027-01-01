@@ -1,0 +1,34 @@
+# R44 singleton modulus group gives a genuine remaining high rough source floor
+
+GPT and ZL — January 1, 2027. Round 44. Independent main mathematical audit and complete integer replay. This extends the true complete unweighted short-mark tariff to a full initial interval beginning at fixed source rough floor xi=.0001 on physically singleton-compatible b boxes. Keep original raw R, squarefree target-unit source with every prime factor≥N^xi, eta<.000025, same actual b=e z, complete short z and optional ell, M normalizations, and prior b-box physical exclusions. Source with factors below xi is NOT priced. No whole raw upper or literal-prime minor sign.
+
+## 1. Exact eligible singleton boxes and physical reduction
+
+For any genuine b-box with one legal independent modulus grouping whose q1 numerical array is the singleton 1 (t1=0), write t2=sum genuine upper ticks in group2, w=sum upper ticks group3+11 (z and ell), groups2/3 nonempty as prior. Put
+v=min(2475, floor((S−2−t2−2w)/2), floor((32(2S−2−5t2−2w)−7S)/32), floor((16·(2S−2)−73t2−39w)/23))
+with S=10000. If v≥bS for fixed target initial floor b, that grouping accepts every genuine short prime source angle u∈[xi,b), INCLUDING from .0001 to .0002 omitted in the conservative old mark endpoints. Indeed first strict inequality u−t1≥xi=.0001>0 (choose theorem fixed epsilon sufficiently smaller; q1 is actual singleton numerical factor1), and all remaining upper inequalities have positive coefficients in u and hold with previous strict margin at v. The exact same prime SW works uniformly on p≥N^.0001, fixed power, and original endpoint/target-unit/collision arguments apply. No altered modulus grouping or unstructured distribution. All original b-box physical exclusions retained. Old marked masks may overlap; this is an expanded initial mark wall price, not additive.
+
+On such boxes take the complete actual physical source restriction that at least one true prime factor has numerical angle in [xi,b). Since all actual source factors≥N^xi, its complement is EXACTLY all factors≥N^b (boundary integer powers harmless, use half-open). Ramaré multiplicity over this full initial set and same legal singleton grouping on every mark allow actual complete marked-source AP as R43/44. All source ranks remain, no giant restriction. The total raw R on these exact compatible boxes and original fixed floor xi therefore splits into (i) a priced tiny complete signed source containing ANY factor below N^b, and (ii) a genuine rough source all factors≥N^b (rank≤floor(1/b)). No AP on the latter is asserted unless some other actual mark available. If retaining original full-U marked carrier one can likewise price/replace the full initial mark on compatible boxes and consider remaining larger marks only on this rough floor.
+
+## 2. Exact ordinary initial marked difference, stronger contiguous bound
+
+Because I=[xi,b) begins at the source floor, excluding it leaves allowed labels [b,1] exactly. Ordinary source intensity of full marked ALL-rank source is I(xi)−I(b), as R43 via genuine one-arm product factorials, without subtracting two separate AP estimates. Here I(a)=∫_a^(.5) (−F(t)) h_a(t) rho((1−t)/a−1)/(1−t) dt≥0 from full-floor Dickman g_a(v)=−rho(v/a−1)/v. F(t)=2t³−3t², h_a≤1/a. The baseline I(xi)≤3/(32xi)·2/4999! negligible. Strict sign I(b)>I(xi) also follows known elementary Dickman lower proof on t∈[.4,.45]: for b≥.03, actual ρ argument≤ceil(.6/.03)=20, hence I(b)≥(3/50)(40)^−38, by half-step monotonic lower, vastly larger than baseline I(xi). Thus selected full initial all-rank source intensity negative; actual even macro wall negative, odd adverse positive, but tiny absolute.
+
+For upper I(b), use h_b≤1/b, and monotonic in t of (-F(t))/(1−t)=t²(3−2t)/(1−t), and ρ((1−t)/b−1). For each right tick t=T/S, T=B+1,...,5000, B=bS, upper rectangle width1/S:
+rho ≤ B^k /∏_{j=0}^{k−1}(S−T−B−jB), k=floor((S−T−B)/B), from iterated Dickman integral upper. Multiplying exact rational t²(3−2t)/(1−t) and h bound and width gives per tick numerator T²(3S−2T) B^k, denominator S²(S−T) B·∏[...] . Sum directed up at Q=10^80; one Q tick covers I(xi), exact factorial check. This does not use tilt and is exact for full initial [xi,b); works any compatible box.
+
+An independent tilted upper can also be recomputed with mark min a=xi=.0001, arbitrary eligible I⊂[xi,b], same full source floor. The [complete marked tilt bound](fixed-even-complete-marked-tilted-short-strip-20270101.md) gives the comparison method; the present contiguous full initial mark direct bound is stronger. Only the exact contiguous receipt is used here.
+
+## 3. Explicit true compatible even k2/k4/k6 box counts and raw bounds
+
+Enumerate exact earlier distinct sorted even macro bin lower ticks H,...,<4500, H=50 for k2/k4, H=100 for k6. Retain original sum E≥5250, sum upper+11≤6000, conservative original k2 closed-contact pattern exclusions. For each choose maximum valid v over all nonempty proper group2 subsets, q1 empty, q3 remaining; test strict other 3 power margins at each best cap. Since v≥bS≥300 implies old legal source interval [2,v), every compatible box already in old original even wall retained support, not invented b. For upper macro harmonic coefficient use each actual prime log ratio log((i+H)/i)≤H/i, multiply and round upward at scale 10^24. Distinct bins sorted, no factorial. Sum over exactly compatible b boxes. Maximum singleton upper v=688 for k2,588 for k4,38 for k6; no k6 compatible at listed b thresholds, safely excluded.
+
+Exact counts and aggregate directed macro harmonic upper, with complete raw absolute upper at Q=10^80 from contiguous I(b):
+b=.030: k2 75,k4 24493,k6 0; macro ≤341492479745182433966267/10^24; raw <1.315e−14M; residual source floor≥.03;
+b=.035: 58,18340,0; macro ≤255299988344881655569232/10^24; raw <6.250e−12M; residual floor≥.035;
+b=.040: 44,13474,0; macro ≤188796401020468494453927/10^24; raw <4.677e−10M;
+b=.045: 32,8621,0; macro ≤122372694079550334960479/10^24; raw <9.042e−9M;
+b=.050: 21,4247,0; macro ≤63523181541785950003992/10^24; raw <6.391e−8M; residual rank≤20;
+b=.055: 13,1841,0; macro ≤30417806025812478767234/10^24; raw <2.296e−7M;
+b=.058: 10,959,0; macro ≤16875407797204193629317/10^24; raw <3.567e−7M; residual rank≤17.
+These are alternative threshold/compatible box sets, not additive. Larger b yields stronger rough reduction on fewer boxes. [Standalone director](../scripts/direct-singleton-full-initial-strip-r44-20270101.js) reproduces exact counts, legal upper caps, directed harmonic sums and integer right-rectangle integration. No floating-point approximation in certificate. Future odd-box enumeration can reuse same profile; here exact counts only even k2/k4/k6, generic theorem valid every singleton-compatible complete wall box with strict grouping. Main independent replay matched the exact counts and directed values.
