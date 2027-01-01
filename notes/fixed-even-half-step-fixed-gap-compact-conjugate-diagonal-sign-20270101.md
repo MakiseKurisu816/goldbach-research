@@ -56,3 +56,60 @@ This is an actual sign of a precisely identified fixed-gap diagonal component of
 No global sum upper is obtained. Independent internal review checked the fixed-gap count, sharp angular wall restoration and the BV radial estimate, the exact diagonal coefficient including the sharp truncated extension, and the nonnegative radial Fourier integral.
 
 For completeness, the explicit parity identity: ordinary centered intensity I(B)=c I(R)−I(RH)=0, and RH=P−2T_bal is supported only on odd ranks. Thus on the even-rank part B=cR and μ=+1; on the odd-rank part μ=−1. Consequently I(μ B)=I(B_even)−I(B_odd)=2I(B_even)=2c I(R_even)>0. This agrees with C_par=c(F−Psi) since I(μR)=−Psi. The diagonal term above is selected independently of whether other near zeros exist; simplicity only avoids replacing its one literal zero coefficient by multiplicity powers, and isolated-ness is NOT an assumption on the whole cluster. The proof of the truncated extension positivity uses the bound ∑_{p≥3}(p−1)^−2≤∑_{k≥1}(2k)^−2=π²/24, hence total absolute nonempty off-target squarefree mass ≤exp(π²/24)−1<1; every target-supported partial extension weight is positive. Exact logit beta-integral and fixed compact w=1-on-reflection Poisson limit were included above.
+
+
+## 3. Favorable matched conjugate diagonal of the actual pure-semiprime minor on annular rational windows
+
+This is a sign statement for a selected diagonal subcomponent of the newest pure-semiprime comparator S_U, not the whole signed minor sum. The fixed positive-floor and actual-grid transfer was independently rechecked.
+
+### 3.1 Exact receiver and applicability of fixed-power packet extension
+
+Use the same pure-semiprime score in [the pure-semiprime comparator](fixed-even-pure-semiprime-chen-angular-spectral-comparator-20270101.md). Thus u=.0937, eta=.00001, smooth symmetric nonnegative g on [0,1], supported where both angles≥u−eta, outward shoulders as specified; U(m)=g(log p/log m) on actual squarefree target-unit semiprimes only, zero elsewhere, and I_g=∫_0^{1/2}g(t)/(t(1−t))dt>0. Receiver R_U=w(m/N)(P(m)−U(m)/I_g), source A=W(n/N)P(n), w=1 on the reflection of supp W. The physical Chen inequality and directed .248753126959649161595278167078 sufficient negative minor tariff apply to every fixed smooth compact central W≥0 (nonzero), M=S(N)N int W/L², on the no-retained-real-exception branch.
+
+Take the original spectral removed union U0 of all reduced rational centers d≤D0=exp(L/ell^(1+3ε)), radius N^j/N, ell=log L, with j=.01 fixed (allowed by its own theorem). It is absolutely negligible on this stated branch, and S_U is the signed complement on the same final dyadic Q-grid.
+
+Now also apply the general fixed-power full-product packet theorem to R_U, with the same j=.01, δ=.405,h=.015 and smooth offset ψ supported within that radius, equal one near zero. This extension applies to the literal fixed-rank 1/2 score because:
+- fixed positive floor u−eta, symmetric fixed smooth angular weights, central support, true distinctness and target units;
+- bounded coefficient and exact principal radial centering;
+- physical smoothing of sharp original walls is unnecessary for this receiver (but allowing the smooth floor mask causes at most the prior small power/log error);
+- same literal-variable explicit formula, angular tuple star and hybrid conversion error estimates with this smaller fixed positive floor;
+- when q factors collide with the actual semiprime labels, the same signed local nonunit correction works because its proof requires only a fixed positive floor, bounded literal rank, actual target units, and the source Gauss formula.
+Thus all the actual sampling, nonunit, near-zero pruning and complete primitive coefficient restrictions of the general fixed-power theorem carry to this receiver. No moving subpower floor appears in the pure semiprime U itself. The radial w and exact I_g ensure ordinary principal cancellation. This is a direct finite-rank extension of that theorem, not a use of the unrelated B2=prime+semiprime moving-floor comparator.
+
+Restrict this new window sum to D0<q≤N^.405. The new reduced centers are disjoint from all old U0 centers: any two distinct fractions with denominators ≤N^.405 have distance ≥N^(-.810), whereas both original and new widths are O(N^(-.99)). Thus this entire signed annular window (smoothly weighted subset) is a genuine portion of the SAME S_U. This annulus is not a new independently centered minor statistic. Other frequencies and the unused (1−ψ) weight are still present.
+
+### 3.2 Fixed-gap matched simple diagonal and positivity of its exact annular coefficient
+
+Restrict just to the packet component in which b=(1−β)L≤K and |γ|≤H, K,H fixed, and exact conjugate primitive pair source χ, receiver barχ of conductor r with source simple zero ρ=β+iγ and receiver repeated zero barρ on both semiprime labels (also selected prime zero barρ). These are selected spectral terms whether or not there are other near zeros; simplicity avoids multiplicity powers. The number of source zeros in this fixed-gap fixed-height subset is O_K(1), by aggregate log-free density over r≤N^.405 (or the full height cutoff H*=N^.015). No tail gap or isolation of the rest of the cluster is inferred.
+
+For such a nonexceptional fixed-gap zero one must have r>D0 on the no-retained-exception branch. Indeed for r≤D0 and fixed heights the classical Iwaniec zero-free width has inverse O(log rad r+(log(r(H+3)) loglog(r(H+3)))^(3/4)). Here log rad r≤log D0=L/ell^(1+3ε), so (1−β)L tends to infinity uniformly outside the one possible real exceptional family. That exceptional family is excluded by the comparator branch. The same small-real-conductor qualification follows from standard Siegel/zero-free bookkeeping in the original subpower note. Hence for sufficiently large N a zero with fixed b≤K at r≤D0 cannot be present.
+
+The actual signed complete reduced-numerator coefficient at exact conjugate r is chi(−1)·r c_r(N)/φ(r)^2 times its squarefree coprime induction extension. Since r>D0, every numerical q=r s in the original full interval 1≤s≤N^.405/r automatically lies inside the ANNULUS. Thus its extension is the positive sharp partial sum
+    Σ_{s≤N^.405/r,(s,r)=1} μ²(s)c_s(N)/φ(s)^2.
+Split its target primes (positive weights 1/(p−1)) from all non-target primes (negative weights −1/(p−1)^2). Every off-target partial sum including 1 is positive because total absolute nonempty off-target mass is ≤exp(π²/24)−1<1; p=2 divides N. Then summing the positive target-supported partial pieces preserves positivity. No Euler completion beyond the sharp cutoff is used. This sign would NOT automatically hold for an annulus with r≤D0; the fixed-gap zero-free fact is essential.
+
+### 3.3 Exact radial coefficient for R_U and a positivity weight
+
+For an actual primitive nonprincipal simple zero barρ in the receiver, the prime density is −N w(x)(Nx)^(barρ−1)/log(Nx). In the literal U rank-two density on the exact repeated tuple (barρ,barρ), the two prime-density minus signs multiply to plus and the zero powers multiply to (Nx)^(barρ−1) independent of own angle. The exact ordinary normalized angular integral is I_g (as in the pure semiprime note: ordered labels divide by 2, symmetry halves the angle simplex). Therefore the U/I_g repeated-zero density is EXACTLY
+    +N w(x)(Nx)^(barρ−1)/log(Nx).
+There is no approximate angular coefficient or zero gap factor here. The corresponding selected R_U density is exactly
+    −2 N w(x)(Nx)^(barρ−1)/log(Nx).
+It is the sum of those two selected literal contributions; no other tuple is declared canceled. The A source single-zero density is also negative, −N W(x)(Nx)^(ρ−1)/log(Nx). Hence the paired radial leading factor has positive sign.
+
+We may choose a particular fixed nonnegative smooth compact central W for which its conjugate radial integral is nonnegative at every height. Let h≥0 be a nonzero real smooth compact bump on R, set w0(t)=∫ h(u)h(u+t)du (smooth even nonnegative autocorrelation), and choose
+    W(x)=w0(log(x/(1−x))).
+Its support is centrally compact, smooth, nonnegative, with positive integral. Let w=1 on reflection of supp W, as allowed. The exact radial leading conjugate integral is
+    R_beta(gamma)=∫_0^1 W(x)[x(1−x)]^(beta−1)
+                                  e^{iγ log(x/(1−x))}dx.
+Changing to t=log(x/(1−x)) makes this
+    ∫ w0(t)(2cosh(t/2))^(−2β)e^{iγt}dt,
+which is real nonnegative: the autocorrelation Fourier transform is |hat h|²≥0, and the other transform is the Euler beta integral
+    ∫_0^∞ u^(β+iγ−1)/(1+u)^(2β)du
+      =Γ(β+iγ)Γ(β−iγ)/Γ(2β)>0 (β>0).
+The product transform is their nonnegative Fourier convolution.
+
+After exact shifted-grid zero-sampling Poisson, the radial y variable is y=1−x−z/J, with \hatψ(z) integrable. By dominated convergence for fixed K,H and central supports, this kernel gives the displayed exact conjugate integral with o(M) error after replacing y by 1−x and log(Nx),log(Ny) by L; ∫hatψ=ψ(0)=1. There are uniformly boundedly many selected fixed-gap pairs and their complete arithmetic coefficient is O(S(N)), so the total error is o(M). Nonzero aliases and actual nonunit corrections are already paid by the fixed-power packet theorem. The remaining positive constant scalar is 2 exp(−2b) times normalization factors. Consequently the sign of the actual annular simple-diagonal leading contribution is
+    + chi(−1)c_r(N).
+In particular EVERY selected even primitive chi with r|N contributes nonnegatively to this portion of S_U, favorable to the desired negative lower tariff −.24875M. For c_r(N)=0 the contribution vanishes; for c_r(N)<0 signs reverse. Odd chi with r|N remain adverse. The result is not an estimate of the off-diagonal, nonconjugate small twists, arbitrary zero clusters, high-gap b>K component, other annular frequencies or the global minor-frequency complement.
+
+This is a genuine sign in the SAME newest pure-semiprime comparator's minor union (as opposed to the original half-step sign, which is an upper with the opposite parity convention). The choice of W changes the fixed central window but does not invalidate the .24875 physical tariff, since the latter was proved for arbitrary such fixed W and reflected w. No claim of an actual complete minor lower or Goldbach is made.
