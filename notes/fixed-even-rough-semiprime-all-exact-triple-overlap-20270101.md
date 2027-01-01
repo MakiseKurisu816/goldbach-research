@@ -141,3 +141,27 @@ For prime versus exact triple the analogous ideal summed marginal fraction is al
 The elementary maximum \(\log t/\sqrt t\le2/e\) gives the upper \(e^{\gamma_E}(1+2t/e^2)/(t+2)\), decreasing in \(t\ge1\), and hence bounded by \(e^{\gamma_E}(1+2/e^2)/3<.755\). At \(\lambda\ge1/3\) there are no actual hard-floor triples of three macroscopic factors. The separate prime and triple marginal intensities, even with ideal sieve factors, therefore cannot yield a positive exact prime×triple overlap through this unconditioned-carrier inequality.
 
 A genuine extra conditioned joint carrier, a positive complementary-cell lower, or other true signed arithmetic remains necessary. This obstruction is only for the indicated marginal inference. The substantive actual improvement of this note is (1)--(4), not an impossibility theorem for Goldbach or for exact-rank correlations.
+
+
+## 7. Layer-cake strengthening of the actual weighted overlap
+
+The same fixed-floor intersection allows a stricter weighted lower than multiplication by \(2\lambda\) alone. For \(t\in[\lambda,b]\), let \(A_{\ge t}\subset A\) be the actual nested source condition that its smaller prime has angle at least t. Product BV is unchanged, since this is a fixed angular restriction on the real r-array (the smaller prime), and the ordinary intensity is
+\[
+ \phi_t=\lambda e^{\gamma_E}\log\frac{b(1-t)}{t(1-b)}
+       =\phi-\lambda e^{\gamma_E}\log\frac{t(1-\lambda)}{\lambda(1-t)}.
+\]
+The same carrier Fréchet with receiver \(A+T\) gives
+\[
+ [A_{\ge t},A+T]/R_*
+ \ge\max\left(0,m_0-f_{\rm lin}(s_l)\lambda e^{\gamma_E}
+                         \log\frac{t(1-\lambda)}{\lambda(1-t)}\right)+o(1),
+ \quad m_0=f_{\rm lin}(s_l)(2\phi+\tau_3)-F_{\rm lin}(s_u)^2 .
+\]
+The zero lower is simply nonnegativity. These are actual nested subsets on the same carrier. On each real \(pP\in A\), \(2\log p/\log n\ge2\log_Np=2\lambda+2\int_{\lambda}^{b}1_{pP\in A_{\ge t}}\,dt\). We use a finite right-endpoint layer-cake lower, not an interchange of a moving limit with a continuum of BV statements. Take steps of .001 and thresholds \(t=.107,\ldots,.160\). The positive part of the displayed marginal is decreasing in t, so each right endpoint gives a valid lower contribution to its preceding .001 interval. All 54 thresholds are fixed before N tends to infinity. This is exactly the rowwise layer-cake weight, not duplicate counting as disjoint cells.
+
+The directed integer certificate now appends this finite sum, using the upper logarithm/loss coefficient and lower \(m_0\) at every threshold. Its lower for the integrated margin is \(2407535347731677075502/10^{24}\), giving additional weighted overlap \(135091424455505784326984/10^{24}\) in M units. Thus (2) is strengthened to
+\[
+ \boxed{[A_w,A+T]\ge(.685723556706746102090124+o(1))M.}
+\]
+On the same crude [A_w,R] upper this would give a debited cap \(5.493539780760388555830415M\), not asserted to be the strongest alternative rank-four bound. The substantive result is the larger **restricted actual low-rank overlap** itself. It still does not distinguish 2×2 from 2×3 and cannot be added to another bound already using the same overlap.
+
