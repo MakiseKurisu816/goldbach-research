@@ -62,3 +62,13 @@ This is not a transfer theorem for weighted entire additive frequency minor. For
 ## 5. Receipt
 
 [Exact standalone rational receipt](../scripts/goldbach-r56-colour-conditioned-paired-orbits-receipt.js). It uses rational upper av=C−E_lo², lower dif=d E_lo, with E_lo odd Taylor degree15 and E_hi reciprocal positive exp Taylor degree30. Since Δ=(av−sqrt(av²−dif²))/2 decreases with av and increases with dif, these directed bounds lower Δ. Integer square-root ceiling at scale10^24 yields rigorous sqrt upper, then directed subtraction. Pair cap av−Δ upper and conditional total cap C−Δ upper. Exact replay assertions included. No claimed ordinary reserve change.
+
+## 6. Direct actual Fourier leakage by same-colour sectors (no off-grid claim)
+
+For actual finite rows supported on units of rχ, put f±=f(1±χ)/2, g± likewise, and define I_E as R55 actual reflected Fourier bilinear on an arbitrary measurable E. Expanding the two weights gives the exact refinement of R55 commutator:
+ I_E(wf,wg)−(1−s²)I_E(f,g)
+   = −2s(1−s) I_E(f+,g+) +2s(1+s) I_E(f−,g−).
+Only same-colour contact leaks; opposite colours cancel exactly. If F is any shift-invariant measurable superset E, e.g. exact union F=Eχ, both I_F(f+,g+)=I_F(f−,g−)=0 by anti-adjointness of χ shift, since on same colour T has the same eigenvalue on both rows. Thus same-colour integrals over E are exact negatives of their integrals over F\E. Define actual restricted Fourier energies L_A(f)=∫_A |fhat|². Then the absolute leakage is bounded by
+ 2|s|(1−s) min{ sqrt(L_E(f+) L_E(g+)), sqrt(L_{F\E}(f+)L_{F\E}(g+)) }
+ +2|s|(1+s) min{ sqrt(L_E(f−) L_E(g−)), sqrt(L_{F\E}(f−)L_{F\E}(g−)) }.
+All terms on actual disjoint frequency subsets, no double counting. Same exact identity on original grid for weighted expansion alone, and same F-complement equality on any rχ-divisible grid with invariant F (not automatically original grid). This gives a concrete measurable leakage cost using only missing shift sectors or original colour energies, and specifies why source χ cancellation cannot by itself delete arbitrary packets. No analytic small bound on these actual restricted Fourier energies is proved, hence no off-grid transfer or global payment. This is complementary to §2–4 already transferred matched-coefficient pricing.
