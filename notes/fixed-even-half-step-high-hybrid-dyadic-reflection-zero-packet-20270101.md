@@ -115,3 +115,73 @@ As a concrete additional stationary high-height sector, take r∈[.80,.84], s_0�
 As a function of r this exponent increases, so the entire r interval has the same strict margin. This proves o(M) on this additional actual high-hybrid prime-layer zero-pair sector, including the same-sign stationary pairs; the nonstationary pairs need no such density threshold. All stated numerical comparisons have strict room for fixed-mesh density slack.
 
 The result is still a deliberately restricted spectral reduction: it only treats the prime layer of B, the displayed target/slab conditions and zero bands, including their high offsets. It does not price the mixed or lower zero packets, general composite receiver rank layers, or the sign of the whole high-hybrid complement. In particular a rank-one packet deletion cannot be counted as an independent positive lower for G merely because that layer is proportional to the true prime indicator.
+
+
+## 5. Genuine composite rank-two extension by a smooth exact prime-label partition
+
+This section is a separate actual composite receiver layer, not an inference about arbitrary B. The rank-two piece of the half-step is
+
+    B_2(m)=c w(m/N) 1_{m=pq, p≠q both >N^v, (m,N)=1}.
+
+Its literal H score is zero. Fix the same θ=.84 and conductor/target slab .75≤log_N d≤.84, s_0≤.02.
+
+Choose a smooth function a(y) on angular coordinates, a=1 for y≤.505, a=0 for y≥.51, 0≤a≤1. Write a_u=a(log_N u). For the two ordered distinct prime labels u,v' of any actual rank-two central m=u v', use the weights a_u/(a_u+a_v'). Their sum over the two orders is exactly one, and the denominator is ≥1 because m<N implies the smaller angle ≤.5. Thus the entire B_2 array is exactly represented by frozen genuine prime u≤N^.51 with free prime v' on the support of w(uv'/N). The free prime is ≥c_w N^.49>N^.489 (and hence automatically satisfies the hard floor) for all sufficiently large N. This smooth selection avoids a hard largest-prime boundary inside the Mellin transform.
+
+Let X=N/u (only in this section) and set
+
+    V_{u,N}(x)=c w(x) [a_u/(a_u+a(log_N(Xx)))] [L/log(Xx)].
+
+For the relevant u and x in the fixed support, the denominator remains bounded away from zero and its fixed-order x derivatives, and those of the full weight, are uniformly bounded. Freeze u>N^v as the actual prime variable, and replace the free prime by its weighted von Mangoldt expression. For primitive η of d the resulting smooth explicit formula, packet by packet, is
+
+    B_{2,b,η}^{I}
+      = −(N/L) Σ_{u prime, N^v<u≤N^.51} [η(u)/u]
+                Σ_{ρ of η, β in I, |γ|≤H} (N/u)^(ρ−1)
+                   ∫ V_{u,N}(x)x^(ρ−1)e(bNx/Q) dx.
+
+We justify that this is an actual spectral decomposition with o(M) contact errors over the complete offsets in the high conductor slab.
+
+* Restoring target-prime contact exclusions and repeated equal labels costs O(N^(1−v)+sqrt N) exceptional integers with bounded multiplicities. For free-prime von Mangoldt conversion the prime-power correction has support at most
+  Σ_{u≤N^.51} O(L sqrt(N/u)) = O(N^.755 L).
+  At a fixed integer m the number of such prime/prime-power labels is bounded (a distinct-prime correction has one exponent-one label and one repeated prime; pure prime powers and square coincidences also give bounded multiplicity). The weights, including the smooth ordered partition, are bounded. Thus all these physical error arrays have collective squared energy O(N^(1+max(.755,1−v)) L^C) under the full character/offset orthogonality of §1, a power saving below N². Prime powers of 2 are harmless for nonprincipal primitive dyadic characters, and may also be counted as errors. This uses true array energy, not a potentially too large sum of pointwise conversion errors over all offsets.
+* The omitted smooth Mellin high-height tail for each u has O_A(X K^A H^(1−A)L^C) error; summing u with reciprocal harmonic mass O_v(1) makes it O(N^-10) uniformly for sufficiently large fixed A, since H=N^.1601 and K≈N^.16.
+* The smooth explicit formula's trivial zeros depend on primitive character parity only. For each fixed u their combined radial transform t_{u,e}(b) (e the even/odd parity) is O_A((1+|b|)^−A L^C) uniformly in u, by the uniform smooth central support: the trivial zero at zero has bounded transform, and the negative-integer trivial zeros have the extra decaying powers of Xx≫N^.489, so the differentiated series converges uniformly. In the character sum their only additional factor is η(u). Since u≤N^.51<q, ordinary multiplicative orthogonality summed over all characters modulo q, separately majorizing either parity by the full character set, bounds the trivial-zero error energy by
+  O_A(q Σ_{u≤N^.51} Σ_b (1+|b|)^−2A L^C)
+  =O(q N^.51 L^C),
+  again power-small below N². This avoids an incorrect worst-case triangle estimate over u and all characters.
+
+Together with the original A array energy and unitarity of the dyadic reflection matrix these errors give o(M) by Cauchy. This proves the actual packet expansion in the high d slab, not a model of factor profiles.
+
+For any B_2 zero band I, collective Bessel for each fixed u followed by Minkowski gives
+
+    (Σ_b |B_{2,b,η}^{I}|²)^(1/2)
+       ≪ (N/L)L^1/2
+                  (Σ_{ρ of η in I} N^(−2ν(1−β)))^1/2,
+    ν=.489.
+
+Indeed the radial weights V_{u,N} have the uniform Gram bound used in §3, (N/u)^(β−1)≤N^(−ν(1−β)), and Σ_{N^v<u≤N^.51, prime} 1/u=O_v(1). No cancellation of the genuine frozen-prime character values η(u) is used. The A prime packet retains exponent 1 as before.
+
+Therefore the same exact reflection coefficient saves the following genuine composite-layer high-high sectors over all offsets, with absolute values inside the paired-packet sum:
+
+* Both A zeros and B_2 free-prime zeros have β≥.85.
+* A zeros have β≥.8, B_2 free-prime zeros β≥.87.
+
+Use the fixed-modulus log-free Jutila exponent 2.001, now bounding the latter L¹ zero weight with ν instead of 1. The worst exponent for the first sector is
+
+    .15[(2.001)(1.0001)−1] + .15[(2.001)(1.0001)−.489] − .41
+       = −.03298997.
+
+For the second it is
+
+    .2[(2.001)(1.0001)−1] + .13[(2.001)(1.0001)−.489] − .41
+       < −.01317.
+
+In both cases the exponent is increasing with r and this worst endpoint is r=.84. Thus each sector costs o(M) even on the original surviving high hybrid offsets. The frozen small literal prime has not been replaced by an independent angular distribution.
+
+Finally the interior-height result of §4 transfers to B_2 with its genuine frozen-prime sum. For each u the whole-offset Poisson and stationary radial integral hold with V_B replaced by V_{u,N} (uniformly smooth); the free zero's additional phase (N/u)^(iγ') is constant in the radial x variable. Summing u in absolute harmonic mass costs O_v(1). Hence opposite-sign or other nonstationary interior-height pairs (max height≥N^.13, both≤N^.15) are o(M) as before. For the same-sign stationary band with r∈[.80,.84], both heights in [N^.13,N^.15], A β≥.87, B_2 free β≥.8, the exponent bound is
+
+    .13[(2.001)(.99)−1]+.2[(2.001)(.99)−.489]−.41−.065
+       = −.0490733,
+
+again maximal at r=.84. This is a genuine additional composite high-hybrid packet deletion.
+
+The full rank-two receiver is NOT deleted: its lower/mixed zero packets, outer heights and other conductors remain. There is no result for rank-three/four from this argument, and no favorable estimate of the original signed complement from these paired-packet omissions alone.
