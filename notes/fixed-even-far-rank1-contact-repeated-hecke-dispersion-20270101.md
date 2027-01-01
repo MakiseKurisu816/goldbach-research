@@ -277,3 +277,55 @@ Thus for the original fixed far source \(p\asymp X^{.548}\), including the indic
 For an independently smaller fixed source selector cap \(\omega_{\rm sel}=.000005\), allowed by the same nested source approximation, the inequalities have a wider strict residual window \([.0964,.0979]\) uniformly for \(.5478\le\rho\le.548\). Here the exact-repeat exponent including selectors is at most \(.548-.5-.0964/2+.00005=-.00015\), and the distinct-all spectral exponent at most \(1.5(.0979)+.548-.75+7/128+.00005=-.0004125\). The contact H0 scale bound is \(.09601<.0964\); all other bounds retain strictly greater margins. Hence this more stringent selector choice gives the actual priced rank-one log coefficient \(\log(979/964)>30/1943>.0154\) prime units on that band. We keep the first, original-.00002-cap result separately.
 
 The improved fiber bound is specific to the four distinct literal primes in one actual residual-scale box. It does not automatically extend to higher-rank composite residuals, arbitrary combined residual scales, the entire high giant interval, or a fixed-dyad Goldbach prime-pair lower. Neither is an extension of the small-selector positive approximation to large selector levels claimed. No general Goldbach proof is asserted.
+
+
+## 7. Verified wider envelope of genuine fixed-source literal bands
+
+The improved four-prime fiber conditions in Section 6 have ample room on additional fixed source slabs below .548. The following conservative rectangles all use \(\omega_{\rm sel}=.00002\), the same contact/repeated-level treatments, and same actual hard-.08 literal residual setting. They are uniform in each indicated source dyad, not a broad angular averaging assertion.
+
+| Source \(\rho\) | Literal residual prime \(\alpha\) | Corresponding giant q angles | Ordinary priced rank-one coefficient, strict lower |
+|---|---|---|---:|
+| [.505,.510] | [.081,.122] | [.878,.919] | .4094 |
+| [.510,.520] | [.081,.116] | [.884,.919] | .3590 |
+| [.520,.530] | [.081,.109] | [.891,.919] | .2968 |
+| [.530,.540] | [.082,.102] | [.898,.918] | .2182 |
+| [.540,.545] | [.091,.099] | [.901,.909] | .0842 |
+
+For the first, second, third, fourth and fifth rectangles, respectively, the maximum new four-distinct spectral exponent with selector count is
+\(-.0021125,-.0011125,-.0016125,-.0021125,-.0016125\).
+The tightest exact-repeat exponent occurs at the fifth rectangle's \((\rho,\alpha)=(.545,.091)\), and is \(-.0003\) after selector count. The other margins in Sections 5–6 are larger; all true free-q lengths have fixed-power slack. These strict coefficient bounds follow from the first two terms \(2(z+z^3/3)\) of the ordinary logarithmic series with \(z=(b-a)/(b+a)\) for the two residual endpoints \(a,b\). Overlaps with previously priced bands are not additive credits.
+
+## 8. Actual regrouping corollary: short *literal anchor*, not necessarily prime whole residual
+
+The numeric variance argument requires the **short output factor** to be a literal prime; it does not require the remaining *long variable used in Cauchy* to be prime. This yields a genuine complete-profile extension without an unjustified composite-short-residual transfer.
+
+Fix one of the supported source/short-angle rectangles (including the original .548 one in Section 6). On the actual output choose a literal prime \(a\asymp X^\alpha\) in its supported short band, and write
+\[
+ n=a v=a q g,\qquad v=qg,\quad q\ {\rm literal\ giant\ prime}.
+\]
+Require \(q>X^{\rho+\eta}\) by a fixed margin \(\eta>0\) throughout the source box, and \(q>\sqrt X\). Take g to be the actual residual product, possibly 1, with all its prime factors above a fixed positive hard floor Y (in particular Y=.08 is allowed wherever the short anchor itself is above .08). Work on squarefree, target-unit central output. Allow genuine finite rank/angular profile restrictions and bounded separated radial weights. If there is more than one eligible literal anchor a, use a unique canonical anchor or the exact \(1/(1+k(g))\) Ramaré weight on a with k counting its other eligible anchors. A selected profile is priced only once under that convention.
+
+**Numeric estimate.** On fixed separated boxes define the true long coefficient on v by summing the permitted actual representations \(v=qg\), with weight \(\log q\) and their residual profile coefficients. The prime q is unique on such a long variable (indeed \(v<X\) and \(q>\sqrt X\)); even without uniqueness the general divisor/log bound suffices. Thus
+\[
+ \sum_{v\asymp X/a}|\beta_{\rm long}(v)|^2
+                         \ll (X/a)(\log X)^{O(1)} .
+\]
+The centered congruence now concerns \(v\equiv X\bar a\bmod pk\). Crucially, the short factor in that variance is still the **literal prime a**; all the exact common-factor, rational-collision and smaller-level arguments above apply to it. They involve only the outer prime p, the literal short primes in the two arms, and the long *numeric* variable on scale \(X/a\). The same centered numeric squared norm \(O(XaX^{-\eta'})\) (with a fixed saving \(\eta'>0\) on the box) therefore combines by Cauchy with the stated long L² bound to give the genuine \(O(X^{1-\eta'/2+o(1)})\) arithmetic discrepancy on that actual long coefficient. No reciprocal-prime estimate at v itself is assumed, and no formerly invalid all-composite-short fiber bound is being used.
+
+**Source-gap and actual local main.** To restore the true positive t approximation on this grouped output, fix actual p,a,g and solve
+\[
+ q=q_0+p j,\qquad t=t_0-agj.
+\]
+All inverses are genuine, as \(ag<X^{1/2}<p\) on the unique-giant source geometry, or directly by target units. The free q-parameter has fixed-power length \(Q_q/P\gg X^\eta\). The same true two-root positive upper sieve for prime q and rough t now pays the nonnegative selector approximation gap, with tiny auxiliary sieve levels chosen below this progression margin and the fixed hard output floor. All prime factors of ag lie above that auxiliary trial level, and the coincident small roots occur only at the actual target primes. The sum over a and the fixed-rank hard residual g uses bounded reciprocal harmonics, so the positive gap retains the prescribed nested relative precision at the original prime-unit scale. We do not replace the actual q by a prime model in this error estimate.
+
+For finite angle/profile masks, separate the literal a and g coordinates by log-fine boxes and use the corresponding actual positive boundary majorants. Ordering or anchor-denominator conditions are then either fixed on an entire box or confined to an ambiguous boundary of small ordinary harmonic; its actual weight is bounded by the same free-parameter positive two-root sieve just described. In particular one can use exact rank and interval cuts on g and choose a unique a by excluding its band from g, as in the explicit examples below. This provides separated short/long coefficients for the centered estimate, with only log-power box costs. It does not authorize an arbitrary irreducibly p-dependent coefficient.
+
+After the centered estimate, the small k-principal is genuine: freeze a,g and count the actual q in its reduced classes and radial interval by ordinary prime BV/SW at the tiny k label. Its length \(Q_q\) has a fixed-power margin over the small-modulus square-root requirement, and all hard factors a,g are larger than the tiny selector primes. Retain the same source positive gap and unit factors. PNT on the actual q in the ordinary univariate principal then weights each admissible a,g by its reciprocal \(1/(ag)\), with the ordinary log-q and the same calibrated \(P_0\) as in the rank-one comparison. This removes the actual signed discrepancy for this complete grouped profile. It is a statement on the supported anchor-profile family with \(q>p_s\) by fixed margin, not on every far composite or every hard rough output.
+
+**Concrete new far complete profiles.** At the original \(\rho=.548\) dyad take the refined supported short literal prime \(a\) in [.0964,.0979] with selector cap .000005. Allow g=1 or any squarefree product of literal primes each of angle \(>.10\), total g angle at most .34. The literal anchor a is then unambiguous. The output giant angle is at least .5621 (up to radial endpoint o(1)), separated above the source prime by .0141. All residual factors are literally above .08, so no full hard-floor transfer is needed. This is an actual complete-profile bank from rank one through the allowed finite higher ranks; the ordinary reference coefficient includes, already from g=1 or a single g-prime in [.10,.34],
+\[
+ \log(979/964)\bigl(1+\log(3.4)\bigr)> .0342
+\]
+prime units, using positive harmonic factors. The same profile family with the robust original selector cap .00002 and a∈[.0968,.0973] similarly has reference \(>.0114\) prime units from these two ranks alone. For instance two further distinct primes with angles in [.10,.17] fit the chosen product cap and give another positive genuine profiled bank, with the usual \(1/2!\) ordering factor. These are prices of actual grouped profile contributions to the signed deficit, not full joint prime-pair estimates. In particular the unambiguously selected anchor family can be subtracted from an existing giant deficit ledger once, but the rank-one part must not also be counted as an extra independent credit.
+
+The construction is specific to literal short-anchor intervals proved in Sections 5–7 and a true separated long profile with the above fixed free-q progression margin. It does not assert that arbitrary far residuals possess such an anchor, that all composite short variables obey the four-prime fiber estimate, or that a hard-.08 floor can be transferred on unanchored rows. General Goldbach remains unproved.
