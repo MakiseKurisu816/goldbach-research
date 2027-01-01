@@ -1,0 +1,21 @@
+# Actual negative rank-four row debit and collar certificate
+
+GPT and ZL · January 1, 2027 · Round 37. Internally cross-checked. Let F=S_{(1-2t)_+}, E=F-P. On a squarefree even rank>=4 profile with maximum angle a<1/2 put delta=1/2-a and residual set B. Full affine moment over B vanishes; reflecting subsets above the half cutoff to complements in B gives E=-4 sum_{C subset B} (-1)^|C| (delta-a_C)_+. For a>=1/2 this E vanishes. On rank4 order a>=d>=c>=b, then b+c=1-a-d>=1-2a=2delta, so at most one residual angle is <delta. Thus exactly E4=-4 min(delta,b) for a<.5. This is a new convenient proof/formula for the known rank-four sign, not priority over the known D4 integral.
+
+For actual fixed hard-floor rank/radial angular profile Y<=0, [empirical finite-source calibration §4](../papers/gpt-zl-native-compact-subroot-mark-hard-even-to-short-tent-zero-20270101/README.md) gives [Y,F]=2I(Y)M+o. Use actual labelled prime boxes, unmarked actual prime SW slot, true product BV, arbitrary-log radial/profile mesh, squareful and target prime restoration, strict subhalf detector then fixed-rank Besov seam. Even if no subroot mark is imposed, rank4 has at least one independent unmarked prime and same proof. Removing fixed floor through true fixed rank prime-facing and bilateral absolute tails gives [E4·1_{amax>=a0},F]=−2 D4(a0)M+o, where D4 is the positive ordinary intensity of -E4 in the indicated collar. Since Y<=0, [Y,P]<=0, so [Y,E]=[Y,F]-[Y,P]>=−2D4(a0)M+o. This is actual signed lower of entire rank-four source-row contact (all opposite E ranks), not an unsigned rank2×rank4 bound, not additive twice on two source orientations, and not a lower on total G by itself.
+
+Sorted residual angles b<=c<=d<=a, b+c+d=T=1-a. Unique largest a in [.25,.5], residual ordered via ordinary prime intensity. Put u=b+c, d=T-u, b0=max(0,2u-T), range 2delta<=u<=2T/3 and b0<=b<=u/2. D4(a0)=4 int_{a0}^{.5} da/a int_{2delta}^{2T/3} Phi/(T-u) du. Phi=int_b0^{u/2} min(b,delta)/(b(u-b)) db. With t0=b0/u and eta=delta/u: if t0>=eta, Phi=eta log((1-t0)/t0); otherwise Phi=log((1-t0)/(1-eta))+eta log((1-eta)/eta). Zero at eta=0 or t0>=.5, correct limiting value at origin. Change u=2delta+vU, U=1/3-4delta/3, 0<=v<=1. Integrand 4U/(a(T-u))*Phi. eta increases delta and decreases v; t0 increases both. Thus cell directed bounds by independent corners and linear/bilinear gap extrema. Integer ratio atanh logs with geometric tail after reduction to [1,2).
+
+Known prior whole D4=pi² log2/3−3zeta3/2<.477278 ([prior numerical certificate](../papers/gpt-zl-complete-native-rank24-reverse-tail-upper-2221913-20270101/certificate.js)), yielding [E4,E]>=−.954556M without recomputing. New directed independent intervals scale 10^21:
+amax>=.49: [10290402893246022596,10656210837371678955], H=200.
+amax>=.48: [30266353480147917811,31174920619391969493], H=200.
+amax>=.45: [113343119225593002874,116382264259348806110], H=200.
+amax>=.40: [267683700424337534563,275126635557197048726], H=200.
+amax>=.25: [470018702073664100011,484541742246426984798], H=300 (whole coarser than known closed value).
+For each collar signed E4-row lower is −2 × upper; [Y,F] is strictly negative in doubly directed interval. Nested collars nonadditive, disjoint band upper via upper outer minus lower inner.
+
+
+
+The [directed integer verifier](../scripts/direct-rank-four-row-collar-intensity-20270101.js) was re-executed independently and reproduces the five stated intervals exactly. Independently of the earlier closed intensity formula, the new whole-source certificate supplies the slightly weaker bound [E4,E] ≥ −(.969083485+o(1))M by itself. The sharper −.954556M uses the existing exact ordinary whole intensity. For a₀=.49 the new whole collar row debit is ≤.021312421675M, for .48 ≤.062349841239M, for .45 ≤.232764528519M and for .40 ≤.550253271115M.
+
+The marked null [EB,F]=0 cannot be summed into [E²,F]=0 without a new higher absolute tail (existing rank tilt does not suffice for the extra E). A rank-four row lower [E4,E]≥−2D4 is not the total even-even lower; other ranks remain. No prime-pair mass is inferred. Independent review checked the exact rank-four identity, fixed-rank empirical calibration, whole-row sign inequality and directed corner bounds.
