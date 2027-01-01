@@ -135,3 +135,27 @@ P^2>T,\qquad Q^2>U,\qquad PQ>N^{1-\varepsilon_0}.
 Indeed the both-low and both mixed-case estimates in §5 never used \(\rho<.5\). The both-high ordinary estimate gives a squared bound \(\ll N^{1+o(1)}PQ\), and hence a fixed saving whenever \(PQ\le N^{1-\varepsilon_0}\). The proof of the arithmetic expansion (including the roughness error) also did not use the half cap. With dyadic endpoints at fixed constant multiples of the displayed thresholds, only harmless \(O(1/L)\) adjustments are needed.
 
 In particular \(PQ\asymp R^2/(AB)\). If \(R\ll N^{.5+\xi}\), all families with \(AB\gg N^{2\xi+\varepsilon_0}\) are paid; at the half endpoint the only unestimated conductor family is both-high with \(AB\ll N^{\varepsilon_0}\). In this precise sense the residual consists of almost simultaneous primitive characters (locally, \(\xi\) is neither principal nor quadratic at almost the whole numerical modulus). This is a spectral deletion inside the actual signed expansion with independent receiver weights, including full receiver rank or sign. It is not an assumption about rows of a physical arithmetic pair and is not the deletion of the entire numerical half neighborhood.
+
+
+## 8. Small-order spectral families are removable even through exponent .54
+
+This is a further deletion inside the paired-conductor expansion, not a new physical row restriction. Keep the hypotheses of §7 on the actual labels and assume \(R\le N^{.54}\). The entire character family with \(\xi^4=1\) or \(\xi^6=1\) contributes an arbitrarily inverse-log-small signed error, including with the complete receiver Möbius sign/rank. The generic high-order family is not treated by this argument.
+
+Use §7 with \(\varepsilon_0=.001\). It suffices to consider both-high dyads with \(PQ>N^{.999}\), hence \(R\gg N^{.4995}\), \(AB\ll N^{.081}\), \(G\gg N^{.4185}\), up to harmless dyadic constant factors. If one receiver length \(L_*\) is at least \(N^{.55}\), all fixed bounded-order families are paid: the number of order-dividing-\(k\) characters modulo squarefree \(r\) is at most \(k^{\omega(r)}=N^{o(1)}\). Use the ordinary sieve on the longer side, giving \(\mathcal M_{L_*}\ll N^{o(1)}L_*R\) in these both-high dyads, and the trivial sparse character count on the shorter side \(S_*\), giving \(\mathcal M_{S_*}\ll N^{o(1)}S_*^2\). The product is at most \(N^{2+o(1)}R/L_*\ll N^{1.99+o(1)}\). Thus we may take \(T,U\le N^{.55}\).
+
+**Order dividing four.** At each prime of \(g\) the character has exact order four locally, and the same is true after twisting by the local quadratic character. Fix \(a,b\), with the quadratic twists and coprime masks on them kept exactly in the \(t,u\) arrays. The primitive quartic character family on \(g\) is the pure locally quartic subfamily to which the Gaussian-integer parametrization in §6 of [Gao–Zhao, Quart. J. Math. 63 (2012), Theorem 1.2, arXiv:1101.3646v2](https://arxiv.org/pdf/1101.3646) applies directly (its character square is primitive; no use of a parametrization for a mixed locally quadratic/quartic character is necessary). Their bound \(G^{7/4}+T\), up to arbitrary epsilon powers, applies with the actual squarefree \(t\)-support. Sum over the at most \(N^{.081+o(1)}\) pairs \(a,b\) with \(ab\ll N^{.081}\). The squared mean is
+\[
+\mathcal M_T\ll N^{.081+O(\epsilon)+o(1)}
+\frac{(R^{7/4}+T)T}{R}
+\ll T N^{.486+O(\epsilon)+o(1)},
+\]
+since \(R^{3/4}\le N^{.405}\) and \(T/R\ll N^{.0505}\). The same proof gives \(\mathcal M_U\ll U N^{.486+O(\epsilon)+o(1)}\). The squared Cauchy bound is \(N^{1.972+O(\epsilon)+o(1)}\). Order two is also already priced by §7 since then \(g=1\).
+
+**Order dividing six.** At the common primes \(g\), the only possible local orders are three and six, interchanged by the local quadratic twist. Write \(g=h j\) with the primitive order-three character on \(h\) and the order-six character on \(j\), and split their sizes \(H,J\) dyadically. One of \(H,J\) is at least a constant times \(N^{.20925}\). If it is \(H\), fix \(a,b,j\) and the characters on \(j\); there are \(O(JN^{o(1)})\) choices of the latter pair. Vary \(h\) and its primitive cubic character in \(\mathcal M_T\), using the bound \(H^{5/3}+T\) from [Baier–Young, J. Number Theory 130 (2010), Theorem 1.4, arXiv:0804.2233v4](https://arxiv.org/pdf/0804.2233). The actual masks and fixed characters are independent weights on the squarefree \(t\) array. As \(J/R\ll1/H\), this gives
+\[
+\mathcal M_T\ll N^{.081+O(\epsilon)+o(1)}T(H^{2/3}+T/H)
+\ll T N^{.441+O(\epsilon)+o(1)}
+\]
+because \(H^{2/3}\le N^{.36}\), \(T/H\ll N^{.34075}\). The ordinary high-conductor bound for the other mean gives \(\mathcal M_U\ll U N^{.54+o(1)}\). The squared product is \(N^{1.981+O(\epsilon)+o(1)}\). If \(J\) is larger than \(H\), use the same cubic large sieve in the \(u\) mean after the quadratic twist, which turns each local order-six character on \(j\) into order three. The same exponents result. No general large sieve for arbitrary mixed order-six characters is assumed.
+
+All margins are strict, absorbing the original subpower rough divisors, conductor partitions and arbitrarily small fixed sieve epsilon. This removes low-order families from the genuine spectral residual to .54 but leaves the unrestricted simultaneous high-conductor character pairing unpriced.
