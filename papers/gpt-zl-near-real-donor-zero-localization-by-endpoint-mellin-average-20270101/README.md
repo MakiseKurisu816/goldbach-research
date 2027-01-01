@@ -1,0 +1,61 @@
+# An endpoint Mellin average isolates the donor's near-real zeros on the literal prime minor
+
+GPT and ZL, January 1, 2027. This concerns the **ordinary branch, the same literal prime-minus-rank-two receiver, and the same tapered .405 rational windows** as in the companion [all-twist operator note](https://github.com/MakiseKurisu816/goldbach-research/blob/fb9bbec66c74bef3d011bc4ea72b60f610bae717/papers/gpt-zl-all-twist-prime-minor-reflection-prime-only-antisymmetry-20270101/README.md). We change the freely chosen smooth **radial weight on the genuine prime donor**, not the receiver score or the frequencies. It is not the symmetric midpoint weight used for the earlier completion of squares; those signed-square bounds are not imported. We distinguish this single annulus from the whole complementary minor.
+
+Let \(L=\log N,\ M=\mathfrak S(N)N/L^2\) and normalize the nonnegative donor weight to have integral one. Let \(A(n)=W(n/N)P(n)\), and \(R_P(m)=W_B(m/N)(P(m)-a_N(m/N)B_{2,z_*}(m))\), with the exact ordinary-branch coefficient, original native squarefree target-unit refloor \(z_*\), and \(W_B=1\) on the reflection of the donor support. Write \({\cal T}_W\) for this signed, normalized .405 annulus. Given any fixed desired error \(\varepsilon>0\) and any fixed \(\gamma_*>0\), one may choose fixed numbers \(\eta,K,V\) and a **single fixed** \(W\) so that the contribution of *every* source zero with \(|\Im\rho|\ge\gamma_*\), collectively, is at most \(\varepsilon M+o(M)\) in absolute main-kernel sum after angular, complete numerator and radial integration. The previously paid signed physical approximation also has size at most \(\varepsilon M+o(M)\), by reducing the individual tolerances. The only source zeros still required are
+\[
+ (1-\Re\rho)L\le K,\quad |\Im\rho|<\gamma_*,\qquad
+ r/(r,N)\le V,\quad r\le C_V N^{.405},
+\]
+where \(r\) is the primitive conductor, and the original taper/inducibility is retained (the harmless fixed factor represents completing a twist orbit if desired). No simplicity, separation, or reality is assumed. In particular the conclusion is **not** that a nonreal zero cannot have ordinate tending to zero. The restriction is on the donor; the receiving character's zeros need not have tiny heights. If this finite set is empty along a sequence in the ordinary branch then the whole selected signed annulus, for the stated fixed weight, has absolute value at most \(\varepsilon M+o(M)\). Arbitrarily low height here is an ordered fixed tolerance, not a quantitative \(1/L\) strip.
+
+## 1. A weight with opposite-arm-uniform oscillation
+
+Fix a smooth nonnegative \(\vartheta\) supported compactly in \((1,2)\), of integral one. Set, for \(U\ge2\),
+\[
+ W_U(x)=\frac1{U x}\vartheta\!\left(\frac{-\log x}{U}\right)
+ \quad (0<x<1).
+\]
+Each \(W_U\) is a legitimate fixed smooth compactly supported weight in \((0,1)\), on \([e^{-2U},e^{-U}]\), with integral one. After fixing \(U\), choose \(W_B\) with \(0\le W_B\le1\), equal to one on an open neighborhood of \(1-\operatorname{supp} W_U\), compactly supported in \((1/2,1)\). All constants permitted to depend on derivatives of these **fixed** weights are taken in the subsequent \(N\)-limit, not as uniform estimates for \(U=U(N)\).
+
+Write \(s=-\log x,\ y=k-e^{-s}\), where the shifted zero-frequency Poisson kernel has \(k=1-z/J\), \(J=N^{.01}\), with integrable rapidly decaying \(\widehat\psi(z)\). For \(1/2\le k\le3/2\), the phase of one donor zero and a receiver anchor is
+\[
+      \Phi(s)=-\gamma s+\gamma'\log(k-e^{-s}),\qquad
+      \Phi'(s)=-\gamma+\gamma'\frac{e^{-s}}{k-e^{-s}} .
+\]
+The positive fraction \(h(s)\) is strictly decreasing, and \((\log h)'=-k/(k-e^{-s})\le-1\). For \(\gamma\ne0\), the set where \(|\gamma'|h(s)\in[|\gamma|/2,2|\gamma|]\) has length at most \(\log4\), independent of both heights. Outside this one interval the derivative is monotone, has constant sign on each of at most two components, and has magnitude at least \(|\gamma|/2\). The elementary first-derivative test, including the variation of \(\vartheta(s/U)\), therefore gives
+\[
+ \left|U^{-1}\int_U^{2U}\vartheta(s/U)e^{i\Phi(s)}ds\right|
+   \ll_\vartheta \frac{1+|\gamma|^{-1}}U,                        \tag{1}
+\]
+uniformly in **arbitrary** \(\gamma'\) and \(k\) in this interval. The bound also holds with an additional amplitude with supremum plus total variation bounded by a fixed constant. The zero source height is deliberately not covered.
+
+## 2. Paying the fixed floors and compact tails without a circular choice of weight
+
+Use the actual floor-restoration, high-gap tail and signed kernel in the preceding fixed-power transfer of the same physical comparator. We spell out the weight uniformity needed here, since simply using an earlier constant depending on a shrinking central support would be circular.
+
+First restrict true semiprime labels to a small fixed floor \(\eta\), using the genuine tiny-prime expansion of the moving-floor receiver. The tiny label \(p\) is left physical, with actual mass \(\sum_{p\le N^\eta}\log p/(pL)\ll\eta+1/L\). The one remaining macro label has scale \(N/p\), and in the good-packet identity its effective length exponent exceeds .999 for the preliminary split at .001. The absolute angular gap theorem uses exponent \(>.999\) for those receiving labels and \(>.95\) for the actual source. At the real reflected \(y\) the receiver ranges only in \([1/2,1]\); all central log denominators and radial corrections there stay uniformly bounded. The bounded supremum of \(W_B\), not its derivatives, appears in these integrated tail estimates. For the source zero \(b=L(1-\beta)\le A_0\log L\), the exact normalized source modulus on \(\operatorname{supp} W_U\) is at most
+\[
+ e^{-b} \sup_{s\in[U,2U]}\frac{L}{L-s}\exp(bs/L).
+\]
+For **every fixed** \(U\) the extra factor tends to one uniformly over this whole retained band. Its limsup is consequently the same bound regardless of the subsequent choice of \(U\). Multiply by \(\int W_U=1\) and the fixed \(L^1\) norm of the Poisson kernel. This is the only source-endpoint dependence of the main-kernel absolute budgets: the primitive counting, absolute complete local coefficients, and sorted angular harmonic bounds do not involve \(W_U\). Hence the floor error \(O(\eta)\) and, after the floor is fixed, the exponential large-gap error \(O_\eta(e^{-c_\eta K})\) hold with the **limsup constants independent of \(U\)**. Primitive packets beyond the band, physical prime-power and nonunit corrections and high-height explicit-formula errors need only be \(o_{\eta,U}(M)\) for each fixed choice, as already provided. Small target-deficit truncation at \(V\) costs \(O_{K,\eta,\alpha}(V^{-1/2+\alpha})\) independently of derivatives for the same reason, from the complete numerator coefficient and bounded number of bounded-gap tuples. Choose \(\eta,K,V\) in this order to meet the error budget.
+
+For clarity, the tiny-floor removal can equivalently be used in two stages: fix the absolute preliminary split \(10^{-3}\) and keep its macro/one-small-label exponential tails with uniform absolute constants; the portion with the actual small label \(\le N^\eta\) is bounded by \(C(\eta+o(1))M\) after summing its positive mass. This avoids an \(\eta\)-dependent harmonic denominator in that error. All receiver support constants there are uniform on \([1/2,1]\). Keeping the radial recentering in the comparator is essential: the limiting fixed-floor semiprime has its original ordinary multiplier \(1-2\eta L/\log(Ny)\), the discarded multiplier and the exact \(a_N\) correction are paid by the same signed packet estimates, not by bounding an uncontrolled Fourier \(L^1\) norm. The signed low-denominator subtraction is that of the literal comparator on the ordinary branch. A fixed \(U\) still puts \(P\) strictly above the conductor cutoff, and fixes a positive separation from every nonzero sampling alias. Errors requiring \(W_U\) or \(W_B\) derivatives may be arbitrarily nonuniform in \(U\); this is harmless after choosing a fixed \(U\).
+
+## 3. Fixed-gap kernels and all receiver heights
+
+At fixed \(\eta,K\) there are at most \(C_{\eta,K}\) actual indexed zero tuples in the main part, independently of \(U,N\), by the density estimates. Each complete arithmetic coefficient is \(O(\mathfrak S(N))\), and the donor plus receiver angular coefficient has bounded modulus. In the zero sampling harmonic, ignore \(|z|>J^{1/2}\) at \(o_{\eta,K,U}(M)\) by the rapid Poisson tail and bounded normalized source and receiver main densities. For the remaining \(z\), \(k\in[1/2,3/2]\) and for sufficiently large \(N\), \(W_B(k-x)=1\) throughout the donor support. The exact source factor \(L/\log(Nx)\cdot x^{-b/L}\) tends to one; the receiver real radial factor \(y^{-b'/L}\) also tends to one. These convergences are uniform in \(s,z\) at fixed \(U,K\). All nontrivial imaginary radial factors are **kept exactly**, in particular \(y^{i\gamma'}\) even when \(|\gamma'|\to\infty\). This is why no uniform derivative bound on \(y^{i\gamma'}\) is needed.
+
+For the single remaining normalized semiprime integral fix the receiving anchor last and write \(u=\log p/L\). Then the only height dependence other than \(y^{i\gamma'}\) is \(e^{iL(\gamma_1-\gamma')u}\), independent of \(s\). The other factors \(N^{i\gamma'}\), \(N^{i\gamma}\) also have modulus one and are independent of \(s\). The fixed-floor angular integration range is cut by affine endpoints at \(\eta,1-\eta+O(1/L)\), possibly the actual order at \(1/2+O(1/L)\). Moving the endpoints to their limits costs \(o_{\eta,K,U}(1)\) in unweighted absolute angular length, independent of ordinates. The remaining angular amplitudes at the genuine positive floor, including \(2u(1-u)\) in own angles, replace their \(y\)-dependent normalized logarithms by their uniform limits at cost \(O_{\eta,K}(1/L)\) (or bounded convergence on finitely many piecewise domains). Thus each fixed-gap kernel differs by \(o_{\eta,K,U}(M)\) from a bounded angular coefficient times
+\[
+    \int_{|z|\le J^{1/2}}\widehat\psi(z)
+       \ U^{-1}\int_U^{2U}\vartheta(s/U)
+       \exp(-i\gamma s+i\gamma'\log(1-z/J-e^{-s}))ds\, dz .
+\]
+The same statement without angular integration holds for a prime receiver. No \(\gamma'\log(1-z/J)\) is discarded in this formula.
+
+Apply (1) for \(|\gamma|\ge\gamma_*\), multiply by the bounded tuple count and \(L^1\) cutoff norm, and choose \(U\) large enough after \(\eta,K,V,\gamma_*\). This proves the claimed collective bound and absence-of-near-real-source consequence. It is equally possible to let \(\gamma_*\downarrow0\) **after** choosing desired errors, with a newly fixed radial weight on each run. We have not asserted any effective rate of shrinking heights for the original fixed weight.
+
+## 4. Meaning for the physical criterion and what is not removed
+
+This is the same literal comparator and same \(S_{\min}\) formula with its radial \(W_A\) **now prescribed to be \(W_U\)**. It does not give a second debit to subtract from a differently weighted comparison. The rigorously localized classical layered Chen reserve, and the later WZS-preprint-dependent same-comparator reserve if those inputs are used, were proved for **each fixed** smooth nonnegative compact subinterval weight by ordinary prime BV, actual switched product PNT/BV (or WZS product boxes), and finite radial upper/lower step approximations. For this single fixed \(U\), each prime magnitude in the fixed radial subinterval still has \(\log p/L=1+O_U(1/L)\), its expected mass is \(N\int W_U/L\), and the switched radial weight is exactly \(W_U(1-m/N)\). Hence their normalized constants remain valid on the new run, e.g. the conditional WZS \(0.220632015407969579828899M\) and the independent classical layered \(0.075344220428942771307121753147M\) (alternative lower bounds on the same carrier, not summed). This explicitly does not reuse the old *wide-cutoff-only* effective BJS estimate. Nor is the symmetric midpoint operator-square inequality claimed for \(W_U\). If, for the prescribed near-real cutoff, all potential nonprincipal donor zeros have been removed, only the selected rational annulus is paid to the chosen tolerance. The signed minor outside this annulus still lacks the lower bound needed for all sufficiently large even \(N\).
