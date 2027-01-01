@@ -159,3 +159,51 @@ since \(R^{3/4}\le N^{.405}\) and \(T/R\ll N^{.0505}\). The same proof gives \(\
 because \(H^{2/3}\le N^{.36}\), \(T/H\ll N^{.34075}\). The ordinary high-conductor bound for the other mean gives \(\mathcal M_U\ll U N^{.54+o(1)}\). The squared product is \(N^{1.981+O(\epsilon)+o(1)}\). If \(J\) is larger than \(H\), use the same cubic large sieve in the \(u\) mean after the quadratic twist, which turns each local order-six character on \(j\) into order three. The same exponents result. No general large sieve for arbitrary mixed order-six characters is assumed.
 
 All margins are strict, absorbing the original subpower rough divisors, conductor partitions and arbitrarily small fixed sieve epsilon. This removes low-order families from the genuine spectral residual to .54 but leaves the unrestricted simultaneous high-conductor character pairing unpriced.
+
+
+## 9. A stronger general sparse-character deletion by the dual Burgess Gram bound
+
+The preceding specialized cubic/quartic argument can in fact be replaced by a more general sparse-character argument. It proves the deletion of **every fixed bounded-order character family** on all fixed-power proper-source dyads of §7, not just exponent .54.
+
+Here is a convenient form of the needed estimate. Let \(\mathcal F(P)\) be a family of primitive characters to squarefree numerical moduli in \([P,2P]\), with at most \(N^\kappa\) (up to \(N^{o(1)}\)) per individual modulus. For any interval of length \(M\) and arbitrary coefficients \(a_x\) in that interval, and any fixed integer \(s\ge2\),
+\[
+\sum_{\psi\in\mathcal F(P)}\left|\sum_x a_x\psi(x)\right|^2
+\ll N^{O(\epsilon)+o(1)}
+\left(M+N^\kappa P^{1+c_s}M^{1-1/s}\right)\sum_x|a_x|^2,\qquad
+c_s=\frac{s+1}{2s^2}. \tag{7}
+\]
+Indeed by duality examine the Gram matrix of the characters on the interval. The diagonal is at most \(M\). For distinct primitive inducing characters \(\psi,\psi'\), the product \(\psi\overline{\psi'}\) is nonprincipal modulo the least common multiple of their two squarefree moduli. Its primitive conductor is squarefree and at most \(4P^2\). Remove any imprimitive coprime mask by ordinary divisor inclusion-exclusion; the number and reciprocal fractional-power costs are \(N^{o(1)}\). The cube-free-conductor Burgess estimate of order \(s\) for that primitive nonprincipal character gives
+\[
+\left|\sum_{x\ {\rm in\ interval}}\psi(x)\overline{\psi'(x)}\right|
+\ll_{s,\epsilon} N^{O(\epsilon)+o(1)}M^{1-1/s}P^{(s+1)/(2s^2)}.
+\]
+This follows from the usual \(q^{(s+1)/(4s^2)+\epsilon}\) term with \(q\le4P^2\), and remains valid for each divisibility-restricted interval after scaling its endpoints. There are at most \(P N^{\kappa+o(1)}\) entries in a row of the matrix; the absolute row-sum norm and duality give (7). If the original variable support is squarefree, it can be enlarged to all interval integers in this dual nonnegative norm, with no loss of validity. See the primary cube-free Burgess bound recorded in [Burgess, Bounds for character sums and arithmetic progressions](https://arxiv.org/abs/1203.5219); only the standard fixed-order Burgess estimate for a nonprincipal character is used.
+
+Apply this to the projections of the chosen family in (2) onto its primitive inducing characters \((p,\xi_p)\) and \((q,(\xi\chi_r)_q)\). The sparsity hypothesis must hold on **both projected primitive families**. In particular it holds with \(\kappa=0\) for \(\xi\) of order dividing any fixed integer \(k\): its inducing character has order dividing \(k\), and that of its quadratic twist has order dividing \({\rm lcm}(k,2)\), with at most a fixed constant to the power \(\omega(p)\) choices on each squarefree modulus.
+
+Use the actual mask expansions in §3. The \(B/d\) multiplicity for each divisor of the \(b\)-mask is unchanged, and similarly in the other mean. Replacing the standard primitive large sieve there by (7) gives
+\[
+\mathcal M_T\ll N^{O(\epsilon)+o(1)}T\left(\frac{T}{P}
+       +N^\kappa P^{c_s}T^{1-1/s}\right),\quad
+\mathcal M_U\ll N^{O(\epsilon)+o(1)}U\left(\frac{U}{Q}
+       +N^\kappa Q^{c_s}U^{1-1/s}\right). \tag{8}
+\]
+All extra reciprocal divisor sums converge by the positive exponents (each already includes \(1/d\) multiplicity and the reciprocal in the coefficient-squared sum); the fixed moment and coprimality costs are as before.
+
+Only the both-high case of §7 remains to be treated. Thus \(p_0\ge\tau/2+O(1/L)\), \(q_0\ge\upsilon/2+O(1/L)\). Multiply the two bounds (8). Taking the two off-diagonal Burgess terms gives the largest relevant squared exponent
+\[
+2-\frac1s+c_s(p_0+q_0)+2\kappa
+\le 2-\frac1s+2c_s\rho+2\kappa.
+\]
+If only one such term is taken, say on the \(u\)-side, the exponent is
+\[
+2-\frac1s+\tau/s-p_0+c_s q_0+\kappa
+\le 2-\frac1s+c_s\rho+\kappa
+\]
+because \(s\ge2\) and \(p_0\ge\tau/2\); the reverse case is identical. Both diagonal terms are below the endpoint as in §5. Therefore, if \(R\le N^{1-\delta}\), choose any fixed \(s\ge2\) such that \(1-\delta<s/(s+1)\). Then
+\[
+\Delta_s=\frac1s-\frac{s+1}{s^2}(1-\delta)>0.
+\]
+Every family with both projected primitive counts at most \(N^{\kappa+o(1)}\) per modulus and \(2\kappa<\Delta_s\) is paid throughout the actual expansion, including in the both-high case. Choose the arbitrary \(\epsilon\) small after these strict margins. The earlier low and mixed-conductor estimates are unaffected by a restriction to a smaller spectral family, as they bound nonnegative squared means.
+
+In particular all \(\xi\) of any fixed bounded order are removable on the entire fixed-power proper-label source range \([N^\delta,N^{1-\delta}]\), for all \(T,U\ge N^\delta\), with actual full receiver weights still retained. This conclusion strictly subsumes §8 and does not require invoking separate higher-order large sieves. It does **not** remove the abundant primitive high-order character family: arbitrary primitive characters per modulus have cardinality comparable to the modulus, whereas (7) uses actual projected sparsity, not merely a bound on the number of selected full characters at a larger imprimitive modulus. No full source Möbius sign or prime-pair positivity has been proved by this sparse-family deletion.
