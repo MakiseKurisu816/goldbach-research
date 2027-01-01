@@ -32,3 +32,22 @@ Thus distinct TypeII3 exponent = old R55 base ell+3.5κ+1.5t−δ/2 +t/2+δ/2+ma
 
 ## 4. Uniform residual interval and scope
 Universal R55 source chart already removes 14b+9c<6.5, so current source rank4 sorted a≤b≤c≤d, a≥19/128, b+c+d=1−a, remaining 14b+9c≥6.5. With c≤(1−a−b)/2 we infer b≥(4+9a)/19≥683/2432=0.280838815789... . t=b+c−.5≤13/192. Thus lower endpoint 1−2b≤0.43832236842105265, upper 3b−5t≥0.5039747807017544. In particular for every actual N having one genuine divisor L0 with N^.439≤L0≤N^.503, every remaining rank4 actual source profile admits strict chart, and no receiver restriction (high giant, two-large, any true free cofactor) is needed. Exact rational bounds: lower 533/1216, upper 3*(683/2432)−5*(13/192). The numerical inequalities use strict room; no equality seam. Source allocation K=b, L=c, M=a*d fixed finite angular chart and receiver principal as R49/R51. If universal source deletions and all prior signed reductions apply, this removes remaining rank-four core for such targets under ordinary Dirichlet GRH; The conditional rank-four root endpoint is eliminated for this target class in the stated same compact signed scope. This is not an automatic full proof of Goldbach: the remaining global bridge and separate ledgers must still be established. Does NOT apply to targets without such divisor, e.g. N=2p large prime. No target existence assumption; inspect actual factorization only if available. Not unconditional. Cross-audit passed exact primitive divisor splits, integer/injective shifted indices, positive oldframe scalar and sparse norm, dyadic bounds and strict uniform geometry.
+
+
+## 5. Spend existing strict margin: substantially broader exact divisor interval
+
+The scalar bound in §3, without imposing lower ℓ, adds at most (1−ℓ−2κ)_+/4. The n L2 bracket evaluated at maximal T and B_w adds at most (ℓ+5t−3κ)_+/4. All small-T Bessel and actual counts then exactly as before because both extras taken at the maximal scales and outside the normalization. Thus sufficient strict condition is each of
+ m1=1−2.5b−c,
+ m2=.75−(2+θ/2)b−.5c
+ strictly exceeds sum of those two positive parts. The actual residual endpoints 1−2b and 3b−5t are ordered with fixed positive margin as §4 computed. Therefore at most one part is positive; equivalent to ℓ>1−2b−4m_i and ℓ<3b−5t+4m_i for both i, with m_i>0 already uniformly.
+
+Using c≤(1−a−b)/2, b≤(1−a)/3, a≥19/128, θ=7/32, derive exact bounds:
+- 1−2b−4m1=−3+8b+4c≤−1+6b−2a≤1−4a≤13/32=.40625.
+- 1−2b−4m2=−2+(6+2θ)b+2c≤−1−a+(5+2θ)(1−a)/3≤.39501953125.
+- 3b−5t+4m1=6.5−12b−9c≥2+4.5a−7.5b≥−.5+7a≥69/128=.5390625.
+- 3b−5t+4m2=5.5−(10+2θ)b−7c≥2+3.5a−(6.5+2θ)(1−a)/3≥.55029296875.
+All endpoint numerics attained by the enlarged angular maximum b=c=(1−a)/3, a=19/128; rational exact.
+
+Consequently any actual target divisor with ℓ∈(13/32,69/128) gives strict chart for EVERY remaining actual source profile. By replacing a divisor above .5 with its complementary divisor N/L0, this may be stated as: any target admitting a genuine factorization N=uv with both u,v>N^(13/32) has all remaining rank-four core removed, since the smaller factor has exponent in (13/32,.5]. Strict inequalities essential at endpoints. This is an extension of §4, not separate credit. It still excludes hard N=2p with no such factorization, and remains within same ordinary-Dirichlet-GRH physical root reduction.
+
+The strict endpoint arithmetic and the underlying oldframe/target-divisor proof were independently cross-checked. This remains the specified conditional root estimate, not a proof of Goldbach for these targets.
