@@ -17,7 +17,7 @@ The genuinely bounded signed receiver is \(B(m)=R(m)(c(v)-H(m))\). Then
  \boxed{\liminf_{N\to\infty,\ 2\mid N}(G+[P,B])/M
        \ge .209890152650432506319.}                         \tag{1}
 \]
-The right-hand side is a lower for the **sum**, not a lower for \(G\).
+The right-hand side is a lower for the **sum**, not a lower for \(G\). In fact if \(T_{\rm bal}\) denotes the actual balanced rough rank-three flag, \(RH=P-2T_{\rm bal}\), so the exact sum is \(G+[P,B]=c[P,R]+2[P,T_{\rm bal}]\). The signed statistic must be estimated independently of this identity to obtain a Goldbach lower; the identity itself is not an additional credit.
 
 ## 1. Physical short-divisor score and true mean
 
@@ -55,7 +55,7 @@ Respectively these are the upper for \(F(u)\), upper for \(I_3(v)\), lower for \
 
 ## 3. Optional late high-dyadic minor-grid criterion
 
-The [arbitrary bounded receiver extension, §4](../papers/gpt-zl-last-two-fifteenths-dyadic-fixed-target-disparity-20270101/README.md) to the actual dyadic lift identity uses Hu–Liu v1 [arXiv:2612.50095v1, equation (3.3)](https://arxiv.org/html/2612.50095v1#S3) for the genuine prime source. Under those stated analytic inputs, it applies to the new B (odd-supported, bounded, and zero leading one-row mass). Use any fixed \(\theta<13/15\), \(q_0\) the largest power of two at most \(N^\theta\), \(Q\) the least power of two at least N, and compact smooth \(w\) equal to one on the reflected W support. With A the actual W-weighted prime array and \(B'w\) denoting the w-weighted B array, let \(C_q\) be their residue-reflection bilinear sum and \(H_q=2C_{2q}-C_q\) the exact signed lift contrast. Then the actual high-grid discrepancy is
+The [arbitrary bounded receiver extension, §4](../papers/gpt-zl-last-two-fifteenths-dyadic-fixed-target-disparity-20270101/README.md) to the actual dyadic lift identity uses Hu–Liu v1 [arXiv:2612.50095v1, equation (3.3)](https://arxiv.org/html/2612.50095v1#S3) for the genuine prime source. Under those stated analytic inputs, it applies to the new B (odd-supported, bounded, and zero leading one-row mass). Use any fixed \(\theta<13/15\), \(q_0\) the largest power of two at most \(N^\theta\), \(Q\) the least power of two at least N, and compact smooth \(w\) equal to one on the reflected W support. With A the actual W-weighted prime array and \(B'=wB\) denoting the w-weighted B array, let \(C_q\) be their residue-reflection bilinear sum and \(H_q=2C_{2q}-C_q\) the exact signed lift contrast. Then the actual high-grid discrepancy is
 \[
  [P,B]=Q^{-1}\sum_{q=q_0,2q_0,\ldots,Q/2}qH_q+o(M).
 \]
