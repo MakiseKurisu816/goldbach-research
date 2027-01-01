@@ -38,4 +38,4 @@ const cLo=Dlo*S/hi[m];
 // log(1/(2v)-1) = log(594/406).
 const ell=logBounds(594,406)[0];
 const tariff=4n*ell*cLo/S;
-const Dup=S-2n*I3lower;const exUp=ceil(Dup,3n);const complement=tariff-exUp;const cr=4n*logBounds(3,1)[0]-ceil(2n*S,3n)-4n*logBounds(150,103)[1]-ceil(128n*logBounds(83636,76625)[1],57n);const wtar=cr*cLo/S;const Cup=ceil(Dup*S,lo[m-1]);const PsiUp=ceil(S*203n**3n,797n*594n*391n);const CparLo=Dlo-ceil(Cup*PsiUp,S);const remLo=(tariff+CparLo)/2n;console.log([lo[m-1],Cup,PsiUp,CparLo,remLo].map(String).join("\n"));
+const Dup=S-2n*I3lower;const exUp=ceil(Dup,3n);const complement=tariff-exUp;const cr=4n*logBounds(3,1)[0]-ceil(2n*S,3n)-4n*logBounds(150,103)[1]-ceil(128n*logBounds(83636,76625)[1],57n);const wtar=cr*cLo/S;const Cup=ceil(Dup*S,lo[m-1]);const PsiUp=ceil(S*203n**3n,797n*594n*391n);const CparLo=Dlo-ceil(Cup*PsiUp,S);const remLo=(tariff+CparLo)/2n;const thetaTar=2000n*cLo*logBounds(296,203)[0]/(499n*S);const powerRem=(thetaTar+CparLo)/2n;console.log([lo[m-1],Cup,PsiUp,CparLo,remLo,thetaTar,powerRem].map(String).join("\n"));
