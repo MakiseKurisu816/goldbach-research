@@ -93,3 +93,35 @@ After the independently chosen two-arm rank and rough-floor deletions and square
 All terms retain the original fixed target and actual literal factors; \(\Lambda-Q_s=0\) on literal primes exactly. Unlike the two dilation differences in (5), the first factor in (8) is a single nonnegative marked product with a fixed sign. For a monotone \(g\in[0,1]\), the second arm's actual semiprime score is nonpositive, hence favorable in this lower-bound identity. The adverse target becomes an upper of the actual positive-weighted partner signed score, not a literal-prime marginal. A uniform upper strictly below 1 with error margin would imply eventual central Goldbach positivity. No such upper has been proved.
 
 The mixed normalization is essential: choosing a single decaying exponential on **both** arms would give baseline \(1-st\) for positive parameters \(s,t\), not 1, and cannot prove positivity merely because both composite factors are negative. Nor is it legal to use a nonflat one-arm exponential in the earlier scalar \(F_1=1+T_f\) identity without evaluating its changed ordinary baseline.
+
+
+## 4. Positive composite-pair deficit formulation
+
+For completeness, using (6) with a single exponential truncated on **each** arm gives a different useful exact target. Both derivatives are negative, \(-s\) and \(-t\), so retain the baseline \(1-st\). Remove the two positive-axis truncations with exactly the estimates (1), (3)–(4), now using the single-exponential Schwartz extensions. The result is
+\[
+ F_1=1-st+
+ U^{-1}\sum_{n\in I,(n,N)=1}
+   (\Lambda(n)-Q_s(n))(\Lambda(N-n)-Q_t(N-n))
+ +O_I((1+s+t)^M e^{-b_1\min(s,t)})+o_{s,t,I}(1).
+ \tag{9}
+\]
+The scores vanish on primes. On true squarefree composites they equal \(-Q_s,-Q_t\), with the nonnegative marked-prime expression (3). Squareful rows and small factors may be removed using the two-arm Fourier estimates with fixed \(s,t\), and then the independent hard rank bound. Thus for fixed \(s,t\ge1\), with parameters in that order, define the genuine positive composite-pair bank
+\[
+ \mathcal C_{s,t;\delta,K}
+ =U^{-1}\!\!\sum_{\substack{n\in I,(n,N)=1,\ \mu^2(n)=\mu^2(N-n)=1\\
+    P^-(n),P^-(N-n)>N^\delta,\ 2\le\omega(n),\omega(N-n)\le K}}
+ \left(\sum_{p\mid n}\log p\prod_{q\mid n,\ q\ne p}(1-e^{-s a_q})\right)
+ \left(\sum_{p'\mid N-n}\log p'\prod_{q'\mid N-n,\ q'\ne p'}(1-e^{-t a_{q'}})\right).
+\]
+Here all labels \(p,q,p',q'\) are actual prime factors of the two complementary composites, and \(a_q=\log_N q\). There is no source-prime surrogate in either product.
+
+We obtain an explicit sufficient **positive-bank deficit target**:
+\[
+ \boxed{
+ F_1=1-st+\mathcal C_{s,t;\delta,K}
+ +O_I((1+s+t)^M e^{-b_1\min(s,t)})
+ +O_{s,t,I}(\delta)+O_{s,t,\lambda,I}(\lambda^{-K})+o(1).
+ }
+ \tag{10}
+\]
+Choose \(s=t\) sufficiently large and fixed for the first error, then \(K\) and \(\delta\) to make the two actual deletions arbitrarily small. A genuine fixed-target lower \(\mathcal C_{s,t;\delta,K}>st-1\) with a strict fixed margin covering the displayed errors would prove eventual central prime-pair positivity. The sign of the individual bank is no longer in question; the unresolved part is a **near-complete quantitative lower** for it, including both large literal-prime mark regions. A bound for one selected near-half mark, or a lower on positive composite pairs far below \(st\), is insufficient. Likewise an ordinary independent reference value \(st\) (or separately calibrated marginal mark counts) may not be substituted for the actual joint bank. This condition is the translated original \(1+1\) problem, not its solution.
