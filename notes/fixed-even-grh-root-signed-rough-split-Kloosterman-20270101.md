@@ -1,0 +1,58 @@
+# R45: signed two rough-coordinate split weights, with optional short fixed source factor
+
+GPT and ZL — January 1, 2027. Independently audited.
+
+Scope: original R44 conditional actual pure D/O reciprocal receiver sum, n central and b=N−n sf target unit, μ(m), m,r near root. Proves a genuine signed identity on actual rough composite donor rank profiles when weighted by number of proper numerical divisor splits. It uses ordinary Dirichlet GRH for principal cancellation and prior true-medium FR/Fouvry deletion. No individual rank sign or strong Goldbach proof. 
+
+Let L=log N, l=log L, Y=L^K with K large fixed chosen after required log savings, R=N^.08, T=√N. Call source factor Y-rough if all primes ≥Y, equality convention medium [Y,R] exact. For true coordinate split n=d f, impose arbitrary fixed independent numerical interval restrictions d,f in [R,N/R], finer angular boxes permitted. Both Y-rough. Source sf,target-unit n,b; receiver m sf, near-root, actual D/O radial W(n/N,m) smooth with fixed derivative log powers and physical outer 1/(4L). No original donor TypeII factor weights needed here except this new split weight; it is an additional identity on same receiver kernels. Let A_split(n) count such ordered proper actual splits with both Y-rough. We prove the signed contribution Σ_n A_split(n) Σ_{m|b} μ(m) W(n/N,m)/(4L)=o(M). Then delete medium-factor rows from this identity and replace by source n all primes>R.
+
+## 1. Actual squarefree and target masks, radial charts
+
+Initially allow numerical d,f with df Y-rough and sf or not. Remove fake nonsf actual n=df by true count of n having p²|n with p≥Y:
+  #bad≤N Σ_{p≥Y}p^-2≪N/Y.
+Each split count ≤τ(n), receiver m/h expansion fixed powers τ(b), all weights fixed log powers. Cauchy and fixed divisor moments make error N L^C Y^-1/2, smaller than target by K sufficiently large. Thus we can first count without source sf while retaining exact Y-roughness, and restore sf after. This is true n-only count. Target-unit n,N remains exact on all source terms.
+
+Insert actual receiver b sf detector Σ_{h²|b} μ(h), h≤L^C0, pay true bad b count O(N/L^C0) by fixed divisor moments. Keep m sf target-unit. Fixed h and g=(m,rad h) determines m=g v, q_mod=lcm(m,h²)=h²v; h,g fixed log counts, actual numerical q_mod uniquely gives m, all q_mod coprime N. Physical df≡N mod q_mod, and r=(N−df)/m is automatic. Radial W(n/N,m) smooth extends to zero on compact central support, independent source factorization. Use dyads d~D,f~F with DF~N on active charts, D,F between N^.08/2 and 2N^.92; relative L^-J meshes of d,f,m to separate product/radial, exact independent angular restrictions inside arrays as numerical interval clips. Approximation sup error O(L^-J+C) paid by total physical absolute expanded mass N L^C; if mesh crosses smooth central boundary same bound. Number charts fixed log powers. Principal corrections similarly paid by actual product n counts and reciprocal modulus harmonic Σ_m1/φ(q_mod)≪L per h,g. No need angular sharp masks depending on several factors for this statement.
+
+## 2. Exact sparse tiny-sieve expansion, not asymptotic fundamental lemma
+
+For Y-rough integer d,
+  1_{P^-(d)≥Y}=Σ_{e|d,e|P_Y} μ(e),
+where P_Y=product of all primes <Y. Similarly f. Truncate e≤E=N^.01 (or smaller fixed positive constant for optional marked a below). This is an exact detector except true d or f has some squarefree Y-smooth divisor >E, equivalently its tiny radical >E. In every such bad source row n=df has actual tiny radical >E, so count
+  #bad n≤ N Σ_{r|P_Y,r>E}1/r
+      ≤N E^{-s} Π_{p<Y}(1+p^{-1+s}),
+  s=1/log Y=1/(K l).
+Since p^s≤e, product ≤(log Y)^C (C absolute), exponential E^{-s}=exp(−.01 L/(K l)), beats any fixed log. All expanded/truncated weights on true n,b bounded fixed divisor powers τ(n)^C τ(b)^C and log powers; Cauchy pays. This proves the detector replacement with genuine sparse actual exception, even after multiplying both coordinate expansions; no per-modulus +1 large smooth tail. Analogous error after principal restoration (without b congruence) paid by actual n count and reciprocal-modulus harmonic, using same source divisor bounds. Thus neither unsigned fundamental lemma nor presumed cancellation of a sieve remainder is needed.
+
+Impose exact target unit (d,N)=(f,N)=1 via independent finite Möbius inclusion-exclusion over j1,j2|rad N. Number ≤τ(N)^2=N^o with fixed power error budget below. On physical tails these labels divide d or f when active, so their multiplicity bounded τ(n)^2 rather than arbitrary τ(N)^2. For fixed e1,e2≤E and j1,j2|rad N, coordinates become multiples of d1=lcm(e1,j1), d2=lcm(e2,j2), signs μ(e_i)μ(j_i). Large d1,d2 just give empty or shorter interval, no cost dependent on their size.
+
+## 3. Kloosterman rectangle discrepancy and exact reduced principal
+
+Fix h,g and actual q=q_mod, one relative mesh chart, and fixed d1,d2. If gcd(d1 d2,q)>1, physical congruence has no solutions since (N,q)=1; reduced principal unit term also zero. Otherwise write d=d1 x,f=d2 y. True congruence x y≡N/(d1d2) mod q unit. By classical Weil incomplete Kloosterman rectangle bound proved in R45 full half-seam note, number is
+  φ(q) X Y0/q² + O(q^{1/2+o}+(X+Y0)τ(q)/q),
+with X,Y0 continuous scaled interval lengths≤C D/d1,C F/d2. The reduced principal for this same subchart is exactly
+  (1/φ(q)) Σ_{x interval,(x,q)=1}1 × Σ_{y interval,(y,q)=1}1.
+Unit counts each =X φ(q)/q+O(τ(q)); multiply and divide by φ(q), obtaining same main and error O((X+Y0)τ(q)/q+τ(q)^2/φ(q)). Thus disagreement O(q^.5+o + (D+F)N^o/q), uniform in arbitrary true target N and all detector labels, no asymptotic prime assumption.
+
+Sum absolute discrepancy over actual q near root at fixed h,g, q between T L^-C and T L^C because m root width e^{O(H log l)}=L^o and h polylog; actual q mask arbitrary. Number q≤N^.5 L^C and reciprocal harmonic O(L^C). Hence total over all q
+  ≪ N^.75+o + (D+F)N^o.
+Multiply ≤E²=N^.02 coordinate detector labels, τ(N)^2=N^o target labels, fixed log chart/h,g multiplicity:
+  ≪ N^.77+o+N^.94+o=o(M)
+even before physical 1/L, since D,F≤2N^.92. No divisor theorem used for prime product; just exact truncated tiny-sieve arithmetic. Restore original Y-rough coordinate coefficients and target masks in principal, and true sf n by actual fake-square count; reciprocal q harmonic pays all restored errors, K large. Reassemble exact smooth radial W(n/N,m) as before.
+
+Principal after fixing actual n,d,f and h,g is unrestricted receiver μ(m)/φ(q), with m=g v,v sf, (v,h)=1, principal coprimality (n,q)=1 and target units. Since q=h²v, μ(m)/φ(q)=μ(g)/φ(h²)×μ(v)/φ(v), blocker h n N. Ordinary RH weighted μ(v)/φ(v) Mellin shift (R44) gives v^(-.4)N^o, power saving v~T/polylog. Radial W fixed n smooth m=g v; dyads/cutoffs fixed log costs. Source total weighted split count over n≤N bounded N L^C. Thus principal O(N^.8+o), negligible. This proves signed two-coordinate Y-rough identity, with exact finite truncations rather than approximate sieve main.
+
+## 4. Delete real medium rows in this new split-weighted source identity
+
+In true sf n=d f Y-rough, j(n)=number primes in [Y,R]. On actual j(n)>0 insert exact Ramaré Σ_{z|n,Y<=z<=R}1/j(n); n=z s, z∤s, denominator=1/(1+j(s)). z belongs exactly one of d,f. If d=z c, long coefficient groups c f=s, both Y-rough (automatic s Y-rough), exact f numerical restrictions independent short z, dependent zc d-range split by relative L^-J product meshes. If f=z c, symmetric. All long coefficients divisor bounded times fixed log powers, independent z on each chart (denominator depends s only). No dependence on n-other than true source factorization. Fake z|s charged true n with z²|n count N/Y, fixed divisor moments, K large. Sharp dependent product thresholds approximate only actual d or f in relative L^-J collars; true n multiples count ≤N(L^-J+N^-.08) per boundary, Cauchy pays; principal analogous. Target units and true s sf retained, receiver h/g/q masks exactly as R44. Short z real prime in [Y,R], applies audited moving GRH FR true prime variance for [Y,N^.01] with K chosen after fixed log target and fixed-margin Fouvry for [N^.01,R]. Same full arbitrary numerical qmod signed discrepancy with radial meshes. Reduced principal cancels in receiver μ(v)/φ(v) fixing n and all source labels, no need any remaining donor Möbius factor. Thus entire actual medium-factor contribution of this NEW split-weighted source is o(M). No assertion obtained by restricting earlier unweighted medium identity arbitrarily; we have redone actual extraction on new coefficients.
+
+Subtract it from signed two-coordinate Y-rough identity. Remaining actual n=d f has all primes >R, df sf and target unit. For fixed independent numerical d,f boxes in [R,N/R], true weighted split count over this source is now signed o(M) with original D/O receiver. Since both coordinates proper >1, no prime n contributes. Full d,f range [R,N/R] counts exactly 2^k−2 for rough sf n rank k≥2: every nontrivial subset and complement yields one ordered split, all >R and ≤N/R. Therefore if S_k denotes ORIGINAL signed physical rough-composite D or O branch restricted to exact rank k, then
+  Σ_{k=2}^{12}(2^k−2) S_k = o(M), hence with prior rank12 deletion Σ_{k=2}^{11}(2^k−2) S_k=o(M).
+The same holds for every fixed angular split chart; half seams covered independently by R45 positive Kloosterman seam upper. This does NOT by itself imply Σ S_k=o(M) or any individual S_k sign. Restricting an already-proven whole sum by arbitrary profile would be wrong; each signed chart above is separately proven.
+
+## 5. Optional third fixed short source factor a≤N^.24
+
+Same argument adds one actual numerical factor a, n=a d f, a in independently specified numerical range [R,N^.24], Y-rough (impose directly while fixing a). Both d,f≥R, arbitrary independent intervals, product central, D F~N/a, so D+F≤C N^.92/a. Keep target n unit, sf fake corrections true n count as above including all triple divisor choices. For fixed a coprime q/N, congruence d f≡N a^-1 mod q; if not coprime, physical and principal zero. Kloosterman rectangle uniform unit target works. Use smaller E=N^.002 detector truncation independently d,f; true tiny radical Rankin still exp(−.002L/(K l)), beats logs. Sum absolute errors over a≤N^.24:
+  E² (N^.75+o × N^.24 + N^.92+o Σ_{a≤N^.24}1/a)
+   ≪ N^.994+o +N^.924+o,
+power-small. τ(N)^2 blockers, dyads/chart multiplicity N^o/log powers as before. Source a coefficient 1 on independent numeric interval for this identity, target unit direct. Principal restored in receiver for fixed a,d,f,n, same mass divisor moments. Thus signed three-coordinate Y-rough split count o(M). Delete real medium rows anew by Ramaré; z may belong any of a,d,f, split into three actual marked cases, all original Y-roughness becomes s Y-rough, long groups remaining factorization with exact marked numerical clipping separated by product meshes; e.g. dependent z c cut in a has lower bound R and upper N^.24, boundary true multiples count as before. Long coefficients fixed divisor/log bounded. Same principal receiver μ(v). Therefore signed identity on true rough n all primes>R, weighted by number of ordered proper triple factorizations a d f=n with R≤a≤N^.24 and d,f≥R (and independent box refinements), is o(M). Rank2 absent. This gives another actual weighted rank-profile constraint, not enough to remove whole rank≥3 or normalize arbitrary factorization weights. General a bound may be any fixed <.25 if E exponent chosen sufficiently tiny after margin; no variable .25 claim. 
