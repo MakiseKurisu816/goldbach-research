@@ -54,4 +54,15 @@ const mn=mt-ml-ms; // there is NO prime-output correction: literal q0 divides n.
 assert(mn>3000000000000n,"marked source strict giant > .003 units marked P0/Y");
 console.log("Buchstab max",String(mx));
 for(const [name,values] of [["strict .005",[total,low,stripe,prime,net]],[".0055",[total,low2,stripe2,prime2,net2]],["marked .7499",[mt,ml,ms,0n,mn]]])console.log(name,values.map(String));
+// Same positive switch at kappa=.7499, unmarked, larger fixed floor .019.
+// Low cap .4378, e=.0621, stripe through .501, switched level .2497.
+const largeLow=ceil(Fu[22684]*4188n,10000n);
+const largeStripe=ceil(C*2n*750n*562n*632n,1000n*1000n*2497n);
+const largePrime=ceil(C*401n*190n,100n*10000n);
+const largeNet=total-largeLow-largeStripe-largePrime;
+assert(Fu[22684]===621261768132719n && largeLow===260184428493983n &&
+       largeStripe===213366439727674n && largePrime===76190000000000n &&
+       largeNet===11661317578370n,"larger far floor .019");
+assert(largeNet>10000000000000n,"larger far floor strict giant > .01");
+console.log("larger far floor .019",[total,largeLow,largeStripe,largePrime,largeNet].map(String));
 console.log("All certificates verified.");
