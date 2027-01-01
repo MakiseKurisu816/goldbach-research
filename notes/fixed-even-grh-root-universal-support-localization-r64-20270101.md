@@ -1,0 +1,43 @@
+# R64 actual detector, level and inverse-Hecke determinant support localization; repeated fixed-cofactor branch audit
+January 1 2027, continuation of actual conditional R55 and R54/R61 charts. All arithmetic is on the previously audited actual compact D/O receiver and ordinary Dirichlet GRH transfer; no new unconditional margin, sign, whole rank-four deletion, or strong Goldbach claim. Distinct source small-data obstruction remains.
+
+## 1. Additional exact support on the universal R55 distinct branch
+
+Use R55 universal squarefree full-level oldframe note and its predecessor sparse bad-base note. Let actual d|N be the fixed target unit detector of retained congruence, s0|d u the actual squarefree cusp factor (u here denotes the original receiver switching integer), k1,k2~K distinct literal heavy primes; source exponents κ=b, ell=c, t=κ+ell−.5, H,U~N^t. Let δ=log_N d, σ=log_N s0. Inverse primitive Hecke in R55 writes n=h1 k2−h2 k1=w n0, w the maximal s0-smooth part, n0 unit full level, and actual e=e_w e0 with e_w supported s0 and e0 unit full level, e0|n0. Write ω=log_N w, ε0=log_N e0. The oldframe factor is λ_f(S) R_L(B0 z), B0=L_A w/e_w≤s0 w, S=a'/(L_A e), z=n0/e0, a'=N/d. R55 contains all exact shift/divisibility flags, sign dyadic phases, and positive full-level norm extensions.
+
+Three independent enhancements are available without changing any of those operations.
+
+(i) Since k1≡k2 mod d u, in particular d|k1−k2. For fixed d, d≤N^{t+small}≪K, so the number of integer pairs in K-dyads with this congruence is O(K²/d+K)≪K²/d. For each distinct pair, exact u|k1−k2 and s0|d u leave at most N^{o(1)} choices. The same divisor-count bound holds for w,e and frame shifts per pair. Thus the final tuple count in R55 can retain d^-1 even with s0 varying. No distribution of prime pairs or independence assumed.
+
+(ii) l fourth norm is √(J/d_l)(1+J²/(R s0))^{1/4}, R=k1k2~K². Retain s0 here. The original Bessel factor (Jmax/J)^{θ/2}, θ=7/32, is paid monotonically against √J times the bracket; at Jmax=K d U, Jmax²/(R s0)≳dU up to subpower factors because s0|du and u~U. Hence the extra l part is (dU)^.5 s0^(-1/4). The existing prefactor D/(C d) and √Jmax cancel the δ/2 growth of this bracket as in R55; the factor s0^-1/4 is free retained saving and does not overlap (i). Grouping δ,σ,ω,ε0 dyadically costs only N^{o(1)}; a fixed lower bound on their saving is uniform over actual tuples in the dyad.
+
+(iii) For a fixed dyad T~|n|≤T0=HK, use actual n divisibility by w e0, not merely w. Since k1 is unit both w and e0, for each h1 the congruence h2 k1≡h1 k2 mod w e0 fixes h2 in one residue. Thus actual B=B_{w e0}(T)≤C(H²/(w e0)+H), also ≤min(H²,T,H(T/K+1)) up to constants, by the original injectivity and interval count. This remains true after imposing exact w, e0 and all other masks. In the n fourth norm, good common divisor k fixes product indices B0 z1 z2/k²≤s0 T²/(w e0² k²), unit r_spec. Full-level cross kernel of R53 is therefore ≤N^{o} T/(R√w e0 k), using gcd ≤s0. Drop favorable k here; sum common k by the original exact divisor count on actual z, giving
+ L_n^4 norm ≤N^o √B (1+[T/(R√w e0)] B²)^{1/4}.
+In the mixed scalar L2, actual S B0=a'w/(e0 e_w²)≤Nw/(d e0); the squared density at its cusp base is bounded by 1+A_e√w, where
+ A_e=√(N/(d e0))/(R√s0).
+At infinity the bound ≤d_l remains because κ>1/4. The original scalar factor is therefore at most N^o d_l^1/4(1+A_e√w)^1/4.
+
+Combine scalar and n terms with original n-side Bessel factor (T0/T)^{θ/2}. Split their product fourth-root bracket into diagonal (1+A_e√w) and off term [T/(R√w e0)] B²(1+A_e√w). The first is no larger than R55 and all genuine dyadic scalar tails in that proof still apply since A_e decreased and B decreased. The second factor before Bessel is bounded by
+ B (T/R)^1/4 (w^-1/2 e0^-1 + A_e/e0)^1/4.
+Because 1/4−θ/2>0, bound T by T0 for this entire off term, using the uniform B bound above (no unjustified substitution into diagonal small-T branch). The old off term was H²(T0/R)^1/4, so the new exponent saving on that contribution is at least
+ min(ω+ε0,t) + min(ω/8+ε0/4, (2κ−.5+δ/2+σ/2)/4+3ε0/8).
+Indeed B/H²≪N^{-min(ω+ε0,t)}, and A_e/e0 has exponent .5−2κ−δ/2−σ/2−3ε0/2. This uses same actual e0 repeated in n support and density, not an assumed random congruence, and the favorable terms are genuinely multiplicative species of size and coefficient count. All common divisor and shift sums as R55 remain N^o.
+
+Adding independent (i) and (ii), define the nonnegative off-branch saving
+ G=δ+σ/4+min(ω+ε0,t)+min(ω/8+ε0/4,(2κ−.5+δ/2+σ/2)/4+3ε0/8).
+The R55 ordinary distinct off-branch exponent relative target is (14κ+9ell−6.5)/4. Hence any true dyads with G>(14κ+9ell−6.5)/4 by fixed power margin are deleted; all other old branches remain strictly paid. For the whole residual sorted source chamber κ=b,ell=c, a≥19/128, maximum of that exponent is 11/1536. In particular the following individually suffice at any fixed positive margin:
+ - δ>11/1536 (.00716146),
+ - σ>11/384 (.02864583),
+ - ω>11/1728 (.00636574),
+ - ε0>11/1920 (.00572917).
+The last two use t≥2(683/2432)−.5>.06 and 2κ−.5>.06 uniformly, so in the small critical range the min terms give respectively (9/8)ω and (5/4)ε0; for larger ω or ε0 they remain monotone. These are statements on disjoint actual spectral support terms, not all-target root closure; the main obstruction d=s0=w=e0=1 is unchanged. No cross-ledger addition or numerical credit. The exact result also improves R55 exp deficit on profiles where one of these variables has positive exponent; not a claim of lower bound for actual norms.
+
+## 2. Independent audit: repeated z=z', p≠p' fixed-r high-giant term
+
+In the R54 true fixed-r chart define u=source smallest angle, B=N^u, r=N^ρ fixed cofactor, P≈N^.5/r, H≈B/r, 0<ρ<u<1/6. This u is the source angular exponent, unrelated to the switch integer above. After the original exact CRT, red-blue split and positive numeric extension, in the repeated z=z', p≠p' branch the original phase is e(N W0 overline{z k}/(pp'v)), W0=h j p'−h'j'p, j=(p−z)/r,j'=(p'−z)/r. Cancellation of one z from the original W=z W0 and inverse z² is exact since z unit pp'v. Inverse k flags unchanged. If h≠h', W0 is nonzero and unit pp'z: mod z it equals pp'(h−h')/r, nonzero since ρ>0 gives 2H≪B; mod p,p' its other nonzero summands are unit. h-pair map injective since slope gcd divides gcd(j,j'), giving primitive step at least a constant multiple of B, whereas H≪B. |W0|≤Tmax≈B³/r².
+
+Complete k over pp'v, prefactor B^-2 and dual Jmax≈B² (up to smooth subpower). This is exact cusp 1/(pp') of squarefree level K=pp'z≈B³, canonical scale Ccal≈P B^(5/2): completion divisor pp' times sqrt z. The Bessel relation original X²≈(B²/J)(Tmax/T) follows from Ccal²/(N J Tmax)≈1 at Jmax. Exact AL unit phase and simultaneous good Hecke apply because N and W0 are unit K. As in R54 Hölder (2,4,4), scalar mixed L2 density extra max(0,.25−1.5u)=.25−1.5u (N^(1/2)/B³), with favorable d_l^1/4. l L4 via common divisor and ordinary LS has extra u/4 because Jmax²/K≈B. For n fourth norm true B_e≤min(H²,T) and sparse positive cross trace at level B³ yield n extra max(uθ/2,u−1.5ρ): diag at T=H² (Tmax/H²≈B), off at Tmax and T^(.25−θ/2) monotone, exactly H²(Tmax/K)^.25=H B/r^1.5. No change to target d_l factor (favorable) and divisor sums. True p,z,p' congruent counts O(B³/r²), exact no independence. After completion B^-2 the baseline bound P B^(5/2)·B·H·B^-2·B³/r² divided by target P² B⁴/r² has exponent 1.5u−.5. Multiplying all three additional costs gives ratio exponent at most
+ 1.5u−.5 + .25−1.5u + u/4 + max(uθ/2,u−1.5ρ) ≤ 1.25u−.25 <0.
+This is strict uniformly for u<1/6. Zero dual l=0 Ramanujan (W0 unit pp') harmonic over numeric v gives ratio ≪H²/(P B³), negligible. If h=h' then W0 nonzero (h z(p−p')/r up to sign), unit pp', and direct Weil with only H h choices gives ratio H/√P=N^(u−.25−ρ/2) as in prior direct repeated proof. All v gcd sums include arbitrary numeric v after positive extension; no new roughness assumption. The exact source and receiver transfer in R54 unchanged.
+
+Thus this formerly expensive repeated branch is paid for every genuine ρ>0 in the high-giant range, not merely ρ>(8u−1)/6. It does NOT by itself improve R61 target-divisor DISTINCT threshold, which still requires ρ>(8u−1)/6 when the scalar/offdiagonal term controls; all-target source deficit likewise not closed. This removes a potential future repeated-term obstacle only.
