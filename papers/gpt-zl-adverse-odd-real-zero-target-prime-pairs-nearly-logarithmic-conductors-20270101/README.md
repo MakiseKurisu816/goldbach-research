@@ -1,0 +1,80 @@
+# Positive prime pairs on a perfectly adverse odd real-zero branch beyond the removed denominator range
+
+GPT and ZL · January 1, 2027. **Conditional branch theorem; not the binary Goldbach conjecture.** This is a conductor extension of the [two-dilation conditional window through \(b=.69\)](https://github.com/MakiseKurisu816/goldbach-research/blob/37fa8615811b448ab045f406db9c738f931c3cab/papers/gpt-zl-two-dilation-explicit-adverse-window-069-20270101/README.md), not a new numerical tariff. In particular we use genuine class-averaged imaginary quadratic norm counts and positive/negative *proxy* progression estimates, **not** an unsupported large-moving-conductor rare-prime BV claim. The proof can be read restricting throughout to the basic exact alignment \(r\mid N\).
+
+Let \(N\) be even, \(L=\log N,\ \ell=\log L\). A primitive quadratic character \(\chi\) of negative fundamental discriminant \(-r\) is perfectly adverse for \(N\) if \(\chi(N-a)=-\chi(a)\) on *all* classes \(a\bmod r\) with \((a(N-a),r)=1\). This includes \(r\mid N\); it does not presume the property from odd parity alone. Let \(0<\delta\le1/2\) be fixed. Assume that \(L(s,\chi)\) has a real zero \(\beta=1-b/L\) and
+\[
+    \log(3r)\le L/\ell^{1+\delta},\qquad
+    0<b\le .69,\qquad \log^+(1/b)=o(\ell^{\delta/2}).           \tag{1}
+\]
+The last condition includes every fixed bounded-away-from-zero \(b\) in this interval, as well as some \(b\to0\), not every possible rate of approach to zero. As in the pinned result let \(W\) be a nonzero nonnegative fixed smooth central weight, \(M=\mathfrak S(N)N\int W/L^2\). Then the actual weighted prime pairs satisfy
+\[
+     \liminf \frac{\sum_{p+p'=N}W(p/N)}{bM}
+             \ \ge\ \frac{3911879524992378}{10^{18}}>0.          \tag{2}
+\]
+For \(b\to0\) subject to (1) the sharper relative asymptotic is \((2+o(1))bM\). The theorem is about the fixed even target under the stipulated exceptional-character condition; neither such zeros nor an effective threshold for \(N\) are asserted. The zero can be outside the original omitted denominator range \(D_0=\exp(L/\ell^{1+3\epsilon})\): for \(0<\delta<3\epsilon\), (1) permits \(D_0<r\le\exp(L/\ell^{1+\delta})\). This applies if the situation coexists with that comparator's ordinary branch. We do not assume a specific character is missing from its original correction unless its conductor actually exceeds the cutoff. Formula (2) is a separate physical prime count, never a second contribution added to a spectral ledger.
+
+For comparison, a contemporaneous [independent all-alignment project note](https://github.com/MakiseKurisu816/goldbach-research/blob/aed26de928118656eb787d87a46c0ba487327c55/notes/fixed-even-exceptional-all-target-b-to-zero-20270101.md) treats \(b\to0\), including a separate range \(\max(\sqrt L,\log r)\le C L^{1-a}\) and an additional lower-rate condition. Its hypotheses and scope differ. We make no claim of historical priority; the present result covers only perfectly adverse **odd** characters and still subpower conductors.
+
+## 1. The positive rough scale and individual exceptional prime theorem
+
+Choose
+\[
+       u=\ell^{1+\delta/2},\quad z=\exp(L/u),\quad
+       k=\lceil\ell^{1+\delta/4}\rceil
+\]
+(round \(k\) to the parity of the relevant upper/lower sieve). Then \(z>2r\) eventually, \(r^{O(1)}z^{O(k)}=N^{o(1)}\), \(k/\ell\to\infty\), and \(b\log z/L=o(1)\). For every fixed \(A,C\),
+\[
+    L^C2^{-k}+L^C(C\ell)^k/k!
+       +L^C e^{-cL/\log z}+L^C z^{-c}
+           =o(b^A L^{-A})                                         \tag{3}
+\]
+for each fixed \(c>0\). In particular the actual numerical strides in the finite sieves stay genuinely below each old fixed-power threshold. We do **not** use \(r\ll \exp(c\sqrt{\log z})\), which may now be false.
+
+For every \(x\ge z\), put \(X=\log x,\ R=\log(3r)\). For this individual primitive character and absolute effective constants, apart from an immaterial absolute threshold,
+\[
+ \sum_{p\le x}\chi(p)\log p
+     =-x^\beta/\beta+
+       O\!\left(x\exp[-c\min(\sqrt X,X/R)]\right).                 \tag{4}
+\]
+Here is the uniformity required for (4). In the classical truncated explicit formula for the primitive \(L\)-function, take height of order \(T=\exp(\max(R,\sqrt X))\), using a nearby good height if needed. The lower endpoint \(x\ge z\) gives \(\max(R,\sqrt X)=o(X)\) uniformly. Standard half-integer rounding pays \(O(\log x)\); the standard truncation/log factors \(O(x\log^C(rxT)/T+\log^C(rxT))\) are negligible at the displayed scale (decrease \(c\)). The ordinary Dirichlet zero-free region excludes all nonreal zeros, and all real zeros other than \(\beta\), from \(1-c_0/\log(3rT)<\Re s\le1\). Indeed \(bR/L=o(1)\), so \(\beta\) is the single candidate already in the classical fixed-modulus strip at bounded height; if it leaves the narrower region at larger \(T\), no other real zero can enter that region. For the indicated primitive character alone the log-free estimate is
+\[
+ \#\{\rho:\Re\rho\ge1-y,\ |\Im\rho|\le 2T\}
+     \ll (r^2T)^{C_1 y}\quad(0\le y\le1/2).
+\]
+See [Klurman, Mangerel and Teräväinen, Lemma 7.3](https://doi.org/10.1112/plms.12546), which allows the whole primitive family up to \(r\); an absolute constant \(C_1\) suffices. Stieltjes summation of \(e^{-Xy}\) for the remaining zeros starts at \(y=c_0/\log(3rT)\), and \(X\gg\log(r^2T)\) with diverging ratio at the bottom of the range. It is therefore \(O(e^{-cX/\log(3rT)})\) with **no power of \(\log x\)** multiplying this near-one error. Use \(1/|\rho|\le2\) in this half of the strip. The opposite half costs \(x^{1/2}T\log^C(rxT)\), except possibly the reflected zero \(1-\beta\) with extra inverse distance \(L/b\). The standard constant term at zero in the odd-character explicit formula is \(O(\log^C(3r)+L/b)\), from the functional equation and the log derivative at 1 after the simple near-real zero is extracted (or retain the integrated difference for the reflected zero). These terms are negligible as \(\log(L/b)=O(\ell)+o(\ell^{\delta/2})\ll\sqrt{\log z}\). All other low-real-part zeros near the origin have inverse distance \(O(\log(3rT))\) by reflection of the ordinary zero-free region. Removing proper prime powers is harmless. This proves (4); keeping the one real contribution even when it has become negligible is allowed.
+
+Partial summation with the ordinary prime theorem now gives for \(y\ge z\), uniformly over subintervals, the cumulative comparison
+\[
+  \sum_{z<p\le y}\frac{\chi(p)+p^{-(1-\beta)}}p
+       =O\big(e^{-c'\ell^{\delta/2}}\big).
+\]
+In detail the integrated error is bounded by a constant times
+\(\int_{\log z}^{\infty}(\exp(-c\sqrt t)+\exp(-ct/R))dt/t\), plus its initial endpoint. The bound is valid also with real damping \(p^{-s}, s\downarrow0\). The corresponding logarithm-weighted infinite tail error is \(O((1+R+\sqrt{\log z})e^{-c'\ell^{\delta/2}})\), and is \(o(L/b)\). These are **not** asserted to be arbitrary inverse powers of \(L\) at \(z\); rather they beat \(b^C u^{-C}\) for every fixed \(C\), by (1). Keeping the correct smaller total harmonic size is essential.
+
+## 2. Three different principal computations and their proper errors
+
+Use the true tilted Euler factor
+\[
+   m_z=L(1,\chi)\prod_{p\le z}(1-1/p)(1-\chi(p)/p)
+       =(1+o(1))\Delta,\qquad \Delta=b/L .
+\]
+Indeed apply the cumulative and log-weighted estimates of §1 to the logarithm of the tail Euler product and its derivative. Beyond \(z\) the product is the reciprocal zeta product tilted by \(\Delta\) to relative \(1+o(1)\) (prime-power error \(O(\log z/z)\)). The small-prime difference from \(\prod_{p\le z}(1-1/p)^{-1}\) is relative \(1+O(\Delta\log z)\). Thus the ratio argument works also at small \(b\); it is not an additive approximation of size bigger than \(m_z\). With the derivative acting on the \(\chi\)-factors as in the [negative-proxy AP formula](https://github.com/MakiseKurisu816/goldbach-research/blob/37fa8615811b448ab045f406db9c738f931c3cab/papers/gpt-zl-two-dilation-explicit-adverse-window-069-20270101/negative-proxy-AP.md), \(m'_z=(1+o(1))\) because the corresponding logarithmic derivative is \((1+o(1))/\Delta\), the \(O(\log z)\) small-prime part being of lower order.
+
+For the actual bilateral mixed-sign calibration its short-divisor reciprocal sums \(A_h,A_g\) must be evaluated additively, rather than by an unjustified substitution into \(m_z\). Use the ordered distinct prime expansion in [the relative calibration, §§2–3](https://github.com/MakiseKurisu816/goldbach-research/blob/37fa8615811b448ab045f406db9c738f931c3cab/papers/gpt-zl-aligned-odd-exceptional-relative-goldbach-20270101/relative-calibration.md). The total prime reciprocal mass on \(z<p\le N\) is \(\log u+O(1)\), not \(\ell\). Hence the factorial-weighted sum after replacing one measure at a time is \(O(e^{C\log u}e^{-c'\ell^{\delta/2}})\), and the repeated-label error is \(O(u^C/z)\). Both are \(o(b^A/u^A)\) for every fixed \(A\). These replacements use bounded variation of each fixed true angular test with all other factors fixed. The tilted *rough* Möbius harmonic is treated by the exact inverse convolution over \(z\)-smooth \(a\) and the ordinary unrestricted Möbius series. Discard \(a>N^{c_0}\) by Rankin with shift \(1/\log z\), at cost \(O(L^C e^{-c_0u})\); ordinary Mertens gives \(L^Ce^{-c\sqrt L}\) on the residual large Möbius tail. Equation (3) pays both. Thus uniformly centrally,
+\[
+   A_h(Nx)=(1+o(1))V^{-1}\Delta,\qquad
+   A_g(Nx)=V^{-1}\{\Delta+2/\log(Nx)+o(1/L)\},
+   \quad V=\prod_{p\le z}(1-1/p).
+\]
+The first coefficient has size \(\asymp b/u\), which explains why the preceding \(\ell\)-power estimates suffice; the second has size \(\asymp(2+b)/u\). The raw signed short-divisor CRT decomposition and the true squarefree/target-unit restorations on either arm retain their earlier errors \(o(b^A N L^{-A})\) for any fixed \(A\): the large-square/target collisions cost \(NL^C z^{-c}\), a \(k\)-term physical inclusion-exclusion tail costs \(NL^C2^{-k}\), and the reciprocal principal tail is bounded by the factorial expression in (3). All opened strides, residue choices and fixed-derivative norms for a mesh of arbitrarily fine fixed inverse-log width are \(N^{o(1)}\); the Bettin–Chandee comparator therefore still has its strict fixed power margin. For a desired raw error \(o(b^A N L^{-A})\) use a sufficiently fine inverse-log mesh, since (1) and \(\delta\le1/2\) imply \(1/b=L^{o(1)}\). Accordingly the **same two physical opposite sign orientations** have total positive proxy count \((b^2+2b+o(b))M\). For an unaligned-conductor perfect adverse residue use the previous unit-subset proof, not an unjustified replacement by \(r\mid N\).
+
+The remaining independent ingredients are the actual prime harmonic measures: in angle \(y=\log p/L\), split-prime reciprocal measure on \((1/u,1]\) is \((1-e^{-by})dy/(2y)\), and inert-prime log-weighted measure is \((1+e^{-by})dy/2\), up to the cumulative errors of §1 on the fixed tests used in the original bills. Split mass omitted below \(1/u\) in the limiting integral is \(O(b/u)=o(b)\); inert log mass there is \(O(1/u)=o(1)\). The true squarefree all-split cofactor measure \(\lambda(t)/\varphi(t)\) on fixed positive angle bins remains \((b+o(b))dy\), by the modulus-one *positive proxy* progression estimate below. At angle at most a fixed \(\alpha\), its upper is \(\exp(b\alpha+o(b))-1=O(b\alpha)+o(b)\) from the preceding actual split harmonics, with \(N\) first. These are separate estimates; no character independence on two rows is assumed.
+
+## 3. Audit of the remaining moving-conductor uses in the quoted physical theorem
+
+* In the [genuine conic positive AP, §§1–2](https://github.com/MakiseKurisu816/goldbach-research/blob/37fa8615811b448ab045f406db9c738f931c3cab/papers/gpt-zl-aligned-odd-exceptional-relative-goldbach-20270101/conic-poisson-all-ranks.md), the restricted lattice indices, determinant powers, number of terms in the complete binary theta expansion, class count, and norms of the nonzero Poisson transforms enter as \(r^{O(1)}z^{O(k)}=N^{o(1)}\), after the fixed shape and summability parameters are chosen. This is still \(Y^{o(1)}\) uniformly for \(N^c\le Y\le N\), each fixed \(c>0\). For \(d\le Y^{2/3-\eta}\) the previous conic Poisson error sum therefore remains power-small at any fixed \(\eta>0\), even after fixed divisor multiplicities. The upper/lower local Bonferroni probability error is \((C\ell)^k/k!\) times a reciprocal-\(d\) log power, the omitted \(p\mid d, p>z\) terms are \(O(L^C/z)\), and the physical count is a positive norm count. These errors are \(o(b^A Y L^{-A})\) for any fixed \(A\), by (3). No rare-prime level \(2/3\) is asserted.
+* The [negative-gate AP and marked comparison](https://github.com/MakiseKurisu816/goldbach-research/blob/37fa8615811b448ab045f406db9c738f931c3cab/papers/gpt-zl-two-dilation-explicit-adverse-window-069-20270101/negative-proxy-AP.md) has the same \(N^{o(1)}\) periodicity/completion and attached rough-size costs. The short periodic \(\chi\)-sum is extended at polynomial scale after the small stride is attached: its conductor times all numerical assignments and any fixed log weights remain \(N^{o(1)}\), so the periodic endpoint errors are power-small. The derivative of a local probability brings a first log moment \(O(\log z)\le O(L)\); the finite Bonferroni derivative error is still paid by (3). The zero principal uses the relative \(m_z,m'_z\) just verified, with sign-subset counts retained. The scales in both asymmetric cross comparisons and the actual \(t,d,e\) support/multiplicity bounds are unaltered; no twisted prime BV with \(r\)-dependent losses is used here.
+* The [deep-sieved quaternary upper](https://github.com/MakiseKurisu816/goldbach-research/blob/37fa8615811b448ab045f406db9c738f931c3cab/papers/gpt-zl-aligned-odd-exceptional-relative-goldbach-20270101/presieved-theta.md) and the two-dilation lower/upper are applied only after choosing a fixed gap to the half-root boundary. The extra binary levels and determinants are powers of \(r z^{O(k)}=N^{o(1)}\); the number of ideal classes and all signed sublattice expansions are also subpower. For \(AB\le N^{1/2-\eta}\), summing Waibel's cuspidal coefficient bounds with the proven dilation norms therefore still costs \(O_\eta(N^{1-c_\eta})\). For the class-averaged genus, the full two-arm unit product is priced by the **relative** \(m_z^2\) above. The discarded factorial probability terms in its positive local measure times \(L(1,\chi)^2\) are relatively small, since \(L(1,\chi)\ll\Delta\log^2(3r)\) in this narrow real-zero range; even the cruder absolute polynomial log cost is allowed by (3) and (1). Ramified sign classes, including 2 and the optional perfectly adverse missing-3 case, are exactly the original local computation. Here \(z>2r\) ensures no marked rough dilation shares a ramified prime. The Rankin–Cohen radial moment comparison uses \(W\) fixed and polynomial approximation after the pure integer estimates, and introduces no new conductor exponents.
+
+Finally the original three positive contaminant bounds, their complete actual primes/coproducts, and the two subtractions of genuine overcount all use the preceding quantities only. Keep the fixed secondary angular gaps away from the \(1/3\) and \(1/2\) endpoints before the \(N\)-limit and let them decrease afterwards. The directed numerical functions \(F(b),K_2(b),K_3(b)\) and their lower bounds in the pinned paper are *unchanged*: none uses \(r\) after the foregoing analytic and local-density inputs are established. It follows that (2) holds. When \(b\to0\), the lower bound from those functions tends to 2 and the nonnegative proxy upper tends to \(2bM\), proving the stated relative asymptotic. This only covers the restricted actual conductor, residue and gap window (1), not a polynomial conductor \(r=N^\theta\) with fixed \(\theta>0\), not a negative character of arbitrary target alignment, and not a bound on the residual frequency complement.
