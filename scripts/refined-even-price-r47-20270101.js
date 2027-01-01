@@ -1,0 +1,5 @@
+const Q=10n**24n,fdiv=(n,d)=>n>=0n?n/d:-((-n+d-1n)/d),cdiv=(n,d)=>-fdiv(-n,d),min=(a,b)=>a<b?a:b,max=(a,b)=>a>b?a:b;
+function net(D,I){let L=0n,U=0n,V=0n;for(let i=0;i<I.length;i++){let [x,il,iu]=I[i].map(BigInt),cl,cu;if(i===0){cl=-BigInt(D[0][2]);cu=-BigInt(D[0][1]);}else if(i===I.length-1){cl=BigInt(D.at(-1)[1]);cu=BigInt(D.at(-1)[2]);}else{cl=BigInt(D[i-1][1])-BigInt(D[i][2]);cu=BigInt(D[i-1][2])-BigInt(D[i][1]);}if(cl>cu||il<0n||iu<il)throw Error('interval');let w=[cl*il,cl*iu,cu*il,cu*iu];L+=fdiv(w.reduce(min),Q);U+=cdiv(w.reduce(max),Q);V+=max(cl<0n?-cl:cl,cu<0n?-cu:cu);}return [L,U,V].map(String);}
+function neg(R){return R.map(r=>[r[0],String(-BigInt(r[4])),String(-BigInt(r[3]))]);}
+function plus(A,B){return A.map((r,i)=>[r[0],String(BigInt(r[1])+BigInt(B[i][1])),String(BigInt(r[2])+BigInt(B[i][2]))]);}
+return {N:net(neg(res.N),I),X:net(neg(res.X),I),ALL:net(plus(neg(res.N),neg(res.X)),I)};
