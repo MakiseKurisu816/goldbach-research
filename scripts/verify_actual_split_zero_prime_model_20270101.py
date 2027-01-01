@@ -77,9 +77,9 @@ def hole_lower_fast(params,D=10000,batch=200000):
   nonlocal acc,counts,bn,bufi,bufj
   if not bn:return
   ii=np.concatenate(bufi);jj=np.concatenate(bufj);rr,p=evalratio(params,D,ii,jj);slack=np.maximum(0,S-rr);t=S*slack//(6*p);acc+=int(t.sum());counts+=len(ii);bufi=[];bufj=[];bn=0
- for i in range(81*D//1000,474*D//1000):
+ for i in range(812*D//10000,474*D//1000):
   j=np.arange(i+1,min((D-i)//2,474*D//1000)+1,dtype=np.int64);zlo=D-i-j-2;zhi=zlo+2
-  ok=(j+1<=zlo)&(zlo>=81*D//1000)&(zhi<=474*D//1000)&(j+1<=474*D//1000)
+  ok=(j+1<=zlo)&(zlo>=812*D//10000)&(zhi<=474*D//1000)&(j+1<=474*D//1000)
   def no(a,b,c_hi):return (8000*c_hi<3219*D)|(((a+2*b>=D)|(32*(5*a+2*b)>=57*D))&((b+2*a>=D)|(32*(5*b+2*a)>=57*D)))
   ok&=no(j,zlo,i+1)&no(i,zlo,j+1)&no(i,j,zhi)
   jj=j[ok]
@@ -87,15 +87,15 @@ def hole_lower_fast(params,D=10000,batch=200000):
   if bn>=batch:flush();print("part",D,counts,12*acc/(S*D*D),flush=True)
  flush()
  from fractions import Fraction
- assert counts==12783250 and acc==1105530044128529
+ assert counts==797441 and acc==57785865270759
  v=Fraction(12*acc,S*D*D);print("hole",D,counts,acc,float(v),flush=True);return v
 
-p=[[4,160,402,380396],[4,180,380,362708],[4,180,402,968032],[5,120,402,5788776],[5,140,380,3317424],[6,81,400,159463],[6,81,402,3799209],[6,85,402,19167023],[6,90,402,2538136],[6,100,402,6797938]]
+p=[[4,170,390,201596],[4,170,400,112127],[4,170,402,584071],[4,180,370,165262],[4,180,380,332924],[4,180,390,220715],[4,190,402,17648],[4,240,350,1836023],[5,120,402,6516261],[5,130,402,939891],[5,140,360,30611],[5,140,370,370916],[5,140,402,252116],[5,150,350,117739],[5,150,360,2015747],[6,82,400,57281],[6,82,402,5348405],[6,85,402,9529551],[6,87,402,6413800],[6,89,402,8035895]]
 print('debit exact',prime_debit(p),'rank5',rank5_bound(p))
 assert rank5_bound(p)<=S
-assert check(p,limit=8)
-v=hole_lower_fast(p,40000,batch=400000)
+assert check(p,limit=9)
+v=hole_lower_fast(p,10000,batch=400000)
 print('total exact',prime_debit(p)+v)
 assert prime_debit(p)+v>1
 from fractions import Fraction
-assert prime_debit(p)+v==Fraction(100017847483675115383,10**20)
+assert prime_debit(p)+v==Fraction(50001588445340240813,50000000000000000000)
