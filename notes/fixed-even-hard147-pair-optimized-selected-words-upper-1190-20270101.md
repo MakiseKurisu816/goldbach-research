@@ -63,3 +63,18 @@ Constant total 926679012306454560; separately added pair objective 1119172751855
 Choosing the same finite nested precision, the strict uniform bound is **<1.190 P0**. The prior independent lower >.065 P0 remains; no duplicate lower credit. This improves the prior 1.326 upper without borrowing any uncalibrated rank or full complementary law.
 
 For the whole [.499,.501] source aggregate, the already priced fixed-margin lower-half branch tends to exactly one half of the reference mass and has prime-output principal exactly P0 there, as proved in [R29 section 3](fixed-even-hard147-prime-upper-complete-group-coverage-1326-20270101.md). Choose its margin fixed and small first, then all compatible selectors and numerical tolerances. Thus the whole band has uniform normalized prime upper <1.096 P0_full (not a per-source-angle upper of that number), while its earlier .531 P0_full lower remains. The remaining upper-half positive excess is not excluded. Both estimates are on a selected positive composite source rather than source primes, and say nothing by themselves about the required original absolute 1+1 lower.
+
+
+## 4. Separate target-divisor-conditioned improvement
+
+This is a further *restricted target* variant, not a universal improvement. If the fixed even X has a divisor A0 with log_X(A0) in [.596,.604], [the target-divisor-conditioned .151 anchor theorem](fixed-even-target-divisor-conditioned-151-anchor-upper-20270101.md) prices every full hard-.147 profile containing an actual literal factor angle in [.147,.151] on this same near-half source, with tiny source selectors chosen compatibly. It does not require a unitary divisor or a literal giant. Enlarge the complete-profile union to the old A or a whole milliangle cell with smallest index 147 through 150 inclusive. This is the arithmetic union, counted once; the previous upper increment from that theorem is not added to our new result. Reoptimize the binary pair coefficients on the remaining complement of this enlarged union using the identical directed algorithm and exact pointwise proof.
+
+Run the same verifier with --target-divisor. Its exact output is:
+
+|rank|covered cells|g(K) integral on enlarged union lower|constant part on complement lower|
+|---|---:|---:|---:|
+|4|1,033,819|617062301291741622|117471989176429026|
+|5|6,239,636|181795663211843916|21756236679772760|
+|6|1,795,232|1871469944976600|0|
+
+Constant total 939957660304763924, pair objective 9031307226349119 (364 chosen low-bin pairs), W lower 948988967531113043, all scaled by 10^18. Hence the conditional prime upper is 1.176984964341488927 P0 plus controlled errors, safely **<1.179 P0** on targets satisfying the stated divisor hypothesis. The same fixed-margin lower half combination would give whole near-half aggregate <1.091 P0_full on these targets with appropriate nested precision. This is not an assertion that every even integer has such a divisor, and not an original prime-pair estimate.
