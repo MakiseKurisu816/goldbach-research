@@ -53,3 +53,21 @@ Its power exponent is .5625m+.9375q+.4375r−.5. At q=r=.25 it is −1/64+9(m−
 ## Scope
 
 This pays an additional genuine complete-conductor sector with a literal prime short free factor above the quarter-scale modulus factors. It is stronger than the prior composite-only q-vdC sector on its stated profile, and includes fixed m just above .25 despite the old adverse exponent. Exact equality m=.25 still has R=M and loses the centered variance margin, and arbitrary nonseparated modulus coefficients, arbitrary higher-rank short composite configurations and wide grouping geometries require further estimates. The result is a signed aggregate on actual separated rectangles, not an exclusion of all pointwise negative discrepancies. General Goldbach remains unproved.
+
+## Extension: all squarefree hard-rough short factors
+
+The literal-prime restriction on the short variable can be removed at the same exponents, provided every prime divisor of t exceeds N^Y, with fixed Y>.027 (in particular Y=.08). The short coefficient remains arbitrary divisor-bounded. Keep the actual squarefree target-unit support, and separate common-factor layers g=(t,t') as in the original R23 identity. Write t=ga,t'=gb with (a,b)=1, b=a+L0 r0. Squarefreeness gives (g,ab)=1. Offdiagonal |L0|≪M/(gR), so only g≪M/R contributes. The unit masks in the original identity include (r0,g)=1; the CRT phases modulo a q2 and g combine to modulus D=ga q2=t q2, with the q1-dependent phase of the form e_D(C(r0)(h2 inverse(q1')−h1 inverse(q1))). On a q2 the varying multiplier is a unit times inverse(b); on g it is a unit times inverse(r0). Here L0 is nonzero and smaller than the smallest prime factor of a (also q2); the same is true of the nonzero h1 because H has exponent at most .0263+o(1). The fixed-target unit property supplies the remaining N-unit. Thus h1 is a unit mod D, and r0↦C(r0) is injective on the actual support by CRT and R<D. (If g=1 or a=1 the trivial component is omitted.) The q1-dependent contacts q1|r0 or q1|b again have O(R+Q) pairs, and fixed q1|t q2 exclusions are independent of r0. Hence the reciprocal fourth-moment estimate applies for each fixed g.
+
+For this g the number of moduli D with multiplicities is O(MQ/g). Since q1 labels in the energy remain literal primes, rational reciprocal coincidences give O(Q²). For the nonzero cleared numerator O(Q³) there are N^{o(1)} possibilities for D dividing it, including factorization into a and q2 for fixed g. Consequently
+\[
+\sum_{a,q_2} E(gaq_2)\ll ((MQ/g)Q^2+Q^4)N^{o(1)}.
+\]
+Here D≪MQ. Applying Hölder in the same way, the sum of absolute double sums over a,q2 is
+\[
+\ll R^{3/4}\left(M^{5/4}Q^{7/4}/g+M Q^2/g^{3/4}\right)N^{o(1)}.
+\]
+The second-Cauchy outer number is O(M²Q/g²), and the L0 count is O(M/(gR)). Including H² frequencies and Q choices of q1' therefore bounds the squared g-bank by
+\[
+H^2 R^{-1/4}\left(M^{17/4}Q^{15/4}/g^4 +M^4Q^4/g^{15/4}\right)N^{o(1)}.
+\]
+The square roots are summable in g; the second term is no larger than the first at g=1 since Q≤M. Contact terms obey the same or smaller scale, as in the prime-short proof. This leaves the previous signed error exponent unchanged and proves the same conservative m-range [.251,.276] for **all squarefree hard-rough short coefficients**, not merely a grouped prime or a composite with a preselected small divisor. Neither exact m=.25 nor arbitrary joint modulus weights are covered. The hard-rough bound Y>.027 is a sufficient unit criterion, not an optimized threshold.
