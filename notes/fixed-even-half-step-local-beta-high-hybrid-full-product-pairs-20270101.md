@@ -244,3 +244,10 @@ These two high/lower rectangles genuinely remain useful at s approaching one, wh
 Conditional on the full CGL v2 coefficient 15/(3+5beta) as in §6, another outer-height rectangle is [.799,.8) against [.775,.8), with gap >.0040687504 at s=1, again on the adapted p-grid and the stated high conductor slab. All these numerical examples are elementary rational comparisons of density exponents.
 
 This proves that the remaining obstruction is not merely the outer height H0 comparable to the maximum additive offsets: actual paired stationary and nonstationary sectors there are now addressed with no whole-offset extension. The unpriced middle/lower paired bands and global signed frequency complement still remain; this is not a complete signed upper.
+
+
+## 8. Lower-half edge and grid-scale flexibility
+
+There is one direct beta deletion at the outer boundary even without a strict s<1 gap. For any fixed a>0, the source packet with beta≤1/2−a, or receiver tuple packet with max beta≤1/2−a, has full-product weighted square sum bounded by the total zero count times N^(−1−2a). At the actual maximal scaled-offset height H≈N/q, every d≤q obeys dH≤N^(1+o(1)), hence this is N^(−2a+o(1)). The one-arm Bessel/Cauchy deletion of §3 therefore applies on the COMPLETE high-hybrid edge for those strict lower-half bands. The critical-line band itself is not thereby paid.
+
+The proofs of the local and paired reductions are not intrinsically restricted to theta=.84. One may use any fixed theta with a positive-power complete offset range and the desired local source density/low-offset hypotheses. The paired reflection and partial-radial gains depend on s=r+h, not separately on r or h, with all height comparisons made to the scaled offset bN/Q. In particular on the adapted p-power grid the outer mixed-beta rectangles remain valid for every compatible conductor/offset split with s≥.88 and strict exponent margins; choosing theta>.2 also leaves the whole low principal/conductor-p offset channels inside the classical square-density margin. This is flexibility in partitioning the same exact contact, not independent gains from different grid choices.
