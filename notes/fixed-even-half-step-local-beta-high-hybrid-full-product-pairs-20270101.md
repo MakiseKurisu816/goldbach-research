@@ -195,3 +195,52 @@ The paired criterion of §5 then permits the following additional strict interio
 Finite beta meshes and dyadic divisor rounding are absorbed by these strict margins. These are conditional on the cited CGL v2 input, not needed for any of the classical assertions above.
 
 All these results remove actual higher-frequency spectral sectors. The residual middle-beta joint sign, heights approaching the complete offset boundary, other target valuations/conductors and general non-dyadic/minor-frequency remainder are unresolved. No strict signed upper below .209890 is obtained.
+
+
+## 7. Sharp partial-offset Dirichlet kernel: remove the interior-height restriction
+
+The earlier interior Poisson argument can be strengthened to include the actual outer offsets H0 approximately N/q. This is a different calculation from extending the whole b-sum and is valid for the real high-hybrid cutoff.
+
+For each selected source zero and receiver tuple, after the exact angular derivative decomposition keep the angular variables fixed. Write f_gamma(x) and g_gamma'(y) for their smooth radial densities including x^(rho−1), y^(rho'−1) and angular-dependent shape factors (the N powers and x-independent angular exponential are separate). Define the physical convolution
+
+    h(z)=∫ f_gamma(x) g_gamma'(1+z−x) dx.
+
+Both radial supports are fixed central intervals, so h vanishes outside (−1+c,1−c) for some fixed c>0. The amplitude derivatives cost fixed powers of L, uniformly in z and in the fixed angular variables. For opposite-sign/nonstationary height ratios the first derivative of the radial phase is bounded away from zero by the larger height, uniformly on this support; for same-sign heights the second derivative −gamma/x²−gamma'/(1+z−x)² has magnitude ≫H0. Thus
+
+    sup_z |h(z)|≪ L^C H0^(−1/2)
+
+in the stationary case, and arbitrary H0^−A in the nonstationary cases (H0 is the larger absolute radial anchor height). These are the same elementary radial phase bounds as earlier, but now UNIFORM in the convolution argument z; no assumption z=0 is needed.
+
+For any consecutive interval I of the actual complete offsets, exact expansion of the Fourier product gives
+
+    Σ_{b in I} e(−Nb/Q) f̂_gamma(−bN/Q) ĝ_gamma'(−bN/Q)
+          = ∫ h(z) Σ_{b in I} e(bNz/Q) dz,
+
+with Fourier signs chosen consistently with the positive transforms used for the actual arrays. The Dirichlet kernel on the right has L¹ norm O((Q/N) log(2+|I|)) on a period Q/N: this follows from the elementary majorant min(|I|,1/|sin pi Nz/Q|). The support in z has length <2 and Q/N≥1, so the same bound up to a fixed constant holds on that physical support. A union of boundedly many offset intervals has the same bound; in particular the true high-hybrid offset cutoff for a fixed conductor consists of at most two intervals. Intersecting with a numerical offset dyad or a height-comparable interval incurs only a bounded number of further pieces (or O(L) pieces over all dyads, harmless).
+
+It follows that the actual PARTIAL offset sum is bounded by
+
+    O((Q/N) L^C H0^(−1/2))
+
+in the stationary case, and by arbitrary inverse height otherwise. This precisely replaces the Q/N times stationary radial bound from whole-offset Poisson, up to log powers, without extending b beyond its true complete range and without requiring that any zero height be smaller than N/q by a power. The angular star coefficient sums and the exact reflection coefficient are unaffected. Actual local Mellin confinement from §3 makes heights above a fixed multiple of N/q negligible; at lower offset dyads the comparable-height cutoff is valid as before. The count of numerical height/conductor dyads and fixed band intervals is polylogarithmic.
+
+Thus the same paired criterion of §5 now applies on the true high hybrid INCLUDING outer zero heights up to C N/q, provided the larger height is at least a fixed positive power N^eta and the strict beta-density exponent margin holds. The earlier requirement h≤.15 at theta=.84 was only for the whole-offset extension, and is no longer needed. Since d≤q, these outer pairs have s=r+h≤1+o(1). Opposite-sign or other uniformly nonstationary height ratios are also removable all the way to that outer height, using the partial-sum bound instead of whole-offset Poisson. Tuple heights much farther from their anchor are still discarded by the actual angular integration-by-parts bound, so all density counts here use height O(H0).
+
+On the [adapted odd-prime-power grid](fixed-even-half-step-adaptive-odd-prime-power-high-hybrid-20270101.md) the normalized reflection saving has s0=0 for EVERY even target. That grid's partial reflection matrix is a contraction, its coefficient bound carries only polylogarithmic p loss, and Q/N≤p still satisfies the above Dirichlet kernel estimate. Hence the true outer-height paired criterion is
+
+    sup_I F_s + sup_J F_s < s/2,
+
+with any fixed strict margin and the same actual full-product max-beta density on B.
+
+Here are explicit new edge-band examples even at s=1+o(1), with h≥eta fixed and actual comparable heights (all nonstationary pairs easier). The worst exponent for each listed classical rectangle occurs at s=1, up to o(1), on the relevant s≥.88 slab:
+
+* Source beta and receiver max beta BOTH ≥.8: Jutila exponent 2.001 gives total L¹ exponent at most .4(2.001−1)=.4004, strictly below the paired gain .5. This improves the earlier whole-rank high-high .86 cutoff and covers even the outer offset boundary.
+* [.795,.8) against [.79,.8): the classical 3/(3beta−1) bound gives gap >.0111026641 below .5.
+* [.799,.8) against [.785,.8): classical gap >.0083460129.
+* HIGH versus genuinely LOWER beta: source beta≥.965 and receiver max beta≥.6. The full latter band L¹ exponent at s=1 is at most .4(3/1.4−1)=.4571428572, using the monotonicity of delta(3/(1+delta)−1) up to delta=.4, and the better uniform high-beta bound thereafter. The near-one source L¹ exponent is at most .035(2.001−1)=.035035. Sum .4921778572<.5. Likewise beta≥.985 against max beta≥.55 gives .015015+.45(3/1.45−1)<.497, strictly below .5. Roles can be reversed because the genuine receiver full-product max-beta L¹ weight has the same full N exponent. These do not extend to arbitrary critical-half beta without a new estimate.
+
+These two high/lower rectangles genuinely remain useful at s approaching one, where the strict-margin individual good-band argument alone does not remove the high zero. They are not assertions about independent zero marginals. The fixed positive gaps absorb s−1=o(1), polylog factors, and fixed beta meshes.
+
+Conditional on the full CGL v2 coefficient 15/(3+5beta) as in §6, another outer-height rectangle is [.799,.8) against [.775,.8), with gap >.0040687504 at s=1, again on the adapted p-grid and the stated high conductor slab. All these numerical examples are elementary rational comparisons of density exponents.
+
+This proves that the remaining obstruction is not merely the outer height H0 comparable to the maximum additive offsets: actual paired stationary and nonstationary sectors there are now addressed with no whole-offset extension. The unpriced middle/lower paired bands and global signed frequency complement still remain; this is not a complete signed upper.
