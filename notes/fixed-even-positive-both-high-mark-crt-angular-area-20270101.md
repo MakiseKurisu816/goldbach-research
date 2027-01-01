@@ -72,3 +72,32 @@ For any prescribed \(\epsilon>0\), exhaust both open regions by finitely many st
  s^2\left(\frac{11}{2820}-\epsilon-o_s(1)\right)+o_N(1).
 \]
 There is no overlap with the mixed long region where one mark is below half, or with the separate actual Fréchet credited marks both above .54. The two orientations are disjoint because the strict diagonal is excluded. This area is small relative to the remaining quarter of the positive marked-product square; it does not approach the required near-complete \(s^2-1\) lower, and strong Goldbach remains unproved.
+
+
+## 4. Disjoint no-tiny-anchor variant: the relevant remaining absolute bank
+
+The later [actual anchored leading-bank recovery](fixed-even-both-giant-positive-bank-small-anchor-leading-20270101.md) means the preceding leading-order delta-floor angular coefficient must not be added to a lower already covering those anchored rows. Instead retain the very same direct-CRT angular region (2) on the positive **residual with neither quotient containing a tiny anchor**. Use its original tiny cutoff
+\[
+ \lambda=c/(100(J+1)),\qquad J\asymp1000\log(2+s)\text{ even},\qquad
+ \delta=s^{-2},
+\]
+where the single fixed c>0 is sufficiently small relative to the finite collection of strict arithmetic rectangles, and \(s\lambda\to\infty\) in the usual nested large-s choices. The absence of tiny anchors in both \(\delta\)-rough cofactors is exactly \(R_{N^\lambda}(r)R_{N^\lambda}(v)=1\), with the same endpoint convention. The original marks themselves are much above \(\lambda\).
+
+On this genuine carrier, the actual positive cofactor weights satisfy, uniformly for the two quotients,
+\[
+ u_s(r)u_s(v)\ge 1-O(\lambda^{-1} e^{-s\lambda})=1-o_s(1).
+\]
+Use the joint dimension-two fundamental lemma on both rough masks now directly through \(N^\lambda\), at fixed tiny numerical exponent \(c/4\). Its relative upper/lower gap tends to zero since the sieve depth \((c/4)/\lambda\to\infty\). The same actual root allocation and exact direct CRT comparison of §§1–2 apply to both polynomials and their nonnegative difference, with no weighted Bonferroni selectors needed on this no-anchor carrier. The strict arithmetic margin permits precisely this c. Small target one-root corrections are unchanged; the raw large-prime contact/squareful omissions now have the stronger fixed-floor gap \(\lambda\), negligible for each fixed s. The true lower is obtained by the lower polynomial on the genuine rough rows, with artificial rough violations nonpositive in that lower. The local joint reference is
+\[
+ (1+o_s(1)+o_N(1))\mathfrak S(N)V_{s,\lambda}^2,
+ \qquad
+ Z_s=L V_{s,\lambda}\sim e^{-\gamma_E}\lambda^{-1},
+\]
+since the unweighted rough survival differs from \(V_{s,\lambda}\) by a relative \(O(E_1(s\lambda))=o_s(1)\). These are the same reference and no-tiny-anchor floor as in the anchored-union decomposition.
+
+Consequently, exclusively on the no-anchor residual, the direct both-high region gives a true lower
+\[
+ \boxed{\ C_{\rm no\ anchor}^{\rm direct}
+ \ \ge Z_s^2\left(\frac{11}{2820}-\epsilon-o_s(1)\right)+o_N(1). \ }
+\]
+Here the finite compact rectangle exhaustion is fixed first, followed by its admissible c and then the nested s,N choices. The statement counts both orientations only once and lies entirely at outer marker \(b<.6\), strictly disjoint from the separate [no-tiny-anchor literal spectral strip](fixed-even-positive-bilateral-both-giant-no-tiny-anchor-literal-strip-20270101.md), whose designated giant mark starts at .60. The earlier broad Fréchet bank with both marks >.54 also does not overlap (2). Most importantly, the new lower concerns only the disjoint no-anchor residual, and is **not** additional leading \(s^2\) credit on rows already recovered by small anchors. It still controls only a small part of the remaining absolute \(Z_s^2\)-scale deficit.
