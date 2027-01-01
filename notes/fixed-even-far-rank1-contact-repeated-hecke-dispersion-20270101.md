@@ -210,4 +210,70 @@ Let \(P_0\) be the common calibrated prime-output principal on this genuine sele
 \]
 The coefficient exceeds \(2/86=.0232558\ldots>.02325\) by the positive atanh series for the logarithm. Central radial shifts change the corresponding literal q angles [.913,.915] only by \(O(1/L)\). This band is genuinely removed from the **signed rank-one giant deficit**, not claimed only as an ordinary marginal, and not added independently to already priced mass. Both literal output primes exceed the .08 hard floor automatically. In the [original signed residual reduction](fixed-even-prime-slope-large-sieve-full-residual-sector-20270101.md), \(w_h(m)=\sum_{d\mid m}\mu(d)h(d)=1\) for a literal residual prime in this band above the small h support and native rough floor. Thus the same comparison also removes the original signed rank-one sub-contribution with its proper sign and **its own** principal; it is not a claim that the principal of this isolated subband vanishes.
 
-For perspective this proof does not silently extend to source \(\rho=.548\): the exact repeated tuple demands \(\alpha>2\rho-1\) while the present distinct-first spectral bound demands \(\alpha+\rho<.630208\ldots\) before selector losses. Those two conditions are incompatible at .548. Nor do the rational contact and smaller-level fiber arguments automatically hold for arbitrary squarefree composite residuals. Those are real remaining arithmetic barriers. No general Goldbach proof is asserted.
+## 6. Improved distinct-all fiber: a strict signed comparison at the original far .548 slope
+
+The preceding bound, if the old distinct-first fiber norm were retained, would not extend to \(\rho=.548\): its exact repeated tuple demands \(\alpha>2\rho-1\) whereas its spectral bound demands \(\alpha+\rho<.630208\ldots\). There is however a further integer-arithmetic improvement to the fiber on the **actual literal prime** residuals. It gives the desired extension, not merely a proposed parameter extrapolation.
+
+### Four distinct residual primes
+
+As usual, separate the residual dyadic intervals in the Euclidean triangle inequality before estimating each squared norm. Within one such m-scale use boxes of ratio strictly below 2 (subdivide dyadic intervals if necessary). Thus the actual residual primes lie in a common \([M,2M)\) window, and any nonzero difference between them has absolute value <M. The residual coloring in Section 1 makes first and second colors disjoint.
+
+Return to Section 3's exact distinct-first numerator
+\[
+ n_0=h A_0-h' B_0,\qquad
+ A_0=m'_1m'_2(m_1-m_2),\quad B_0=m_1m_2(m'_1-m'_2).
+\]
+First consider also \(m_2\ne m'_2\). All four actual prime factors are now pairwise distinct: this is a direct consequence of the two-color separation and the within-color distinct conditions. No residual prime can divide either nonzero difference (its absolute magnitude is smaller than \(M\)). It follows that
+\[
+ (A_0,B_0)=(\,|m_1-m_2|,\ |m'_1-m'_2|\,),\qquad
+ \frac{|B_0|}{(A_0,B_0)}\ge m_1m_2\ge M^2 .
+\]
+The divisor count of the fixed levels still bounds the number of ordered factorizations producing the four residual primes. On each such factorization, **every equality of two n0 values** forces the difference of h to be a multiple of \(B_0/(A_0,B_0)\), hence of magnitude at least \(M^2\) unless zero. This is stronger than merely using divisibility by the actual prime m1 in the former fiber argument. The exact fiber bound becomes
+\[
+ \|B_{r,s}\|_2\ll H\sqrt{1+H/M^2}\,X^{O(\varepsilon)+o(1)} .
+ \tag{15}
+\]
+In particular, when \(2\rho-1+b_\ell<\alpha\) (the same strict inequality already used for the own-h contact cancellation), \(H X^\varepsilon<M^2\) and each fixed-factorization fiber has at most one frequency pair. Equation (15) uses the original literal prime factors and their genuine common scale; it cannot be inferred for arbitrary composite residuals.
+
+All other distinct-first arithmetic data are unchanged: exact numerator and level, target units, Bessel argument, regular and exceptional large sieves, unramified Hecke loss, smooth weights and c enlargement. Therefore for this distinct-all bank replace \((1+H/M)^{1/4}\) by \((1+H/M^2)^{1/4}\) in the relative R26 C.1 bound. The resulting exponent on the stated strict range is
+\[
+ E_{\rm four}=
+       \frac{3\alpha}{2}+\rho-\frac34+\frac7{128}
+                     -\frac{b_\ell}{4}, \tag{16}
+\]
+before the same explicit \(10\omega_{\rm sel}\) selector/residue overhead. This is an actual saving of about \((2\rho-1)/4\) in the troublesome far regime, and is enough to reach .548 without improving any Ramanujan bound.
+
+### Distinct-first but equal second residual
+
+If \(m_1\ne m'_1\) and \(m_2=m'_2\), do not apply (15) with falsely all-distinct primes. The old fiber norm \(H\sqrt{1+H/M}\) is valid by the original first-residual-prime divisibility argument. The geometric sizes \(r\asymp M^2,s\asymp M^2\ell,D\asymp M^4\ell\) are the same, even though r is now the square of one actual prime. There are, however, only \(O(M^3)\) possible pairs of levels \((r,s)\) rather than \(O(M^4)\). The exact generalized-cusp formula and Hecke extraction require only \((r,s)=1,(D,X)=1\), not that r be squarefree. Thus the former distinct-first spectral estimate saves a factor \(M\) in its inner-square level sum, and \(M^{1/2}\) in the relative W-ratio. Its exponent is \(E_{\rm dist}-\alpha/2\) before selector overhead. The existing j=0 bound remains valid (and can only improve upon the smaller number of levels).
+
+The repeated-first bank of Section 4 remains unchanged: it independently saves \(M^{3/4}\) in the W ratio when \(m_2\ne m'_2\), and its exact-repeat and nonzero both-equal cases retain their separately displayed bounds. We do not rely on (15) on either of these repeated residual configurations.
+
+### Original far source dyad .548, hard-.08 literal short residual
+
+Replace the generic spectral inequality in Section 5 by
+\[
+ \frac{3\alpha}{2}+\rho-\frac34+\frac7{128}
+       +10\omega_{\rm sel}<0
+\]
+(we dropped the beneficial \(-b_\ell/4\)), and additionally require
+\(E_{\rm dist}-\alpha/2+10\omega_{\rm sel}<0\) for the equal-second-residual bank, and \(E_{\rm dist}-3\alpha/4+10\omega_{\rm sel}<0\) for the repeated-first spectral bank. All other conditions in Section 5 remain unchanged.
+
+A robust strict box, now including the actual original far .548 source dyad, is
+\[
+ \boxed{.5478\le\rho\le .548,\qquad
+        .0968\le\alpha\le .0973,\qquad \omega_{\rm sel}=.00002.}
+\]
+The numerical margins are explicit.
+* \(H_0\) exponent \(\le .09604<.0968\). The cleared contact numerator exponent \(\le .29064<.5478\), and \(H\) exponent \(\le .19334<.5478\).
+* The new distinct-all exponent (16), including \(10\omega_{\rm sel}\), is at most \(1.5(.0973)+.548-.75+7/128+.0002=-.0011625\). No near-half-only inequality or spectral improvement has been assumed.
+* For the distinct-first/equal-second bank use \(E_{\rm dist}-\alpha/2\), at most \(.0973+1.5(.548)-1+7/128=-.0260125\) before overhead. The repeated-first spectral bound is smaller still.
+* Exact-repeat exponent including \(10\omega_{\rm sel}\) is at most \(.548-.5-.0968/2+.0002=-.0002\). This fixes the formerly incompatible diagonal condition with a strict margin.
+* Both-equal nonzero Weil ratio exponent at most \(1.75(.548)+.25(.0973)-1+.00002+.0002=-.016455\); repeated-first j=0, contact, center and exceptional margins are larger.
+* The q/P parameter length is at least \(X^{.3547+o(1)}\), still ample for the actual source t positive approximation-gap upper in R26, with the same nested choices.
+
+Thus for the original fixed far source \(p\asymp X^{.548}\), including the indicated neighboring dyads, the actual centered literal residual prime comparison on \([.0968,.0973]\) has a power-saving arithmetic estimate. The ordinary rank-one log principal is \(\log(973/968)P_0+o(P_0)>(10/1941)P_0>.00515P_0\). Its corresponding genuine q giant angles are [.9027,.9032] up to the central radial endpoint shifts. In particular this is a true hard-.08, rank-one, signed **far-source deficit deletion** at the .548 dyad, and not merely the small-floor positive giant lower of R26.
+
+For an independently smaller fixed source selector cap \(\omega_{\rm sel}=.000005\), allowed by the same nested source approximation, the inequalities have a wider strict residual window \([.0964,.0979]\) uniformly for \(.5478\le\rho\le.548\). Here the exact-repeat exponent including selectors is at most \(.548-.5-.0964/2+.00005=-.00015\), and the distinct-all spectral exponent at most \(1.5(.0979)+.548-.75+7/128+.00005=-.0004125\). The contact H0 scale bound is \(.09601<.0964\); all other bounds retain strictly greater margins. Hence this more stringent selector choice gives the actual priced rank-one log coefficient \(\log(979/964)>30/1943>.0154\) prime units on that band. We keep the first, original-.00002-cap result separately.
+
+The improved fiber bound is specific to the four distinct literal primes in one actual residual-scale box. It does not automatically extend to higher-rank composite residuals, arbitrary combined residual scales, the entire high giant interval, or a fixed-dyad Goldbach prime-pair lower. Neither is an extension of the small-selector positive approximation to large selector levels claimed. No general Goldbach proof is asserted.
