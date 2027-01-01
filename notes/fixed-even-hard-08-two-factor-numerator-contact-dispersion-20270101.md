@@ -153,3 +153,20 @@ As in the preceding .539 note, this prices an admissible hard **component** in a
 ## Scope
 
 The extension specifically needs the first modulus group to be rank at most two and to have a prime factor larger than the short Poisson numerator scale on every label; (1) ensures both. This is used in the exact unit contact inclusion-exclusion and in the rational numerator-count argument. It does not price arbitrary moduli or arbitrary joint weights. Strong Goldbach remains unproved.
+
+
+## A narrower .5454 mixed-frequency slab on the same floor
+
+The strict region above also gives an actual further narrow slab
+\[
+ s=q+r\in[.545398,.545402],\qquad
+ r\in[.363478,.363482],\qquad m\in[.363498,.363502],
+ \quad q=s-r,\quad Y=.08 .
+\]
+Here \(q\in[.181916,.181924]\), \(m-r\ge .000016\), \(\delta_H\le .090828\), \(q-2\delta_H\ge .00026\). Direct endpoint substitution gives \(F_1\le-.0000305\), \(F_2\le-.00002075\). All other inequalities (1) hold with strict margins as well. Thus the same actual hard-floor fixed-target component comparison reaches .545402 at its upper endpoint. As with any such very narrow fixed slab, choose the power losses much smaller than its margins.
+
+There is an intrinsic angular ceiling for these two mixed-frequency bounds: \(r<m\) implies
+\[
+ F_1>(m+3s-2)/8,\qquad F_2>s-m/8-1/2 .
+\]
+Both must be negative, so necessarily \(8s-4<m<2-3s\), hence \(s<6/11=.5454545\ldots\). This is the same numerical ceiling as the [direct far-slab bound](fixed-even-far-source-.5451-strict-direct-dispersion-20270101.md), attained through a different short-factor geometry. Neither proof has a parameter-only extrapolation beyond it; it is not a universal barrier to other methods.
