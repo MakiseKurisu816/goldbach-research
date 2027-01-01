@@ -1,0 +1,1 @@
+{"N": "3873772015544683526295756388579622696688175362515224954", "prime_certificates_verified": 99, "cycle_length": 9, "mu_C": [1, -1, 1, 1, 1, -1, 1, 1, -1], "mu_n": [-1, 1, -1, -1, -1, 1, -1, -1, 1], "mu_m": [1, -1, -1, -1, 1, -1, -1, 1, -1], "failed_edges": [3, 4, 7], "positive_positive": [], "negative_negative": [3, 4, 7], "all_flags_verified": true}
