@@ -147,3 +147,30 @@ To turn (2) into a prime-pair statement continue to require and use the genuinel
 * In the conic AP estimate use the actual rank K of §4. The resulting lattice indices, number of lattice terms and fixed coordinate/decay losses are fixed powers of r,z^K. In the little-o tradeoff these are all subpower. In (3) the cap z^{O(K)} costs N^{O(CK0κ²)+o(1)}, arbitrarily small by κ. Only the fixed geometric progression range used in the application is needed: for Y≥N^.49 and moduli d≤Y^(2/3−.05), the per-modulus complete-conic Poisson error O(τ(d)√d) times these factors sums with a fixed positive power margin. Pick κ small enough to preserve that margin under (3). The principal local probabilities and prime-to-d lattice restrictions are unchanged, and the actual Bonferroni factorial tail beats exp(−4H) (or exp(−4H_*)). The omitted prime-to-d local factor above z differs from one by O(L/z), paid exponentially by the class-number lower and C. The resulting weighted maximal AP discrepancy O(Y exp(−2H)) is relative to εY/L^A for every fixed A. Formula (5) supplies its genuine mean.
 
 The same three all-rank contamination cases in §3 of the conic paper consequently have bounds O_W(ε² M)+o(εM): the θ upper for the unique inert prime q≤N^.45, the true rough-conic AP upper sieve for q>N^.45 and full split product t≤N^.55 (moduli te≤N^.59), and the marked least split prime ℓ≤sqrt N on the positive composite opposite a negative prime (Y=N/ℓ≥sqrt N). Their needed rare reciprocal sum is O(ε) by §2; all geometric power errors and exponential sieve tails are relative by the preceding audit. Both orientations are included. Thus, subject to those separately proved geometric inputs, the nonnegative difference between the calibrated genuine pair score and actual prime-pair count is o(εM), proving the desired restricted relative prime-pair conclusion in (1) and (3). This remains an aligned odd exceptional result only.
+
+
+## 6. Less padding in the relative error: the polynomial-strength near-power-conductor window
+
+The preceding padding H≥(log L)^2 simplifies the factorial-tail asymptotic but is not necessary. A further sufficient tradeoff (still for b=ε→0) is
+
+    D=max(log(3r),B_0 log L), H=log(1/ε)+B_0 log L,
+    D=o(L),   D H/log(2+H/log L)=o(L),
+    H=o(L^(3/5)/(log L)^(1/5)),
+
+for a sufficiently large fixed B_0 and C in log z=C D. More generally choose H dominating log(1/ε)+B_0 log L and adjust its fixed margin; the worst-relative class-number lower is not needed if a better explicit lower on ε is assumed.
+
+Indeed use K≈K0 H/log(2+H/log L). Write R=H/log L≥B_0. Since the small-prime harmonic is at most C_1 log L, choose K0 so large that
+
+    log(K/(e C_1 log L)) ≥ (1/2)log(2+R)
+
+uniformly for R≥B_0 (for large R, log(R/log(2+R))~log R; the bounded remaining range is covered by K0). Then the factorial bound is at most exp(−cK0H), as required for all physical, reciprocal and proxy truncations. The cap K log z is subpower by the displayed tradeoff.
+
+For the smooth tail use ρ=.1 log(2+H/log L)/log z. Its shifted Euler log cost is O((2+H/log L)^.1 log L)=O(H); the Rankin gain ρ L/H tends to infinity by the cap tradeoff. A fixed constant loss in this gain permits the logarithmic moment. The stronger classical Mertens error covers H as before. The rare signed correction, the exact centered shift argument and the conic/theta principal constants have no dependence on the previous larger padding. All other exponential-relative errors beat ε M upon choosing B_0,K0,C sufficiently large.
+
+This also yields a useful fixed-margin special case, larger than the worst-relative conductor window (3). For every fixed A>0, suppose ε→0 but ε≥L^(−A). Then there exists κ_A>0 such that the whole aligned odd relative score and geometric comparison proofs extend to
+
+    log r ≤ κ_A L/log L.                                        (8)
+
+To check fixed power losses take D_* = κ_A L/log L, H_*=(A+B_0)log L, and z=exp(CD_*). The factorial K is O_A(log L); K log z=O_A(CK0 κ_A L) is an arbitrarily small fixed power cap after choosing κ_A sufficiently small. The smooth Rankin exponent is an arbitrarily large fixed multiple of log L as κ_A decreases, whereas the Euler log cost is O_A(log L); this pays all required relative errors. The Vinogradov–Korobov Mertens tail is more than sufficient. The actual prime-measure error O(ΔD_*) is o(ε) since D_*/L→0.
+
+In addition to the BC and conic progression fixed margins already checked, the presieved theta rank Kθ=C_B log L now opens auxiliary levels z^{O(Kθ)} of a tiny fixed exponent rather than subpower. Its cited proof gives fixed polynomial losses in those levels and in the transformed binary lattice coefficients/counts; choosing κ_A smaller preserves the fixed power margin of the q≤N^.45 weighted sum and hence its relative precision for ε≥L^(-A). Thus (8) is a legitimate prime-pair conclusion **subject to the same separate theta/genus/conic inputs** on the aligned odd branch. It does not treat conductors equal to a fixed positive power of N, a non-exceptional target, or a different local alignment without its own comparison proof.
