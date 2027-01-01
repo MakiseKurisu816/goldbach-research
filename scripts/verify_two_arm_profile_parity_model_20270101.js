@@ -52,3 +52,48 @@ assert.equal(max.d,285311670611n);
 let p11=5000n*v11,d11=1000n**10n;
 assert(p11<d11);
 console.log("k11 max ratio",fmt(max.n,max.d),"prime shift",fmt(p11*p11,d11*d11),"Walsh shift",fmt(121n*p11*p11,d11*d11));
+
+// Conditional giant-residual model: fixed short angle .12, residual T=.88.
+for(let j=0;j<=4;j++) for(let short=0;short<=1;short++){
+ if(j===0 && short===0 || j===4 && short===1)continue;
+ let lo=Math.max(j*215,880-(4-j)*225)+120*short;
+ let hi=Math.min(j*225,880-(4-j)*215)+120*short;
+ assert(lo<=hi);
+ assert(10*hi<4865 || 10*lo>5135);
+ assert(10*hi<5251 || lo>533);
+ assert(10*lo>818 && hi<918);
+}
+let v4=BigInt(880-4*215)**3n-4n*BigInt(880-4*215-10)**3n;
+assert.equal(v4,4000n);
+for(let j=1;j<=4;j++){
+ let n=15n*fact(j)*stirling(4,j)*10n**BigInt(4-j)*880n**BigInt(j);
+ let d=1000n**4n*BigInt(j)**BigInt(j);
+ assert(n<=d);
+}
+let p4=15n*v4,d4=1000n**3n;
+assert.equal(p4*1000000n,60n*d4);
+assert.equal(16n*p4*p4*10000000000n,576n*d4*d4);
+console.log("k4 residual parity shift",fmt(16n*p4*p4,d4*d4));
+
+// Both robust whole-profile models avoid the additional late-R26 group/high intervals.
+function verifyExpanded(k,a,b){
+ for(let j=1;j<k;j++){
+  let lo=Math.max(j*a,1000-(k-j)*b),hi=Math.min(j*b,1000-(k-j)*a);
+  assert(10*hi<5335 || lo>544);
+  assert(hi<872 || lo>919);
+ }
+}
+verifyExpanded(3,202,402);
+verifyAngles(7,140,145,855);verifyExpanded(7,140,145);
+let v7=volumeNumerator(7,140,145);assert.equal(v7,4718750n);
+let max7={n:0n,d:1n,j:0};
+for(let j=1;j<=7;j++){
+ let n=100n*fact(j)*stirling(7,j)*5n**BigInt(7-j);
+ let d=1000n**BigInt(7-j)*BigInt(j)**BigInt(j);
+ assert(n<=d);
+ if(n*max7.d>max7.n*d)max7={n,d,j};
+}
+assert.equal(max7.j,7);assert.equal(max7.n,504000n);assert.equal(max7.d,823543n);
+let p7=100n*v7,d7=1000n**6n;
+assert(p7<d7);
+console.log("k7 max ratio",fmt(max7.n,max7.d),"prime shift",fmt(p7*p7,d7*d7),"Walsh shift",fmt(49n*p7*p7,d7*d7));
