@@ -6,6 +6,8 @@
 
 ## 2027-01-01
 
+- **Round 26 — Two genuine signed giant-deficit bands removed.** [Full round, proofs and exact verifiers](progress-pages/2027-01-01.md#twenty-sixth-continuation-round). Literal giant q=.5251–.533 by fixed-numerator Irving dispersion; rank-one m=.081–.128 by Hecke extraction (upper hard giant band .872–.919). On near-half hard-.08 middle remaining .533–.872; middle lower >1.509, prime upper <2.374+ε. Nuclear-norm joint modulus masks and compatible hard-floor low ranks; no general proof.
+
 - **Round 25 — Genuine complete-profile extension, reciprocal fourth energy and improved normalized bounds.** [Full round, proofs and exact verifiers](progress-pages/2027-01-01.md#twenty-fifth-continuation-round). Middle lower >1.415, prime upper <2.469+ε on the same normalized near-half source; expanded actual profile band .502–.5135; composite-quarter energy and broad far marked giant intersection. No general proof.
 
 - **Round 24 — Actual complete-profile comparison and canonical almost-full normalized .596 split moments.** [Full round / proofs / exact verifiers](progress-pages/2027-01-01.md#twenty-fourth-continuation-round). New combined model barriers; actual far prime upper <3.985; composite-quarter q-vdC and rank-one spectral bank deletions. Generic signed correlation remains open.
