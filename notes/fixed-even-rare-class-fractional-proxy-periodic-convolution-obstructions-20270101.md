@@ -80,3 +80,29 @@ This is a limited exact representability result. It does not rule out growing su
 ## 4. Remaining actual analytic target
 
 A successful use of the rare construction would have to prove an actual sign-sensitive positive-proxy distribution in numerical progressions, retaining the nonlocal completely multiplicative f(n) rather than a residue-class proxy, and compute its finite central-scale fractional harmonic with suitable relative error. Alternatively it would need a new arithmetic comparison that bypasses that AP and calculates the relevant joint residue-plus-factor-pattern signal. The rare prime marginal and the nonnegative score alone are exact but insufficient. Nothing here proves a strict ordinary fixed-target Goldbach lower.
+
+
+## 5. Finite-rank interpolation is an exact restricted exception to §3
+
+The all-profile requirement in the Vandermonde obstruction is essential. There is a genuine finite-rank realization; it does not recreate the previous AP theorem.
+
+Let \(Z(s)=\prod_{\chi\in X}L(s,\chi)\) and \(A_j\) be the coefficients of \(Z(s)^j\), including \(A_0=1_{n=1}\). On squarefree unramified n with k_n factors, the value is \((Cj)^{k_n}\) when all factors are rare and zero otherwise, because the first-prime coefficient is exactly \(j\sum_{\chi\in X}\chi(p)=Cj1_H(p)\). For an integer bound K≥1 define the ordinary univariate Lagrange weights
+\[
+ \ell_j(t)=\prod_{0\le i\le K,\ i\ne j}\frac{t-i}{j-i},
+ \qquad j=0,\ldots,K.
+\]
+Their exact polynomial interpolation identity is \(\sum_j\ell_j(t)j^k=t^k\) for every integer \(0\le k\le K\), including k=0. Taking t=2/C gives the actual identity
+\[
+ \lambda_f(n)=\sum_{j=0}^K\ell_j(2/C)A_j(n)
+ \quad\text{for all squarefree unramified }n\text{ with }\omega(n)\le K .
+\tag{4}
+\]
+This is valid on a fixed literal positive-power rough floor with its implied finite rank bound. It also gives the exact normalized score after convolution with Λ on squarefree rows with rank≤K+1, since each actual prime removal reduces rank by one. No ordinary angular model enters.
+
+However, (4) is a finite linear combination of high-order (up to CK) periodic Dirichlet-character convolutions, not the two-variable completed hyperbola used for \(1*\chi\). Its coefficients alternate, and positivity is an identity only on the stipulated actual rank-bounded carrier. Neither their level-two-thirds distribution in reduced numerical moduli nor restoration through the native subpower floor is furnished by this interpolation. If one could establish the required comparisons for these finite convolution families with the actual rank/rough filters and the normalized prime-score identity, this would be a new arithmetic path. The all-rank impossibility in §3 therefore must not be interpreted as an impossibility of this finite-rank direction.
+
+Finally a different tempting shortcut is to use the *periodic* function \(f_{\rm per}(n)=2\,1_H(n\bmod r)-1\) itself instead of its completely multiplicative prime extension. This does allow a periodic character expansion, but loses the required nonnegative proxy. On squarefree n with k_n prime factors, the subset products in G/H≅(F₂)^k form the image of a binary linear map of rank R, where R is the rank of the prime coset columns. Exactly \(2^{k_n-R}\) subsets have product in H. Thus
+\[
+ (1*f_{\rm per})(n)=2^{k_n}(2^{1-R}-1),
+\]
+which is negative for R≥2. In particular even the squarefree rough carrier contains such negative divisor scores. When R≥3 the normalized convolution score with Λ is also strictly negative, since deleting one column reduces rank by at most one and every residual proxy in the Λ sum is then negative. This periodic replacement is infeasible for the positive comparison mechanism.
