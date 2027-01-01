@@ -1,5 +1,7 @@
 # R50 exact rank-five angular reduction
 
+**R50 later addendum.** The structural/angular conclusions below are retained. The exact union statements and obstructions below refer to the R48/R49 charts only. The [new singleton-prime individual-density chart](fixed-even-grh-root-singleton-prime-moving-Lemma17-density-20270101.md) strengthens this union, and covers the former rank-five example (.09,.10,.26,.27,.28). See the new chart for the remaining strict angular obstructions and improved medium-extraction target, and the [updated joint high-giant prices](fixed-even-grh-root-rank-four-five-singleton-high-giant-prices-20270101.md) for the tightened projected domains.
+
 January 1, 2027. Scope same R49 compact parity-mask-free GRH D/O branch, actual target-unit squarefree source n, primes >N^(1/12), nongiant source (all prime factors <sqrt n), actual receiver all modulus shapes. R49 retained Lem17 sparse-tuple sharpen and R48 charts already independently audited. Result: entire rank-five source outside one exact three-heavy angular region deleted; inside it all existing charts equivalent to a single optimal grouping. No Goldbach proof or unconditional reserve change.
 
 ## 1. Safe singleton chart κ≤5/24
