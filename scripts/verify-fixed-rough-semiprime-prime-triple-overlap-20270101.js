@@ -78,3 +78,21 @@ if(margin3[0]!==92576461510662517024947n ||
 if(ir(459n,359n)[0]<=lg(359n,100n)[1] || eg[1]>=ir(1782n,1000n)[0])
  throw Error("Ideal-carrier obstruction check failed");
 console.log("Certified ideal A marginal maximum < 0.497");
+
+const coef3=mul(f1,scl(eg,106n,1000n));
+let layerLo=0n;
+for(let t=107n;t<=160n;t++){
+ const lost=mul(coef3,lg(t*(1000n-106n),106n*(1000n-t)));
+ const mr=dec(margin3,lost);
+ if(mr[0]>0)layerLo+=mr[0]/1000n;
+}
+const extraWLo=mul(scl([layerLo,layerLo],2n),mul(z,z))[0];
+const wholeWLo=weighted3[0]+extraWLo;
+console.log("layer integral lower",String(layerLo));
+console.log("extra weighted overlap lower",String(extraWLo));
+console.log("whole weighted overlap lower",String(wholeWLo));
+console.log("layer-cake crude debit upper",String(naiveWeighted[1]-wholeWLo));
+if(layerLo!==2407535347731677075502n ||
+ extraWLo!==135091424455505784326984n ||
+ wholeWLo!==685723556706746102090124n)
+ throw Error("Directed layer-cake receipt changed");
