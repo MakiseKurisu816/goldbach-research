@@ -6,6 +6,8 @@
 
 ## 2027-01-01
 
+- **Round 27 — Actual signed middle narrowed to two residual classes.** [Full round, proofs and exact verifiers](progress-pages/2027-01-01.md#twenty-seventh-continuation-round). Frequency-averaged fixed-target CRT prices q through .598; mean-Hecke short prime through .147; genuine grouped long coefficient transfers to every anchored full profile. All residual ranks ≥3 paid on near-half hard-.08 ledger; remaining rank-one q .598–.853 and rank-two q .598–.706 with both residual primes >.147. Original normalized middle lower >1.575, prime upper <2.308+ε. Actual composite split-modulus .545 and far source .548 supported sectors; no general proof.
+
 - **Round 26 — Two genuine signed giant-deficit bands removed.** [Full round, proofs and exact verifiers](progress-pages/2027-01-01.md#twenty-sixth-continuation-round). Literal giant q=.5251–.533 by fixed-numerator Irving dispersion; rank-one m=.081–.128 by Hecke extraction (upper hard giant band .872–.919). On near-half hard-.08 middle remaining .533–.872; middle lower >1.509, prime upper <2.374+ε. Nuclear-norm joint modulus masks and compatible hard-floor low ranks; no general proof.
 
 - **Round 25 — Genuine complete-profile extension, reciprocal fourth energy and improved normalized bounds.** [Full round, proofs and exact verifiers](progress-pages/2027-01-01.md#twenty-fifth-continuation-round). Middle lower >1.415, prime upper <2.469+ε on the same normalized near-half source; expanded actual profile band .502–.5135; composite-quarter energy and broad far marked giant intersection. No general proof.
