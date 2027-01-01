@@ -64,5 +64,6 @@ for(let i=lo;i<=198;i++)for(let j=i;j<=198;j++){let z=id(i,j),a=2n*low[z],b=cros
 let total=constTotal+added;
 const fp=2125973931872601970n;
 if(!conditional){assert.equal(constTotal,926679012306454560n);assert.equal(added,11191727518558430n);assert.equal(chosen.length,432);assert.equal(total,937870739825012990n);assert.equal(fp-total,1188103192047588980n);}
+if(conditional){assert.equal(constTotal,939957660304763924n);assert.equal(added,9031307226349119n);assert.equal(chosen.length,364);assert.equal(total,948988967531113043n);assert.equal(fp-total,1176984964341488927n);}
 if(process.argv.includes("--print-pairs"))console.log(JSON.stringify(chosen));
 console.log(JSON.stringify({constTotal:String(constTotal),added:String(added),chosen:chosen.length,Wlower:String(total),FplusUpper:String(fp),primeUpper:String(fp-total),den:String(S)}));
