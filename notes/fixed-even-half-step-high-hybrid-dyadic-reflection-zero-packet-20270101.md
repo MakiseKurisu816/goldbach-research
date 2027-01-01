@@ -185,3 +185,35 @@ Finally the interior-height result of §4 transfers to B_2 with its genuine froz
 again maximal at r=.84. This is a genuine additional composite high-hybrid packet deletion.
 
 The full rank-two receiver is NOT deleted: its lower/mixed zero packets, outer heights and other conductors remain. There is no result for rank-three/four from this argument, and no favorable estimate of the original signed complement from these paired-packet omissions alone.
+
+
+## 6. Common high-hybrid zero bands on the whole finite-rank receiver
+
+Rank three/four also admit genuine free-prime packets, with a smaller free exponent. Price the rank-three sharp wall first. Its score is B_3=w R_3(c+2T_bal), with T_bal all three literal primes <sqrt m; B_4=cw R_4. Smooth the rank-three half-angle walls over angular width eta_N=L^−6. The changed actual rows have |log_N p−log_N(m/p)|≤O(eta_N) for some marked prime. Fix the other labels with product P=m/p; p lies within relative width O(eta_N L) of P, and has upper endpoint ≤N/P on the central support. Ordinary prime interval PNT (all p≥N^v) bounds their count O((N/P)eta_N) uniformly, since the endpoint error O((N/P)exp(−c sqrt L)) is smaller than this log-short width. Sum the other reciprocal prime labels, of bounded harmonic mass, to obtain O(N eta_N) actual collar rows. Their bounded error array has collective reflected energy O(N² eta_N), and Cauchy against A's O(N²/L) gives O(N sqrt(eta_N/L))=o(M), even on any chosen subset of χ,b. This genuinely prices the sharp wall before smoothing.
+
+Choose for k=3,4 a fixed smooth nondecreasing angular selector a_k(y), equal to one at y≥1/k−.004 and zero at y≤1/k−.01. For the k ordered prime labels assign free-label weight a_k(log_N p_i)/Σ_j a_k(log_N p_j); these sum to one and the denominator is ≥1 on the central radial support for large N. Freeze the other k−1 actual prime labels as a numerical tuple, with product P, and divide their ordering multiplicity by (k−1)!. The free label is >N^ν, where ν=.323 for k=3 and ν=.239 for k=4, so its rough floor is automatic and P≤N^(1−ν)<q. This is an exact ordered-label partition and does not replace the other literal primes by an independent distribution.
+
+Put X=N/P. The free-prime packet has the same formula as §5 with η(P)/P, actual frozen tuple sum, and radial amplitude containing the smooth normalized largest-label weight, original B_k coefficient (rank-three collar already paid), and L/log(Xx). Its fixed-order derivatives are bounded by fixed log powers, uniformly on the compact support; only the L^−6 angle smoothing introduces growing derivatives. Other label values are genuinely fixed. All required conversion steps have strict power margins:
+
+* Repeated labels and target-prime contacts cost O(N^(1−v)+sqrt N) rows. The free-prime power conversion adds support O(Σ_{P≤N^(1−ν)} L sqrt(N/P))=O(N^(1−ν/2)L), with bounded tuple multiplicity. At any given integer there are also boundedly many such representations: at most k distinct prime-power labels, with k−1 fixed single-prime slots. Weighted correction values are bounded. Thus physical collective array error energy O(N^(2−min(v,ν/2))L^C) is below N² by a fixed power.
+* Omitted smooth high-height Mellin tails are arbitrarily power-small after summing true frozen reciprocal products, since H=N^.1601 and K≈N^.16; fixed log derivative losses are absorbed by the H/K power gap.
+* Trivial-zero transforms per frozen tuple have arbitrary inverse-|b| decay, up to fixed log powers, and the zero list depends only on primitive character parity. Combine equal P (bounded tuple multiplicity), and use P<q and ordinary multiplicative orthogonality over χ modulo q to bound their collective squared energy by O(q N^(1−ν)L^C), again power-small.
+
+The full rank 3/4 contact therefore has the same genuine packet representation in the high conductor slab with o(M) error. Reflection matrix orthogonality is unchanged. Collective Bessel per frozen tuple then Minkowski over their bounded reciprocal total gives
+
+    (Σ_b |B_{k,b,η}^{I}|²)^1/2
+         ≪ (N/L)L^C (Σ_{ρ of η in I} N^(−2ν(1−β)))^1/2.
+
+The radial stationary phase computation of §4 also transfers for every frozen tuple, uniformly up to fixed log powers; its factor (N/P)^(iγ') is constant in radial x. Sum the true tuple harmonic masses absolutely. Thus choosing the worst ν=.239 covers all four actual ranks of the ORIGINAL B simultaneously:
+
+* Full offsets: source and receiver free-prime zero bands both β≥.86 yield o(M) paired-packet mass on the same d angles .75–.84 and s_0≤.02. With Jutila exponent 2.001, the worst exponent at r=.84 is
+      .14[(2.001)(1.0001)−1]+.14[(2.001)(1.0001)−.239]−.41
+        = −.023123972.
+  It increases with r and has strict uniform slack. This is a true whole-finite-rank high-high spectral component, even inside the surviving high hybrid.
+* Interior heights ≤N^.15 with maximum ≥N^.13: opposite-sign or other nonstationary pairs give o(M) across all receiver ranks, by arbitrary integration by parts with only polylog amplitude losses.
+* Same-sign stationary interior heights both [N^.13,N^.15], r∈[.80,.84], A β≥.9 and receiver free β≥.8: worst exponent
+      .1[(2.001)(.99)−1]+.2[(2.001)(.99)−.239]−.41−.065
+       = −.028503.
+  The .065 gain is the actual radial second-derivative integral. Whole-offset Poisson and the power-small low-hybrid overlap remain valid.
+
+These common spectral pieces concern the actual full finite-rank B, not merely its prime or semiprime layers. No sign of the remaining lower/mixed zero bands, outer heights, other target/conductor slabs or generic high-grid complement is asserted. In particular the direct .209890 signed tariff still lacks the required full upper.
