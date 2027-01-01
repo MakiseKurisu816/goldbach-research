@@ -1,0 +1,24 @@
+# R49: actual fixed-target multi-mark angular tube pricing
+
+GPT and ZL — January 1, 2027. Same actual compact D/O carrier as the conditional root analysis. This is a physical upper bound used before taking strict-chart limits, not a signed lower estimate.
+
+
+
+This is a positive estimate for the same pure squarefree D/O compact receiver after exact signed d grouping; no hypothetical independence of residue marginals. Generalizes R44 elementary rank12 fixed-u sieve proof.
+
+Fix r (e.g. r=3) actual distinct source primes p_i in fixed positive-power intervals I_i=[N^{a_i},N^{b_i}], all above rough threshold R=N^(1/12−o), and assume sum b_i ≤.5−δ for fixed δ>0. Let D=∏p_i. Work with any actual source n-only mask requiring existence of such labels, possibly also a receiver macro profile mask fixed by exact u,b macro information and independent of the small d-divisor selection. Do not insert arbitrary d-dependent masks. Let W be the compact dyadic log scale H≤W≤O(H log log log N), Y=e^W. Split each actual m=u d with u Y-rough, d using only actual P≤Y small labels dividing v=b/u. Before grouping remove actual b whose P-small radical exceeds N^ε, with ε>0 fixed small relative δ, by true reciprocal Rankin tail:
+ count ≤N∑_{d>N^ε,P-smooth sf}1/d ≤N exp(−ε log N/W)W^C.
+Actual divisor moments pay all fixed powers of logs and source/receiver weights; tail o(M).
+
+At fixed actual u perform exact Fourier subset sum ∏_{p|v,p≤Y}(1−e(−ξ log p/W)). On positive upper side use Rankin shell h_q=q^{ρ/W}|1−e(−ξ log q/W)|, h_q≪min(1,|ξ|log q/W), ∑_{q≤Y}h_q/q≪1+log(1+|ξ|). Random low-h zero exclusions and high-h positive expansion over actual e|v, e≤N^ε, as R44. Then count true source rows marked by D|n=N−u v. Since target-unit n,b, (D,uN)=1; e uses only primes ≤Y while D's marks have fixed positive angles. Write v=e y, y≡N/(u e) mod D, y=y0+D j, n/D=A−u e j with A=(N−u e y0)/D integer. The central j interval length O(N/(u e D)) can be enlarged to positive length comparable, ≥N^{δ−ε−o} since actual active u≤sqrt N exp(O(W)). True n/D rough, so avoid its root at odd primes q≤Z=N^ζ with ζ>0 small; at q|u e root absent since (ue,N)=1. Extra randomly selected low-h constraints q|y have distinct root from n/D as q∤u e D N. Same parity progression and singular compensation as R44. Choose ε,ζ, sieve divisor exponent γ small with expected log Selberg divisor ≤3ζ log N<γ log N and ε+2γ<δ; then CRT errors e-summed O(N^{ε+2γ+o}) absorbed by the main RHS at maximal u,D. Uniform Selberg bound and high-h Euler expansion give
+ Σ_{v central, n rough, D|n} ∏_{q|v,q≤Y}h_q ≪ S(N)N/[φ(u) D log N W] (1+|ξ|)^B.
+All actual restrictions dropped only for positive upper bound after grouping. Constants depend on fixed δ,r,ρ and rough cutoff, not widths b_i−a_i or numeric D. In particular no loss from summing labels: uniform pointwise bound already has 1/D, and error absorbed before summation.
+
+Sum over genuine distinct unordered marks (or ordered marks as positive overcount). Reciprocal sum ≤∏_i Σ_{p∈I_i}1/p. Geometric u shell and Fourier bound O(H) identical to R44. Full compact D/O true correlation on this source mask has
+ limsup |S(mask)|/M ≪_{δ,r} ∏_i log(b_i/a_i),
+if a_i,b_i fixed positive. Interpret zero width by actual shrinking seam limit, not exact finite p absence. The proof only uses actual arithmetic support, no independent source count assumption. If receiver macro profile also imposes known u-shell harmonic savings, those multiply this bound, because estimate valid fixed u; no extra sign on remaining masks.
+
+For the strict rank7 collar |x_i−1/7|<η, η≤.005, select any three actual prime factors. Conversion log_n→log_N contributes o(1) to endpoints uniformly central; all three marked product upper exponent ≤3(1/7+.005)=.443572<.444. Use fixed δ=.05, e-cut ε=.005, Z=N^.001 and Selberg cutoff exponent γ=.01; expected log≤.003 log N, summed errors exponent .025<δ. Mertens reciprocal sum gives O(η^3) with uniform constants. Thus actual compact correlation of this entire rank7 collar is O(η^3 M), and the fixed G0 weight330 multiplies it. This does not eliminate a fixed-width collar and no constant is optimized to infer sign. It is a rigorous cubic angular tube price, stronger than single marked seam upper estimate. No claim all rank7 residual lies in this collar.
+
+
+For two marked angles whose sum is bounded away from one half, a closeness tube of width \(\epsilon\) can be split into \(O(1/\epsilon)\) intervals of width \(O(\epsilon)\) for the first angle; the second lies in an enlarged interval of the same width. The same fixed-u multi-mark bound gives \(O(\epsilon^2 M)\) per rectangle and hence total \(O(\epsilon M)\). This uses a positive majorant after the genuine signed small-divisor grouping and counts actual distinct prime labels. It is independent of whether the two labels occur in different source groups. The result permits strict group-imbalance seam removal in the retained-congruence chart.
