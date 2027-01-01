@@ -6,10 +6,12 @@ const pos=x=>x>0n?x:0n;
 function C(n,k){let c=1n;for(let i=1;i<=k;i++)c=c*BigInt(n-i+1)/BigInt(i);return c}
 function Nu(l,L,H){if(l===1)return H<a||L>b?0n:1n;let z=0n;for(let j=0;j<=l;j++){let q=pos((j%2?L:H)-BigInt(l)*a-BigInt(j)*d)**BigInt(l-1);z+=(j%2?-1n:1n)*C(l,j)*q}return pos(z)}
 let m2=0n,at=0n;
-for(let i=a;i<=T/2n;i++){let h=i+1n,s=0n;for(let l=1;l<=5;l++)s+=C(6,l)*Nu(l,i,h)*Nu(6-l,T-h,T-i);let v=s*h*(T-h);if(v>m2){m2=v;at=i}}
+for(let i=a;i<T/2n;i++){let h=i+1n,s=0n;for(let l=1;l<=5;l++)s+=C(6,l)*Nu(l,i,h)*Nu(6-l,T-h,T-i);let v=s*h*(T-h);if(v>m2){m2=v;at=i}}
 assert(m2*10000n<258n*T**6n,"rank 2");
 console.log("rank2 max numerator",m2.toString(), "at",at.toString());
-const A=Number((T-6n*a)**5n-6n*(T-5n*a-b)**5n)/Number(120n*T**5n);
+const A_num=(T-6n*a)**5n-6n*(T-5n*a-b)**5n;
+assert(5000n*A_num*100000n>99628n*129n*T**5n,"exact prime uplift");
+const A=Number(A_num)/Number(120n*T**5n);
 const t=5000/129;assert(120*t*A>.99628,"prime uplift");
 assert(720/6**6<129/5000,"rank6");
 let nodes=0,maxU=0n;
