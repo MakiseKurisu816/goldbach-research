@@ -103,3 +103,55 @@ For the principal θ and exceptional θ=χ, half the principal-minus-exceptional
 The surviving exceptional self pair gives exactly the main in Section 2, with the same favourable sign and normalized (H_r=1) because r|N. Now D/r≥N^(δ/2) for large N, so the complete extra squarefree Ramanujan extension differs from its full Euler value by o(𝔖(N)), by the previous first-log-moment bound; this multiplies the actual relative b density, not an ordinary M-scale error. This proves (4).
 
 Only the conditional ultra-close branch r|N, χ odd, b→0 of the genuine fixed-target problem was considered, under the modest r subpower bound stated above. Neither a rare-scale nor an ordinary-scale sign for the surviving generic frequency complement has been proved. No assertion of an unconditional absence of the stipulated exceptional zero follows.
+
+
+## 5. A genuinely power-sized conductor extension on the very-close adverse branch
+
+The preceding sections assumed r subpower. For the still more restrictive zero distance b=(1−β)L≤L^−1, one can allow the larger conductor r≤N^d (for some sufficiently small absolute fixed d>0) while retaining the genuine rare-scale direct lower and favorable phase. This is again a conditional statement about such an odd primitive real exceptional character with r|N, not a claim one exists.
+
+There is an absolute d>0, chosen sufficiently small below all the margins below, such that on any such sequence,
+- the rare-prime weighted BV estimate at the fixed numerical level N^.499 is sufficient on its *relative* b scale;
+- the signed contribution U_{+,\mathrm{pow}} of all actual reduced rational windows up to denominators N^(2d), of smooth width J/N where J=exp(L^(1/4))/b=N^o(1), is \(-C_{\rm par} bM/2+o(bM)\);
+- consequently
+\[
+ \liminf\frac{G_++[P_+,B]-U_{+,\mathrm{pow}}}{bM}
+     \ge .291801478133836848055.                                 \tag{5}
+\]
+This is a remaining signed **lower requirement** under no-G, not a bound of the complementary frequencies from above.
+
+### Relative distribution at .499
+
+Choose d<.0001, later decreasing it. Fix only central interval prefixes (or differences from a fixed central lower endpoint), which suffice for the W-weighted sieve. Consider numerical moduli ≤Q_s=N^.499 coprime to N, hence to r. For the source \(\Lambda(p)(1+\chi(p))/2\) the prime principal is again the exact difference of the main and exceptional measures; on central intervals the prime version has density \((1-x^{\beta-1})/(2\log x)=(b/2)(1+o(1))/L\). It remains to pay the nonprincipal progression remainders and the nonexceptional errors in these two main measures at relative scale.
+
+Sort the nonprincipal characters by the primitive conductor t inducing them. For t>N^d use the weighted primitive first moment of Drappeau–Fiorilli (primary Lemma 2.1 cited in §1). Since (t,r)=1, the twist by χ is primitive of conductor rt, injectively, and hence for this family the absolute bound, with log powers, is
+\[
+ N/N^d+r^2 Q_s\sqrt N+rN^{5/6}.
+\]
+All are power saved if d<.0001. Summing over inducing multiples loses only a log power from \(\sum_{q:t\mid q}1/\phi(q)\ll L^C/\phi(t)\); for the twist use the factor \(\phi(r)\) in changing reciprocal conductor weights. Imprimitive prime-power/target exclusions cost at most O(Q_s L^C) as before. The untwisted large conductors use the same estimate without r. The required lemma applies since rQ_s<√N for this d.
+
+For t≤N^d, use log-free density over primitive conductors up to N^(2d) (including the primitive twists) and height T=N^(5d). The classical cross-conductor Deuring–Heilbronn bound of §4 applies with log conductor-height ≤9dL, so, excluding only the stipulated exceptional zero, all zeros with real part≥1/2 satisfy
+\[
+ (1-\Re\rho)L \ge (c_2/d)\log(c_3/(d b))
+\]
+after adjusting absolute constants. Indeed b≤L^−1 and the hypothesis on the product of the exceptional zero distance and the conductor-height log is satisfied. Log-free density has coefficient at most 23d in the variable (1−Re ρ)L. By taking d sufficiently small the aggregate weight \(\sum_{\chi',\rho\ne\beta} N^{-(1-\Re\rho)}\) over those zeros is \(O(b^K)\) for any one fixed desired K. This conclusion also pays the other zeros of the exceptional character and the zeta factor for the two main measures.
+
+Apply the classical truncated explicit formula to the difference of two central endpoints y,y0 (both ≍N). Each retained zero contributes O(N^Reρ) to that difference, by integrating its density t^(ρ−1) on the central interval rather than dividing blindly by a small ρ. The total contribution of zeros with real part<1/2 is power saved by the ordinary zero count (at most N^(9d+o(1)) in this family). The explicit-formula height error O(N/T poly(L)) summed over at most N^(4d) primitive characters is also power saved, using half-integer endpoints and then harmless endpoint restoration. Thus the unweighted low-conductor sum of maxima on these intervals is O(N b^K)+O(N^(1-c_d) poly(L)), where c_d>0. The twist map is injective and the weights 1/φ(t)≤1, so the same majorizes the low-t weighted sum before the inducing-multiple log loss.
+
+The resulting sum of progression errors is \(O(N b^K L^C)+O_d(N^{1-c_d}L^C)\), with fixed log power C. Any fixed divisor-power weighting needed by a subsequent sieve can be handled by Cauchy and its ordinary divisor-power harmonic trivial estimate, still by choosing K large and then d small **once**. Since b≤L^−1, the first term is o(bN L^−A) for the fixed A required by the sieve, and the second is so by Siegel's bound \(b\gg_\epsilon Lr^{-\epsilon}\), choosing ε smaller than the fixed power margin divided by d. In particular it does not require b to be subpower in √L. Ordinary partial summation removes the prime logs and inserts W with these same relative savings. This proves the promised *central-interval* rare BV estimate (not a claim for arbitrary microscopic prefixes).
+
+Use the same genuine linear lower sieve for the rare prime source with level N^.499, on the exact target-unit rough flag v=.203. Its lower parameter is s=.499/v>2. Higher prime powers and squareful rough receivers are power-small on the relative b scale. The pointwise half-step direct inequality therefore gives
+\[
+ (G_++[P_+,B])/(bM)\ge \tfrac12 c\,(2/.499)\log(.499/v-1)-o(1).
+                                                                    \tag{6}
+\]
+The classical one-dimensional lower-sieve coefficient here uses the **actual available level .499**, not a silently extrapolated half-level.
+
+### Thick general rational windows at the same rare scale
+
+Apply the argument of §4 with D=N^(2d), T=N^(6d), and J=exp(L^(1/4))/b. By Siegel, \(\log(1/b)=o(L)\) uniformly asymptotically on the stipulated family, so J=N^o(1). The enlarged conductor family for source twists lies below N^(4d). Its log-free density coefficient at height T is at most 36d, and the classical repulsion parameter is at most 12dL. Choose d yet smaller if needed to ensure 36d<v/20 and the aggregate repelled zero weight at scale N^v is O(b^8); the preceding proof applies with these constants. The principal zeta main measures are included in the same repulsion argument, not evaluated with an ordinary absolute PNT error on a too small scale.
+
+The near-one cutoff is now \(1-\Re\rho<A\log J/L\), with A a fixed sufficiently large constant, and the same retained-count bound J^(36d A) follows. All derivative/kernel costs are fixed powers of J, still subpower. The density weighted tails are arbitrarily J-small using the gap v−36d and large A as before; fixed height and prime-power errors are power small and therefore dominate these costs and b^−1. The exact actual good-character Sobolev and Gauss coefficient deletion, shifted-grid Poisson including k≠0 harmonics, and literal finite-rank continuous replacement from §4 consequently apply **relative to bM**, even when b is smaller than exp(−√L): J^−B≤b^B and the height errors are smaller than b by Siegel's estimate. The receiver ordinary-density centering is obtained after those relative DH-controlled replacements, so there is no reliance on multiplying a classical exp(−c√L) absolute error by an uncontrolled b^−1.
+
+The rare-source principal and induced χ densities are the same positive half-difference. Every other primitive factor in the source or receiver has summed continuous weight O(b^8), including the nonexceptional zeros of the two main functions. The complete signed coefficient per pair is bounded by C𝔖(N) from the general small-power note. Hence the nonexceptional pairs are o(bM); principal-principal is o(bM) by the exact ordinary centering; mixed exceptional-principal phases vanish as before. The exceptional self phase is favourable and equals −(C_par/2+o(1))bM since r|N and D/r≥N^d, so the complete Ramanujan extension has relative o(1) tail. These are exactly the calculations of §4, with the enlarged conductor, relative truncations and subpower J explicitly accounted for.
+
+Finally the directed atanh lower for c(2/.499)log(296/203) is .208446744970782706999, using the same c lower as before. Combining (6) with the lower C_par=.375156211296890989112 and the negative self term gives (5). The certificate now also prints these two added receipts. This extension only covers the **very-close** b≤L^−1 adverse branch with sufficiently small power conductor; it does not assert every adverse exceptional zero is covered, nor a rare-scale upper for the remaining true frequency complement.
