@@ -49,3 +49,36 @@ Thus every actual HB3 Type II source length is covered by the exact moving-resid
 All prime factors in both examples exceed .05; the actual small part at sigma=.05 is 1. These are disjoint from prior smooth/one-moderate/substantial-small-part/positive-subset-gap criteria at that sigma (the latter cannot hold with S=0). They are nonempty fixed-power factorization classes on the actual hard-.048 floor, not a family of microscopic factors only. No full modulus interval beyond .511 or .532 is implied.
 
 The retained complement outside these two explicitly supported blocks and the earlier deletion families remains signed and includes actual long moduli with other prime profiles and larger total angles. Angular reciprocal mass alone does not produce an absolute Goldbach-scale error estimate there. The original localized cubic progression residual and the true prime-pair lower remain unproved.
+
+
+## 4. Exact staggered three- and four-prime cap covers (no small part)
+
+The common-angle allocation is not essential. Smaller actual ranks are admitted by using a fixed list of different three-group assignments as a_0 varies. In the following tables every decimal for b1,b2,b3 is an exact rational cap; theta=7/32, epsilon=.0001. For each triple define its certified closed source interval by lower endpoint b1+2epsilon and upper endpoint
+```
+min((1−16epsilon−b2−2b3)/2,
+    2−16epsilon−theta*(1+epsilon)−b1−5b2−2b3,
+    (2−16epsilon−b1−(5−2theta)b2−(2+2theta)b3)/(1+2theta)).
+```
+This is precisely the four original moving-residue exponent inequalities with extra strict reserves. The tables give *downward-rounded* upper endpoints where necessary. Their consecutive intervals overlap and their union contains the entire required [4epsilon,1/3+4epsilon]. The O(1/L) change from N to the central source X fits the unused reserves. Actual group cap sums can only be smaller since every original exponent expression is monotone in the three group caps.
+
+**Four genuine prime slots:** prescribe increasing literal prime angles in [c−.001,c] for caps c=(.060,.090,.170,.200). Actual h is in [.516,.520]. Assign to group one and group two the indicated actual slot indices (1-based); group three is the complement.
+
+|group1|group2|b1|b2|b3|certified source interval|
+|---|---|---:|---:|---:|---|
+|empty|4|0|.200|.320|[.0002,.0792]|
+|1|4|.060|.200|.260|[.0602,.1392]|
+|2|4|.090|.200|.230|[.0902,.1692]|
+|1,2|4|.150|.200|.170|[.1502,.2292]|
+|4|3|.200|.170|.150|[.2002,.2642]|
+|2,3|4|.260|.200|.060|[.2602,.3392]|
+
+**Three genuine prime slots:** prescribe increasing literal prime angles in [c−.0001,c] for caps c=(.0973,.1926,.2203). Actual h lies in [.5099,.5102].
+
+|group1|group2|b1|b2|b3|certified source interval|
+|---|---|---:|---:|---:|---|
+|empty|3|0|.2203|.2899|[.0002,.098328]|
+|1|3|.0973|.2203|.1926|[.0975,.195628]|
+|2|3|.1926|.2203|.0973|[.1928,.290928]|
+|1,2|3|.2899|.2203|0|[.2901,.388228]|
+
+All actual prime slots have angles >.05. No small part, no repeated slot or model factor appears. These two banks are disjoint from each other and from the earlier seven/eight-prime blocks, and from smooth/A/B/C at sigma=.05. For each given HB source dyad choose any certified interval containing its a_0 and apply its deterministic slot assignment. Group sequences are still one-bounded: reconstruct the sorted prime list in each designated group, check their original individual angle boxes, and separate the across-group comparisons exactly as in the earlier moderate-prime addendum. Some assignments are nonconsecutive, which is explicitly allowed by that reconstruction. Therefore the same prime-source HB3, moving-residue Lichtman estimate and radial summation prove the actual signed discrepancy cancellation for these two further banks. They extend the support to true **three- and four-prime long moduli**, not the entire angular rank or a total interval at that rank. The signed complement still has no Goldbach-scale bound.
