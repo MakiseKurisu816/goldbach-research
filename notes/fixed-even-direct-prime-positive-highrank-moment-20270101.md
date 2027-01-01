@@ -56,3 +56,12 @@ It would therefore suffice for a positive **selected-source prime-output lower**
 This is an upper bound on genuine high-rank hard output profiles, not a demand to prove all signed convolutions separately. The calibrated ordinary weighted expectation is about 1.125 P0; for instance a uniform simultaneous upper factor 1.85 times the ordinary expectation would suffice, since 1.85*1.135784<2.102. No such factor is established here. In particular a naive independent upper sieve or substituting the ordinary principal for actual high-rank profiles would be circular. The new all-anchored law applies to profiles with a factor **at most** .147, so cannot be reused to price these wholly hard-.147 ranks.
 
 Earlier selected-moment observations on the .08 carrier can genuinely be transferred to .147 by subtracting their actual anchored full profiles in [.08,.147], using the new R28 complete-profile law (bounded fixed-complexity selected words). That gives valid additional linear constraints for the one-sided high-rank target above; a refitted exact inequality, or new high-rank arithmetic (e.g. four-smooth dispersion), is still needed. Even a positive selected-source prime-output lower would only address this selected source and not isolate the original source prime in the full strong Goldbach problem. No general proof is claimed.
+
+
+## 4. Exact rank-only information limitation (independent audit)
+
+The newly priced T1,T2,T3 rank moments alone do not imply the positive prime-output lower. Start with the ordinary nonnegative rank masses (1,I2,I3,I4,I5,I6). Add the signed rank perturbation
+
+    (-1, 5/3, -25/36, 0, 1/36, 0).
+
+Its dot product with each of the three rank-moment vectors (1,...,1), (0,1,3,7,15,31), and (0,0,2,12,50,180) is exactly zero. The augmented ordinary [integer verifier](../scripts/verify_direct_prime_highrank_principal_20270101.js) gives I2 in [1.753761746762060951,1.762908805461901852] and I3 in [.898939265270894134,.908646155568964837]. In particular I3>25/36, so all perturbed rank masses remain nonnegative, and prime mass is exactly zero. This preserves the three exact priced rank moments (including F_plus) but is solely a rank-mass model: it does not assert preservation of the actual angular selected-divisor or complete-profile observations, or construct a counterexample of integers. Those extra genuine observations, or new arithmetic, are essential for the intended positive lower. The verifier checks the perturbation exactly at integer scale 36.
