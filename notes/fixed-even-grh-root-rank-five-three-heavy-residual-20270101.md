@@ -49,3 +49,18 @@ Rational strict obstruction (.09,.10,.26,.27,.28) gives optimum (.26,.27,.47), s
 Nongiant rank-four sorted a≤b≤c≤d with a+b<.25 has b<1/6 (a>1/12). Choose κ=b, groups a+c<.5 by complement ordering (half seam R45), d<.5. Thin gap |d−a−c|<η: switch singleton to a, groups b+c,d; b+c=(1+b)/2−a+O(η)<.5 after floor a≤1/12+ε removal and η≪ε. If b−a≥2η new gap≥η, else a,b true near-equality tube. Therefore all rank4 nongiant J2(<.25) rows deleted. This does NOT isolate J2 rank5 signed identity because actual giant ranks previously only removed algebraically from endpoint, not individually negligible. In fact giant-compatible correction for selected pair P is C2(k−2)−2(# nonempty extra subsets Q with P∪Q short). For residual rank5 P={a,b}, C2(3)=6 and every singleton heavy makes p+heavy<.5 (complement heavy pair>.5), no larger subset short, correction zero. More generally every split of 3 heavy into 2 nonempty groups has one heavy-pair>.5; corresponding small-divisor Type I subtraction cancels it exactly as on giant. No new compensation sign. Truly missing step is marked A+3-free distribution or improved true medium extraction, e.g. extraction to 1/8 would delete all this residual because a<1/8.
 
 All conclusions conditional ordinary Dirichlet GRH, actual signed compact D/O root. No claim rank5 residual is zero, full rank4 eliminated, or strong Goldbach.
+## 5. Exact two-dimensional rational residual and c>.24
+
+In the three-heavy region, optimal κ=c, ell=d, m=1−c−d, s=c+d, t=c+d−.5. All range/lower/diagonal tests automatic as §3; equal R49 margin E≥(5/2+7/64)(4/9)−3/4−21/128>0. The R48 primary first upper test is
+  160c+64d<57.
+Second upper test 73c+39d<32 follows from first, using c>1/6: substitution d<(57−160c)/64 gives 73c+39d<2223/64−(49/2)c<32. R48 alternate adds θt to first, so subsumed (primary lower norm automatic). Old R49 original distinct test is 348c+142d<121, which implies R48 primary first since coefficients ratios ≥348/160 and 121/(348/160)<57.
+Sparse D>0 iff BOTH
+  10180c+2594d<3247,
+  220c+14d<57.
+Indeed baseline D0=3/4−2c−d/2−θ/2. λ1=(49/2496)(2c+d−1/2)>0 and λ2=(θ−1/2)c+(θ/2−1/2)d+1/4−θ/4. Clearing denominators in D0−λ1>0, D0−λ2>0 gives precisely those tests; λ1 positive makes D0>0 redundant. Thus exact published-method union on residual three-heavy profiles is
+  (160c+64d<57) OR ((10180c+2594d<3247) AND (220c+14d<57)).
+No arbitrary test or numerical enumeration needed. Genuine remaining closed angular complement is simultaneous failure of first and at least one latter; strict interior provides open method obstruction, equality seams can remain in complement (no additional price assumed).
+
+Furthermore d≤(H−c)/2<(5/6−c)/2, so m=1−c−d>7/12−c/2. Sparse D improves κ↓, m↑. If c≤.24=6/25, evaluate worst κ=6/25, m=139/300, t=11/300, n0=83/300. Baseline D0=236/19200. λ1=4067/748800 and λ2=229/19200, latter larger. Thus D≥7/19200>0, all other tests strict. **Surviving genuine rank-five source necessarily c>.24**, hence all 3 heavy primes have exponent>.24, two small primes sum<.25 and min<.125. This sharper bound does not require a new analytic estimate.
+
+As an optional explicitly stronger-than-GRH hypothesis: if the same audited uniform spectral estimates held with θ<(sqrt(7)−2)/6≈.107625 (rather than established 7/32), then entire three-heavy region would be cleared by sparse chart: κ=c<5/18, m>4/9, t≤1/18 at worst pair, n0=1/3, λ2=θ/6−1/36<0 for θ<1/6. Worst D=1/18−θ/2−θ²/[6(1+θ)]>0 exactly for 12θ²+8θ−1<0. Equal and lower tests positive. This is merely a quantitative stronger spectral target, NOT ordinary Dirichlet GRH progress or a claim that such an exponent is established.
