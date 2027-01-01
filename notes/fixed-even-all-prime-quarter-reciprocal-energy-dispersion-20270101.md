@@ -100,3 +100,40 @@ Both factors are positive integers (the reciprocal of each \(q_3,q_4\) is strict
  \sum_{a,q_2}E(aq_2)\ll (MQ^3+Q^4)N^{o(1)}.
 \]
 The preceding fourth-moment and Hölder proof gives the same signed power-saving exponent \(.5625m+.9375q+.4375r-.5\le-.0008625\) on the rectangle. This is therefore an actual split-modulus comparison with a squarefree hard-rough composite short variable and a squarefree hard-rough composite \(Q\)-factor, with the specified genuine short SW centering and separated modulus weights. It is not a bound for arbitrary nonseparated modulus masks or an unrestricted fixed-target Type IV estimate.
+
+
+## Strict asymmetric region, including an exact-quarter short-variable angle
+
+The energy average does not require \(Q\le M\). Retaining both terms is important when \(Q>M\). In the hard-rough composite-factor setting above put \(k=1-m\) and \(s=N^Y\), where \(Y\) is a fixed positive lower bound on the prime-factor angles of \(t\) and \(q\) (the example uses \(Y=.08\)). Define
+\[
+ \delta_H=2q+r-k,\quad
+ E_1=\tfrac9{16}m+\tfrac{15}{16}q+\tfrac7{16}r-\tfrac12,\quad
+ E_2=\tfrac12 m+q+\tfrac7{16}r-\tfrac12 .
+\]
+One conservative sufficient open angular region for the same comparison is
+\[
+ \begin{gathered}
+ q,m>Y,\quad r>0,\quad 0<m-r<Y,\quad q+r<k,\\
+ 0<\delta_H<Y/2,\qquad \delta_H<m/2,\qquad E_1<0,\quad E_2<0 .
+ \end{gathered}
+\]
+As above, impose actual target units, short-coefficient SW/BDH, and separated modulus coefficients on genuine central boxes. All inequalities have fixed strict slack before taking the asymptotic parameter to infinity. The region may be further enlarged by paying the second contact bank relatively, rather than by the direct estimate used here.
+
+Here are the easy-bank margins for this region. The centered variance and equal/shared-\(q\) raw bank save by \(R/M<1\) (with arbitrary-log saving from SW). The J2/J3 shared or restored-contact main estimates save \(s^{-1}\) in normalized variance. J2 endpoint error gives \(QR/K<1\), and J3 endpoint error \(1/K\). Cross \(q_2/t\) contact gives normalized variance \(Q^2R/(Ks)=N^{\delta_H-Y}\); the raw count \(O(Q^2M^2/s\,N^{o(1)})\) holds even for \(M<Q\), since the shared prime is at most \(2\min(M,Q)\) so both dyadic counts are \(O(M/p),O(Q/p)\). In the diagonal \(t=t'\) bank completion gives \(Q^2R/(K\sqrt M)=N^{\delta_H-m/2}<1\). The Poisson frequencies have \(H=N^{\delta_H+o(1)}<s\), the difference multiplier has \(|L_0|\ll M/R<s\), and any nontrivial gcd of two distinct short variables would exceed \(s\), contradicting \(g\ll M/R\). Thus all the exact reciprocal-phase units and injectivity hold.
+
+The energy estimate now has two separate terms:
+\[
+ \sum_{a,q_2}(DE(D))^{1/4}
+ \ll (M^{5/4}Q^{7/4}+MQ^2)N^{o(1)}.
+\]
+The second Cauchy square is at most
+\[
+ H^2 R^{-1/4}(M^{17/4}Q^{15/4}+M^4Q^4)N^{o(1)}.
+\]
+Following Poisson cancellation of \(H\) and the first Cauchy normalization gives signed error \(O((N^{E_1}+N^{E_2})N^{o(1)})\) relative to \(N\). The explicit second-Cauchy contact square \(H^2M^4Q^4/s\) gives the additional normalized error \(O((Q^2R/(K\sqrt{s}))^{1/2}N^{o(1)})\), power-small because \(\delta_H<Y/2\). The estimates thus do not rely on replacing the second energy term by the first.
+
+For instance \(m=.25,\ q=.2501,\ r=.2499,\ Y=.08\) satisfies the strict region: \(\delta_H=.0001\), \(m-r=.0001\), and
+\[
+ E_1=-.015575,\qquad E_2=-.01556875 .
+\]
+This legitimately includes a short variable at exact quarter angle if the separated modulus factors are slightly asymmetric. It does **not** include the three equal angles \(q=r=m=.25\), where both the first variance margin and the positive-frequency condition lose their strict slack. No unrestricted Type IV theorem or arbitrary nonseparated modulation follows.
