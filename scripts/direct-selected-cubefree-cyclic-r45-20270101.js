@@ -1,0 +1,46 @@
+"use strict";
+const S=10n**24n,Q=3n*10n**6n,F=8n*10n**6n,G=7498959n;
+const cd=(n,d)=>(n+d-1n)/d;
+function assert(x,msg){if(!x)throw Error(msg);}
+function lt(a,b,c,d){assert(a*d<b*c,"rational failed: "+a+"/"+b+"<"+c+"/"+d);}
+function test(m,c,k,sNum,sDen,coNum,coDen,hi){m=BigInt(m);k=BigInt(k);let r=m*Q-k*c;
+assert(r>=0n && r<c,"k mismatch");
+let s=BigInt(sNum),sd=BigInt(sDen),co=BigInt(coNum),cod=BigInt(coDen),h=BigInt(hi);
+let num=(c*c*s*s+r*r*sd*sd)*cod+2n*c*s*r*co*sd;
+let den=m*m*Q*Q*sd*sd*cod;
+lt(num,den,h*h,1000000n);
+}
+// Directed Machin identity pi=16 atan(1/5)-4 atan(1/239).
+function add([n,d],[a,b]){return [n*b+a*d,d*b];}
+function mul([n,d],a){return [n*a,d];}
+function atanSeries(q,K){let z=[0n,1n];for(let k=0n;k<K;k++)z=add(z,[k%2n?-1n:1n,(2n*k+1n)*q**(2n*k+1n)]);return z;}
+let lo=add(mul(atanSeries(5n,8n),16n),mul(atanSeries(239n,3n),-4n));
+let hi=add(mul(atanSeries(5n,9n),16n),mul(atanSeries(239n,2n),-4n));
+lt(31415n,10000n,lo[0],lo[1]);lt(hi[0],hi[1],31416n,10000n);
+// Exact sqrt and conservative cosine endpoints.
+// Cyclic quotient caps F=8/3, G=2.499653.
+test(3,F,1,1,1,-1,2,839);test(3,G,1,1,1,-1,2,764);
+test(4,F,1,1,1,0,1,746);test(4,G,1,1,1,0,1,729);
+lt(5n,1n,224n**2n,10000n);
+test(5,F,1,1,1,31,100,811);
+// S_2=2 cos(pi/5)=(1+sqrt5)/2<1.619; third root cos(3pi/5) negative, omit.
+lt(5n,1n,2238n**2n,1000000n);
+test(5,G,2,1619,1000,0,1,810);
+lt(3n,1n,17321n**2n,10000n**2n);
+test(6,F,2,17321,10000,0,1,779);test(6,G,2,17321,10000,0,1,741);
+let n=31415n,d=70000n;lt(2n*(24n*d**4n-12n*n*n*d*d+n**4n),24n*d**4n,1803n,1000n);
+n=94245n;lt(40320n*d**8n-20160n*n*n*d**6n+1680n*n**4n*d**4n-56n*n**6n*d*d+n**8n,40320n*d**8n,23n,100n);
+test(7,F,2,1803,1000,23,100,777);test(7,G,2,1803,1000,23,100,763);
+// F sin(3pi/8)=4sqrt(2+sqrt2)/3<2.464.
+lt(2n,1n,141422n**2n,100000n**2n);
+lt(16n*(200000n+141422n),9n*100000n,2464n**2n,1000000n);
+// G sin(pi/G)<.953G.
+lt(31416n*Q,10000n*G,1257n,1000n);
+n=1257n;d=1000n;lt(120n*n*d**4n-20n*n**3n*d*d+n**5n,120n*d**5n,953n,1000n);
+lt(3061n**2n,1000000n,16n*(200000n-141422n),100000n);
+lt(2464n*Q+953n*G,2n*3061n*Q,792n,1000n);
+function expHi(n,d){let z=S,p=1n,q=1n;for(let k=1n;k<=30n;k++){p*=n;q*=d*k;z+=S*p/q;}return cd(S*S,z);}
+function rec(theta,coef){let t=BigInt(theta);let e=expHi(44n*(100000n-486n*t),10000n*t);return cd(e*BigInt(coef),1000n);}
+let out=[[99,802],[99,811],[100,738],[100,792]].map(([t,c])=>[t,c,rec(t,c).toString()]);let expected=[[99,802,"79923039342006542562281"],[99,811,"80819931304697389049887"],[100,738,"76887539217708487837270"],[100,792,"82513456721443255239998"]];
+if(JSON.stringify(out)!==JSON.stringify(expected))throw Error("receipt mismatch");
+for(let r of out)console.log(r.join("\t"));
