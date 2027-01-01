@@ -72,3 +72,11 @@ Consequently X²≤(2 c²/d²)(Δ_H+Y²), and V_H:=X²+Y²=Σχ≠1||sχ||²≤(
   E_- ≤ 51/29−[d²/(2c²+d²)] V_H
       = 51/29−(121/3321) V_H.
 Check the last simplification: d/c=11/40, d²/(2c²+d²)=(121/1600)/(2+121/1600)=121/3321. This bound can beat the single-colour gain if there are sufficiently many genuine nonzero colour moments; it is never assumed they occur or are independent. The group is fixed finite (or bounded size with subsequential stabilization), no unbounded family claim, no multiplication of weak measures, no .405 transfer of auxiliary packets. For m=2 the preceding sharper 121/1600 bound is preferable. Positive moment information still must come from actual primes; no uniform physical reserve increase is claimed.
+
+## 5. More general actual-family conductor criterion; not blanket high-cubefull coverage
+
+The sufficient condition P_3(N)≤N^(1/30−ε) is convenient but not necessary. Let q run over the actual primitive nonprincipal products of the auxiliary orbit representatives and all H/B twists appearing in the colour Gram. If every such q either satisfies q≤N^(.825−ε) (ordinary k=3 Burgess) or, with whole cubefull block q_p=N^{ρ+o(1)} and cubefree q_c=N^{τ+o(1)}, satisfies ρ+τ/4≤.275−ε, the preceding proof works uniformly, choosing one sufficiently large fixed k in the second case (τ≤1+o(1)). For q_c=1 use complete-period cancellation. Thus arbitrary high-cubefull N may still qualify for a particular actual finite family; no claim that all qualify. The no-loss auxiliary wrap for B-twist orbit choice and all original tapered energies is exact.
+
+Optional exact improvement to the simple rational subgroup coefficient: set α=d/c=11/40. The inequality √Δ_H≥max(α X−Y,0) implies Y²+Δ_H≥λ(X²+Y²), where
+  λ=(2+α²−√(4+α⁴))/2.
+If Y<αX use the minimum eigenvalue of the real symmetric 2×2 matrix with entries (α²,−α;−α,2). If Y≥αX, use Y²≥α²(X²+Y²)/(1+α²), which is larger than λ (e.g. the Rayleigh quotient at Y=αX). This is an exact algebraic coefficient (≈.0371) exceeding 121/3321; rational bound retained for simple verification.
