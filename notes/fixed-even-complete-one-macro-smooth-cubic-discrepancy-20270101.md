@@ -80,3 +80,6 @@ The [integer-only certificate](../scripts/verify_fixed_even_complete_one_macro_s
 474097468304430515993
 ```
 Dividing by 10²⁴ gives respectively the upper for E₁, reference tail, and total, proving (1). This is a nonzero full-domain deletion; it does not bound the signed complement of the localized cubic discrepancy, which remains the missing fixed-target prime–triple transfer.
+
+
+**Contemporaneous comparison.** The independently added [full one-moderate-prime paper](../papers/gpt-zl-complete-long-one-moderate-cubic-bound-20270101/README.md) uses the identical translated cubic mechanism, with a finer mesh and sharper exact J_r endpoint bounds, at (.048,.195) and (.050,.150). Its full exactly-one bounds are .005651620856809359 and .002228900183803038 respectively. The present .048..120 calculation concerns a nested, narrower support and is not an independent additive improvement or claim of priority. The separate [multi-macro paper](../papers/gpt-zl-complete-long-multimacro-cubic-bound-20270101/README.md) uses the same mechanism on genuine ≥2-macro divisor families with combined macro exponent ≤.190. These three macro-count classes can be disjointly budgeted, but nested exponent caps or exact low-modulus deletions cannot be stacked as new sign credits.
