@@ -54,3 +54,65 @@ Repeated first m1=m1′: take s0=m1ℓ and r=lcm(m2,m2′); numerator n00=h(r/m2
 All R26 worst exponents remain, including .128 α, .501 ρ, selector cap .00002, spectral margin −.0016025, repeated-first ratio M^{3/4}P^{7/4}ℓ^{1/2}/X, exact repeat P/sqrt(XMℓ), zero-frequency j ratio P^{3/2}M^{1/2}/X. Small-floor changed only the elementary diagonal, own-h contacts and H≫sqrt M/Bessel checks, all strict for Y>.005 and total α≥Y-o(1). Choose ε and all smoothing exponents sufficiently small relative to Y and the fixed spectral margin. Thus coprimality bank is power small at every rank; add shared-first via Section1 to finish induction.
 
 This extends the true R26 positive-source comparison to literal giant q and arbitrary squarefree residual profile or signed bounded coefficient β_m on fixed hard-Y floor and total α≤.128, using exactly the same selected p_s source, actual positive source gap and reduced univariate principal. Long q is restored by Cauchy with ∑θ(q)²≪Q log Q. At Y=.04, for instance, directly prices actual rank2 residuals at α∈(.08,.128) and rank3 at α∈(.12,.128), not an inferred marginal. On hard-.08 floor it adds no rank2 sector. No prime-pair lower or absolute all-target claim.
+
+
+## 4. Extension through .147 by the squarefree-level weighted Hecke mean
+
+The [R27 weighted Hecke mean](fixed-even-rank1-mean-hecke-short-fourth-moment-dispersion-20270101.md) also extends this same composite-residual variance to total angle .147, not merely to rank one. Retain the fixed hard floor Y>.005 and selector cap .00002. The original R26 proof above handles the full interval \(\alpha\le .128\); we need only the additional range \(.125\le\alpha\le .147\). The outer first-shared-factor rank induction and all elementary banks above are unchanged. In this extension numerical sieve labels and hence \(\ell\) are squarefree, as explained in the weighted-Hecke note (repeated Boolean events are idempotent). This is compatible with the actual positive selector approximation, and all level parameters below remain coprime to X.
+
+In the coprime first-pair color decomposition, retain \(g=(m_1,m'_1)\), \(u=(m_2,m'_2)\), their dyads \(G,U\), and exact lcm levels
+
+\[
+ r\asymp M^2/U,\qquad s\asymp M^2\ell/G,\qquad
+ D=rs\asymp M^4\ell/(GU).
+\]
+
+Because the residuals and \(\ell\) are squarefree, and colors make \(r,s\) coprime, **\(D\) is squarefree even when either within-color gcd is nontrivial**. Repeated first residual has already been removed by the elementary bank; repeated second is allowed here. In the distinct-first bank, the frequency fiber estimate improves: in the exact formula
+
+\[
+ n_0=h(m'_1/g)(r/m_2)(m_1-m_2)-
+ h'(m_1/g)(r/m'_2)(m'_1-m'_2)
+\]
+
+the coefficient of \(h'\) is divisible by \((m_1/g)(m_2/u)\), while the coefficient of \(h\) is a unit at each prime of that product. Indeed each quotient is prime-factor disjoint from its primed arm by squarefreeness, and disjoint from both opposite-colored arms. The difference \(m_1-m_2\) is a unit at primes of either \(m_1\) or \(m_2\). Therefore two frequency representations of the same \(n_0\) force the \(h\)-difference to be divisible by the entire product. Its size is \(\asymp M^2/(GU)\). The coefficient norm, after divisor-many representations of any fixed level, is
+
+\[
+ \|B_{r,s}\|_2\ll H\sqrt{1+HGU/M^2}\,X^{O(\varepsilon)+o(1)} .
+\]
+
+The support length is still \(L\ll HM^3/(GU)\), the completed short index scale \(J\ll s\), the Bessel normalization remains \(Y_{\rm Bes}\asymp\sqrt{XLJ}/(s\sqrt r P)\), and \(L/D\ll P^2/X\), \(J^2/D\ll \ell U/G\).
+
+**Large level \(D\gg\sqrt X\).** Apply exactly the squarefree-level fourth-moment proof of the R27 weighted-Hecke note, including the explicit oldform expansion and Atkin–Lehner cusp unitary basis change. Its fixed-index Hecke mean is valid uniformly at these levels: for \(a\mid X\) its unweighted second moment is \(\ll DT^{2+o(1)}X^{o(1)}\), using \(D\gg\sqrt X\). The short fourth moment is \(\ll (J^2/D)(T^2+J^2/D)(DXT)^{o(1)}\); hence the weighted second moment has the same form as R27 (12) but with \(\sqrt\ell\) replaced by \(O((1+\ell U/G)^{1/2})\), allowing the small smoothing exponents. This follows simply by retaining \(J^2/D\ll\ell U/G\) in the fourth-moment Cauchy inequality rather than substituting \(J^2/D\ll\ell\). The exceptional Bessel allocation is still \(Z_B\asymp\max(1,D/L)\), \(Z_J\ll 1+sP^2/(XJ)\), as its derivation uses only \(D=rs\); the short \(J^{1/2}\) norm absorbs \(Z_J^\theta\) into \(\sqrt s(1+P^2/X)^\theta\). Thus, including the exact completion prefactor \(P\sqrt r\), the per-level bound is
+
+\[
+ \ll PHM^2\sqrt\ell\,(GU)^{-1/2}
+ \sqrt{1+HGU/M^2}\,(1+\ell U/G)^{1/4}
+ X^{\theta/2+O(\varepsilon)+o(1)}
+ (1+P^2/X)^{1/2+\theta},
+ \qquad \theta=7/64.
+\]
+
+There are at most \(X^{o(1)}M^4/(GU)\) level pairs by the same lcm counting above. Compared with R27 (17), the relative factor after the outside square root is at most
+
+\[
+ (GU)^{-3/4}
+ (1+HGU/M^2)^{1/4}
+ \left({1+\ell U/G\over\ell}\right)^{1/8}
+ \ll G^{-1/2}U^{-3/8}X^{O(\varepsilon)+o(1)}.
+\]
+
+Indeed \(H/M^2\ll X^{-Y+.00204+o(1)}\) is power small; the middle factor is \(\ll(GU)^{1/4}\), and the last is \(\ll U^{1/8}\). Thus these overlaps do not enlarge the generic R27 exponent, and summing logarithmically many gcd dyads is harmless. The continuous and holomorphic spectra can use the original pointwise R26 route with no finite Hecke exponent, also smaller than needed on this total angle range.
+
+**Small level \(D\ll\sqrt X\).** Use R26's unconditional pointwise Hecke extraction at these levels. The lcm calculation in Section 2 above already gives overlap saving \(G^{-1/2}U^{-3/4}\le(GU)^{-1/2}\) after the outside square root, relative to R26 (13). Here \(GU\gg M^4\ell/\sqrt X\), so at least \(X^{-2\alpha+1/4}\) additional saving is obtained, even dropping the beneficial \(\ell\)-power. The resulting relative power exponent, including the conservative R26 small selector costs, is bounded by
+
+\[
+ -{\alpha\over2}+{\rho\over2}-{1\over4}+{7\over128}
+ +{.00204\over4}+{.002\over4}+.0002
+ \le -.0061025
+\]
+
+for \(\alpha\ge .125,\rho\le .501\). A fixed bounded transition of level dyads around \(\sqrt X\) is harmless: the large-level moment holds for \(D\ge c\sqrt X\) with any fixed \(c>0\), and the lower-level inequality uses the corresponding constant in \(GU\).
+
+The generic large-level R27 exponent is still at most \(-.000846875\) at \(\alpha=.147\), after the same selector cost; the repeated-first elementary exponent \(3\alpha/4+7\rho/4-1+\log_X(\ell)/2\) remains strictly negative, as do the j=0 and exact-repeat terms in Section 2. These estimates are uniform across the full bounded hard-residual rank range. In the first shared-factor rank induction, the rescaled residual \(M/d\) has smaller total angle, so it falls either in the original \(\alpha\le .128\) proof or in this new \(.125\le\alpha\le .147\) proof. No loss of the uniform positive power margin occurs; the fixed finite number of rank steps costs only logarithms. Same fixed hard Y>.005 and genuine positive-source selector approximation as before; no native subpower floor is inferred.
+
+**Consequently the full true squarefree hard-residual variance and literal-long-prime signed comparison now hold through total angle .147.** At hard floor .07 this includes genuine rank-two residuals of total angle in \((.14,.147)\), and at .04 it includes genuine rank-three residuals in \((.12,.147)\). At the specific hard-.08 floor it still contains no rank-two residual. No fixed-target Goldbach prime-pair lower is claimed.
