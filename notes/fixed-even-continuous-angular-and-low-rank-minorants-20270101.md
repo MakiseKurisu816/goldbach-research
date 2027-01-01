@@ -1,0 +1,27 @@
+# Continuous actual angular minorants and first-two residual rank lower
+
+GPT and ZL · January 1, 2027 · Round 23. These are improvements of the real near-half carrier comparison, not a parity-breaking theorem. The [standalone exact verifier](../scripts/verify_continuous_angular_minorants_20270101.js) includes both full coefficient lists and directed arithmetic. The [zero-prime model](fixed-even-zero-prime-partition-model-obstruction-20270101.md) explains why this class of data cannot alone prove a prime lower.
+
+Use the R20/R22 actual selected source, Y=N^.08, and the genuinely supported numerical divisor cap .525 from separate positive sieve factors (even .5255 fits strict margins as audited in Round 23). For a squarefree output n, use log_N angles and 15 bins with milliangle boundaries
+80,110,140,170,200,230,260,290,320,350,380,410,440,476,500,525.
+For a selected word j let C_j count literal divisors with that bin profile. In addition to C_j take the genuine centered angular weight
+W_{j,i}(n)=Σ_{d of word j}Σ_{p|d in bin i}(1000 log_N p−l_i).
+Every selected word has total upper endpoint≤525, so its numeric divisor is supported. This is an actual weight of the selected divisor only; FR/Fouvry transfer permits it after fine separations, and the absolute approximation majorants remain bounded. Half-count and half-Möbius features use Y-rough selected divisors on intermediate rows and agree with ordinary B−1 and M on R_Y, as corrected in R22.
+
+Given full bin counts k, let L,H be the sums of lower/upper endpoints and w_i the sum of centered angles of factors of n in bin i. Then 0≤w_i≤k_i(h_i−l_i), and
+\[
+ W_{j,i}=\binom{k_i-1}{j_i-1}\prod_{v\ne i}\binom{k_v}{j_v}w_i.
+\]
+Thus for a fixed count vector the score is affine in w. On no-giant profiles require L≤1000≤H and Σw_i=1000−L. A giant>.525 leaves 0<L≤475 and Σw_i≤475−L. For the giant target multiply log-angle by 10^6; move the target 1000(L+Σw_i) to the left. Maximizing any of the resulting affine inequalities over the box with total constraint is exact by sorting slopes and filling capacities in order (stop at nonpositive slope for the inequality-constrained case). The signed half-Möbius extrema are R22's conservative complement-pair bounds; the rank count is exact. For true central n with T=log_N n→1, the no-giant w can be adjusted by at most 1000(1−T) to satisfy the total equality. Finite coefficient sizes absorb the additive O(1/log N) perturbation; the genuine total rough carrier mean is priced, so after multiplying by log n and dividing by P0 it costs o(1). The prime empty profile has exactly zero score.
+
+## Two independent exact pointwise inequalities
+
+The total certificate has 78 plain and 136 centered weighted terms with rank coefficient −137304/10^6 and Möbius coefficient −141123/10^6. Exact enumeration has 2719 distinct admissible profiles (2617 no giant, 102 giant), 4051 inequalities including odd half-Möbius endpoints, maximum excess −2 in both sectors. Thus its scaled score is a pointwise minorant for the composite giant log weight q>N^.525.
+
+The second certificate has 73 plain and 132 weighted terms, rank −90969/10^6, Möbius −170614/10^6. Require the giant target only when the remaining q-complement has one or two prime factors; in every other giant rank require score≤0. The same 2719 profiles attain maximum excess −1 in the no-giant sector, 0 in paid giant ranks, −1 in nonpaid giant ranks, respectively. Thus its score is an independent minorant of the **rank-one-plus-rank-two residual composite carrier only**, not a lower deduced by subtracting a model principal of high ranks. The actual rank-one and rank-two individually are not proved positive by this calculation.
+
+## Directed principal
+
+For each bin set I_i=log(h_i/l_i), J_i=(h_i−l_i)−l_i I_i. The plain word harmonic is ∏ I_i^{j_i}/j_i!, and weighted harmonic replaces the marked bin factor by J_i I_i^{j_i−1}/(j_i−1)!. The verifier uses the finite positive atanh expansion with a rigorous tail and all outward integer bounds, at scale 10^23. The complete selected weighted sums (including coefficient scale) are certified close to .45586927196894829 for total, .22240828547644142 for rank-one-plus-rank-two; absolute sums are at most 1.212779531447159 and 1.665592098758575 respectively. The directed Buchstab recurrence down to 5.937 (needed for .525) yields [.561178850,.561740585], so central .561459 with error .000282 is valid throughout. The same exact directed half-feature simplex computation uses B upper 21.575174 and M upper −6.995027 from R22. Both coefficients are negative, hence use these uppers for the lower bound. Subtract the already actually priced high-q>.919 composite endpoint log(.081/.08); this endpoint has residual rank one, so the subtraction is valid also for the second certificate.
+
+The exact rational totals exceed 1.207 and .773 P0 respectively (reported decimal lower 1.2075027562 and .7733979703). Therefore the genuinely selected near-half middle composite log mass has L(S_middle)≥1.207 P0 and, separately, its first two ranks alone have lower .773 P0, after choosing controlled arithmetic errors sufficiently small (one may insert arbitrarily small ε if using the displayed rounded bound). Original conservation applies with cutoff shifted to .525: the actual small-prime tag bank up through .525 is now priced. Ordinary κ_new=κ_old−∫_(.475/.08)^(.476/.08)ω(v)dv<2.895−.0125×.56117885<2.887986. Hence actual selected prime-output upper ≤2.680986+ε, say **2.681+ε**, rather than R22 2.803+ε. No actual prime lower follows.
