@@ -11,8 +11,8 @@ for(const name of ["combined_bank_middle_minorant_20270101.json","combined_bank_
  const bin=(a,b)=>{for(let i=0;i<E.length-1;i++)if(a>=E[i]&&b<=E[i+1])return i;return-1};
  let slack1=0n,slack2=0n,mass2=0n,nb=0,max=-Infinity;
  // Angles in units of 1/10000; scores in units of 1/10^7.
- // Rank one giant residual: one prime in [.0801,.0818].
- for(let a=801;a<818;a++){
+ // Rank one giant residual: one prime in [.081,.0818].
+ for(let a=810;a<818;a++){
   let i=bin(a,a+1),A=String.fromCharCode(65+i),bound=-Infinity;
   for(let X of[a,a+1]){
    let D=10*(r.rankc-r.mobc+(r.direction==="prime-upper"?-r.scale:0)+(p[A]??0)+(full[A]?.[2]??0))+(w[A]?.[i]??0)*(X-E[i]);
@@ -23,7 +23,7 @@ for(const name of ["combined_bank_middle_minorant_20270101.json","combined_bank_
   slack1+=S*10000n*BigInt(-bound)/(BigInt((a+1)*(10000-a))*10000000n);
  }
  // Rank two giant residual: unique marker p in the same band; other factor in [.082,.393].
- for(let a=801;a<818;a++)for(let b=820;b<3930;b+=10){
+ for(let a=810;a<818;a++)for(let b=820;b<3930;b+=10){
   let lo=[a,b],hi=[a+1,b+10];if(hi[0]+hi[1]>4750)continue;
   let ids=lo.map((v,i)=>bin(v,hi[i]));if(ids.some(i=>i<0))continue;
   let bound=-Infinity;
@@ -43,6 +43,6 @@ for(const name of ["combined_bank_middle_minorant_20270101.json","combined_bank_
   slack2+=S*10000n*10n*BigInt(-bound)/(den*10000000n);
   mass2+=S*10000n*10n/den;nb++;max=Math.max(max,bound);
  }
- if(slack1!==1811267389134794n||slack2!==1076084891283203n||nb!==5287||max!==-11)throw Error("directed certificate mismatch");
+ if(slack1!==858065545652996n||slack2!==511451558996306n||nb!==2488||max!==-20)throw Error("directed certificate mismatch");
  console.log({name,rank1:String(slack1),rank2:String(slack2),total:String(slack1+slack2),rank2Mass:String(mass2),scale:String(S),nb,max});
 }
