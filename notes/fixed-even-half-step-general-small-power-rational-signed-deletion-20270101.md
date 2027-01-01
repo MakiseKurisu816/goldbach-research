@@ -150,3 +150,8 @@ Here J ψ̂ is an approximate identity, with integral ψ(0)=1; w is one on the r
 For sign bookkeeping, the truncated m sum is positive: split its factors supported on target primes (all positive) from the remaining primes, for which |c_p|/(p−1)^2=(p−1)^−2. The latter partial sums include 1 and their total other absolute mass is at most exp(Σ_{n≥2}(2n−2)^−2)−1<1. In particular the sign of K_{r,D} is that of c_r(N) unless zero. This does not allow a uniform claim that the exceptional self term is nonpositive; for example odd χ with r dividing N is the adverse case.
 
 The only conclusions concern weighted windows around arbitrary general reduced rational denominators up to a small fixed power of N, plus sparse character-pair contact at the larger .05 power. They cannot be read as a signed upper on the generic surviving high-grid frequencies. No lower for G follows without controlling that complement.
+
+
+## 8. Exact near-conjugacy of the surviving .05-power pairs
+
+The nonzero k=0 Gauss phase at l forces a further structural condition. Let s be the primitive conductor of the product character chi1 chi2 modulo l. At p^k||l, if the product has conductor p^j with j>0, its phase requires v_p(N)=k−j. If j=0 it imposes no additional product conductor. Thus s divides l/gcd(l,N). Combined with the condition in (A), which implies l/gcd(l,N)<L^(2B0), every surviving product character has primitive conductor <L^(2B0). In particular when l divides N, the surviving pairs are exactly conjugate as characters modulo l, while in general they are conjugate up to a character of polylogarithmically small conductor. This is a true conductor restriction on the remaining signed arithmetic, not a favorable sign for those pairs.
