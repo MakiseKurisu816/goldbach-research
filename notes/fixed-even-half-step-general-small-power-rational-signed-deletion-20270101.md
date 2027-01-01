@@ -155,3 +155,20 @@ The only conclusions concern weighted windows around arbitrary general reduced r
 ## 8. Exact near-conjugacy of the surviving .05-power pairs
 
 The nonzero k=0 Gauss phase at l forces a further structural condition. Let s be the primitive conductor of the product character chi1 chi2 modulo l. At p^k||l, if the product has conductor p^j with j>0, its phase requires v_p(N)=k−j. If j=0 it imposes no additional product conductor. Thus s divides l/gcd(l,N). Combined with the condition in (A), which implies l/gcd(l,N)<L^(2B0), every surviving product character has primitive conductor <L^(2B0). In particular when l divides N, the surviving pairs are exactly conjugate as characters modulo l, while in general they are conjugate up to a character of polylogarithmically small conductor. This is a true conductor restriction on the remaining signed arithmetic, not a favorable sign for those pairs.
+
+
+## 9. Uniform truncated exceptional upper, including r near the cap
+
+The truncation in (B) admits a useful uniform bound. Split the m extension into primes dividing N (positive local coefficient 1/(p−1)) and the other odd primes p not dividing N r (negative coefficient −a_p, a_p=(p−1)^−2). Their restricted squarefree partial sum A(Z) lies in (0,1] for every Z≥1. Indeed positivity follows from total absolute nonempty mass bounded by exp(π²/24)−1<1. For the upper, pair every nonempty positive even subset with the odd subset obtained by deleting its largest prime. The odd parent remains in the partial sum; the combined weights of all its eligible even children are at most the parent weight times Σ_p a_p≤π²/24<1. All other odd contributions are negative. The upper 1 follows.
+
+Consequently the truncated m extension divided by its corresponding full singular product over primes outside r is bounded above by
+
+    ∏_{p∤Nr}(1−(p−1)^−2)^−1
+      ≤ ∏_{k≥1}(1−1/(4k²))^−1 = π/2,
+
+by the elementary Wallis product. This is independent of D/r, including D/r close to one. Using the explicit local H_r bounds of the earlier half-step exceptional note, if a prime p≥5 dividing r is missing from N, then the absolute exceptional self term is at most
+
+    (π/2) * .127142369588750184010 M
+       < .199714784088523519131 M.
+
+The displayed upper uses the rational π<355/113, rounded outward. On any sequence with no Goldbach pairs, the weighted grid complement must therefore supply at least .010175368561908987188 M minus the arbitrarily small exponential error in (B), relative to the classical .209890152650432506319 tariff. On exactly the same receiver, its conditional WZS tariff .279588700798961605692 yields corresponding requirement .079873916710438086561 M minus that error. This is not an upper bound on that complement. When the exceptional term is absent or nonpositive the whole small-power rational bank costs only the arbitrarily small prescribed error. The adverse r|N, odd-character case remains; the π/2 bound must not be read as a favorable sign there.
