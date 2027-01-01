@@ -1,5 +1,7 @@
 # R50 rank-four structural localization and joint two-source/high-giant receiver upper price
 
+**R50 later addendum.** The structural/angular conclusions below are retained. The exact union statements and obstructions below refer to the R48/R49 charts only. The [new singleton-prime individual-density chart](fixed-even-grh-root-singleton-prime-moving-Lemma17-density-20270101.md) strengthens this union, and covers the former rank-five example (.09,.10,.26,.27,.28). See the new chart for the remaining strict angular obstructions and improved medium-extraction target, and the [updated joint high-giant prices](fixed-even-grh-root-rank-four-five-singleton-high-giant-prices-20270101.md) for the tightened projected domains.
+
 January 1, 2027. Conditional ordinary Dirichlet GRH actual compact parity-mask-free D/O rough source; R49 all ranks6–11 deleted, nongiant ranks4/5 remain. Uses audited R48 primary, R49 retained and sparse Lemma17, R47 moving Li two-modulus and earlier true profile transfer. No unconditional reserve change or Goldbach proof.
 
 ## 1. Notation and strict chart tests
