@@ -10,7 +10,7 @@ B=w(cR-P+2T_{\rm bal}),
 \]
 where R has all factors>N^v, admits ranks 1–4 only, and T_bal is the true rank-three flag with all three factors<sqrt(m). Here P in the B formula is the actual prime flag on central support. This representation is used to evaluate B but not to presume its reflected correlation.
 
-For any fixed \(0<\alpha<1\), put \(D=\exp(L^\alpha)\). Fix \(0<j<4v/5=.1624\), put \(J=N^j\). For all reduced \(a/d,\ d\le D\), use the actual Q-grid positions at distance ≤J/N from this center, with unwrapped offset \(\xi=N(k/Q-a/d)\). These neighborhoods are disjoint for large N (\(D^2 J=o(N)\)), with unique reduced central fractions; include \(d=1\). There is at most one candidate real primitive exception \(\chi_e\bmod r_e\), \(r_e\le D\), whose real zero lies in the near-one strip specified below. Otherwise define its terms as zero. Define
+For any fixed \(0<\alpha<1\), put \(D=\exp(L^\alpha)\). Fix \(0<j<1/5\), put \(J=N^j\). Choose a fixed \(\nu<1/4\) sufficiently close to 1/4 that \(j<4\nu/5\). For all reduced \(a/d,\ d\le D\), use the actual Q-grid positions at distance ≤J/N from this center, with unwrapped offset \(\xi=N(k/Q-a/d)\). These neighborhoods are disjoint for large N (\(D^2 J=o(N)\)), with unique reduced central fractions; include \(d=1\). There is at most one candidate real primitive exception \(\chi_e\bmod r_e\), \(r_e\le D\), whose real zero lies in the near-one strip specified below. Otherwise define its terms as zero. Define
 \[
 A_e^\circ(\xi)=-\frac{N^\beta}{L}\int W(x)\frac{L}{\log(Nx)}x^{\beta-1}e(\xi x)\,dx,
 \qquad B_e(\xi)=\sum_m B(m)\chi_e(m)e(\xi m/N).
@@ -22,11 +22,11 @@ At each center use the actual inducing Gauss coefficient \(g_e(a,d)=\tau_d(\bar\
                  -g_e(a,d)^2 A_e^\circ(\xi)B_e(\xi)\right|=o(M),
  \tag{1}
 \]
-where \(M=\mathfrak S(N)N\int W/L^2\). If no such exception exists, this is a full absolute deletion. In general (1) retains a single actual exceptional self on its genuine inducing family, rather than estimating it by a sum of absolute zero packets. The signed exceptional self coefficient on a complete \(a\)-sum remains the previous truncated Ramanujan coefficient, not a new credit. For example width \(N^{.15}/N\) is covered for **every** fixed alpha<1, for all true subpower denominators D as above; the smaller previous logarithmic neighborhood is a strict subset. We prove no bound on the enormous complement.
+where \(M=\mathfrak S(N)N\int W/L^2\). If no such exception exists, this is a full absolute deletion. In general (1) retains a single actual exceptional self on its genuine inducing family, rather than estimating it by a sum of absolute zero packets. The signed exceptional self coefficient on a complete \(a\)-sum remains the previous truncated Ramanujan coefficient, not a new credit. For example width \(N^{.19}/N\) is covered for **every** fixed alpha<1, for all true subpower denominators D as above; the smaller previous logarithmic neighborhood is a strict subset. We prove no bound on the enormous complement.
 
-## 1. Nonexceptional primitive zero mass on the scale of the smallest actual prime
+## 1. Nonexceptional primitive zero mass on the scale of the largest actual prime in each row
 
-Choose fixed \(j<h<4v/5\) and \(H_0=N^h\). Iwaniec's zero-free region ([Theorem 2, p.104](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=104)) and the classical Landau–Page theorem give a common gap
+Choose fixed \(j<h<4\nu/5\) and \(H_0=N^h\). Iwaniec's zero-free region ([Theorem 2, p.104](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=104)) and the classical Landau–Page theorem give a common gap
 \[
  (1-\beta)L\gg \Psi_\alpha=\frac{L}{L^\alpha+(L\log L)^{3/4}}
 \]
@@ -37,24 +37,24 @@ By the classical aggregate log-free density estimate (e.g. [Klurman et al., Lemm
 \sum_{r\le D}\sum_{\chi\bmod r}^{\rm prim} N(\sigma,H_0,\chi)
  \ll (D^2H_0)^{(5/2)(1-\sigma)}, \qquad 1/2\le \sigma\le1.
 \]
-Include zeta via any fixed principal L-function or its ordinary stronger estimates. Because \(2\log D/L=o(1)\) and \((5/2)h<2v\), partial integration in consecutive unit bins of \((1-\beta)L\) proves
+Include zeta via any fixed principal L-function or its ordinary stronger estimates. Because \(2\log D/L=o(1)\) and \((5/2)h<2\nu\), partial integration in consecutive unit bins of \((1-\beta)L\) proves
 \[
-  \sum_{\rm nonexceptional\ low\ zeros} N^{-2v(1-\beta)}
+  \sum_{\rm nonexceptional\ low\ zeros} N^{-2\nu(1-\beta)}
        \ll \exp(-c\Psi_\alpha).                                   \tag{2}
 \]
-For \(\beta<1/2\), the total count \(O(D^2H_0 L)\) times \(N^{-v}\) is a fixed-power saving since h<v. Above 1/2 the bins with geometric ratio at most \(\exp(-c_v)\) begin above \(c\Psi_\alpha\) by the gap. There is no little-o density exponent in this calculation.
+For \(\beta<1/2\), the total count \(O(D^2H_0 L)\) times \(N^{-\nu}\) is a fixed-power saving since h<nu. Above 1/2 the bins with geometric ratio at most \(\exp(-c_\nu)\) begin above \(c\Psi_\alpha\) by the gap. There is no little-o density exponent in this calculation.
 
 ## 2. An actual receiver packet lemma
 
-The following elementary use of the finite-rank expression is important: use prime-factor scales down to \(N^v\) rather than pretend B has the prime explicit formula.
+The following elementary use of the finite-rank expression is important: use the genuinely largest label in a fixed actual rank, rather than pretend B has the prime explicit formula. In rank k its size is at least a fixed central constant times \(N^{1/k}\), hence \(X\ge N^\nu\) with the common \(\nu<1/4\).
 
-For each rank \(1\le k\le4\), represent the original B coefficient by summing over ordered prime factors (divide by the fixed factorial, where needed). Non-squarefree or target-prime contacts above the floor contribute \(O(N^{1-v}L^C)\) to any single untwisted or twisted sum, including its first offset derivative; this follows from the raw multiples of \(p^2\) or of a target prime \(p>N^v\). The label multiplicity here is bounded in terms of the fixed rank on these rough central rows. Drop these flags only during the calculation and restore them with that raw error. Fix the first \(k-1\) labels, with product \(u\le N^{1-v}\); set \(X=N/u\ge N^v\). The final label \(p\) has \(p/X=x=m/N\) on fixed compact central support. Its remaining shape conditions are a bounded number of intervals in x: the hard prime floor and all the short-half/balanced inequalities are affine in the log of p after fixing the other labels. The coefficients are bounded constants times a fixed smooth radial weight. The twist factors exactly as \(\chi(u)\chi(p)\). Thus a typical actual tuple contribution is
+For each rank \(1\le k\le4\), distinguish the true largest prime, and order the other prime factors (divide by (k-1)!, using distinct factors). This parametrizes each genuine row exactly with bounded multiplicity. The additional last-label restriction p≥max(previous primes) is another single interval condition. Non-squarefree or target-prime contacts above the floor contribute \(O(N^{1-v}L^C)\) to any single untwisted or twisted sum, including its first offset derivative; this follows from the raw multiples of \(p^2\) or of a target prime \(p>N^v\). The label multiplicity here is bounded in terms of the fixed rank on these rough central rows. Drop these flags only during the calculation and restore them with that raw error. Fix the first \(k-1\) labels, with product \(u\le N^{1-\nu}\); set \(X=N/u\ge N^\nu\). The final label \(p\) has \(p/X=x=m/N\) on fixed compact central support. Its remaining shape conditions are a bounded number of intervals in x: the hard prime floor and all the short-half/balanced inequalities are affine in the log of p after fixing the other labels. The coefficients are bounded constants times a fixed smooth radial weight. The twist factors exactly as \(\chi(u)\chi(p)\). Thus a typical actual tuple contribution is
 \[
 \chi(u)\sum_p \chi(p) w(x)1_{I_u}(x)e(\xi x).
 \]
-This includes k=1 by taking u=1. The sum of reciprocal previous-label products over all ordered tuples is \(O_v(1)\), by the actual \(\sum_{N^v<p\le N}1/p=O_v(1)\) and the bounded rank. In particular the number of tuples is \(O_v(N^{1-v})\).
+This includes k=1 by taking u=1. The sum of reciprocal previous-label products over all ordered tuples is \(O_v(1)\), by the actual \(\sum_{N^v<p\le N}1/p=O_v(1)\) and the bounded rank. In particular the number of tuples is \(O_v(N^{1-\nu})\).
 
-Choose fixed \(\kappa\) with \(j/2<\kappa<h\), and smooth the interval flags over boundary widths \(N^{-\kappa}\) in x. The numbers of changed final labels are \(O(XN^{-\kappa}+1)\) per tuple by integer counting, so the total deterministic error for each primitive character and \(|\xi|\le J+2\) is \(O(N^{1-\kappa}+N^{1-v}L^C)\). The same holds for the offset derivative. All smoothed weights are uniformly bounded and have fixed central support; their seminorms of fixed order grow at most as \(N^{\kappa\cdot {\rm order}}\).
+Choose fixed \(\kappa\) with \(j/2<\kappa<h\), and smooth the interval flags over boundary widths \(N^{-\kappa}\) in x. The numbers of changed final labels are \(O(XN^{-\kappa}+1)\) per tuple by integer counting, so the total deterministic error for each primitive character and \(|\xi|\le J+2\) is \(O(N^{1-\kappa}+N^{1-\nu}L^C)\). The same holds for the offset derivative. All smoothed weights are uniformly bounded and have fixed central support; their seminorms of fixed order grow at most as \(N^{\kappa\cdot {\rm order}}\).
 
 Apply the genuine smooth prime explicit formula to the last label at scale X with the smoothed weight and twist. For a nonprincipal character excluding \(\chi_e\), the zero packet has coefficients \(X^{\rho-1}\) and prefactor \(X/\log X\):
 \[
@@ -63,7 +63,7 @@ Apply the genuine smooth prime explicit formula to the last label at scale X wit
 \]
 where \(V_{u,X}=w\,1_{I_u,{\rm sm}}\log X/\log(Xx)\).
 The prime-power conversion error is \(O(X^{1/2}L^C)\), independently of the seminorms. The omitted high-zero sum, by Mellin integration by parts of sufficiently high fixed order A, is bounded by
-\(O_A(X(1+N^{\max(j,\kappa)})^A H_0^{1-A} L^C)\), hence negligible as h>max(j,kappa). Trivial zeros also cost negligibly on fixed central support. For the first \(\xi\) derivative replace \(w(x)\) by \(2\pi ix w(x)\). Summing the physical errors over true tuples uses \(X^{1/2}\le X N^{-v/2}\) and \(\sum u^{-1}=O_v(1)\); it costs \(O(N^{1-v/2}L^C+N^{1-\kappa})\) per character and offset. Since at most \(D^2=N^{o(1)}\) characters occur, the squared integral of all errors over \(|\xi|\le J+2\) saves a fixed power over \(N^2\): j<v and j<2κ.
+\(O_A(X(1+N^{\max(j,\kappa)})^A H_0^{1-A} L^C)\), hence negligible as h>max(j,kappa). Trivial zeros also cost negligibly on fixed central support. For the first \(\xi\) derivative replace \(w(x)\) by \(2\pi ix w(x)\). Summing the physical errors over true tuples uses \(X^{1/2}\le X N^{-\nu/2}\) and \(\sum u^{-1}=O_v(1)\); it costs \(O(N^{1-\nu/2}L^C+N^{1-\kappa})\) per character and offset. Since at most \(D^2=N^{o(1)}\) characters occur, the squared integral of all errors over \(|\xi|\le J+2\) saves a fixed power over \(N^2\): j<nu and j<2κ. The original removed repeated and target-prime rows cost O(N^{1-v}L^C) before squaring, harmless because j<.2<2v.
 
 For the packet terms we use Plancherel **before** summing the actual fixed tuples. Although the interval smoothing has large derivatives, the factor \(V_{u,X}\) itself is bounded by a fixed smooth function W_0 of compact central support, chosen positive on all the actual supports. Consequently the continuous Plancherel integral over all \(\xi\) is at most a constant times
 \[
@@ -72,7 +72,7 @@ For the packet terms we use Plancherel **before** summing the actual fixed tuple
 \]
 Now integration by parts in log x of this fixed smooth weight gives a Gram kernel between two zero powers bounded by
 \(O_A((1+|\gamma-\gamma'|)^{-A})\), uniformly in real parts. The unit-height zero count \(O(L)\) gives row and column sums \(O(L)\) for A>2. Schur's test bounds the display by
-\(O(L\sum_\rho X^{-2(1-\beta)})\). Thus no derivatives of the narrow interval masks enter the packet energy at all! By \(X\ge N^v\) and (2), the total over the primitive nonprincipal characters excluding \(\chi_e\) saves \(\exp(-c\Psi_\alpha)\). The same reasoning proves the derivative estimate.
+\(O(L\sum_\rho X^{-2(1-\beta)})\). Thus no derivatives of the narrow interval masks enter the packet energy at all! By \(X\ge N^\nu\) and (2), the total over the primitive nonprincipal characters excluding \(\chi_e\) saves \(\exp(-c\Psi_\alpha)\). The same reasoning proves the derivative estimate.
 
 Finally view these transforms as vectors in the Hilbert space of (primitive character, continuous offset). Multiplying by \(\chi(u)\) has norm at most one; the triangle inequality in this Hilbert space sums the tuple bounds with their actual prefactor \(X/\log X\ll_v N/(uL)\). The bounded reciprocal moment absorbs all tuples. We have proved
 \[
