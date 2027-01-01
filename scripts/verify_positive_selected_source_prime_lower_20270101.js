@@ -29,23 +29,23 @@ const B3=vals.reduce((a,b)=>a+b,0n);assert.equal(B3,71146367757710996n);
 // is in a genuine calibrated full-profile band.
 let gl=0n;
 for(let d=1;d<3;d++)
- for(let q of [...Array.from({length:30},(_,i)=>503+i),...Array.from({length:10},(_,i)=>487+i)]){
+ for(let q of [...Array.from({length:29},(_,i)=>503+i),...Array.from({length:10},(_,i)=>487+i)]){
   let s=H-d-q;gl+=wlo[q]*cvLo[2][s]*eul[3][d-1];
  }
 let den=2n*2n*S**3n;
 const H3lower=N*BigInt(H)*gl/den;
-assert.equal(H3lower,134188860164480912n);
-// Rank-5 collar: .198<=each atom<=.207.
-// T3 partition region one singleton x in [.198,.207], two groups y,z in [.396,.414].
+assert.equal(H3lower,131074816314511364n);
+// Rank-5 collar: .198<=each atom<=.203.
+// T3 partition region one singleton x in [.198,.203], two groups y,z in [.396,.406].
 // log(267/147)=log(89/49)<3/5, from positive exponential series through degree 4.
 assert.ok(18214n*49n>10000n*89n); // exp(.6)>1+.6+.18+.036+.0054=1.8214
-// Integral <= (.009)(.018)*(1/.198)*(1.6/.396)^2 < .0135.
-const tnum=9n*18n*1000n*1600n*1600n, tden=1000n*1000n*198n*396n*396n;
-assert.ok(tnum*10000n<135n*tden);
+// Integral <= (.005)(.010)*(1/.198)*(1.6/.396)^2 < .0042.
+const tnum=5n*10n*1000n*1600n*1600n, tden=1000n*1000n*198n*396n*396n;
+assert.ok(tnum*10000n<42n*tden);
 // T3 collar test >= 30 H5_collar; multiply H5 by 11 in the final inequality.
-const collarCost=4950000000000000n; // 11*(.0135/30)=.00495
+const collarCost=1540000000000000n; // 11*(.0135/30)=.00495
 // Prior exact rank principal intervals (verify_direct_prime_highrank_principal_20270101.js).
 const I3hi=908646155568964837n,I5lo=5888290462537134n,I6lo=12476498449442n;
 const lower=N-I3hi+11n*I5lo+60n*I6lo+H3lower-(11n*B3+2n)/3n-collarCost;
-assert.equal(lower,25242474478784083n);assert.ok(lower>25n*N/1000n);
+assert.equal(lower,25538430628814535n);assert.ok(lower>25n*N/1000n);
 console.log(JSON.stringify({B3_each:vals.map(String),B3:String(B3),H3lower:String(H3lower),collarCost:String(collarCost),lower:String(lower),scale:String(N)}));
