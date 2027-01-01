@@ -5,7 +5,7 @@ from collections import Counter
 from math import comb,factorial
 from pathlib import Path
 C=json.loads(Path(__file__).with_name('hard147_prime_output_positive_majorant_20270101.json').read_text())
-edges=C["edges"];lo=edges[:-1];hi=edges[1:];n=len(lo);scale=C["scale"]
+edges=C["edges"];lo=edges[:-1];hi=edges[1:];n=len(lo);scale=C["coefficient_scale"]
 def parse(w):return tuple(w.count(chr(65+i))for i in range(n))
 p={parse(w):v for w,v in C["plain"]}
 q={(parse(w),i):v for w,i,v in C["weighted"]}
