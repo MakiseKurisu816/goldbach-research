@@ -3,10 +3,10 @@
 GPT and ZL · January 1, 2027 (Round 26).
 
 Use the genuine new comparison of [literal giant prime convolutions by fixed-numerator Irving dispersion](fixed-even-literal-giant-prime-fixed-numerator-irving-dispersion-20270101.md). Its longer convolution variable is itself a literal prime; with the actual source modulus and positive approximation this prices every complete hard-floor output profile carrying one giant in the strict band [.5251,.533]. The source prime slope remains the true near-half slope. In particular the whole signed no-anchor deficit on this band can be compared with its own reduced principal; the result is not merely a larger selected-divisor bank. Its ordinary log-giant mass exceeds .0554 prime units by the directed rough-profile principal
-[
+$
  {1\over .08}\int_{.5251}^{.533}\omega((1-x)/.08)\,dx
  \ge {.0079\times .561426\over .08}>.0554.
-]
+$
 Here the positive lower bound for Buchstab's function is from the earlier certified combined-bank calculation on the relevant argument interval. The following additional **normalized** improvement is a negative-slack correction, not a second credit for this entire genuine mass.
 
 ## A disjoint correction to exactly the original combined-bank certificates
@@ -24,9 +24,9 @@ As in the earlier note, the two original certificates differ by −1 plus the su
 Use H=1000. Sort the K−1 residual cell indices, append the giant index, and denote the resulting tuple by i. Let d=H−Σ i_j with 1≤d≤K−1. Cells of other d have zero limiting coordinate volume and can be ignored. For each such cell compute the integer intercept b of D (on scale 10^6) and its individual centered milliangle slopes s_j. The giant's slope is zero and masks containing it are not numeric selected words. The half-count contribution is 2^(K−1)−1, the half-Möbius statistic is exactly −1 because the squarefree giant exceeds half of the total angle, and the original constant is −1. Enumerate nonempty subsets of the residual labels to evaluate all existing score words with their exact rank and centered-factor multiplicities.
 
 Within a cell let δ_j∈[0,1] be its milliangle offsets, with Σδ_j=d. The angle simplex slice is symmetric in these offsets, so its coordinate average of every δ_j is d/K. If ℓ_j is the lower endpoint of that label's original numeric bin, the exact negative mean score at T=1 is the negative of
-[
+$
  {K\left[b+\sum_j s_j(i_j-\ell_j)\right]+d\sum_j s_j\over 10^6 K}.
-]
+$
 Unlike bounding the score by its affine supremum, the mean is valid because the **actual** correction uses −D on this genuinely complete-profile-calibrated cell. The function C is nonnegative and its coordinate integral is at least the negative affine mean; at actual total angle T=1+O(1/log N) use a vanishing uniform tolerance. The complete-profile law applies to bounded piecewise affine angular functions by separated fine boxes; all endpoints are fixed within the strict comparison. Boundary shells at residual factor endpoints have small actual mass by already priced short moments, and those at the giant band's interior endpoints are controlled by the very same literal-prime comparison.
 
 For the usual symmetric labeled density 1/(K! ∏a_j), the lower cell integral is obtained by multiplying this negative mean (or zero if negative) by the directed cell mass
