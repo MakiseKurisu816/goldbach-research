@@ -93,3 +93,22 @@ We are left with distinct short labels, coprime split \(u\)-pairs, and nontrivia
 The last exact cancellation does not remove a true repeated nontrivial reciprocal frequency. There are still \(O(QH)\) equal labels \(u_1=u_1',h_1=h_2\) at the double-congruence frequency scale \(H=Q^2R/K\); these are not the earlier trivial \(h\) multiples nor the raw short diagonal. In the old direct-Weil second-Cauchy expansion this bank contributes at most \(S_0^2\ll H M^4Q^3\), leading after both square roots and Poisson cancellation to the normalized bound \((QR/K)^{1/4}\). It still needs a genuinely new estimate when \(QR\ge K\). In particular the exact conditional center, or the reciprocal one-congruence comparison of Section 2, is not by itself a way to extend the entire dispersion theorem into this range. The mixed fourth-energy argument has its own analogous repeated-frequency and rational-energy limits. No new mean-zero premise for the remaining true collision has been inserted.
 
 These reductions isolate the arithmetic obstacle more sharply than the original ordinary endpoint count, for actual fixed \(N\), and do not imply a general Goldbach proof.
+
+
+## A concrete .547 far slab where only the repeated-frequency bound blocks this calculation
+
+This is an obstacle-localization example, not a signed theorem. Take the original actual short hard coefficient (floor .08) and a genuine long literal prime coefficient, as in the far-source note. Use literal prime first modulus labels and a genuine second grouped label with the strict dyads
+\[
+ q\in[.08099,.08101],\qquad
+ r\in[.46599,.46601],\qquad
+ m\in[.46609,.46611].
+\]
+The total selected modulus exponent is \([.54698,.54702]\), beyond the common \(6/11\) ceiling of the existing complete bounds. Here \(m-r\ge.00008\), \(R<M<K\), \(q+r+m-1\in[.01307,.01313]\) (so \(QR>K\) genuinely), \(H=N^{\delta_H+o(1)}\) with \(\delta_H\in[.09406,.09414]\), and \(H>Q\). The hard prime \(u\)-factor still strictly exceeds .08 in angle. The local-centered derivation above pays the ordinary centered/endpoint terms and all preliminary contacts with fixed slack; the alternative \(J_2\) bound is also power-small here.
+
+Use the direct nonzero-\(\Delta\) completion argument of the far-source proof. The \(h\) frequencies need not be units, since the actual Weil bound retains \((\Delta,a u_2)^{1/2}\) and the average divisor estimate applies unchanged (\(|\Delta|\ll HQ\ll MQ\)). The additional local Poisson masks \(u_i\nmid h\) are fixed-label restrictions. For \(\Delta\ne0\), the relative bound is power-small, since its inner squared exponent is
+\[
+ \tfrac12r+\tfrac54m+\tfrac94q-1\le -.002085
+\]
+by direct monotone endpoint substitution, giving normalized exponent at most \(-.0010425\). The other fixed-angle and radial unit hypotheses of the far direct completion are unchanged. At \(\Delta=0\), literal primality and the exact eliminated trivial modes force the same label and same frequency, leaving \(O(QH)\) genuine repeated terms. The existing normalized upper bound for that bank is \((QR/K)^{1/4}=N^{[.0032675,.0032825]+o(1)}\), which is insufficient.
+
+Thus on this concrete actual convolution/modulus slab, it is possible to reduce precisely to the repeated reciprocal-frequency bank of the second-Cauchy argument: the formerly problematic ordinary \(J_2\) endpoint and the nonzero-\(\Delta\) completion are no longer obstacles. We have **not** shown that the remaining diagonal upper bound is attained by actual arithmetic or that it can be saved. A new bound for this true frequency bank (or a different first/second Cauchy structure) is still necessary before claiming any signed comparison on the .547 slab.
