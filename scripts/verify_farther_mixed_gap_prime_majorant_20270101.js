@@ -11,3 +11,15 @@ let logs=lo.map((v,i)=>log(v,hi[i])),sl=36n*C,su=36n*C,abs=36n*C;
 for(let [j,c] of words){let l=C,u=C,f=1n;for(let i=0;i<j.length;i++)for(let k=1;k<=j[i];k++){l=l*logs[i][0]/C;u=ceil(u*logs[i][1],C);f*=BigInt(k)}l/=f;u=ceil(u,f);let a=BigInt(Math.abs(c));if(c<0){sl-=a*u;su-=a*l}else{sl+=a*l;su+=a*u}abs+=a*u}
 console.log("harmonic /1e20",String(sl/36n),String(ceil(su,36n)),String(ceil(abs,36n)));
 assert((561459n*su+282n*abs)*1000n*1000n<3360n*70n*1000000n*36n*C,"prime principal <3.36");
+
+// Directed Buchstab recurrence on the farther residual range.
+{const S=1000000000n,B=1000n;
+let l=Array(14289).fill(0n),u=Array(14289).fill(0n),pL=Array(14290).fill(0n),pU=Array(14290).fill(0n),mn=10n**20n,mx=0n;
+for(let j=1000;j<=14287;j++){const J=BigInt(j);
+ if(j<2000){l[j]=B*S/(J+1n);u[j]=ceil(B*S,J);}
+ else{l[j]=(B*S+pL[j-1000])/(J+1n);u[j]=ceil(B*S+pU[j-999],J);}
+ pL[j+1]=pL[j]+l[j];pU[j+1]=pU[j]+u[j];
+ if(j>=7200){if(l[j]<mn)mn=l[j];if(u[j]>mx)mx=u[j];}
+}
+console.log("Buchstab",String(mn),String(mx));assert(mn>=561178850n&&mx<=561740573n,"Buchstab interval");
+}
