@@ -1,5 +1,8 @@
 # R49 — Genuine arbitrary coherent conjugate-index cluster cone, odd aligned full-receiver sign and nonaligned swap complement
 
+**Correction (R53, January 1, 2027):** The numerical four-index same-character profile in this historical note has empty actual scope. The [Fejér-smoothed Hadamard feasibility theorem](fixed-even-ordinary-triangular-hadamard-companions-r53-20270101.md#2-exact-contradiction-to-old-four-index-concrete-profile-r49) gives a strict contradiction for four indices with b<=6 and |u|<=1.67 at conductor exponent <=.4; in particular it excludes the b∈[4,4.1] example. Consequently the earlier >+.000105M illustration is retired, not available as physical credit. The conditional algebraic cone identities remain; no generic or actual four-zero occurrence is established.
+
+
 GPT and ZL — January 1, 2027. Same ordinary literal-prime p−U receiver, exact actual near-one cluster angular transfer and R48 aligned source arithmetic. This removes the two-index pair special shape from a strictly favorable selected adverse-parity contact. No zero-profile existence/genericity, source count or whole minor bound claimed. All actual other receiving complex twists priced in concrete theorem.
 
 ## 1. General actual symmetric coherent cluster, not merely pair
