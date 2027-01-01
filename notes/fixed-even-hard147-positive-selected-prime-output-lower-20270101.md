@@ -128,3 +128,20 @@ All terms of \(D\) are actual calibrated observations on the same hard-.147 sele
 The numerical gap is larger than .039, permitting that conservative strict lower after choosing the previously specified nested cutoff, shell and comparison errors sufficiently small. The original \(\theta\) test is unchanged by the .147 floor. All retained finite coefficients are fixed, so the finite combination of their relative calibration errors can be made small compared with the displayed margin.
 
 This is an actual fixed-target positive prime-output lower on the selected near-half positive source. It does not turn the composite source \(p_s t\) into a prime, eliminate source-prime isolation, or provide the absolute signed estimate on the original Goldbach-scale carrier. No claim of a strong Goldbach proof, priority, or general prime-pair asymptotic is made.
+
+
+## 5. Independent exact replay and tightened conservative lower .065
+
+A separate [Eulerian-slice JavaScript verifier](../scripts/verify_hard147_positive_prime_output_eulerian_20270101.js) has independently read the committed coefficient JSON, reproduced all 696 full limiting bin-count profiles and rank margins, and checked all 61 actual support words (42 numerical, 14 genuine separated split, 5 literal giant singletons). No linear program or floating quadrature is used in this replay.
+
+Rather than bounding the last unspecified coordinate by a full interval, the second verifier convolves **all K** specified/unrestricted one-dimensional cell reciprocal arrays on the same grid H=10000. For every cell with integer lower endpoints summing to H−d (d=1,...,K−1), multiply its directed reciprocal bounds by the exact full cell slice volume H^(−K+1) A(K−1,d−1)/(K−1)!, where A is the Eulerian number. Equivalently, with reciprocal array entries at scale S=10^9, use the all-coordinate convolution coefficient at H−d, multiply by H A(K−1,d−1), and divide by S^K and factorial multiplicities. A marked coordinate uses its own nonnegative centered milliangle factor bounds and changes its bin factorial from j_i! to (j_i−1)!, exactly accounting for the mark choice. For a complete rank feature use the indicated K only. Every array entry is an outward integer bound and all products and sums use BigInt; no convolution rounding is necessary before dividing the weighted final scalar. Features are combined using the proper directed endpoint for the sign of each coefficient.
+
+The independent replay gives exact W principal upper numerator
+
+    2056847443113838117654806 / 10^24 = 2.056847443113838117654806
+
+and F_plus principal lower numerator
+
+    2123792533437190708 / 10^18 = 2.123792533437190708.
+
+Hence the independent certified gap is exactly 66945090323352590345194/10^24, greater than .066945. After the original arbitrarily small nested comparison/radial/boundary error is accounted for, a conservative strict result is **L(theta) > .065 P0** on the same actual selected near-half source. This independently strengthens the previous .039 safe constant without changing a coefficient. As before, this is a positive prime-output lower for n=X−p_s t on that stipulated composite-source measure, not a prime pair or an absolute source-prime isolation result.
