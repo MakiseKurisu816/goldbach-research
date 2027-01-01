@@ -13,13 +13,13 @@ The grouped coefficient β_B is the literal product-convolution on these fixed p
 In the proof of [Fouvry–Radziwiłł, arXiv:1812.00562](https://arxiv.org/pdf/1812.00562), use their notation in equations (25), (34), (37)–(40), with longer variable scale B replacing their N, shorter scale A replacing M, and modulus scale Q=N^ρ. Their truncation retains d,d1≤X^ε, with d=(n1,n2) and d1|d^∞. On the present support every prime factor of n1,n2 is >N^.08, so any retained common divisor satisfies d=1, and d1=1 follows. This remains true if one uses the separated product coefficient before squareful deletion. The already controlled diagonal, large-common-divisor and reduced main terms are exactly the original FR ones.
 
 The nonzero kernel has 0<|h|≤H=N^{o(1)}Q/A and 1≤|r|≤R=2B/Q, with n2≡n1 mod |r|. In the stated range below, both the individual h and r lengths have exponent <.08; hence they and the genuine hard-floor factors are units where required. Reciprocity leaves, after the smooth factor Ψ_r of FR (39),
-[
+$$
  e_{n_1}(a h r\overline{n_2}).
-]
-Use the exact congruence detector (phi(|r|)^{-1}sum_{chimod |r|}chi(n_2)overline{chi(n_1)}). This has normalized L¹ weight one; no square-root conductor loss is inserted. For fixed h,r the numerator a h r is fixed through the n1 modulus sum, and
-[
+$$
+Use the exact multiplicative congruence detector: the average over the Dirichlet characters modulo |r| of χ(n2) conjugate(χ(n1)), with weight 1/φ(|r|). This has normalized L¹ weight one; no square-root conductor loss is inserted. For fixed h,r the numerator a h r is fixed through the n1 modulus sum, and
+$$
  |a h r|\ll N H R\ll B^2 N^{o(1)}
-]
+$$
 on the central moving-target boxes. The original (n1,n2)=1 condition is precisely the unit domain of the following reciprocal sum.
 
 ## Fixed-numerator internally split reciprocal estimate
