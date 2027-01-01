@@ -208,3 +208,71 @@ At \([.700,.860]\), the rank-four upper is .832694871
 and rank-two upper 1.262641130, demonstrating the
 remaining larger reference charge. No independent positive
 triple lower or prime-pair lower is claimed.
+
+## 5. Odd selected rank nine: a further disjoint middle-bank upper
+
+The same two-group switch, retaining also the selected angle
+in each cell, gives a much sharper upper on the **odd rank nine**
+support than the binomial-multiplicity bound. Its entire possible
+macro angle range in the middle is \([.432,.860]\).
+For completeness it also sharpens the separate odd rank eleven
+support \([.528,.860]\).
+
+When \(k\) is odd, the last small-radical rank-three row has
+nonpositive selected signed score, so only \(j=0,1,2\)
+can contribute positively. Use the exact two groups and the
+same true largest-prime arithmetic upper as in §2, with
+\(j\) in place of 3 throughout. Specifically replace \(3\sigma\)
+by \(j\sigma\) in the angular restrictions and in (2).
+On each cell an upper/lower pair for the selected macro angle is
+\[
+ [b_-,b_+]=
+ \begin{cases}
+ [\max(B,1-h_z-j\sigma),\,\min(.860,1-l_z)], &q\in Q,\\
+ [\max(B,l_y),\,\min(.860,h_y)],&q\notin Q .
+ \end{cases}
+\]
+Here \(B=k\sigma\), and the true selected angle lies in this
+cell interval up to the harmless central \(O(1/L)\) change.
+The genuine positive magnitudes (after integrating small-label
+reciprocal weights) are accordingly at most
+\[
+ w_0=1-3b_-^2+2b_-^3,\quad
+ w_1=\sigma\begin{cases}3/2,&b_-<1/2,\\
+                        6b_-(1-b_-),&b_-\ge1/2,\end{cases}
+ \qquad
+ w_2=3\sigma^2(2b_++2\sigma-1)_+ .
+\]
+For \(w_0\) this uses monotonicity of \(f\); for \(w_1\)
+the derivative bound \(f'\le3/2\), decreasing on \([1/2,1]\);
+for \(w_2\) the exact sign-reversed rank-two formula in the
+translated cubic. No positive score from an even-rank
+reference or a negative cubic row is included in these
+actual upper magnitudes. Replace \(2\sigma^3\) in (3) by
+\(w_j\), and sum \(j=0,1,2\).
+The deterministic reference absolute bound 13 per unit
+macro harmonic mass from the preceding high-rank note
+is sufficient here.
+
+The [odd-rank two-group replay](../scripts/direct-middle-odd-rank-two-group-switch-20270101.js)
+uses the same directed numerical masses, cells and \(10^{-6}\)
+lower-rounded source-angle comparisons, with the displayed
+positive polynomials evaluated by exact integers. It gives,
+at scale \(10^{18}\),
+\[
+\begin{array}{c|r|r|r}
+ k&\text{actual positive}&\text{reference abs.}&\text{sum}\\\hline
+ 9&5140488033483012&260762920563106&5401250954046118\\
+ 11&5678510428339&176829327857&5855339756196
+\end{array}
+\]
+Thus the exact selected odd rank nine has one-sided upper
+\(<.005401251\) on its entire intermediate support, and odd
+rank eleven has \(<.000005856\). These supersede coarser
+bounds for those same ranks; they are disjoint from the
+exact even rank-six or even-rank-at-least-eight classes.
+The individual positive actual and absolute reference estimates
+allow any further numeric macro-only exclusions without changing
+the upper. In particular this rank-nine result does not require
+a coarse-ceiling restriction or a cutoff on the total original
+modulus size.
