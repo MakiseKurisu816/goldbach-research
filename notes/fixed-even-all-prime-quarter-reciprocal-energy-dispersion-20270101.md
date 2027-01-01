@@ -71,3 +71,7 @@ The second-Cauchy outer number is O(M²Q/g²), and the L0 count is O(M/(gR)). In
 H^2 R^{-1/4}\left(M^{17/4}Q^{15/4}/g^4 +M^4Q^4/g^{15/4}\right)N^{o(1)}.
 \]
 The square roots are summable in g; the second term is no larger than the first at g=1 since Q≤M. Contact terms obey the same or smaller scale, as in the prime-short proof. This leaves the previous signed error exponent unchanged and proves the same conservative m-range [.251,.276] for **all squarefree hard-rough short coefficients**, not merely a grouped prime or a composite with a preselected small divisor. Neither exact m=.25 nor arbitrary joint modulus weights are covered. The hard-rough bound Y>.027 is a sufficient unit criterion, not an optimized threshold.
+
+### Independent contact and common-factor audit
+
+In fact for the stated hard-rough range g>1 cannot occur off the diagonal: g|t would give g>N^Y>N^.027, while nonzero L0 in b−a=L0 r0 gives g≪M/R≤N^.0261. Thus only g=1 is needed in this theorem. The prime-energy divisor argument above still applies when a=t is squarefree hard-rough instead of prime. The algebraic contact estimate for a general g, if the ranges are relaxed, is also explicit: after summing O(R+Q) contacts per fixed a,q2 the second square is ≪H² M⁴ Q³(R+Q)/(g⁴ R) times subpower factors. Its ratio to the first energy term is (R+Q)/(M^{1/4} Q^{3/4} R^{3/4}), which has a strictly negative exponent (at most −.187 on the stated boxes). The extension has no unpriced large-g contact contribution.
