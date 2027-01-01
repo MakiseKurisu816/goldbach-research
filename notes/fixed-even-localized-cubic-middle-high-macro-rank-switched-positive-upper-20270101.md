@@ -308,3 +308,54 @@ on individual macro subsets on the relevant support, one
 may remove any already priced modulus-only sector without
 double counting. The possible deficits/signs on the genuine
 low selected ranks are not resolved by this high-rank switch.
+
+## 6. Further source-angle refinement (same sectors, not additive)
+
+One may use the actual residual macro total \(y\) more efficiently
+without any extra arithmetic premise. On a rectangular
+numerical harmonic cell \(y\in[l,h]\) in (6), the true largest
+prime has angle at least
+\[
+ \max(\beta_{K,j},1-h-j\sigma)+o(1),
+\]
+since the \(j\) actual small angles sum to at most \(j\sigma\).
+Retain this improved denominator in (2) cell by cell, with
+the same directed upper macro density and all previous genuine
+score signs. The [fine-grid director](../scripts/direct-intermediate-high-macro-rank-switched-fine-grid-20270101.js)
+does exactly this; the reference arithmetic is unchanged.
+Its updated totals, again at scale \(10^{18}\), are
+\[
+\begin{array}{c|r|r|r}
+{\cal K}&\text{actual positive upper}&\text{reference abs. upper}&\text{sum}\\\hline
+\{10,\ldots,17\}&340046992251881&8740279939690&348787272191571\\
+\{12,\ldots,17\}&224196540508&1874329145&226070869653\\
+\text{even }\ge8&7041144915963184&4867349169507695&11908494085470879\\
+\text{odd }\ge9&113597188201426175&256068446672649&113853256648098824\\
+\text{odd }\ge11&324621101231351&171495856597&324792597087948\\
+\text{even }\ge10&15425891033522&8568784083093&23994675116615
+\end{array}
+\]
+Thus, for example, the even-\(k\ge8\) plus odd-\(k\ge11\)
+union now has one-sided upper \(<.012233288\) on the same
+genuine support when taken outside any already priced numerical
+macro-only mask. The whole \(k\ge10\) class has upper
+\(<.000348788\). No previous coarser bill is added.
+
+The same source switch also removes the divergence in the independent
+[giant-modulus full-companion bound](fixed-even-localized-cubic-giant-modulus-unrestricted-companion-switch-20270101.md).
+In its exact computation replace \(2/(1/2-u)\) by
+\(4/(1-u)^2\) from (2). For fixed \(0<a<1/2\)
+the complete class containing a literal prime \(>N^{1-a}\)
+then has signed bounds
+\[
+ -\left[4\left(\frac1{1-a}-1+2\log(1-a)+a\right)+3a^2\right]
+ \ \le\ {\cal E}_{a}\ \le\
+ 4\left(\frac1{1-a}-1-4\log(1-a)-5a\right)-3a^2
+\]
+in the same ordered lower and upper limit senses as that
+note. Integration uses its exact positive and negative rank
+weights \(6u-5u^2\) and \(u^2\), and the identical deterministic
+reference \(3a^2\). For example \(a=.2\) improves the upper
+to \(<.450297\) and the negative magnitude to \(<.134852\).
+The bound stays finite as \(a\uparrow1/2\); this is a price,
+not a cancellation of the entire giant class.
