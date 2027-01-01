@@ -8,7 +8,7 @@ Fix six labeled angles a_i in [a,b]=[.0865,.474] on the simplex Σa_i=1, with me
 −t∏_{B∈π}(−1)^{|B|−1}(|B|−1)!.
 Here t=5000/129. Every block angle is at least .0865; the signed total is zero by the partition-lattice Möbius identity.
 
-For every selected block subset corresponding to a divisor of angle at most c≤.5253, its atom complement has angle ≥.4747 and thus at least two atoms (each≤.474). Once the selected blocks and their underlying atoms are fixed, sum over all partitions of the complement: the Möbius sum vanishes since it has at least two labels. Therefore the perturbation integrates ANY selected-divisor test exactly to zero, including arbitrary angular weights of supported block profiles, the constant/total mass, and any half-divisor rank or Möbius test. The argument is pointwise in the original six angles before integration. It does not rely on a coarse binning. Negative ranks are 2,4,6, and positive ranks are 1,3,5.
+For every selected block subset corresponding to a divisor of angle at most any fixed c<.526, its atom complement has angle >.474 and thus at least two atoms (each≤.474). Once the selected blocks and their underlying atoms are fixed, sum over all partitions of the complement: the Möbius sum vanishes since it has at least two labels. Therefore the perturbation integrates ANY selected-divisor test exactly to zero, including arbitrary angular weights of supported block profiles, the constant/total mass, and any half-divisor rank or Möbius test. The argument is pointwise in the original six angles before integration. It does not rely on a coarse binning. Negative ranks are 2,4,6, and positive ranks are 1,3,5.
 
 ## Positivity of the perturbed ordinary model
 
