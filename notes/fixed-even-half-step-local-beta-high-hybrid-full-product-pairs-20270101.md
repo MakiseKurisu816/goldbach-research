@@ -251,3 +251,30 @@ This proves that the remaining obstruction is not merely the outer height H0 com
 There is one direct beta deletion at the outer boundary even without a strict s<1 gap. For any fixed a>0, the source packet with beta≤1/2−a, or receiver tuple packet with max beta≤1/2−a, has full-product weighted square sum bounded by the total zero count times N^(−1−2a). At the actual maximal scaled-offset height H≈N/q, every d≤q obeys dH≤N^(1+o(1)), hence this is N^(−2a+o(1)). The one-arm Bessel/Cauchy deletion of §3 therefore applies on the COMPLETE high-hybrid edge for those strict lower-half bands. The critical-line band itself is not thereby paid.
 
 The proofs of the local and paired reductions are not intrinsically restricted to theta=.84. One may use any fixed theta with a positive-power complete offset range and the desired local source density/low-offset hypotheses. The paired reflection and partial-radial gains depend on s=r+h, not separately on r or h, with all height comparisons made to the scaled offset bN/Q. In particular on the adapted p-power grid the outer mixed-beta rectangles remain valid for every compatible conductor/offset split with s≥.88 and strict exponent margins; choosing theta>.2 also leaves the whole low principal/conductor-p offset channels inside the classical square-density margin. This is flexibility in partitioning the same exact contact, not independent gains from different grid choices.
+
+
+## 9. Real-part dispersion of the same actual receiver tuple buys additional outer-edge saving
+
+The full-product angular packet retains more information than its maximum real part alone. At the actual v=.203 floor we can and do choose its smoothed support with every independent absolute angle y_i≥.20 for all sufficiently large N (smooth only in a shrinking log-width collar of v; the last independent angle differs from its literal angle by O(1/L) on central support). This is a permitted refinement of the earlier conservative lower bound v/3. Put
+
+    beta_* = max_i beta_i,
+    G_beta = Σ_i (beta_*−beta_i).
+
+Since Σ_i y_i=1 and y_i≥.20, the exact angular exponential weight satisfies
+
+    N^(−Σ_i y_i(1−beta_i))
+        ≤ N^(−(1−beta_*) − .20 G_beta).
+
+Thus on a tuple subset with beta_* in a band I and G_beta≥g, the same distinguished-max zero star/Bessel proof gives an EXTRA factor N^(−.40 g) in the summed coefficient square. There is no derivative of a beta-dependent indicator: the tuple selection is on the discrete zero labels, and the angular integration still uses the same smooth shape test. This yields the genuine one-arm direct criterion, including the complete outer s≤1+o(1),
+
+    sup_{beta∈I} (1−beta)[s C(beta)−2] < .40 g,
+
+with the classical fixed-modulus density coefficients C(beta) of §5, total count below .5, and log-free near-one exponent 2+nu as needed. Whenever it holds by a fixed strict margin, all those actual receiver tuple occurrences can be omitted against the entire opposite prime array at o(M). The reflection conductor preservation/contraction and genuine local offset-height Bessel used in §3 apply unchanged. The criterion is not a statement about marginal real parts in an invented prime-product model; it follows from the actual positive literal angular simplex.
+
+For example, at the complete edge s=1+o:
+
+* If beta_*≥.8, any fixed g>0 suffices by log-free exponent 2+nu with nu chosen sufficiently small. Thus high-max receiver tuples with any fixed real-part dispersion vanish even at the outer height, not just when paired with a selected high source zero.
+* If beta_*∈[.78,.8) and G_beta≥.14, the classical coefficient 3/(3beta−1) gives maximum square-weight exponent at beta=.78: .22[3/(3*.78−1)−2]=.0525373134 < .056=.40*.14. This is a genuine mixed middle-real-part tuple omission at the outer edge.
+* On beta_*∈[.5,.8) the minimum of the two classical Huxley/Montgomery coefficients has square-weight exponent at most .1 at s=1: the lower-beta branch is delta(3/(1+delta)−2) for delta=1−beta in [.25,.5], maximized at delta=.25, while the upper-beta branch delta(3/(2−3delta)−2) over delta≤.25 increases to .1 there. Therefore G_beta≥.26 pays every such mixed tuple, since .104>.1 (and below .5 the direct total-count bound already applies).
+
+Similarly the paired L¹/Dirichlet-kernel criterion of §§5,7 gains an extra factor N^(−.20 g) on the receiver side for G_beta≥g, by the same maximum-zero star sum without a square. One may replace F_J by F_J−.20 g in that actual paired condition. This is a true dispersion-sensitive refinement, not a separate additive credit for overlaps with the individual good bands. In particular surviving higher-rank near-one packets at the high-grid edge must have clustered real parts in addition to the already established matched imaginary heights, except for arbitrarily small fixed beta spread. Equal/matched real-part packets remain unpriced if their band is otherwise adverse; no full signed upper follows.
