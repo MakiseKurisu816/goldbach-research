@@ -172,3 +172,8 @@ by the elementary Wallis product. This is independent of D/r, including D/r clos
        < .199714784088523519131 M.
 
 The displayed upper uses the rational π<355/113, rounded outward. On any sequence with no Goldbach pairs, the weighted grid complement must therefore supply at least .010175368561908987188 M minus the arbitrarily small exponential error in (B), relative to the classical .209890152650432506319 tariff. On exactly the same receiver, its conditional WZS tariff .279588700798961605692 yields corresponding requirement .079873916710438086561 M minus that error. This is not an upper bound on that complement. When the exceptional term is absent or nonpositive the whole small-power rational bank costs only the arbitrarily small prescribed error. The adverse r|N, odd-character case remains; the π/2 bound must not be read as a favorable sign there.
+
+
+## 10. Exceptional distance from one also limits the tariff
+
+Without any missing-prime condition, |H_r(N)|≤1 and the truncated factor is at most π/2. Thus the adverse self is bounded by (π/2)*.381427108766250552030*exp(−2b) M with b=(1−β)L. In particular b≥.53 gives an upper <.20758M, strictly below the classical tariff (choosing the prescribed error sufficiently small); b≥.39 is likewise strictly below the conditional WZS tariff. These elementary conservative comparisons can use π<355/113 and partial sums of the positive exponential Taylor series in the denominator. This further narrows the exceptional branch that could consume the entire tariff to sufficiently close real zeros with an adverse local sign. It makes no claim on the generic frequency complement.
