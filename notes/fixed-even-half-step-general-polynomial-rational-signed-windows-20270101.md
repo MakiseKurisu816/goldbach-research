@@ -169,3 +169,35 @@ This is the genuine approximate-identity calculation, with w=1 on reflection of 
 For the local sign and uniform magnitude of the truncated exceptional extension use Sections 7,9,10 of the previous general-rational note. In particular the truncated extension is positive and at most π/2 times its full local singular product. If a prime p≥5 dividing r is missing from N, its adverse term is at most .199714784088523519131M, leaving at least .010175368561908987188M required from the remaining grid under no Goldbach (classical tariff), minus the arbitrarily small exponential error. When b=(1−β)L≥.53 the universal exceptional self bound is also below the classical tariff. These are required remaining signs, not bounds on that complement.
 
 This extends actual signed deletion to polynomially thick neighborhoods of arbitrary small-power rational denominators, after genuine character and finite-rank arithmetic, but leaves arbitrary higher denominators, offsets outside these windows, and adverse exceptional branches unpriced. It must not be interpreted as a favorable upper on the full signed receiver or as a proof of the Goldbach conjecture.
+
+
+## 7. Larger polynomial cap for the same actual receiver, and stronger literal-rank layers
+
+The sparse support reduction (as opposed to the full continuous parity-density evaluation) can be pushed further by replacing only the largest genuine prime on a fixed literal receiver rank. This gives a stronger cap for the actual rank≤4 receiver, and still larger caps for its low-rank pieces.
+
+Write B_k for B restricted to actual rank k, with its same exact signed coefficient and central weight. Choose a fixed ν<1/k (for rank one ν<1). The largest prime on a nonempty central rank-k row is >N^ν for sufficiently large N. In the preceding polynomial-window proof replace the conditions (5/2)(2δ+t)<v, δ+j<v/2 by
+
+    (5/2)(2δ+t)<ν,   δ+j<min(v,ν/2),
+
+and choose j=.001. The following are explicit strict choices:
+    
+    rank 1 or 2: ν=.499, δ=.065, t=.067,
+                  density exponent .4925<.499, δ+j=.066<t.
+    rank 3:      ν=.332, δ=.043, t=.045,
+                  density exponent .3275<.332, δ+j=.044<t.
+    rank 4:      ν=.249, δ=.032, t=.034,
+                  density exponent .245<.249, δ+j=.033<t.
+
+For the whole original receiver B one can use the rank-four parameter set, since every supported rank has a largest prime >N^.249. Thus the .032 power denominator cap, at the same genuine polynomial width N^.001, satisfies the sparse near-one, near-conductor and near-conjugacy reductions of §1 for the whole B. For the low-rank signed pieces one may instead use their listed .065 or .043 cap. These are separate layers: they must not be combined into a .065 result for the full B. The principal-pair term is retained in the sparse reduction, particularly for individual ranks which need not be ordinarily centered.
+
+Proof. Sort the literal factors of B_k and fix the k−1 smaller primes with product P. Keep them as actual numerical primes, including their character weights. The free largest prime x has x>N^ν and satisfies the genuine order and angle-wall restrictions; fixing the smaller factors gives only boundedly many intervals as before. Restore repeated-label and target-prime contacts at the same O(N^{1−v}+sqrt N) count cost. Replace A's prime by its full truncated-zero density (using any fixed lower angle at least ν), and only the free largest prime x on the B_k arm by its full truncated-zero density. There is no claim of PNT cancellation for any of the fixed smaller prime factors.
+
+The density mass Sχ in §4 can now use N^{−ν(1−β)}, since this is the minimum power for the actually replaced variables in both arms. The fixed smaller prime labels have genuine bounded harmonic mass O_v(1) and their character values have magnitude at most one. The classical density coefficient is strictly less than ν in all displayed ranges; below β=1/2 the total cost D²T L N^−ν/2 is power-small. The retained A count, good-A collective Bessel, exact Poisson harmonics, uniform fixed-pair bound and row-sum error bound of §§2–3 are unchanged. Per-pair free-variable error is O(J N² L^C (N^−t+N^−ν/2)), with repeated/contact error O(J N^{2−v} L^C); multiplying the row sum D and the normalization 1/N is valid by the new strict conditions.
+
+The resulting hybrid continuous/numerical B_k density on the actual central radial variable m is bounded pointwise by
+
+    C_v sχ2/L,
+
+where sχ2 is the principal indicator plus the full zero weight Sχ2. Indeed for every genuine fixed smaller prime product P the variable m=Px has density at most sχ2/(P log x), and the sum over those smaller factors of 1/P is O_v(1). All angle/radial masks are retained in these intervals and are bounded. The same density inequality holds for a difference with truncated low-zero terms omitted, with the omitted zero weight in place of sχ2. Hence after A is integrated against the kernel, the physical integral has bound O_v((N²/L²)sχ1 sχ2). There is no polynomial J factor. The density estimate now drops all low zeros in the largest-variable density at arbitrary log precision, leaving only the two near-one character sets, and the exact Gauss contact bound and product-conductor condition remove all other pairs as before. This proves the stated sparse extension.
+
+This largest-label argument does NOT evaluate the remaining exceptional parity coefficient at the larger caps, because the other literal primes remain genuine fixed primes with their actual character weights; nor does it give a sign for the principal or surviving near-conjugate terms. The full tiny-parameter evaluation in §6 used replacing all labels, and is unchanged. The larger caps are solely signed sparse-support reductions on these actual polynomial rational windows.
