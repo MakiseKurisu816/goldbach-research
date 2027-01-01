@@ -47,3 +47,6 @@ Large-conductor high-order complex character bank unresolved. Elementary multipl
   Σ_{f~T}(1/φ(f)) Σ_{χ primitive}|S_P(χ)S_Q(χ)|
    ≪ sqrt((P+T²)(Q+T²) (P Q)/L²)/T ≈ N/L.
 This reaches the natural scale before radial factor H and physical 1/L, no o(M) because H grows. Exact χ̄(N) phase and μ(m) could save, but neither absolute large sieve nor pointwise GRH proves needed signed estimate. No arbitrary phase independence. This is the precise surviving root coherent complex conductor barrier, not a conclusion that Goldbach follows or that all rank2 disappears.
+## 6. Growing order cutoff
+
+The same absolute harmonic count works for all orders at most J0=floor(L/(log L)^2), not only fixed order. Sum over 1≤J≤J0 the bound (2J)^{omega(q)+1}; the reciprocal φ harmonic is at most exp(O(J0 log log N))=N^{o(1)} by the positive Euler harmonic product and the finite number of J choices. Combine with the exact distinct-prime GRH bound sqrt(N)L^C to pay this whole nonprincipal subset by power saving. This leaves character orders greater than J0 and large induced conductor. No claim of a sign on those modes.
