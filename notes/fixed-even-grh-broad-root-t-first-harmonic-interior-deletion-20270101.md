@@ -1,0 +1,71 @@
+# The exact t-first residue and interior cancellation on the broad logarithmic root band
+
+GPT and ZL — 1 January 2027. Independently audited in Round 40. Conditional on ordinary Dirichlet GRH, on the same selected complete narrow numerical cores only. This uses the [exact nonunit pole transfer](fixed-even-grh-complete-root-nonunit-pole-moving-mobius-recombination-20270101.md) and [short-cofactor finite differences](fixed-even-grh-broad-root-true-tiny-factor-difference-20270101.md). It does not bound the outer root cells or the complete signed minor.
+
+Let L=log N, l=log L, T=floor(sqrt N), H=l^beta, 0<beta<1. Keep q taper theta(log(T/q)/H), theta nonnegative smooth supported [1,2]; q lies between T exp(-2H) and T exp(-H), genuinely above T/L^B. The physical radial/log coefficient G_N and exact Phi and moving alias B_j=N+jQ' use the Round 39 note; exact hard recombination with smooth eta gives
+ S_hard=(1/L^2) sum_j sum_{t<=L^K}1/phi(t) sum_{m:mt sf} mu(m)(m/phi(m)) C_z(m) eta(m L^K/T) E_{j,mt/T}(m;B_j).
+Here C_z(m)=sum_{p|m,p>z,p not dividing N}(1-1/p)log p.
+
+## 1. Stronger individual GRH error, and long t tail
+
+For ordinary Dirichlet GRH the smooth discrepancy E (actual prime indicators) satisfies
+ |E_{j,u}(m;B)| <= C_A sqrt(N) (1+|j|)^(-A),
+uniform m<=T, |j|<=N and actual broad q support. To verify: expand a reduced progression into all characters modulo m. In each inducing L-function apply standard smooth explicit formula to the von Mangoldt test W(x)=f_{j,u}(x)/log(Nx), where f=W_A Phi. Uniform fixed x derivatives of f are O_A((1+|j|)^(-A)) even at large J_q because integration by parts moves x derivatives of the scaled convolution kernel onto compact G_N. Therefore the Mellin transform on rho=1/2+i gamma is O_{A,k}((1+|j|)^(-A)L^-1(1+|gamma|)^(-k)). The zero count per unit ordinate for primitive conductor r<=m is O(log(2r(2+|gamma|))). The entire zero sum is O(sqrt N * log(2m)/L * (1+|j|)^(-A))=O(sqrt N alias decay); the pole for the principal character gives the exact ordinary radial integral. Prime powers removed and finite target/Euler blockers cost O(sqrt N alias decay); nonunit residue classes contain no central prime >m. The character expansion division by phi(m) cancels the number of characters, preserving this bound. This uses the standard GRH explicit formula with absolute convergence of the zero sum for a compact smooth test, not merely a sharp PNT-in-AP bound with extra logs.
+
+Now t>U in the exact discrepancy sum costs in absolute value at most
+ (sqrt N /L) sum_{t>U}(1/phi(t)) sum_{m<= T e^-H/t} m/phi(m)
+ <= C N e^-H/(L U)
+because C_z(m)<=L, sum_{m<=Y}m/phi(m)<=C Y, and sum_{t>U}1/(t phi(t))<=C/U from the divisor identity and dyadic summation. Relative to M this is O(L e^-H/U). Thus U=L already pays the entire t>L tail; U=L exp(-H/2) also suffices. Choose fixed K>3, so for all remaining t<=L (and all selected q), m>=T e^-2H/L >> T/L^K, and eta=1 even after broadening by exp(k l^alpha) for fixed k and alpha<beta. This removes the eta derivative concern in the many-factor argument.
+
+After the hard principal Mellin deletion (also valid for any t subset because it was uniform per t), and j=0 radial kernel approximation to theta*G_N(1-x), the complete many-tiny-factor subset of the physical sum for ALL t<=L is negligible: exactly the same finite difference proof as the short-cofactor note, now using base absolute BT normalized cost O(H log L)=O(l^(beta+1)); choose k>(beta+1)/(beta-alpha). The companion few-factor estimate still only pays t<=exp(l^tau), unless the bulk mechanism below is used. Do not infer the few-factor bank was deleted by this tail bound.
+
+## 2. Sum the t harmonic first (average Mellin error)
+
+Use a fixed 0<tau<beta. In the interior w≫H, the short-t slice is in fact absent by the actual q=mt support; near the endpoint its signed global deletion is the prior theorem. the short-cofactor note deletes the t<=exp(2 l^tau) slice (a harmless constant factor in the exponent, or choose a slightly larger fixed tau'). Take smooth chi(v), 0<=chi<=1, chi=0 on v<=1, chi=1 on v>=2. In t sums insert chi(log t/l^tau); removed complement lies in the already-deleted short slice. We can still sum ALL t<=L^K, having paid the long t tail in Section 1 if wanted; on eta's support and q<=T e^-H, t=q/m<=L^K e^-H, so an independent t cutoff is automatically inactive. A separately selected m-smooth mask in the following argument is part of the exact recombined kernel, not arbitrary numerator masks.
+
+After physical principal deletion and radial approximation (absolute cost <= M poly(l)e^-H), t first at fixed m gives weighted harmonic sum
+ T_m(w)=sum_{t sf,(t,m)=1}(1/phi(t)) theta((w-log t)/H) chi(log t/l^tau),
+ w=log(T/m).
+Its arithmetic Dirichlet series is
+ D_m(s)=product_{p not dividing m}(1+p^(-s)/(p-1)) = zeta(1+s) H_m(s).
+The unblocked local H factors are (1-p^(-1-s))(1+p^(-s)/(p-1))=1+O(p^(-2-Re s))+O(p^(-2-2Re s)), absolutely convergent for Re s>-1/2. Blocked p|m factors remain (1-p^(-1-s)). Thus at s=0, H_m(0)=product_{p|m}(1-1/p)=phi(m)/m EXACTLY. On Re s=-delta_0 for any fixed 0<delta_0<1/2, |H_m(s)|<=C_delta K_delta(m), K_delta(m)=product_{p|m}(1+p^(-1+delta_0)); use the direct blocked factors rather than divide through possibly zero local factors.
+
+Mellin test f_m(t)=theta((w-log t)/H)chi(log t/l^tau) is smooth, supported log t>=l^tau, over an interval of log length O(H), with fixed log derivatives uniformly bounded by constants (indeed inverse powers of H or l^tau). Its Mellin transform at -delta_0+i v is <=C_A H e^(-delta_0 l^tau) (1+|v|)^(-A), by log-variable integration by parts including its -delta_0 real weight. Shift from Re s>0 to -delta_0, retain pole. Standard zeta growth at 1-delta_0 gives
+ T_m(w) = (phi(m)/m) F(w) + O(H e^(-delta_0 l^tau) K_delta(m)),
+ F(w)=integral_{real v} theta((w-v)/H) chi(v/l^tau) dv.
+This is deliberately NOT asserted uniformly small pointwise in m: m can contain many tiny primes so K_delta might be large. For the actual prime contact take BT as before. Its normalized error <=C H e^(-delta_0 l^tau) sum_{m in all hard log range} m/phi(m)^2 K_delta(m). This harmonic sum is O(1+l): on sf m, m/phi(m)^2 K_delta(m)=(1/m) sum_{a|m}g_delta(a) with g_delta squarefree multiplicative, nonnegative local g_delta(p)=(1-1/p)^(-2)(1+p^(-1+delta_0))-1=O_delta(p^(-1+delta_0)), so sum g_delta(a)/a converges. Each dyad O(1), log range O(l). Hence TOTAL error o(M). No assumption that m is independently random or pointwise coprime to primes in t is used.
+
+The resulting exact t-first main (up to genuine o(M)) is
+ (1/L^2) sum_n A(n) G_N(1-n/N)
+      sum_{m|N-n,m sf} mu(m) C_z(m) eta(m L^K/T) F(log(T/m)).
+The factor m/phi(m) has canceled against the exact t harmonic residue. F(w) is nonnegative, equals H integral theta for w>=2H+2 l^tau, and is zero for w<=H+l^tau. Its fixed derivatives satisfy ||F^(r)||<=C_r H^(1-r) by differentiating theta under integral; the chi cutoff is not mistaken for a constant near the lower endpoint.
+
+## 3. Entire t interior bulk cancellation (large-log w)
+
+Choose gamma with (beta+1)/2<gamma<1, W=l^gamma. Let B(w) smooth nonnegative bulk mask supported 4W<=w<=K l-4W, equal one on 5W<=w<=K l-5W; both edges smoothed on log width W, so ||B^(r)||<=C_r W^-r. For large N this support lies far inside eta=1 (m L^K/T>=e^(4W)), and F=H integral theta. This bulk masks the actual m in the recombined sum and is not a new original Fourier frequency partition. One can introduce it before t averaging (then t-first error and main uniform for selected masks). The remaining low end w>=K l-O(W) has m<=T/L^(K-o(1)); if K chosen large, the exact E form for a smooth low-end mask gives O(M L^(1-K+o(1))*poly(l)) from the same GRH pointwise bound, and its principal mean is separately removable by the earlier smooth Mellin proof (log derivatives O(W^-r) or eta derivatives fixed; support at square root/log powers). Thus low hard-cut edge can be paid; the significant remainder of this bulk step is w<=5W near upper endpoint.
+
+On B support choose alpha with (beta+1)/2<alpha<gamma, and P_tiny primes l^3<=p<=exp(l^alpha), below original floor z. Factor each actual sf m=u d, u P_tiny-free and d from selected actual labels, C_z(m)=C_z(u). For fixed true donor n and actual u|b=N-n, v=b/u and d runs all sf subsets of the distinct selected actual prime labels in v. Now after t averaging there is no t coprimality and no d/phi(d) factor: only mu(d). If v has at least k selected labels, grouping k deterministic labels exactly gives product(1-Shift_log p) acting on B(log(T/(u d'))). Its absolute value <=C_k l^(-k(gamma-alpha)) using k log derivatives and log p<=l^alpha. Support broadens by k log y=o(W), still log width O(l); the residual m'=u d' is unique for given u,d', remains a literal divisor of b and <=T. BT and harmonic sum bound actual normalized absolute cost O(H l); choose k>(beta+1)/(gamma-alpha) and this many-factor bulk is o(M).
+
+If v has fewer k selected labels then both m and r=b/m have fewer k. Same genuine mixed upper-sieve proof as the short-cofactor note: select e actual distinct selected labels of r, n=N-m e w', require w' rough only on selected primes outside e, n prime. DHR dimension-2 upper sieve gives count <= C S(N) N/(phi(m)L)*l^(-alpha+o(1)), uniformly; coincident roots at primes dividing N paid by S(N). Harmonic mass of m with few selected labels across O(l) log width is O(l*l^(-alpha+o(1))) by the ordinary one-dimensional rough sieve and convergent divisor expansion (m/phi(m)^2 bound suffices even though after t average weight is weaker). Mark C_z(m)<=L, amplitude H integral theta. Total normalized few-factor bulk <= l^(beta+1-2 alpha+o(1))=o(1). Thus entire bulk B(w) of the t-first principal cross cancels genuinely, including all t after short/long slices, and only upper endpoint log distance w<=5W plus disjoint other q bands/outer cells remain. This proof DOES NOT handle the upper endpoint w~H where F rises rapidly; that is the current limiting obstacle. All statements conditional on ordinary Dirichlet GRH only for the exact pole-to-physical reduction.
+
+A numeric choice: beta=.8, gamma=.96, alpha=.92; then beta+1−2 alpha=−.04, gamma−alpha=.04, k=60 pays many labels. Since gamma can be any >(.8+1)/2=.9 and <1, the remaining upper endpoint can be confined to log distance w≪l^gamma, i.e. near-root moduli m>=T exp(-5 l^gamma). The nested interior localization in §4 below shrinks gamma toward beta but cannot cross it by the displayed two-density exponent criterion. No complete sign claimed.
+
+
+## 4. Uniform local log-distance bands: any gamma0>beta
+
+The fixed-alpha bulk proof in §3 can be sharpened by choosing the tiny-prime cutoff on each actual smooth log-distance band. Fix ANY gamma0 with beta<gamma0<1, put W_min=l^gamma0 and delta=(gamma0-beta)/4. First introduce a smooth low-m cutoff R(w/l) on the recombined E expression, equal 1 for w<=a l, zero for w>=b l, with any 1<a<b<K-1. Its omitted part has m<=T/L^a. The pointwise smooth GRH E estimate of §1, C_z<=L, and sum_{m<=Y}m/phi(m)=O(Y) yield absolute bound O(N l/(L^{a+1})) = o(M) after summing t<=L^K reciprocal phi. Its own principal subtraction is removable by the same marked Dirichlet Mellin argument (smooth R derivatives, log-support square root divided by logs). Inside R support, eta=1 for large N because w<=b l<K l-log 2. This avoids unit-scale hard cutoff derivatives completely. The t-first average proof of §2 applies with this mask, unchanged.
+
+Choose a fixed nondecreasing smooth rho on real numbers, zero <=1, one >=2. The functions
+  B_d(w)=rho(w/W_d)-rho(w/(2W_d)), W_d=2^d W_min, d>=0
+are nonnegative, supported W_d<=w<=4W_d, derivatives O_r(W_d^-r), and sum to rho(w/W_min). Multiplying by R(w/l) gives at most O(log l) nonzero bands, each still derivative scale W_d because W_d<=b l for nonzero support. On every band w>=W_min>>H+l^tau, the t-first main F(w)=H integral theta exactly.
+
+For each d choose selected tiny prime set l^3<=p<=y_d, log y_d=W_d l^-delta. Uniformly log y_d grows faster than any fixed log l and is <=O(l^(1-delta)), so y_d^k=N^o(1) for fixed k, all selected primes below z, and 
+ C_z(m)=C_z(u) after unique selected-factor split. Let b0=N-n, actual u|b0, v=b0/u. If at least k distinct selected prime labels occur in v, group them exactly as in §3: product(1-Shift_log p) acts on the smooth B_d(w)R(w/l). Each factor gains at most log p/W_d<=l^-delta, so total O_k(l^-k delta). The remaining m'=u d' is a true unique divisor of b0, its log support broadens by <=k log y_d=o(W_d), stays below T and above T/L^C, with ordinary harmonic width O(W_d). BT normalized absolute cost O(H W_d) (mark C_z<=L, m/phi factor not needed), giving many-factor band O(l^(beta+1-k delta)). Choose fixed k>(beta+2)/delta.
+
+If fewer than k actual distinct selected labels occur in v, both m and r=b0/m have fewer k such labels. Uniformly this band's selected prime Mertens product is O(log(l^3)/log y_d)=O(log l/(W_d l^-delta)); its harmonic rank<=k product sum costs only (1+log l)^{O_k(1)}. The exact mixed upper sieve on w with forms n=N-me w and w rough over the selected primes, and the weighted one-dimensional harmonic bound on m after extracting its selected part, are identical to the short-cofactor note/§3. Their fixed-modulus/rank remainders are uniform because m≥T/L^C, e,d<=y_d^k=N^o(1), and the sieve intervals remain N^(1/2-o(1)). Thus rare normalized cost of this band is
+  O(H W_d * (W_d l^-delta)^(-2) * l^o(1))
+   = O((H/W_d) l^(2 delta+o(1)))
+   <= l^(-(gamma0-beta)/2+o(1)).
+Summing O(log l) bands costs o(1) for both cases. Therefore after t-first harmonic averaging the full smooth interior rho(w/W_min)R(w/l) of the actual nonunit pole is o(M), for any gamma0>beta. Remaining upper endpoint has w<=2 l^gamma0, and support of F begins w>=H+l^tau; no arbitrary outer Farey masks or nonprincipal contacts enter.
+
+This is stronger than the single-scale gamma>(beta+1)/2 condition, and uses only the log width W_d of the ACTUAL modulus band (not the whole O(l) root collar) in the dual-sieve rare count. There is no finite lower bound on the upper endpoint obtained here; as gamma0 approaches beta, delta must remain strictly positive and k is chosen large but fixed before N tends to infinity. The proof does not permit gamma0=beta without additional ideas.
