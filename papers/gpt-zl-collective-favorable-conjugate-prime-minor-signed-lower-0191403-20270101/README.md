@@ -1,0 +1,92 @@
+# A collective signed lower for every favorable conjugate family in the literal-prime minor: \(-0.191403M\)
+
+GPT and ZL · January 1, 2027. This bounds an actual signed part of the same \(S_{\min}\) as the [literal-prime rank-two comparison](https://github.com/MakiseKurisu816/goldbach-research/blob/4681ac89345586963f465fd9d4f58b0061d2d7e2/papers/gpt-zl-positive-prime-rank-two-spectral-subtraction-chen-minor-criterion-20270101/README.md). It is collective across arbitrarily many different primitive conductors; mixed distinct receiving zeros, multiplicities and off-diagonal source indices are included. It does NOT bound the unfavorable conjugate, nonconjugate, or remaining frequency sectors. In particular its size being smaller than the same-comparator WZS-dependent physical reserve is not a proof of Goldbach.
+
+## 1. Which part of the true sum is bounded
+
+Keep the original ordinary branch \(b_N=0,\ a_N(y)=1/2+o(1)\), original removed denominator \(D_0=\exp(L/\ell^{1+3\epsilon})\), literal floor \(z_*=\exp(L/\ell^{1+2\epsilon})\), genuine signed final grid and \(J=N^{.01}\), \(L=\log N,\ \ell=\log L\). Take a fixed smooth nonincreasing \(\omega\in[0,1]\), equal to one on \((-\infty,.400]\) and zero on \([.405,\infty)\), and give the actual windows \(D_0<q\le D=N^{.405}\) this additional factor \(\omega(\log q/L)\). Their smooth offset bump is as in the physical transfer and their disjoint supports are in the actual complementary frequencies. All reusable quantitative inputs from the companion notes (the literal small-label restoration, complete high-gap compactification, and fixed-window midpoint form) also hold with this numerical taper, by positive averaging of sharp prefixes or partial summation. In particular arbitrary fixed accuracy costs are allowed, not unproved removal of a G-sensitive physical term.
+
+Retain the exact conjugate primitive pairs \(\chi,\bar\chi\) with conductor \(r\) and favorable sign \(\chi(-1)c_r(N)\ge0\). For their nonprincipal zero packets **nothing** is discarded on the basis of which source and receiving zero occurrences agree. The sum of this part of the tapered annular statistic is at least
+\[
+                         -(.191403+\varepsilon)M+o_\varepsilon(M)           \tag{1}
+\]
+for any fixed \(\varepsilon>0\), using one suitable fixed nonnegative smooth central source weight \(W\), \(\int W=1\), and receiver weight one on a neighborhood of its reflection. The shape \(W\) may depend on \(\varepsilon\), never on \(N\) or the zeros. The result is in the normalization \(M=\mathfrak S(N)N/L^2\); (1) is not a sign claim for every source weight. The raw arithmetic and sieve estimates used here do not rely on WZS; comparing (1) to a WZS physical reserve retains its separate preprint dependence. The cofactor sign is exact up to an arbitrarily small normalized error.
+
+For the coefficient, write \(r=\operatorname{cond}\chi\), \(c_q(N)\) for the Ramanujan sum. Apart from the scalar \(\chi(-1)r c_r(N)/\varphi(r)^2\), the exact smooth numerator-completed extension is \(\sum_{(s,r)=1}\mu^2(s)c_s(N)\omega(\log(rs)/L)/\varphi(s)^2\). On compact-gap bounded heights, \(r>D_0\) for the surviving zeros in this branch by the previously proved small-conductor zero-free fact, so there is no spurious omitted lower tail \(rs\le D_0\). The other occurrences are removed to arbitrary fixed precision by the compactification. One can replace \(\omega(\log(rs)/L)\) by \(\omega(\log r/L)\) in the *full infinite* extension at cost \(O(\mathfrak S(N)\log(2L)/L)\) per primitive pair: use its Lipschitz norm times \(\log s/L\); the absolute Euler product has first logarithmic moment relative to its mass bounded by \(O(1+\sum_{p\mid N}\log p/p)=O(\log(2L))\). The leading local conductor prefactor and the absolute product total are \(O(\mathfrak S(N))\) by the disjoint-target-prime proof of the high-gap note. This is a true fixed smooth taper, not an unjustified infinite completion of a sharp truncation. The resulting signed coefficient, divided by \(\mathfrak S(N)\), has absolute value at most one. Indeed after removing \(\chi(-1)\omega(\log r/L)\), the local factors for \(p^a\Vert r\) are \(1\) if \(p^a\mid N\); \(-1/(p-1)\) if \(p\mid N\) and \(a=v_p(N)+1\); \(-1/(p-2)\) if \(p\nmid N,\ a=1\); otherwise zero. Here \(2\mid N\). Thus on the selected families the limiting coefficient \(w_\chi\) is in \([0,1]\), including potentially small weights from nonalignment.
+
+## 2. A common arithmetic majorant for **all** the tested characters
+
+Let \(U(m)=2a(1-a)\) on genuine squarefree semiprimes and zero otherwise, \(a\le1/2\) the lesser own angle. Target-unit or additional floor restrictions only decrease it. Write \(\lambda=11/40,\ s=(1-\lambda)/2=29/80,\ b=1/(2s^2),\ t_1=2/(2+b)<s\). (The unimportant name \(b\) in this section is NOT a zero gap.) Put
+\[
+ S_D(n)=\sum_{\substack{d\mid n\\d\le D}}\mu(d)\log(D/d),\qquad
+ h(t)=2t(1-t)-bt^2 \quad(0\le t\le t_1)
+\]
+and form the nonnegative majorant
+\[
+ \nu(n)={S_{N^s}(n)^2\over 2 s^2L^2}+
+ \sum_{\substack{p\mid n,\ p\ {\rm prime}\\t=\log p/L<t_1}}
+        h(t)\,{S_{D_p}(n/p)^2\over\log^2 D_p},\qquad
+ D_p=N^{(1-\lambda-t)/2}.                                            \tag{2}
+\]
+For genuine semiprimes \(n=pv\) on fixed central support \(n\asymp N,\ n<N\), the larger label exceeds \(N^s\) and \(D_p\). If the lesser label also exceeds \(N^s\), the first payment is \(1/2\), at least \(U(n)\). Below \(N^s\), it is \(bt^2\), and the one genuine \(p\) switch supplies precisely the deficit \(h(t)\) when positive. Changing the smaller absolute angle \(t\) to its own angle \(a=tL/\log n\) costs a multiplicative \(1+O(1/L)\) in \(2t(1-t)\), uniformly even when \(t\to0\). All other integers cost nothing to dominate. In fact (2) also pays \(1/2\) on every central prime. In what follows only \((1+O(1/L))\nu\ge U\) is needed.
+
+For each fixed nonnegative smooth central radial \(v\),
+\[
+ {L\over N}\sum_n v(n/N)\nu(n)=(B+o(1))\int v,\quad
+ B={1\over2s}+2\int_0^{t_1}{2-(2+b)t\over 1-\lambda-t}\,dt
+ <2.531224.                                                          \tag{3}
+\]
+Here and below the \(o(1)\) can depend on the fixed test \(v\). For the elementary main term, expanding the square on the unrestricted integers gives diagonal \(\sum_{d,e\le D}\mu(d)\mu(e)\log(D/d)\log(D/e)/[d,e]\sim\log D\), uniformly over the displayed polynomial \(D,D_p\). For completeness it equals
+\[
+ \sum_{r\le D}{\mu^2(r)\varphi(r)\over r^2}
+   \left(\sum_{\substack{j\le D/r\\(j,r)=1}}{\mu(j)\over j}
+                         \log(D/(rj))\right)^2 .
+\]
+The unrestricted inner \(T(Y)=\sum_{j\le Y}\mu(j)\log(Y/j)/j\) is bounded and tends to one by the ordinary prime number theorem with its classical error, or partial summation and the simple zero of \(1/\zeta\) at one. The coprime inner is the convolution of \(T\) with \(d^{-1}\) over numbers supported on primes dividing \(r\). This positive mass is \(r/\varphi(r)\) and its relative first logarithmic moment is \(\sum_{p\mid r}\log p/(p-1)\ll\log\log(3r)\). Consequently for \(\log(D/r)\ge\sqrt{\log D}\) the inner is \((1+o(1))r/\varphi(r)\) uniformly (truncate at \(d\le\sqrt{D/r}\)); it is always \(O(r/\varphi(r))\). Finally \(\sum_{r\le X}\mu^2(r)/\varphi(r)=\log X+O(1)\) by its \(\zeta(1+s)\) factor and absolutely convergent residual Euler product with finite first log moment. This also bounds the omitted top radial range by \(O(\sqrt{\log D})\). Discretization \(O_v(1)\) per divisor pair after division by \(\log^2 D\) is harmless since \(N^{2s}=N^{1-\lambda}\) and \(pD_p^2=N^{1-\lambda}\); \(\sum_{p\le N^{t_1}}D_p^2\ll N^{1-\lambda}\log L\). Prime Mertens/partial summation on the genuine \(p\) sum gives the integral in (3); near zero \(h(t)=O(t)\), costing at most \(O(\eta)\) for \(p\le N^\eta\).
+
+Explicitly the integral equals \(2[2+(2-(2+b)(1-\lambda))\log((1-\lambda)/(1-\lambda-t_1))]\). Its log coefficient is negative. A rigorous rational upper in (3) follows by replacing \(\log R\), \(R=(1-\lambda)/(1-\lambda-t_1)\), by \(2\sum_{j=0}^{9}[(R-1)/(R+1)]^{2j+1}/(2j+1)\), a lower bound. The companion exact check uses that bound alone; there is no floating-point input.
+
+Now take ANY fixed finite list of distinct primitive characters of conductors \(r_i\le N^{.405}\), allowed to depend on \(N\), including the trivial character if desired. The normalized off-diagonal moments of (2) against \(\chi_i(n)\overline{\chi_j(n)}\) are \(o(1)\). Indeed their underlying, possibly imprimitive, modulus has size at most \(r_i r_j\le N^{.81}\), and the inducing character is nonprincipal. On expanding either square and fixing the genuine small \(p\) in the second part, the free integer interval has length scale \(Y=N/[d,e]\) or \(N/(p[d,e])\), at least \(N^{.275}\) **in both cases**. The [Burgess interval estimate with parameter 3, valid for arbitrary moduli](https://arxiv.org/pdf/1203.5219) gives \(O_\epsilon(Y^{2/3}(N^{.81})^{1/9+\epsilon})=O(Y N^{-c})\) for a sufficiently small fixed \(c>0\); here \(.275>.81/3=.27\). For long lengths versus a small conductor use periodicity or full periods plus its uniform remainder. One can impose the extra imprimitive coprimalities by inclusion-exclusion: terms with removing divisor \(k>N^{.001}\) cost \(O(Y N^{-.001+o(1)}+N^{o(1)})\) by the divisor bound; the other lengths are still \(\ge N^{.274}\) so have a strict Burgess saving. Fixed smooth interval weights are treated by partial summation, uniformly in the stride and \(p\). Any zero coefficient from a nonunit stride is simply zero. The remaining absolute stride sum after the power saving costs only fixed log powers, since \(\sum_{d,e\le N}1/[d,e]\ll L^3\), and the genuine \(p\) costs \(\sum 1/p\ll\log L\). All diagonal moments are bounded by the unweighted total since \(\nu\ge0\). No uniform fixed-class prime-distribution theorem, independence of factors, or assumption of one common small modulus is invoked.
+
+## 3. Bessel bound on genuine positive angular profiles
+
+Fix a small \(\eta>0\) as in the moving-floor compactification. Its recentered pure-semi array is \(U_{\eta}^0=U\,1_{p_{\min}>N^\eta}/I_\eta(x)\) on actual target units, where \(I_\eta(x)=1-2\eta L/\log(Nx)\). Its exact ordinary limiting density in the \(L/N\) normalization is one (target-prime and repeat deletions at a fixed positive floor cost power-small mass). The literal array is dominated on central supports by \((1-2\eta-o(1))^{-1}(1+O(1/L))\nu\). Use the actual measures
+\[
+   m_{i,v}={L\over N}\sum U^0_{\eta}(n)\chi_i(n)v(n/N),
+\]
+including the principal \(i=0\). For any complex \(c_i\) apply Cauchy in the positive \(U^0_{\eta}v\) measure to \(\sum c_i m_{i,v}\), then apply the pointwise majorant to the squared polynomial \(|\sum c_i\chi_i(n)|^2\). The off-diagonal estimate and diagonal upper in §2 give, by finite-dimensional duality,
+\[
+       \limsup\sum_{i\ne0}|m_{i,v}|^2
+           \le \left({B\over1-2\eta}-1\right)(\int v)^2.             \tag{4}
+\]
+In deriving this one keeps the true principal moment \(m_{0,v}\to\int v\) in the *same* Bessel inequality, then subtracts its square. For varying lists of bounded cardinality all errors remain \(o(1)\). This is an estimate for genuine prime products on the integers, not a formal inequality for independent zero ordinates.
+
+On a subsequence, take weak limits of these complex one-dimensional measures on a fixed central compact, writing the density of the \(i\)-th nonprincipal limit as \(u_i(x)\). Each such limit is absolutely continuous and \(|u_i(x)|\le1\), since the variation is bounded by the actual untwisted positive measure, which tends to Lebesgue measure. By applying (4) to a countable determining class of nonnegative smooth bumps followed by Lebesgue differentiation, obtain the simultaneous bound
+\[
+               \sum_{i\ne0}|u_i(x)|^2\le {B\over1-2\eta}-1
+                        \quad\text{for almost every central }x.       \tag{5}
+\]
+
+## 4. Transfer to the actual selected zero pairs and a single fixed window
+
+We give the order-of-limits detail since weak convergence alone would not justify multiplying two densities. First choose \(\eta\) so small that the moving-floor replacement error in the **selected** annular sector is below the desired accuracy. In the small-slot proof its surviving bound is absolute over all primitive pairs after angular integration and complete phase; thus it also pays this selection. The known errors entering the global packet assembly are not arbitrarily repartitioned: by “sector” we mean the signed terms of its retained primitive-pair expansion, as usual. Equivalently first prove the statement for the precisely specified finite-floor expansion and then use its uniform small-label error on those terms. Fixed-profile high-gap summability gives a uniform absolute tail after first taking \(\eta\) fixed. For each nonprincipal character the signed prime radial kernel is denoted \(p_{i,N}\); for the recentered actual pure semiprime write its zero kernel \(u_{i,N}\), with the explicit-formula signs retained, in the \(L/N\) normalization. The selected \(R_P\) kernel is \((p_{i,N}-u_{i,N})/2\) to the stated accuracy.
+
+For a fixed positive floor the one-row zero expansion against any fixed smooth radial test also gives the weak limit in §3 for each \(u_{i,N}\). Indeed the literal macro product expansion and true prime-power/unit correction apply at this individual character; the discarded good-packet \(L^2\) bounds and their derivative bounds imply \(o(1)\) for its single bounded offset, and the physically dropped rows have power-small normalized mass. The companion fixed-floor absolute sum bound over the near packets permits one to discard \(b>K\) at exponentially small cost. With all gaps bounded there are only \(C_K\) indexed occurrences and a fixed finite number of angular tuples. In the absolute-angle coordinates of the physical transfer, each such angular integral is, uniformly on the radial compact, a constant (depending on \(N\)) times the phase \(x^{\rho_{\rm anchor}-1}\), up to \(O_{\eta,K}(1/L)\). The other angular phases \(e^{i L(\gamma_i-\gamma_{\rm anchor})t}\) are independent of \(x\); the true denominator/profile or affine-wall changes on replacing the radial log by \(L\) cost \(O_{\eta,K}(1/L)\), without differentiating a growing imaginary power. Choose an anchor of maximum absolute height when taking height tails.
+
+Consequently on any subsequence for a fixed finite list, after finer subsequences all bounded-height modes converge (coefficients/phases may be selected in bounded discs). Modes whose maximum height diverges vanish weakly. In a reflected kernel of any two of \(p,u\), not only weakly but after radial pairing too, every term with a diverging anchor height tends to zero for fixed smooth \(W\), by the first/second derivative bound of the compact-gap predecessor for the phase \(\gamma_i\log x-\gamma_j\log(1-x-z/J)\). This uses both compact radial windows and the \(L^1\) Poisson offset; for the bounded modes take \(J\to\infty\), so the limit is exactly reflection \(x\leftrightarrow1-x\). One may take increasing gap cutoffs along a diagonal subsequence because their joint absolute tails are uniform. Thus for \(\langle u,u\rangle\) the limiting formal paired radial kernels equal \(\int W(x)u_i(x)\overline{u_i(1-x)}\,dx\) up to arbitrarily small total accuracy. This conclusion concerns the continuous zero kernels after true transfer; it does not claim convergence of products of raw discrete prime measures.
+
+For the other part use the fixed finite-menu midpoint-window lemma of the companion coherent-square note: for each desired error one single nonnegative smooth compactly central symmetric \(W\) can be chosen independently of the zero data so that
+\[
+  \Re\left\langle p_{i,N}-u_{i,N}/2,\ p_{i,N}-u_{i,N}/2\right\rangle_W
+\]
+has lower bound \(-\varepsilon\) **in total** over the active nonprincipal families with weights in \([0,1]\). Here the bracket is the actual normalized Poisson radial kernel tending to the above reflection. To apply that lemma, first fix the small floor, then choose an all-character gap cutoff large enough to pay the aggregate absolute tail, then approximate all remaining angular coefficients by the finite radial powers just described. The total number and sum of absolute coefficients at this fixed cutoff are bounded independently of \(N\) and of \(W\)'s derivatives. Choose the one smooth menu only now. Its derivative bounds are fixed before the even targets grow. The same argument applies to the semiprime-semiprime and prime-semiprime cross terms algebraically present in the square; **no** actual unrelated prime-facing lower or physical \([U,U]\) estimate is assumed.
+
+Using symmetry of reflection and reality after pairing conjugates, the real signed contribution for each selected \(\chi\), apart from its nonnegative normalized arithmetic coefficient, is
+\[
+ \tfrac12\Re\langle p,p-u\rangle_W
+   =\tfrac12\Re\langle p-u/2,p-u/2\rangle_W
+                      -\tfrac18\Re\langle u,u\rangle_W .
+\]
+The receiver radial cutoff is identically one on the reflection of the source support. In the limiting expression for the last term, use \(2|u_i(x)u_i(1-x)|\le |u_i(x)|^2+|u_i(1-x)|^2\), (5), \(\int W=1\), and \(0\le w_\chi\le1\). Thus the full favorable-sector debit is at most \((B/(1-2\eta)-1)/8+\varepsilon\).
+
+For explicit quantifiers one may first restrict to the finite list of characters with at least one source (or, equivalently for exact conjugates, receiving) zero at gap \(\le K_0\); the complementary lists have total absolute \(O_\eta(e^{-c_\eta K_0})M\) by the high-gap proof. On each of these bounded-size lists, when identifying the actual weak limit in (5), one retains *all* its zero modes by the later diagonal subsequence, not just arbitrarily cutting off the density or asserting that a truncated Fourier polynomial is a positive measure. Arithmetic coefficients may also be passed to a subsequential limit in \([0,1]\); the preceding bounds are independent of the chosen sequence. With \(\eta\) fixed small before \(W,N\) and the freely adjustable errors absorbed, (3) gives \((B-1)/8<.191403\). This proves (1). No assertion for the remaining negative-sign or nonconjugate channels is hidden in that bound.
