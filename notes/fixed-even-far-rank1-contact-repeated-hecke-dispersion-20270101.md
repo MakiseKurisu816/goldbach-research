@@ -328,4 +328,16 @@ After the centered estimate, the small k-principal is genuine: freeze a,g and co
 \]
 prime units, using positive harmonic factors. The same profile family with the robust original selector cap .00002 and a∈[.0968,.0973] similarly has reference \(>.0114\) prime units from these two ranks alone. For instance two further distinct primes with angles in [.10,.17] fit the chosen product cap and give another positive genuine profiled bank, with the usual \(1/2!\) ordering factor. These are prices of actual grouped profile contributions to the signed deficit, not full joint prime-pair estimates. In particular the unambiguously selected anchor family can be subtracted from an existing giant deficit ledger once, but the rank-one part must not also be counted as an extra independent credit.
 
+
+
+A larger **unique-anchor complete bank on the .548 source** can be quantified without any additional distribution input. Keep \(a\) in its proved interval A, let g be any squarefree hard-.08 product with no prime in A and total angle at most .3500 (including 1). This retains a unique literal anchor. Then \(q\)'s angle is at least .5521 for the finer A=[.0964,.0979], still separated from the source by .0041, so the free-parameter and tiny-selector arguments above remain valid (choose their small levels within this slightly narrower margin). The ordinary rough reciprocal harmonic up to angle T, denoted \(H_Y(T)\), has the usual finite-rank formula
+\[
+ H_Y(T)=1+\int_1^{T/Y}\omega(u)\,du\quad(T\ge Y).
+\]
+As in the earlier [mixed-gap conservation note](fixed-even-mixed-gap-conservation-and-prime-majorant-20270101.md), \(\omega\ge1/2\) on [2,∞) and \(\omega\ge .53\) on [3,∞), hence \(H_{.08}(.35)>1+\log2+.5+.53(4.375-3)>2.9218\). If \(h_A=\int_A dv/v\), deleting g that contain any prime in A costs at most \(h_A H_Y(.35)\) by the positive prime-mark union bound: fix one such prime and freeze the remaining genuine rough product of reciprocal mass at most \(H_Y(.35)\). Thus the unique-anchor complete profile coefficient is at least
+\[
+ h_A(1-h_A)H_{.08}(.35).
+\]
+This exceeds **.0444 prime units** for A=[.0964,.0979] with the finer selector, and **.0149 prime units** for A=[.0968,.0973] with the robust original selector cap. All ranks permitted by the stated g angle and hard floor are included on the same actual separated profile; this improves the rank-one-plus-rank-two lower quoted above. The coefficient is the ordinary reference of a genuinely priced **signed** band, not an extra additive credit beyond other overlapping anchor/rank banks.
+
 The construction is specific to literal short-anchor intervals proved in Sections 5–7 and a true separated long profile with the above fixed free-q progression margin. It does not assert that arbitrary far residuals possess such an anchor, that all composite short variables obey the four-prime fiber estimate, or that a hard-.08 floor can be transferred on unanchored rows. General Goldbach remains unproved.
