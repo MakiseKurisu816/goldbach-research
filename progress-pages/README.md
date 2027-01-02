@@ -2,7 +2,9 @@
 
 These pages preserve the source order and use GitHub math delimiters. [Full log and stable section links](../PROGRESS.md).
 
-**Latest:** [1 January: joint-profile collar deletion and full-sign obstruction](2027-01-01.md).
+**Latest:** [2 January: grouped lowering and characteristic sign targets](2027-01-02.md).
+
+- [1 January: joint-profile collar deletion and full-sign obstruction](2027-01-01.md).
 
 - [31 December: signed floor and fixed-target parity](2026-12-31.md).
 
