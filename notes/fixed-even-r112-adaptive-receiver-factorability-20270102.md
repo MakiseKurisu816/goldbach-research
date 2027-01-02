@@ -1,0 +1,58 @@
+# R112 — Adaptive three-bin and flexible-target receiving factorability
+
+January 2, 2027. This extends the actual canonical greedy group proof in [R112 smooth-receiver factorability](fixed-even-r112-smooth-receiver-factorability-20270102.md) and the unrestricted original μ-source expansion in [R109 full raw interval transfer](fixed-even-r109-full-raw-mu-interval-transfer-20270102.md). No whole centered-complement or Goldbach proof. The following concerns genuine complete receiving masks and no signed bank credit.
+
+## 1. Parameters and exact sufficient geometry
+
+Take actual squarefree b>N^.498; optional ell<=N^.001 as in the original log-minus-short-ell principal convention. Let beta be the upper log_N b scale in a clipped fine receiving chart, Q=beta+.001 (here Q is an exponent, not a modulus). Let σ be the fluid prime-angle cap, with .005<=σ<=.0786. Remove b having z0-smooth part exceeding N^s0 for s0=.0005, and rough primes colliding in a common relative log-fine cell, by the actual and reduced-principal harmonic/Rankin charges in the companion proof. Fluid means z0<p<=N^σ; every genuine prime >N^σ is a large atom. Use a=σ+.0002, d2=.0002, and strict margin r=.0003 where needed for preload packing. Fix u in an actual legal source interval [l,v].
+
+Targets for receiving group exponents are
+    a1=u-a,   a2=2Q-1+2a+d2,   a3=1-Q-u-a-d2.
+These sum Q. Greedy crossing to a1,a2 using available rough fluid primes, with specified preloads kept in their groups, gives actual t1=a1+e1, t2=a2+e2 with e1,e2 ∈ [0,σ], t3<=a3-e1-e2 (exact clipped exponent inequalities with log-mesh o(1)). The third includes all smooth s and optional ell. The four actual inequalities of [Lichtman, Prop.5.2](https://arxiv.org/html/2309.08522v1#S5) have margins by direct substitution:
+    u-t1 >= a-σ = .0002,
+    2u+t2+2t3 <= 1-d2,
+    θ+u+t1+5t2+2t3 <= θ+8Q-3+7a+3d2+3σ,
+    (1+2θ)u+t1+(5-2θ)t2+(2+2θ)t3
+      <= (8-6θ)Q-3+4θ+(7-6θ)a+(3-4θ)(d2+σ).
+Here θ=7/32. For β<=B, 8B+10σ<=4.770, these last two are <=1.99875 and <=1.8679375 (strict fixed margins). All six simple parameter families in the companion proof were independently checked in exact integer arithmetic:
+    (B,σ)=(.590,.005),(.583,.010),(.570,.020),(.558,.030),(.533,.050),(.508,.070).
+Use l=max(.04,σ+.0022), v=.34, or l larger and v slightly smaller if the R109 interval conditions are maintained. Empty/small b3 group is permitted. No original n rank condition is imposed. Companion proof gives actual canonical independent grouping for all fluid b; the preload extensions below use the same exact cuts.
+
+## 2. Three-bin greedy theorem and exact profile union
+
+In each fine receiving b-scale chart, enumerate the occupied relative-log mesh cells of genuine primes >N^σ. Their count is bounded by 1/σ (fixed), no two in one cell after the rare deletion. The actual values are not frozen or substituted; use the mesh-upper exponents A_j to provide deterministic rigorous capacity tests. Every actual prime assigned to a group retains its original numerical identity inside that independent coefficient. Define
+    c1=a1-r,   c2=a2-r,   c3=a3-σ-.001-s0-r.
+If all c_i positive and a partition of the A_j into three bins has respective upper sums <=c_i, then preloading those actual primes works. q1 and q2 have positive fluid target deficits. To reach q2 target after q1 crossing needs at most a1-preload1+σ + a2-preload2 fluid exponent; available fluid is beta_actual-smooth-preload1-preload2-preload3, and the c3 reserve gives the strict sufficient margin. No need reserve an extra q2 overshoot; if q2 is the last fluid group, q3 may contain only its assigned atoms, smooth and ell. The actual q3 exponent upper includes ell and never exceeds a3−e1−e2.
+
+A simple three-bin sufficient condition is
+    ∑ A_j + 2 max A_j <= c1+c2+c3
+(with max=0 for empty list).
+Process the genuine atom labels in a deterministic order. Put successive atoms into bin1 while they fit, when the next does not fit move to bin2, then bin3. If the procedure fails in bin3, each of the first two bins' unused capacity is <largest atom; remaining capacity of bin3 is smaller than the currently failed atom, hence smaller than remaining total item mass. Thus total capacity minus total requested mass is <2 max A_j, contradiction. This proves actual packing existence without assuming smallness of every entire macro block. The previous two-bin sufficient criterion uses analogous one wasted-bin margin. Here
+    c1+c2+c3=Q−σ−.001−s0−3r.
+For β_actual and a fine chart, a simple fixed-margin continuously varying mask is
+    A_sum + 2 A_max <= β_actual−σ−s0−.002,
+along with the B,σ tradeoff. Actual upper mesh errors are o(1) since only finitely many macro labels, so the criterion forces the three-bin greedy test for all u in the source interval. Each group's numerical coefficient records exactly one actual prime in each assigned large cell and no other large primes, independently. No fixed finite-rank assumption on fluid primes. To enforce this exact continuous exponent mask, note the cap is equivalent to the product F of primes <=N^σ satisfying F>=N^(σ+s0+.002) p_max² (if there are no large primes the original all-fluid theorem suffices). A log-mesh boundary can be charged by fixing p_max and summing reciprocal F in a relative collar of that scale; p_max F is a true divisor of the squarefree b and hence of actual m. The harmonic bound O(L^-J+1/(N^c p_max²)) per p, sum 1/p, then fixed divisor moments handles actual/principal. Or use only mesh-profile-certified domains, already valid receiving masks. No unverified cross-array mask is introduced.
+
+For a fixed complete occupied-cell list, instead of greedy one can enumerate every assignment to the three bins (at most 3^(1/σ), a fixed constant as N grows). If assignment has directed upper sums A1,A2,A3, and A2<=2Q−1+2a+d2−r, it gives exactly the following sufficient short-source u interval for these fixed targets:
+    u ∈ [ A1+a+r, 1−Q−a−d2−σ−.001−s0−r−A3 ].
+Take the union over assignments. If it contains the whole fixed interval [l,v] with v>1/3, v>2l, (3/2)Q+l<1, then the unrestricted R109 μ-source transfer eliminates the FULL actual raw b-profile—irrespective of source rank. For each short-source scale cell, select canonical first feasible assignment purely from the fixed occupied-cell list and scale geometry, then use actual numerical greedy fluid cuts. This is a generally stronger factorability test than either total+max sufficient condition. The companion proof's independent q1,q2,q3 coefficients, cuts, target-unit conditions, log-minus-ell expansion and rare charges remain exactly applicable. Whole-profile and interval masks overlap; only disjoint receiving unions can be counted, and no negative principal bank is involved. For b masks with all fine profiles certified, apply the exact interval test separately on each profile. Type I/II source alternatives need no receiving factorization beyond the same b-only mask.
+
+## 3. Flexible rational targets: exact projection of the feasible set
+
+The fixed targets above are convenient but not necessary. For actual fine chart Q and upper assigned atom masses A1,A2,A3, choose any numerical target exponents t1,t2 with t3=Q−t1−t2 such that the following linear system is satisfied:
+    t1 >= A1+r,     t2 >= A2+r,
+    t1+t2 <= Q−A3−σ−.001−s0−r,
+    t1−u <= −σ−r,
+    2u−2t1−t2 <= 1−2Q−r,
+    u−t1+3t2 <= 2−θ−2Q−3σ−r,
+    (1+2θ)u−(1+2θ)t1+(3−4θ)t2
+       <= 2−(2+2θ)Q−(3−4θ)σ−r.
+The first three enforce actual positive crossing deficits and reserve enough for the q3 preloaded group even after q1 overshoot, ell and the smooth remainder. The last four give the primary actual modulus inequalities after worst-case overshoots, with strict margin r. The derivation is direct substitution q3<=t3-e1-e2 and 0<=e_i<=σ. Extra log-mesh differences in beta and target u are o(1), absorbed by r. Fixed q upper includes ell margin. There is no exponent condition on actual source selected prime factors individually except their independent positive-power short-product scale.
+
+For every assignment the set of feasible u values is a closed interval (possibly empty), being projection of a convex polyhedron with linear inequalities. Endpoints can be computed by exact rational Fourier–Motzkin elimination, eliminating t2 then t1. Union over all fixed macro allocations gives a rigorous complete legal u union for the **entire actual b-profile**, now allowing t targets to adapt instead of forcing the previous ideal a1,a2. If this union covers an interval as in R109 (or its two-component extension), full R on this b-profile is o(M). Pick a feasible target rational witness at each nominal short-source scale and fixed receiving mesh cell; the built-in r slack absorbs o(1) scale changes. Canonical assignments and targets only use these fixed chart labels, so independent numerical coefficient factorization is unchanged. Full b-product and any exact profile restriction can remain in the finite log-fine mesh; boundaries at fixed b cutoff are genuine divisor collars. Nothing requires that an assignment be independent of receiving profile, only independent of the actual varying factor values within the assigned cell.
+
+**Strict example:** Q=.571 on a clipped b-scale β_b~.570, σ=.005, three genuine large macro primes with upper exponents .20, .16, .06 (total .42), all remaining factors fluid. The fixed-target scheme a2=2*.571-.9894=.1526 cannot place .16 or .20 in group2. At u=.10 neither fits a1=.0948; at u=.335 neither fits a3=.0886. Thus fixed-target assignment does not cover the interval. Using exact flexible projection, the assignment (A1,A2,A3)=(.06,.20,.16) covers [.10,.22695] and (.20,.16,.06) covers [.2056,.335]. Their overlap is nonempty with strict geometry slack, so all of [.10,.335] is covered. R109's v>1/3, v>2l, (3/2)Q+l=.9565<1 hold. A true receiving family with exactly one prime in each of the disjoint fixed angle intervals [.1999,.20), [.1599,.16), [.0599,.06), and all other factors <=N^.005, b scale close to .570 with fine clips, has this centered transfer. It is an honest arithmetic mask, not an occurrence assertion for the opposite prime. In this receiving class the rough fluid product has angle about .15; genuine label configurations exist with many distinct small primes (ordinary direct PNT on fixed positive-angle bins). No cardinality of actual reflected prime pairs, no sign or mass estimate claimed. For comparison upper atoms (.22,.115,.065) in the same geometry fail the full flexible-interval test (a gap remains); this illustrates the theorem is not a blanket transfer on all receivers.
+
+## 4. Exact audits and scope
+
+Root exact rational margin replay used scale10^6 and θ=7/32; all six simple tradeoff families certified, minimum first/second margin .0002, third margin at (.590,.005) =40000/(32·10^6)=.00125. Three-bin greedy test enumerated 100,000 deterministic integer fixtures, 40,806 satisfying sufficient criterion, zero failed assignments. Flexible u projection used integer linear inequalities (multiply θ terms by32) and exact rational elimination, certified positive example above and negative-test gap. Replays scripts/goldbach-r112-receiver-capacity-audit.js and scripts/goldbach-r112-flexible-receiver-audit.js. These tests are geometry and exact algebra, not numerical residual mass bounds. The companion separate canonical-cut audit on actual prime labels is stronger for exact independent grouping and optional ell multiplicity. No duplicate credit for overlapping receiving chart families, nor any numerical raw signed principal subtraction. The complete centered complement outside true qualifying masks remains open and no unconditional reserve or Goldbach proof follows.

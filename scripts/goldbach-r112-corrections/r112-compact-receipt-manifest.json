@@ -1,0 +1,2370 @@
+{
+  "scope": [
+    1000,
+    1112,
+    16
+  ],
+  "scale": "1000000000000000000000000",
+  "baseR109FullJoinSHA256": "8cb6b47fac3b559555832fcc3aaacfd45c4f57f57a6fe9677fd778a8a08eceff",
+  "baseSelected": [
+    "-52855905701510990461883",
+    "2973662984759073884536"
+  ],
+  "priorR76ExtractSHA256": "356837dfb830d1df2976c2ef6c71a02c3d6f0e705aec1bdbde0e7d4036a45c77",
+  "priorR73AuditSHA256": "2aeb430fe340e234f9bb0355d2676067d7b0d7a27158b6bf0d82a9122b5cbf80",
+  "priorScopeNotesSHA256": {
+    "fixed-even-raw-nested-mark-split-second-moment-r73-20270101.md": "9008ff441c1a25be9f4801fc52e6bad5b79177b95538e12a0080ba3da7edbd73",
+    "fixed-even-raw-nested-mark-extension-r76-20270101.md": "c85d8ebc2a74c8773c6b9e296d17d3d5008dce96167371b5ae9cf0b1dc181822",
+    "fixed-even-raw-three-layer-exact-cubic-r79-20270101.md": "fea26a80b8b862d2412e39e3ac9347286a2ce5f973d74415cbdec2fb2be37cef",
+    "fixed-even-raw-completed-mark-window-cubic-r82-20270102.md": "b464d93e87cf4f5a620330cbbbfe246dc49d63a1e29ca30717046ccd7191cede",
+    "fixed-even-raw-second-mark-window-cubic-r85-20270102.md": "7824b0d3e782bf22fa98a8f181848963069a1ab596572a7d7f5717f93a989a83",
+    "fixed-even-raw-third-mark-window-rank5-split-r91-20270102.md": "e53d5da6b227b406b3325e2ef9e36819e5cb854045c1ca17b7c1333df1fda489",
+    "fixed-even-raw-completed-short-chord-fourth-mark-window-r94-20270102.md": "966cb86f1f46984afb3983de7c8529cdd0be7cb867294e2cb5739f2ff2a5f046",
+    "r97-published-scope-note.md": "943542e24f0eeae39810d6e6a008ebee223eb83e70d45c4a3723bbf77052d647"
+  },
+  "auditSHA256": {
+    "audit_minslice112.json": "6cd3308226db50e36f0dc243abcc2a40f4d12c9ae5c337ff4addb537ec57cbc9",
+    "audit_marks112.json": "6e7b26a6d288b76c5650f9d3507d64e8db38f9d610472bef594b084db117d858"
+  },
+  "frozenSHA256": {
+    "minslice-frozen-paths.json": "7a20c8a70f764a7785ea6f3dc9f90d38690c5e223ad2aead7a8c3945b2824299",
+    "marksplit-frozen-paths.json": "e12480743faccb9b31ab1259332756e8a57d41988884b57f000a90c7f2ad8bc9"
+  },
+  "directAudit": {
+    "checked_exact_layer_volumes": 240,
+    "direct_receipts_sha256": "784bed43956f6b83bf339bef5faea4fbcaeec96f6697206e13b37c3bf26f1204"
+  },
+  "totalNew": {
+    "rank6_minslice": [
+      "2865017333551872357",
+      "3792148555206426703"
+    ],
+    "rank6_marksplit": [
+      "6224340960584801323",
+      "8251632746467518912"
+    ]
+  },
+  "selected": [
+    "-52846816343216853788203",
+    "2961619203457399938921"
+  ],
+  "publicPinnedRef": "1c09ad85",
+  "sourceSHA256": {
+    "goldbach-r56-independent-audit.json": "6b0df79134d10e941f5587718d4cbcd77bef8ded613bb7fe54bf1dff2f75e8cc",
+    "goldbach-r59-correction-joined.json": "09c7ab1b79491d11a1b219a346192c7844afe4be808f2f3265ba03aa33777f90",
+    "goldbach-r64-joined.json": "2d82c2cbba76ac22889fb17ce4cc86385e37000793ebc3ac12d4c97f3fa0a79e",
+    "goldbach-r67-chord-audit.json": "3766e65f845e06cf91714923c1d848294c3da1e4e15d0739069b6473a06a2a64",
+    "goldbach-r70-chord-audit.json": "29bf02f646c03bc790f0bfbe6a8934dc65053fb7c35d1185b4ea84705c32e09a",
+    "goldbach-r73-chord-audit.json": "2aeb430fe340e234f9bb0355d2676067d7b0d7a27158b6bf0d82a9122b5cbf80",
+    "r100-compact-receipt-manifest.json": "02c90d276cd2a8bd55889c42586b6bbb3f81d7057a9b473d87219f6f9bf21d14",
+    "r103-compact-receipt-manifest.json": "3fae838a97bc00088cce7905dbf39b5511e70419652fe6ec05f758c5d4698d45",
+    "r106-numeric/goldbach-r106-final-joined.json": "2e52a79c6c0fbc67066222b7305d0b3473eae56007ce338d6b5f209b764e8134",
+    "r109-numeric/goldbach-r109-final-joined.json": "8cb6b47fac3b559555832fcc3aaacfd45c4f57f57a6fe9677fd778a8a08eceff",
+    "r106-numeric/r106-compact-receipt-manifest.json": "20d0b6f823b452b523f0b1abaf4d8bc01b2bcb713fcf60ab12881b94a7798d45",
+    "r109-numeric/r109-compact-receipt-manifest.json": "093431b67384ce1f3f5c1637f8c30eefd11ce58ff5293d766e32504ab983ba31",
+    "goldbach-r76-extracted-chord-audit.json": "356837dfb830d1df2976c2ef6c71a02c3d6f0e705aec1bdbde0e7d4036a45c77",
+    "goldbach-r55-odd-subfamily-split-driver.js": "a5d453a7609b5777f6546f3f69c4106402619f95a02d0e7e72042608e1633a30",
+    "goldbach-r55-odd-subfamily-fast-source.js": "ef559b7edcf7b5fa41acde4acd77bda172a073c64b713ba2a45208a7fab2781d",
+    "goldbach-r61-merge-restored-shards.py": "378b4af1008a9eb703751a1e4178ac291856eb76c5ae8eeb7398c98f9edcd0e5",
+    "goldbach-r59-rank6-correction-selected-offset-worker.js": "d7935b9086e1e3838323e75c9f145623c9feb3e8ed14dc38d65f4f9a5dea71f3",
+    "goldbach-r97-minslice-worker.js": "1a89eff997b28c4616b4bde8f83dba7efb72d4d109b27c6db999f1316c78685b",
+    "goldbach-r97-minslice-original-pergap.js": "b9b1db2dff9b3877bfd8f92424733ada1edd3bc5eb2f8baa6a5407f993aa1792",
+    "goldbach-r94-minslice-original-replay.js": "03ea6303f1e52590fcab1f8f7826a96a468b186bf40b5ca707c1ad17d05e69ab",
+    "goldbach-r82-marksplit-window.js": "6e7217eb6664a23a91d96b2579011fa260d96df0b516bc647f94298d0ee3d6f9"
+  },
+  "scriptSHA256": {
+    "r112-numeric/audit_minslice112.py": "4ed16ea1ba4395d7208ba40a871ddb78f5cdcff965fe3a3305613b85f870bd0e",
+    "r112-numeric/audit_marks112.py": "65f93267821f5f248f9d0ed6bf5d575ab223229e894302c1270c11db64332edd",
+    "r112-numeric/join_r112.py": "197a8399d0938d41212087637c24a04602bcb2fcfbbc3228176071d8d24d4a49",
+    "r112-numeric/compact_receipt112.py": "7c901175c28c5b0876683ee290e75ffeb87e7a9c6de59aa857cb8293c2726195",
+    "r112-numeric/extract_r76_chords.py": "5f6f00e397a2faa2a7be3729bb2c30bef808c5623694578ddf9e6fe6ada99310"
+  },
+  "inputRecoveryCheckpointSHA256": [
+    "37d090c848cb7296b5bc9eaa6b3c805d270bcee1acdaee8a190ffaa5922e62b6",
+    "4ffb01fc8cc75f9491f8bb918929766bbad4fa28a1c38af84df725ee19ac23b0"
+  ],
+  "full_join_sha256": "65a3e8b08c4cc48dafabc37f029d899006fdd4a6aa1f6f8fa2d8602484e9e27e",
+  "full_gzip_sha256": "f62fe81f85a88fb169d714ef072a476dd751e234d7fd6b34647fe4bf78171247",
+  "receipts": {
+    "rank6_minslice": [
+      {
+        "j": 0,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 533,
+        "strict": 533,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s0.json",
+        "sha256": "7b52107ba6ffe293fa757837d9c69dd05a0ff9d56dc5ef5181ca450e9b8f5a08",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "1d69548a1bae886dace01761ef4fffd85d14caa5d59edc94ead8d58697f852a8",
+        "support_sha256": "4b189dcd5359abb87fdc81f7de67b56cf2c08f378fab754b2742d4a12efad621",
+        "prior_support_sha256": "47c6e4062196ac5deb0c1bfe12c4de5d570b9f3c7c240eb3fa77aaa407b9be98",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s0-pergap.json",
+        "baseline_sha256": "670c0a537382ebe4cc45f786477226c84ecf0cda32192e3da292d7a28d7cc01f",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s0-original.json",
+        "original_sha256": "14f3789d97eb3a54e2bd4cd37ee7b17a992f5fb585563a4df9f446f67da0338c",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s0.json",
+        "prior_sha256": "5d9212228ba6b9b31dfce15d4e0edfdfb0fe0e4ee621a598d22b911be4fe9112",
+        "incrementalLowerIncrease": "89614294071835105",
+        "incrementalUpperDecrease": "114401581095911109"
+      },
+      {
+        "j": 1,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 506,
+        "strict": 506,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s1.json",
+        "sha256": "bfaceb2df570a1c72e598e8c40403d0229baabe027816086ddb817c01fc3158e",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "7b0c6411d01fe17486430c523186ed09c8a15ad795ef5db29591bc828321e1c8",
+        "support_sha256": "ff641c4539438470b2a281fcd62ebd08f1343bda8f78c73f2dd11f05b1ffee0c",
+        "prior_support_sha256": "a66e13ce5019694671f5a30b2bc1c7cd69f4ebb5154a424d4c80d9f5b3572844",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s1-pergap.json",
+        "baseline_sha256": "947ed14f098274a14df1d3910d4cb7b1dbafa4eee588b33a9e84562633a107af",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s1-original.json",
+        "original_sha256": "93b2c42ea0d852e2ec0732ec5a00ec7651f407c1933e3ff0fd1cba0d76c281e5",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s1.json",
+        "prior_sha256": "bfd2d0b121d0b8f0427df6b6a62ff12fd9495db6d277295fda3c17ecfccc4e73",
+        "incrementalLowerIncrease": "101984157863093633",
+        "incrementalUpperDecrease": "139434564914181432"
+      },
+      {
+        "j": 10,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 531,
+        "strict": 531,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s10.json",
+        "sha256": "3911456529c1f9fc0fcbf33eda50f6196b1481db7a2f504585410a2fe954b344",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "27c142cf5fa382febc90fced22de4fcb4ee4da3ab72f09608d42d329cff1914f",
+        "support_sha256": "abf659ce06489371cf55b1e432d8083b266193379bc01b5cd88caae63a43fb98",
+        "prior_support_sha256": "aaef4e86301834f6a46095956d9f82ec95d38358e1d4d7e5ad95e49bbd2e2a30",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s10-pergap.json",
+        "baseline_sha256": "6041626ef0b44d99cfa0eb6eb282db9513d5be452f6309b3c9bbd2761c15dca0",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s10-original.json",
+        "original_sha256": "dabe4d6b74f301dd4fdb64c30a4c04fd651712afd33cf753f9c2d4470eb7be4f",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s10.json",
+        "prior_sha256": "731004bdc3b71c087e780e3c7dae0b81e1fb33b50a0772d7820296536070d564",
+        "incrementalLowerIncrease": "83040740524177425",
+        "incrementalUpperDecrease": "109723243459977014"
+      },
+      {
+        "j": 11,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 509,
+        "strict": 509,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s11.json",
+        "sha256": "683016f9b2990adbea2fe6828ff112fdab03e29885a41d07583afa3d2c85541e",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "cf928ec8a8c4bb9acde7d615e1738ee7f709749a17497ca4f12822bafca1f23a",
+        "support_sha256": "5e495dfc3175fc777a43540e1c719a6077bc21110c74ac6f021591ca08df248c",
+        "prior_support_sha256": "addcf2087a4a59d90c9eabd8e1d1856302ea0296142d4caa9c3ac7da9a52be51",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s11-pergap.json",
+        "baseline_sha256": "0d02d4d91fbfb8d2bffea523d185824acb674beb9a9e6795f7082d4741bb0688",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s11-original.json",
+        "original_sha256": "924407932976f90c9770ba9e7f84e4f58594c4e198740e15eee4728727c6007c",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s11.json",
+        "prior_sha256": "dc9b5ef9f6935528a54f16731b6cbb922cd294737a460dba4274e87f8e38cf45",
+        "incrementalLowerIncrease": "108090259316355270",
+        "incrementalUpperDecrease": "144345409474761987"
+      },
+      {
+        "j": 12,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 566,
+        "strict": 566,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s12.json",
+        "sha256": "971b9cfc09a38d876ab7bd7062a224cfea99094ee97a78e16b92f8f4559b0361",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "70b34a8674e99c2d8e3d6dd0f3cd38e8d57981dc762cc634fbce488ebf30e71d",
+        "support_sha256": "2a1e48b258a70a94507910cdce3d38d26b439fe120dd84182a4ba2e9dd806504",
+        "prior_support_sha256": "6e091e788df309d085b9cbeb62d209c63cdaaeccd5114d002d9ce6da36e5d38e",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s12-pergap.json",
+        "baseline_sha256": "a820f50cd9c7e5a020354303ab19ce2f4d881c3418b46149add7c2dfad0ddb4c",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s12-original.json",
+        "original_sha256": "b3ae870265e43498abad5760248acd899a12a57d08c082ce72991890669f6cb1",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r76-s12.json",
+        "prior_sha256": "1eb99bd0f0d99769c6585f82687d2dff45b5fd537a2f651c410fc73e7b758d2d",
+        "incrementalLowerIncrease": "85213543454478454",
+        "incrementalUpperDecrease": "111819442025157953"
+      },
+      {
+        "j": 13,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 546,
+        "strict": 546,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s13.json",
+        "sha256": "4e67ccdd562e46dfd49ff562a48db3dd25a2dc0514c6b5979dde222499957da7",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "e71710bc79db34ce36e92d8458696a156ce00675b47b35d6d32efa4ab67cb12a",
+        "support_sha256": "e7845e907fddc3df63fa71807f08113bfdea0b2e6129adeb7112613b5750e90f",
+        "prior_support_sha256": "f0fa755b5cd793156dc9f28360186955071ec0252b68556e0d0d4ced45d1d684",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s13-pergap.json",
+        "baseline_sha256": "a36d20dad6e2b38efdf0779edeb363bdb820c05761dd7e34737e1a8923a023dc",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s13-original.json",
+        "original_sha256": "80330b0af9f5f44bafec18217d43c1f67fcd5e0ceda3b86629b67eb382b393bd",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s13.json",
+        "prior_sha256": "25264f2b41a66fadb46f9ba3ad3b0561b649b5a27a2c01d9ce192466db38c35f",
+        "incrementalLowerIncrease": "126325626265497153",
+        "incrementalUpperDecrease": "166168830563188111"
+      },
+      {
+        "j": 14,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 534,
+        "strict": 534,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s14.json",
+        "sha256": "64c52e8e65c3874014abd53c5e46ebb177d0f193a2546d2be21025f2a6f11dd9",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "212a156de3ab60f1f76b99e206673a337ab47e0d4cb781c3ec3bbc20d1ae7748",
+        "support_sha256": "5918255ea037f86a7e3b8375fa0e8f22508dd04eed99d5501766d13909a0d684",
+        "prior_support_sha256": "2dd67b0fde966159ac9e4af6f13b056792800660218f2a110f09f6187d7b1fd4",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s14-pergap.json",
+        "baseline_sha256": "d60cc62a77a7da7795cac950d8f54996bf3eba3bd5433ad7ac321ed2526cc87f",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s14-original.json",
+        "original_sha256": "d3575902cd1f1836e4eb84fe9080a2159dce237e148a1cd8ff12f5429f020369",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r76-s14.json",
+        "prior_sha256": "8e42e377a1640b5d65df9fb0a8ab01424e3d80fda1bbea66b4d0091a84b864f1",
+        "incrementalLowerIncrease": "86329545179156051",
+        "incrementalUpperDecrease": "112819238274130951"
+      },
+      {
+        "j": 15,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 524,
+        "strict": 524,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s15.json",
+        "sha256": "d34a0dd1016b5274629b99b396e467340dd5e61e307f690bd5243f9356cade4c",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "8e801dc4869d81211624147a6e591c7930030c5d1c16231864305ced634cdb2c",
+        "support_sha256": "0c30e59b8c623209516b6fd92ae2ebc9c7e4c2b329e1eaa49c9b8c5b14f4bbc5",
+        "prior_support_sha256": "357e12604353f5e238cd9bbcb61fd4a7de48dccb8af610181a9337bbc7c7f41c",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s15-pergap.json",
+        "baseline_sha256": "615a1b61ffc32648d3febb1da4f7333659abd6da9b95b4fe00562a4c888590ab",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s15-original.json",
+        "original_sha256": "73e2464681a017fbfda9ef766ea3d8d5a9d27d96bb03356c18490f2918e47fcb",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r76-s15.json",
+        "prior_sha256": "4d3597187dafb2559cb591a973f606f60b2295e9c399c23d9cf34b364db81c37",
+        "incrementalLowerIncrease": "119097481317846873",
+        "incrementalUpperDecrease": "159297895881205980"
+      },
+      {
+        "j": 2,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 526,
+        "strict": 526,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s2.json",
+        "sha256": "37129ab9deaec45b01bdb85fb73f6b84b983fee66d62b375c3ffb201aec2ff4c",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "e7e8e23ea36f2b6b202dceee606050f50fe0c234e228522559cce3eab409b2ca",
+        "support_sha256": "48bed06ec8bfea60bd57290296e62966d0a98a14d30cfbe449196f9cfc6c615c",
+        "prior_support_sha256": "7bee145fc46410aac4d85a32a5be8b478f562d59fcce45ccca80243f2c11e822",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s2-pergap.json",
+        "baseline_sha256": "c7ef766a3b0244c56cd68b8e9cd8027f7de94ce9dc65069c930186a966682e28",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s2-original.json",
+        "original_sha256": "60a0e21da68cd852ee5d5ab3d195bae3bcaab5a397d2241a4f3b04b2328f101a",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s2.json",
+        "prior_sha256": "c38e5c9751dc89f099a71982a5ffb8c70c3db92b67308da6887a924ede89f56c",
+        "incrementalLowerIncrease": "84177862361804959",
+        "incrementalUpperDecrease": "108793237412675907"
+      },
+      {
+        "j": 3,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 494,
+        "strict": 494,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s3.json",
+        "sha256": "87da1734e7ce8c4dcc04f26d90ce6310c63b51f735b558b3fa7265fbdabcbbab",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "992e6476270bf3c1a58d1cf7fe0be5c9552f5a546557b15b5424cb53d969dd55",
+        "support_sha256": "3266936fd2cc2e143c4c725220a51aedf55a577eee1d89de36873e3b647f9def",
+        "prior_support_sha256": "f3230a8aca5b66a0f11af0b8eb5f1b4067a74079b580e0d251de428737d66f23",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s3-pergap.json",
+        "baseline_sha256": "2fec5e33120bff25ddcea4fa498b2def21bf6a178bea49374dbb1a22335e5266",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s3-original.json",
+        "original_sha256": "4802f359188f89bc9c98a29e9047a43c2b7077de74d1a30c8671fa3a233276b6",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s3.json",
+        "prior_sha256": "8165c3722a5383a1a99ceb8742d9e9aef49c72e04096ea4c146b3c62c93911a3",
+        "incrementalLowerIncrease": "101674247419689476",
+        "incrementalUpperDecrease": "137225932162787637"
+      },
+      {
+        "j": 4,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 558,
+        "strict": 558,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s4.json",
+        "sha256": "ad921fd8fe5aacf5160c0dd5f023a23a207fbcc1db77ce5fea00497394202dcc",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "362081acecdea9cd071d9fa846dd7d24877f4757250b61a7b2cba1391cadb99b",
+        "support_sha256": "878415a1d7375e89e091c65b937fce9fa543a82cda4a3967b05cc7225dd6845c",
+        "prior_support_sha256": "18ff2eb2937e407839e5cdd72a32db59828ad7c4fd19c7e63e9bb02c5d5a9997",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s4-pergap.json",
+        "baseline_sha256": "f57a34caec9ab98cf9cdff79857981dc33c954c870d37f85e71aaa8765aa5cdc",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s4-original.json",
+        "original_sha256": "83ccb2f4b28bf92aef8de799b4be357f8db3287e6675aaffd472d564f125ed24",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s4.json",
+        "prior_sha256": "07caf585d2ccfd9de8a755bfdd4f3be1c76a8d666fb7a70e4a8de3ae57118e8c",
+        "incrementalLowerIncrease": "82386266284428093",
+        "incrementalUpperDecrease": "109528082620969936"
+      },
+      {
+        "j": 5,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 533,
+        "strict": 533,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s5.json",
+        "sha256": "059d6fd960be97e93c16149025ea890135278ab78bb25cc95112ede2926dce3b",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "3c86c7b0363a951600d8b61f8647289f5a8950c2d531c049c530dae2a7508646",
+        "support_sha256": "c78b91dcda226a5eab10a97ccaac2c98d87e0b6a159e67e54382cd43a1d850f5",
+        "prior_support_sha256": "87db5e5e0c38c29a217fb18a53e2b396d52e8f7169f1398b553d602e949256c1",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s5-pergap.json",
+        "baseline_sha256": "36e1abb80942f4cde6a0c400724887843be1c4e21255c132b3aa26189c86007e",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s5-original.json",
+        "original_sha256": "971b14278867b9cd639c862155fab85c58d42165bafaad957c7795796a97a667",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s5.json",
+        "prior_sha256": "c212cb32fd129c3e77343545319330be02d39eb836d5bd1ec8a69d706ada18dc",
+        "incrementalLowerIncrease": "120499928095129817",
+        "incrementalUpperDecrease": "161203521427253754"
+      },
+      {
+        "j": 6,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 518,
+        "strict": 518,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s6.json",
+        "sha256": "33bbafd43aca1ef8f09358c572d5e2d36e69fc23cdccdaf7ae9cc735bcdf5a7a",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "b935c4156d893429ba3a94807294c34c4a0fda69b524498a0c08cb03bcda744f",
+        "support_sha256": "25c30556cfe2a2b487d16c912e10372596b52cb5628cba7ddf04b05aeaf8767b",
+        "prior_support_sha256": "5ef61ef7e44a6a77da9c91400606ea6b1c087e9448fa8d9ee431dde44f9c0021",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s6-pergap.json",
+        "baseline_sha256": "22f3b2aa448a5cc95b2d7c5674bf7ec7bb4c7b3c60dcc131cc2711651bd1d281",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s6-original.json",
+        "original_sha256": "3a11a6223bb0d23d16b1566db8dd685f7c18882998e10591654e0f90fac7225a",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s6.json",
+        "prior_sha256": "37e9003f1b767b7ebec6b0ac5e14fd462198d5842e78dff77d1c880ddefa65cc",
+        "incrementalLowerIncrease": "84003085396480073",
+        "incrementalUpperDecrease": "109960347499632899"
+      },
+      {
+        "j": 7,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 534,
+        "strict": 534,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s7.json",
+        "sha256": "063c5f2d9f05afa1562f9abde1df8eac5a542e6f8406ee825240ad519696e47a",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "7e9f02b877eba5d3f534871aeb017b11e4f80c76672b4b9474caea49b03859bc",
+        "support_sha256": "613d37b96e8b2031c36f2bf43c656422406f8f90b7aa69c831980dc91a0cbae9",
+        "prior_support_sha256": "921e0320e62d0ed080503211b2982a5fd5b30db616e42158e6e94f758319c96f",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s7-pergap.json",
+        "baseline_sha256": "f9323063a088eaf2a3fbc76f824d38c3d52b43d90b30f77e889477f11b928ba9",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s7-original.json",
+        "original_sha256": "0354b85239cf9bd329406adef2b6936f4893db3f2eb0fc8571af16f0dff24f11",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s7.json",
+        "prior_sha256": "738d533d6851437f239e15f18753f4655c9a91fc8412239fe134ee5e6c4e77a4",
+        "incrementalLowerIncrease": "123951832629764407",
+        "incrementalUpperDecrease": "167095968304317239"
+      },
+      {
+        "j": 8,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 580,
+        "strict": 580,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s8.json",
+        "sha256": "e89235bd4c4b813c38022c1df183c3b72f7dcc2ec30a7a26a88f4bd78b7c7fd8",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "fdd32944c2cef101de492a5841979bedf3c0637857a84e7b81d5512029d44cca",
+        "support_sha256": "3b786481e4a31f5fd87558239023a37540925c91d142513e161d8618d652e214",
+        "prior_support_sha256": "24c19c7f7530f2145426da34b5618e767d496489ea93f8d6689672721af01518",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s8-pergap.json",
+        "baseline_sha256": "fc1bec0c1bbb1db87c50f073ffff16598650743987feda6e42000d44d38f1874",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s8-original.json",
+        "original_sha256": "3656a5b24b66808898be424bb63d132a5b227e0003a2c237eeec9176e5ae4d29",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r76-s8.json",
+        "prior_sha256": "9033e3dddbfe9172ebea7edda6d62e20f00d24b55fe9aed26ffca022652dfb4d",
+        "incrementalLowerIncrease": "79289451419819312",
+        "incrementalUpperDecrease": "103350355243694646"
+      },
+      {
+        "j": 9,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          15800,
+          16800
+        ],
+        "n": 543,
+        "strict": 543,
+        "path": "r112-numeric/minslice6-o15800-n1000-r112-s9.json",
+        "sha256": "9c8a615244652a6f15744e80af7d4d0c9ade8606a968d23e3014960162da204b",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "503393d7dc778f13091ad666f3910e448a293d2f118309990521a46c7234db12",
+        "support_sha256": "5615afdf45b229c7f177b594e5f2fe273e73b8ddac931a8916ece73f3add3722",
+        "prior_support_sha256": "1b4c55067213a9f31b6f8ca0e980ed48541078fdd964439d46c259167b2796a9",
+        "baseline_path": "r112-numeric/minslice6-o15800-n1000-r112-s9-pergap.json",
+        "baseline_sha256": "9b983a3ad875cd8a69ac1d6ddf9f5cda6319c83cba7078f19e3be1cea94833a1",
+        "original_path": "r112-numeric/minslice6-o15800-n1000-r112-s9-original.json",
+        "original_sha256": "82469f5ffbf2f7bb8e62f76fd9de27c37d66957e22065e2c460bf1edf545a9a9",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s9.json",
+        "prior_sha256": "45da2b422023d5d4a422f25d99d2f8e4a6bad995e4bde4d2d82be9ac1b864caa",
+        "incrementalLowerIncrease": "107900406342618246",
+        "incrementalUpperDecrease": "145589455655924529"
+      },
+      {
+        "j": 0,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 615,
+        "strict": 615,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s0.json",
+        "sha256": "ce77d38ec8b2c35f6442a61a33da72fa631ec985347551a142eacb5f00d7942d",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "1d69548a1bae886dace01761ef4fffd85d14caa5d59edc94ead8d58697f852a8",
+        "support_sha256": "da6ed67789cc2ed956e48be9bc9a0b784c7e2ea9bafbe710282b658e220e6144",
+        "prior_support_sha256": "47c6e4062196ac5deb0c1bfe12c4de5d570b9f3c7c240eb3fa77aaa407b9be98",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s0-pergap.json",
+        "baseline_sha256": "0013ed63f925c4115cca2a8b1e62b662862057dde0fc298c9b2a4f5821d73d8b",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s0-original.json",
+        "original_sha256": "15aefbd4317a5a473b1085293104f74022d74a381e00fd9fd882324da232aa32",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s0.json",
+        "prior_sha256": "5d9212228ba6b9b31dfce15d4e0edfdfb0fe0e4ee621a598d22b911be4fe9112",
+        "incrementalLowerIncrease": "67497678513387146",
+        "incrementalUpperDecrease": "88353655850284158"
+      },
+      {
+        "j": 1,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 506,
+        "strict": 506,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s1.json",
+        "sha256": "ad25b43b855f4c26fe966206a067f51913944c6253389c74a593cbb6886fc24f",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "7b0c6411d01fe17486430c523186ed09c8a15ad795ef5db29591bc828321e1c8",
+        "support_sha256": "bafa6cb9f27a9a67234efe2de140e75b4a97f9ece99b89f3115d1cd78e608ac9",
+        "prior_support_sha256": "a66e13ce5019694671f5a30b2bc1c7cd69f4ebb5154a424d4c80d9f5b3572844",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s1-pergap.json",
+        "baseline_sha256": "73a3558e1accb47605640460e066dcc11bcf3936bba6a61fcfc0ca2d246ca13a",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s1-original.json",
+        "original_sha256": "2475520c83905b1b200a1af9e6d9ce456a79cf6d93a936f4c73c5e376017d360",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s1.json",
+        "prior_sha256": "bfd2d0b121d0b8f0427df6b6a62ff12fd9495db6d277295fda3c17ecfccc4e73",
+        "incrementalLowerIncrease": "83831308942123131",
+        "incrementalUpperDecrease": "111489400606072630"
+      },
+      {
+        "j": 10,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 572,
+        "strict": 572,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s10.json",
+        "sha256": "f856c01af2348dc9af5638845e3f3b8bf6ba47d84f47a83750a23e0713bbb761",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "27c142cf5fa382febc90fced22de4fcb4ee4da3ab72f09608d42d329cff1914f",
+        "support_sha256": "a59329abfa6baee41630a8398b0a7d341ee86b2f340d2c11d66a2485ec435fad",
+        "prior_support_sha256": "aaef4e86301834f6a46095956d9f82ec95d38358e1d4d7e5ad95e49bbd2e2a30",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s10-pergap.json",
+        "baseline_sha256": "bebf62a1329ba93c0a71c0756d8bfcb3a72e24295a1ca619f48ff463b5f7a7f4",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s10-original.json",
+        "original_sha256": "7e3b426eb0e293e33f9749360d4fff0d93fffc877a709a655a20bc94aa06502a",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s10.json",
+        "prior_sha256": "731004bdc3b71c087e780e3c7dae0b81e1fb33b50a0772d7820296536070d564",
+        "incrementalLowerIncrease": "65409549163727881",
+        "incrementalUpperDecrease": "86686068138823759"
+      },
+      {
+        "j": 11,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 491,
+        "strict": 491,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s11.json",
+        "sha256": "8c624bafe8ef99c18644c9409f7e210a9546bb32ff597d3385be23ca25adcf1c",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "cf928ec8a8c4bb9acde7d615e1738ee7f709749a17497ca4f12822bafca1f23a",
+        "support_sha256": "112224b8592331ee1b2b5bfe60af5b6f2cba9d19c81adf087274a22a2b949440",
+        "prior_support_sha256": "addcf2087a4a59d90c9eabd8e1d1856302ea0296142d4caa9c3ac7da9a52be51",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s11-pergap.json",
+        "baseline_sha256": "86c2e110e9478821dd946f9daddaca0e79185d810624fa93fe0b747ac2d732d6",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s11-original.json",
+        "original_sha256": "718da43e112100064c9b65fa21aeeed4bd59465dcab905e4de784f9daaf21a0e",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s11.json",
+        "prior_sha256": "dc9b5ef9f6935528a54f16731b6cbb922cd294737a460dba4274e87f8e38cf45",
+        "incrementalLowerIncrease": "86476862744707243",
+        "incrementalUpperDecrease": "112751970373010775"
+      },
+      {
+        "j": 12,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 589,
+        "strict": 589,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s12.json",
+        "sha256": "5928b27497c93131ee5ac66c3b6c70669516062c56a7872bbd55ac210a7a03f3",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "70b34a8674e99c2d8e3d6dd0f3cd38e8d57981dc762cc634fbce488ebf30e71d",
+        "support_sha256": "2809d99dba39952a0a4a6f8960e33cb204bc45b65c4e6aae7ebd3932d24a19f5",
+        "prior_support_sha256": "6e091e788df309d085b9cbeb62d209c63cdaaeccd5114d002d9ce6da36e5d38e",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s12-pergap.json",
+        "baseline_sha256": "3a02ff600af36a4658e4930d7b04e97e28ce8300f705464a2ba3973f0db3dfa0",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s12-original.json",
+        "original_sha256": "5f09aa3602e5d038ed660a6c869a0dfc22d68a7c8481c66dffc7c035e77b293f",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r76-s12.json",
+        "prior_sha256": "1eb99bd0f0d99769c6585f82687d2dff45b5fd537a2f651c410fc73e7b758d2d",
+        "incrementalLowerIncrease": "65742937745582909",
+        "incrementalUpperDecrease": "86457541406448741"
+      },
+      {
+        "j": 13,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 524,
+        "strict": 524,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s13.json",
+        "sha256": "6c168212a1b8c81c4efb9fac7f927431b3f16b8ed4c134d4e5ce8ef59988b158",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "e71710bc79db34ce36e92d8458696a156ce00675b47b35d6d32efa4ab67cb12a",
+        "support_sha256": "35304edcf0abea728c29ab132a42dff23829dd5fbe8129c987ce98145b3356bf",
+        "prior_support_sha256": "f0fa755b5cd793156dc9f28360186955071ec0252b68556e0d0d4ced45d1d684",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s13-pergap.json",
+        "baseline_sha256": "2e9daa0e2534a127beb42790342499e0d8716dd468fcd31370ea5a2a6f263526",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s13-original.json",
+        "original_sha256": "62b237c593d67fe9d15df98bcd42fd1596b80a33fed21ca9c9edd13710e9b63e",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s13.json",
+        "prior_sha256": "25264f2b41a66fadb46f9ba3ad3b0561b649b5a27a2c01d9ce192466db38c35f",
+        "incrementalLowerIncrease": "97475077891204763",
+        "incrementalUpperDecrease": "131409535643256253"
+      },
+      {
+        "j": 14,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 587,
+        "strict": 587,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s14.json",
+        "sha256": "41472eda4a777cd9957eb636bfd88b7e314664294fb5a42bef4d191192868319",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "212a156de3ab60f1f76b99e206673a337ab47e0d4cb781c3ec3bbc20d1ae7748",
+        "support_sha256": "5f36d0ec27044e1af23eaf4121c3223b704ac9c44995842bf0b4bd3e7565008d",
+        "prior_support_sha256": "2dd67b0fde966159ac9e4af6f13b056792800660218f2a110f09f6187d7b1fd4",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s14-pergap.json",
+        "baseline_sha256": "16d15d8be9ef33a5334c29c322352a6602a976c745ab1980fc54047e2fb4904f",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s14-original.json",
+        "original_sha256": "b2f817c8509bbe4b1c954dac8190f44bc611c1fd9543a224640cced0bf5179d5",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r76-s14.json",
+        "prior_sha256": "8e42e377a1640b5d65df9fb0a8ab01424e3d80fda1bbea66b4d0091a84b864f1",
+        "incrementalLowerIncrease": "66387471513479677",
+        "incrementalUpperDecrease": "87191323679763657"
+      },
+      {
+        "j": 15,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 530,
+        "strict": 530,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s15.json",
+        "sha256": "54aee1ca48ccd2ce1adb9f29abfbf64b54bf78f75fc5676cd1343a7d453c231e",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "8e801dc4869d81211624147a6e591c7930030c5d1c16231864305ced634cdb2c",
+        "support_sha256": "985656ad5acd73b7d39914d486b137166ee8fc952d2622768402b4639fc00acb",
+        "prior_support_sha256": "357e12604353f5e238cd9bbcb61fd4a7de48dccb8af610181a9337bbc7c7f41c",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s15-pergap.json",
+        "baseline_sha256": "a8d0f4fa9bb9251187486592382104b1d2953ce75f79d52085c736f6ea60c045",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s15-original.json",
+        "original_sha256": "01d6b966d5a29b9acf6c2118c66a11fd85a9fc2341d65f1f941a45eaca6f13de",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r76-s15.json",
+        "prior_sha256": "4d3597187dafb2559cb591a973f606f60b2295e9c399c23d9cf34b364db81c37",
+        "incrementalLowerIncrease": "95831615456601069",
+        "incrementalUpperDecrease": "127604529165946829"
+      },
+      {
+        "j": 2,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 583,
+        "strict": 583,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s2.json",
+        "sha256": "97f241d40927a59fe787a70e1edb363d597260cfea964f91224f69b38a40fbd7",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "e7e8e23ea36f2b6b202dceee606050f50fe0c234e228522559cce3eab409b2ca",
+        "support_sha256": "90799b544c988f5d373989e717df6cd5737d008eb3eb3c1751ce20d2b6cd8677",
+        "prior_support_sha256": "7bee145fc46410aac4d85a32a5be8b478f562d59fcce45ccca80243f2c11e822",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s2-pergap.json",
+        "baseline_sha256": "6712955c76a89b6d42b191dc30a68ccf360a8e209f4c2aeb6d5f3469bd1cce43",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s2-original.json",
+        "original_sha256": "73a299b7b7020692422fabe87ed6fd3f19fe92e5c724bce9f3ec5d03394120d6",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s2.json",
+        "prior_sha256": "c38e5c9751dc89f099a71982a5ffb8c70c3db92b67308da6887a924ede89f56c",
+        "incrementalLowerIncrease": "71871564672069117",
+        "incrementalUpperDecrease": "92567814461982976"
+      },
+      {
+        "j": 3,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 513,
+        "strict": 513,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s3.json",
+        "sha256": "c596fe0e38582b1d88c1c3aa08fd37ec606d5340e29973dc2758bdb910492acf",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "992e6476270bf3c1a58d1cf7fe0be5c9552f5a546557b15b5424cb53d969dd55",
+        "support_sha256": "d21f9bbec4ce850b6fe60cd806e0c8768627d670f6a0d04a404f1e63e3a3bfd8",
+        "prior_support_sha256": "f3230a8aca5b66a0f11af0b8eb5f1b4067a74079b580e0d251de428737d66f23",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s3-pergap.json",
+        "baseline_sha256": "b914f940892f7d318d48cffddf0eeea2152fd6f17499e505de47cf44f6ec1111",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s3-original.json",
+        "original_sha256": "cc7f9b688076dcdde8fc474f7478dd79d96870b388349cc20594734a50ee0d3d",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s3.json",
+        "prior_sha256": "8165c3722a5383a1a99ceb8742d9e9aef49c72e04096ea4c146b3c62c93911a3",
+        "incrementalLowerIncrease": "91463783707007101",
+        "incrementalUpperDecrease": "120725302962326640"
+      },
+      {
+        "j": 4,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 588,
+        "strict": 588,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s4.json",
+        "sha256": "c66be84ba3161664984988787d62cb178a34b3b40a23aee1c2242bb7b5bba91c",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "362081acecdea9cd071d9fa846dd7d24877f4757250b61a7b2cba1391cadb99b",
+        "support_sha256": "f558ab60417c72824a6cb9d49a01acb170e0725d2c7f20b29373f7795afa65e3",
+        "prior_support_sha256": "18ff2eb2937e407839e5cdd72a32db59828ad7c4fd19c7e63e9bb02c5d5a9997",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s4-pergap.json",
+        "baseline_sha256": "dd43aee126be415353fb1a97b0494beb0bc0e556cec54e2278dbe78667733d67",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s4-original.json",
+        "original_sha256": "5a9737cf0670fc2e321668496a31250a08c6e4879e896f8c3b42b493f8d4293d",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s4.json",
+        "prior_sha256": "07caf585d2ccfd9de8a755bfdd4f3be1c76a8d666fb7a70e4a8de3ae57118e8c",
+        "incrementalLowerIncrease": "71015738986557720",
+        "incrementalUpperDecrease": "91947024441504002"
+      },
+      {
+        "j": 5,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 529,
+        "strict": 529,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s5.json",
+        "sha256": "d5dcd74f87f98b7ccdf00099757135277814a92a18156283f233f4f53dd769de",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "3c86c7b0363a951600d8b61f8647289f5a8950c2d531c049c530dae2a7508646",
+        "support_sha256": "0fcd36d62666f6581a07af75e0aff552ca4bccee5b3b6ff978e6ac4c8a9f2928",
+        "prior_support_sha256": "87db5e5e0c38c29a217fb18a53e2b396d52e8f7169f1398b553d602e949256c1",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s5-pergap.json",
+        "baseline_sha256": "4a172883534c4aa5dc073cad8e1910ccd68fdb62072dd0fcbe2a68ec27ef0da6",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s5-original.json",
+        "original_sha256": "0c0392b1d8d7dbc1dafc7eb6d1b5687e7701265909dd49dbad1b14a35d59936e",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s5.json",
+        "prior_sha256": "c212cb32fd129c3e77343545319330be02d39eb836d5bd1ec8a69d706ada18dc",
+        "incrementalLowerIncrease": "100271022807774407",
+        "incrementalUpperDecrease": "131176972164948075"
+      },
+      {
+        "j": 6,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 592,
+        "strict": 592,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s6.json",
+        "sha256": "78a4f8ae8c06175e8e731d6aec19cf312f9fc87c397e4d9254881112fd64063b",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "b935c4156d893429ba3a94807294c34c4a0fda69b524498a0c08cb03bcda744f",
+        "support_sha256": "7eb15cee08729c389dca56d6bb0d3c5fb3a1628b7ee0cbfc1577506049604b8b",
+        "prior_support_sha256": "5ef61ef7e44a6a77da9c91400606ea6b1c087e9448fa8d9ee431dde44f9c0021",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s6-pergap.json",
+        "baseline_sha256": "3fe569aec51e63ea6cfba6e2bf3c8e32f85bb618a6c5680086a8455ebebef3e4",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s6-original.json",
+        "original_sha256": "a21f155a8841a279802fb3e23e78431f2de701b810c6a23ca02c86ad7812a98f",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s6.json",
+        "prior_sha256": "37e9003f1b767b7ebec6b0ac5e14fd462198d5842e78dff77d1c880ddefa65cc",
+        "incrementalLowerIncrease": "69114621267847673",
+        "incrementalUpperDecrease": "90494072146720691"
+      },
+      {
+        "j": 7,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 502,
+        "strict": 502,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s7.json",
+        "sha256": "5d9bc5ea8412654e00ab6006e01ae9d1c3eecb1997e2b2daf11f8ada704fe14e",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "7e9f02b877eba5d3f534871aeb017b11e4f80c76672b4b9474caea49b03859bc",
+        "support_sha256": "ff08e665aa97b00ecd0157039b06618d31e9f673271f1bec92b3c93406b72807",
+        "prior_support_sha256": "921e0320e62d0ed080503211b2982a5fd5b30db616e42158e6e94f758319c96f",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s7-pergap.json",
+        "baseline_sha256": "eefadfea7308ef3a38e21eb17918df21a905df39e3c9a3e67eb5b0104bb894f8",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s7-original.json",
+        "original_sha256": "b87938fc3bbc89fba6acf7a4fe631167d9c4410d312a86ce943b0a9886bc48cd",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s7.json",
+        "prior_sha256": "738d533d6851437f239e15f18753f4655c9a91fc8412239fe134ee5e6c4e77a4",
+        "incrementalLowerIncrease": "96102981007571302",
+        "incrementalUpperDecrease": "127340141162093280"
+      },
+      {
+        "j": 8,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 619,
+        "strict": 619,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s8.json",
+        "sha256": "664d3ccd8a4d7b9d2dacde68dd0ae20ddd9cad7a9e63e7a2c21fa2e382dba4f9",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "fdd32944c2cef101de492a5841979bedf3c0637857a84e7b81d5512029d44cca",
+        "support_sha256": "acd8f8be871da36bff358ca79679d8942a3c31fb47cc171144aeed2d57c38460",
+        "prior_support_sha256": "24c19c7f7530f2145426da34b5618e767d496489ea93f8d6689672721af01518",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s8-pergap.json",
+        "baseline_sha256": "595eec25b1b716b571dfe1a3f07660766577c3c90e831da40846630555250a88",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s8-original.json",
+        "original_sha256": "d08f8970509bfc89674eba16b43a6c7b7ca86ef25aee8295c04c523d11e9e26a",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r76-s8.json",
+        "prior_sha256": "9033e3dddbfe9172ebea7edda6d62e20f00d24b55fe9aed26ffca022652dfb4d",
+        "incrementalLowerIncrease": "65174981351195116",
+        "incrementalUpperDecrease": "87045550005088237"
+      },
+      {
+        "j": 9,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sorted_row_interval": [
+          16800,
+          17800
+        ],
+        "n": 508,
+        "strict": 508,
+        "path": "r112-numeric/minslice6-o16800-n1000-r112-s9.json",
+        "sha256": "7e9e3edc3b090d996433f18722a826a552b33377f62f89b0a45284f730f1d978",
+        "predicate": "chord-E<=6-minslice",
+        "input_sha256": "503393d7dc778f13091ad666f3910e448a293d2f118309990521a46c7234db12",
+        "support_sha256": "8ad5b8de504c6633504f602da24862b1747936d26722d8b7964672c6e918b8af",
+        "prior_support_sha256": "1b4c55067213a9f31b6f8ca0e980ed48541078fdd964439d46c259167b2796a9",
+        "baseline_path": "r112-numeric/minslice6-o16800-n1000-r112-s9-pergap.json",
+        "baseline_sha256": "a838551964c181c82056b9eccc734a742c4184c6e653121f2b7e06abd26eeb2b",
+        "original_path": "r112-numeric/minslice6-o16800-n1000-r112-s9-original.json",
+        "original_sha256": "173bb08bb74f8103f03bcd1832bc24d5ed7c4f8a563c6a14b6182235e58ae9fb",
+        "prior_path": "shards1000/chord6-tail5000-o15800-r73-s9.json",
+        "prior_sha256": "45da2b422023d5d4a422f25d99d2f8e4a6bad995e4bde4d2d82be9ac1b864caa",
+        "incrementalLowerIncrease": "87771409838861755",
+        "incrementalUpperDecrease": "118150546982384916"
+      }
+    ],
+    "rank6_marksplit": [
+      {
+        "j": 0,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 551,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s0.json",
+        "sha256": "3bcac421b35388c7660251875b67677ed7bd8431ea3029e5144d9dba63d31651",
+        "input_sha256": "1d69548a1bae886dace01761ef4fffd85d14caa5d59edc94ead8d58697f852a8",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s0.json",
+        "prior_chord_sha256": "5d9212228ba6b9b31dfce15d4e0edfdfb0fe0e4ee621a598d22b911be4fe9112",
+        "prior_chord_support_sha256": "47c6e4062196ac5deb0c1bfe12c4de5d570b9f3c7c240eb3fa77aaa407b9be98",
+        "prior_chord_support_count": 3023,
+        "incrementalLowerIncrease": "82104806391280309",
+        "incrementalUpperDecrease": "110705723086698345"
+      },
+      {
+        "j": 0,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 547,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s0.json",
+        "sha256": "97d04221c5b11992508bcb9c2b74a8b2f2b8565cb7e65e779cc370c738d4b2ed",
+        "input_sha256": "1d69548a1bae886dace01761ef4fffd85d14caa5d59edc94ead8d58697f852a8",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s0.json",
+        "prior_chord_sha256": "5d9212228ba6b9b31dfce15d4e0edfdfb0fe0e4ee621a598d22b911be4fe9112",
+        "prior_chord_support_sha256": "47c6e4062196ac5deb0c1bfe12c4de5d570b9f3c7c240eb3fa77aaa407b9be98",
+        "prior_chord_support_count": 3023,
+        "incrementalLowerIncrease": "73819636575802251",
+        "incrementalUpperDecrease": "98017765011360138"
+      },
+      {
+        "j": 0,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 679,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s0.json",
+        "sha256": "d5c8431e62a4848a302aaadac1ff7ce685318faa367fcf2c1d8bd512083d582d",
+        "input_sha256": "1d69548a1bae886dace01761ef4fffd85d14caa5d59edc94ead8d58697f852a8",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s0.json",
+        "prior_chord_sha256": "5d9212228ba6b9b31dfce15d4e0edfdfb0fe0e4ee621a598d22b911be4fe9112",
+        "prior_chord_support_sha256": "47c6e4062196ac5deb0c1bfe12c4de5d570b9f3c7c240eb3fa77aaa407b9be98",
+        "prior_chord_support_count": 3023,
+        "incrementalLowerIncrease": "93793018025212614",
+        "incrementalUpperDecrease": "95783293582909872"
+      },
+      {
+        "j": 1,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 526,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s1.json",
+        "sha256": "54f5b6d85f903ba17a795c79a95ac7727b6726a6813aff5bc94a1480ec37df0e",
+        "input_sha256": "7b0c6411d01fe17486430c523186ed09c8a15ad795ef5db29591bc828321e1c8",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s1.json",
+        "prior_chord_sha256": "bfd2d0b121d0b8f0427df6b6a62ff12fd9495db6d277295fda3c17ecfccc4e73",
+        "prior_chord_support_sha256": "a66e13ce5019694671f5a30b2bc1c7cd69f4ebb5154a424d4c80d9f5b3572844",
+        "prior_chord_support_count": 2779,
+        "incrementalLowerIncrease": "112860985710420522",
+        "incrementalUpperDecrease": "142278541918094064"
+      },
+      {
+        "j": 1,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 578,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s1.json",
+        "sha256": "b325026821a7427649bcc8460f1dd162cfeb07e8886a3d4f5dfd4eaad9582278",
+        "input_sha256": "7b0c6411d01fe17486430c523186ed09c8a15ad795ef5db29591bc828321e1c8",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s1.json",
+        "prior_chord_sha256": "bfd2d0b121d0b8f0427df6b6a62ff12fd9495db6d277295fda3c17ecfccc4e73",
+        "prior_chord_support_sha256": "a66e13ce5019694671f5a30b2bc1c7cd69f4ebb5154a424d4c80d9f5b3572844",
+        "prior_chord_support_count": 2779,
+        "incrementalLowerIncrease": "92723979828596021",
+        "incrementalUpperDecrease": "121589350540519639"
+      },
+      {
+        "j": 1,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 547,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s1.json",
+        "sha256": "c070139aa0b26b4f82df753ac26665d1f8b8a8043edd6b8975bee21831751337",
+        "input_sha256": "7b0c6411d01fe17486430c523186ed09c8a15ad795ef5db29591bc828321e1c8",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s1.json",
+        "prior_chord_sha256": "bfd2d0b121d0b8f0427df6b6a62ff12fd9495db6d277295fda3c17ecfccc4e73",
+        "prior_chord_support_sha256": "a66e13ce5019694671f5a30b2bc1c7cd69f4ebb5154a424d4c80d9f5b3572844",
+        "prior_chord_support_count": 2779,
+        "incrementalLowerIncrease": "80220146029139466",
+        "incrementalUpperDecrease": "111577230708458813"
+      },
+      {
+        "j": 2,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 577,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s2.json",
+        "sha256": "80e54840f65a67fc5eef4102773bd186cf929add69a2afce6bdf148fc1004eff",
+        "input_sha256": "e7e8e23ea36f2b6b202dceee606050f50fe0c234e228522559cce3eab409b2ca",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s2.json",
+        "prior_chord_sha256": "c38e5c9751dc89f099a71982a5ffb8c70c3db92b67308da6887a924ede89f56c",
+        "prior_chord_support_sha256": "7bee145fc46410aac4d85a32a5be8b478f562d59fcce45ccca80243f2c11e822",
+        "prior_chord_support_count": 2954,
+        "incrementalLowerIncrease": "85370635012684984",
+        "incrementalUpperDecrease": "111282143323923031"
+      },
+      {
+        "j": 2,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 539,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s2.json",
+        "sha256": "567e721d56283c53e442d825c6aeac03b03298b108c934727ac03c36148c2fd4",
+        "input_sha256": "e7e8e23ea36f2b6b202dceee606050f50fe0c234e228522559cce3eab409b2ca",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s2.json",
+        "prior_chord_sha256": "c38e5c9751dc89f099a71982a5ffb8c70c3db92b67308da6887a924ede89f56c",
+        "prior_chord_support_sha256": "7bee145fc46410aac4d85a32a5be8b478f562d59fcce45ccca80243f2c11e822",
+        "prior_chord_support_count": 2954,
+        "incrementalLowerIncrease": "74223940791475741",
+        "incrementalUpperDecrease": "100641324155865201"
+      },
+      {
+        "j": 2,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 636,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s2.json",
+        "sha256": "aa6d61efacf5f59e292b89c2651d4e7b44826ffd883b9124be505e9a467b03ec",
+        "input_sha256": "e7e8e23ea36f2b6b202dceee606050f50fe0c234e228522559cce3eab409b2ca",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s2.json",
+        "prior_chord_sha256": "c38e5c9751dc89f099a71982a5ffb8c70c3db92b67308da6887a924ede89f56c",
+        "prior_chord_support_sha256": "7bee145fc46410aac4d85a32a5be8b478f562d59fcce45ccca80243f2c11e822",
+        "prior_chord_support_count": 2954,
+        "incrementalLowerIncrease": "82724084069088873",
+        "incrementalUpperDecrease": "94823578146737948"
+      },
+      {
+        "j": 3,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 554,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s3.json",
+        "sha256": "a5870ef0127d0ae9b29a928881f66b0bd731da243cc7785ad0bf895926b54200",
+        "input_sha256": "992e6476270bf3c1a58d1cf7fe0be5c9552f5a546557b15b5424cb53d969dd55",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s3.json",
+        "prior_chord_sha256": "8165c3722a5383a1a99ceb8742d9e9aef49c72e04096ea4c146b3c62c93911a3",
+        "prior_chord_support_sha256": "f3230a8aca5b66a0f11af0b8eb5f1b4067a74079b580e0d251de428737d66f23",
+        "prior_chord_support_count": 2783,
+        "incrementalLowerIncrease": "108884000903597111",
+        "incrementalUpperDecrease": "136506757729557986"
+      },
+      {
+        "j": 3,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 580,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s3.json",
+        "sha256": "e6e074662a96412ed483e9ac94eb2784accd79b2a71bb2d81ddeadbc0ce42328",
+        "input_sha256": "992e6476270bf3c1a58d1cf7fe0be5c9552f5a546557b15b5424cb53d969dd55",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s3.json",
+        "prior_chord_sha256": "8165c3722a5383a1a99ceb8742d9e9aef49c72e04096ea4c146b3c62c93911a3",
+        "prior_chord_support_sha256": "f3230a8aca5b66a0f11af0b8eb5f1b4067a74079b580e0d251de428737d66f23",
+        "prior_chord_support_count": 2783,
+        "incrementalLowerIncrease": "79944773954420842",
+        "incrementalUpperDecrease": "106611374643033438"
+      },
+      {
+        "j": 3,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 521,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s3.json",
+        "sha256": "4845a8000b0783e66b4fcaf0388883aef6d084084adb00804949cc8d1ff05573",
+        "input_sha256": "992e6476270bf3c1a58d1cf7fe0be5c9552f5a546557b15b5424cb53d969dd55",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s3.json",
+        "prior_chord_sha256": "8165c3722a5383a1a99ceb8742d9e9aef49c72e04096ea4c146b3c62c93911a3",
+        "prior_chord_support_sha256": "f3230a8aca5b66a0f11af0b8eb5f1b4067a74079b580e0d251de428737d66f23",
+        "prior_chord_support_count": 2783,
+        "incrementalLowerIncrease": "67405616526470845",
+        "incrementalUpperDecrease": "90300196756923472"
+      },
+      {
+        "j": 4,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 543,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s4.json",
+        "sha256": "ff4d7b65169c1803f2c4734d6e6f41ee891c0215cbba9b3579cfb8ea6cef40f3",
+        "input_sha256": "362081acecdea9cd071d9fa846dd7d24877f4757250b61a7b2cba1391cadb99b",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s4.json",
+        "prior_chord_sha256": "e6a2e861dda359d64d38256a20bd8ec3710850194c7cd6f301dece58ab424aec",
+        "prior_chord_support_sha256": "f49a954b9c599563bd4c3e7a5e0e4c103036af9a7b97368626b984e39f725144",
+        "prior_chord_support_count": 2967,
+        "incrementalLowerIncrease": "156079189368578300",
+        "incrementalUpperDecrease": "218244971714864626"
+      },
+      {
+        "j": 4,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 546,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s4.json",
+        "sha256": "89f9a99d91e85240e479e121913867e3166ffed1ee63f0780cfb8a7b0271bc88",
+        "input_sha256": "362081acecdea9cd071d9fa846dd7d24877f4757250b61a7b2cba1391cadb99b",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s4.json",
+        "prior_chord_sha256": "07caf585d2ccfd9de8a755bfdd4f3be1c76a8d666fb7a70e4a8de3ae57118e8c",
+        "prior_chord_support_sha256": "18ff2eb2937e407839e5cdd72a32db59828ad7c4fd19c7e63e9bb02c5d5a9997",
+        "prior_chord_support_count": 2961,
+        "incrementalLowerIncrease": "83422553318321878",
+        "incrementalUpperDecrease": "108927773996791907"
+      },
+      {
+        "j": 4,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 552,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s4.json",
+        "sha256": "6f4c9de6bb4d801160465d756e1b6e2f970a697db6758cfb310708e75c74d20c",
+        "input_sha256": "362081acecdea9cd071d9fa846dd7d24877f4757250b61a7b2cba1391cadb99b",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s4.json",
+        "prior_chord_sha256": "07caf585d2ccfd9de8a755bfdd4f3be1c76a8d666fb7a70e4a8de3ae57118e8c",
+        "prior_chord_support_sha256": "18ff2eb2937e407839e5cdd72a32db59828ad7c4fd19c7e63e9bb02c5d5a9997",
+        "prior_chord_support_count": 2961,
+        "incrementalLowerIncrease": "75431327662051281",
+        "incrementalUpperDecrease": "99588520453870831"
+      },
+      {
+        "j": 4,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 646,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s4.json",
+        "sha256": "8eea099d772784db0dbb390e57ff1fda562326811d88c4702d0f56a36b1234a0",
+        "input_sha256": "362081acecdea9cd071d9fa846dd7d24877f4757250b61a7b2cba1391cadb99b",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s4.json",
+        "prior_chord_sha256": "07caf585d2ccfd9de8a755bfdd4f3be1c76a8d666fb7a70e4a8de3ae57118e8c",
+        "prior_chord_support_sha256": "18ff2eb2937e407839e5cdd72a32db59828ad7c4fd19c7e63e9bb02c5d5a9997",
+        "prior_chord_support_count": 2961,
+        "incrementalLowerIncrease": "96159392638272468",
+        "incrementalUpperDecrease": "106920627671094197"
+      },
+      {
+        "j": 5,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 558,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s5.json",
+        "sha256": "b9229db7485ef749c99ae5cc65a4c861373cb45dce002c0dff4b3fd796e46814",
+        "input_sha256": "3c86c7b0363a951600d8b61f8647289f5a8950c2d531c049c530dae2a7508646",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s5.json",
+        "prior_chord_sha256": "8246776b8176613f95388ad9667c59ffdc82fc04031f1e5a56728b32c2cf4270",
+        "prior_chord_support_sha256": "7dc19f7c8f0fbab6881a47108d2e521eccbb51a14ac9beb2616dc51a8d08f946",
+        "prior_chord_support_count": 2830,
+        "incrementalLowerIncrease": "190797123382260287",
+        "incrementalUpperDecrease": "273390318031447380"
+      },
+      {
+        "j": 5,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 483,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s5.json",
+        "sha256": "ad3ca28c885c3420a1432d9e882fdda674982d30c86a0d8884e493ac25adcd16",
+        "input_sha256": "3c86c7b0363a951600d8b61f8647289f5a8950c2d531c049c530dae2a7508646",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s5.json",
+        "prior_chord_sha256": "c212cb32fd129c3e77343545319330be02d39eb836d5bd1ec8a69d706ada18dc",
+        "prior_chord_support_sha256": "87db5e5e0c38c29a217fb18a53e2b396d52e8f7169f1398b553d602e949256c1",
+        "prior_chord_support_count": 2763,
+        "incrementalLowerIncrease": "121545970812449209",
+        "incrementalUpperDecrease": "164164023079486765"
+      },
+      {
+        "j": 5,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 540,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s5.json",
+        "sha256": "c7f65e615908e6d1bcb7d9400632f577de4d8c1ddf2af27dba1af6d9e26406c8",
+        "input_sha256": "3c86c7b0363a951600d8b61f8647289f5a8950c2d531c049c530dae2a7508646",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s5.json",
+        "prior_chord_sha256": "c212cb32fd129c3e77343545319330be02d39eb836d5bd1ec8a69d706ada18dc",
+        "prior_chord_support_sha256": "87db5e5e0c38c29a217fb18a53e2b396d52e8f7169f1398b553d602e949256c1",
+        "prior_chord_support_count": 2763,
+        "incrementalLowerIncrease": "88038330039787085",
+        "incrementalUpperDecrease": "117876057773747393"
+      },
+      {
+        "j": 5,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 561,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s5.json",
+        "sha256": "b56a4dcd1d110bfbe9fa4973ace1f6e9744f221ee74593bea0f96da099cb8d3b",
+        "input_sha256": "3c86c7b0363a951600d8b61f8647289f5a8950c2d531c049c530dae2a7508646",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s5.json",
+        "prior_chord_sha256": "c212cb32fd129c3e77343545319330be02d39eb836d5bd1ec8a69d706ada18dc",
+        "prior_chord_support_sha256": "87db5e5e0c38c29a217fb18a53e2b396d52e8f7169f1398b553d602e949256c1",
+        "prior_chord_support_count": 2763,
+        "incrementalLowerIncrease": "75450129524450775",
+        "incrementalUpperDecrease": "101906875041411638"
+      },
+      {
+        "j": 6,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 520,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s6.json",
+        "sha256": "cb5d418b50fce69310b9dfdfe714a8474e7db3c7d6b3060dd76a4243c9fef76f",
+        "input_sha256": "b935c4156d893429ba3a94807294c34c4a0fda69b524498a0c08cb03bcda744f",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s6.json",
+        "prior_chord_sha256": "d83a5d3463a431c73eb495bf4f9d1aba313ec59b070c3f6b5fb4eaa31007d440",
+        "prior_chord_support_sha256": "185283bac96aa66a2f66ed7b98444e110c47d9d4127568bf0543ee8a95aae6d4",
+        "prior_chord_support_count": 2917,
+        "incrementalLowerIncrease": "152807915222872845",
+        "incrementalUpperDecrease": "208673417934723573"
+      },
+      {
+        "j": 6,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 572,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s6.json",
+        "sha256": "c3f16be9bcff56bea25298cb1b512e868b30853b128ed67310b5fb0dca5a32e3",
+        "input_sha256": "b935c4156d893429ba3a94807294c34c4a0fda69b524498a0c08cb03bcda744f",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s6.json",
+        "prior_chord_sha256": "37e9003f1b767b7ebec6b0ac5e14fd462198d5842e78dff77d1c880ddefa65cc",
+        "prior_chord_support_sha256": "5ef61ef7e44a6a77da9c91400606ea6b1c087e9448fa8d9ee431dde44f9c0021",
+        "prior_chord_support_count": 2912,
+        "incrementalLowerIncrease": "79808030544521573",
+        "incrementalUpperDecrease": "107590172773268187"
+      },
+      {
+        "j": 6,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 529,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s6.json",
+        "sha256": "640f3eda0130552f1872df8ef2a4899a06693f0d76df50933f390c3fa5ba0835",
+        "input_sha256": "b935c4156d893429ba3a94807294c34c4a0fda69b524498a0c08cb03bcda744f",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s6.json",
+        "prior_chord_sha256": "37e9003f1b767b7ebec6b0ac5e14fd462198d5842e78dff77d1c880ddefa65cc",
+        "prior_chord_support_sha256": "5ef61ef7e44a6a77da9c91400606ea6b1c087e9448fa8d9ee431dde44f9c0021",
+        "prior_chord_support_count": 2912,
+        "incrementalLowerIncrease": "82158091845355918",
+        "incrementalUpperDecrease": "111135999299677807"
+      },
+      {
+        "j": 6,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 588,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s6.json",
+        "sha256": "1ab4007f9f8c5d03333caede99c120c68a7874c278335eccaafed2a597812369",
+        "input_sha256": "b935c4156d893429ba3a94807294c34c4a0fda69b524498a0c08cb03bcda744f",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s6.json",
+        "prior_chord_sha256": "37e9003f1b767b7ebec6b0ac5e14fd462198d5842e78dff77d1c880ddefa65cc",
+        "prior_chord_support_sha256": "5ef61ef7e44a6a77da9c91400606ea6b1c087e9448fa8d9ee431dde44f9c0021",
+        "prior_chord_support_count": 2912,
+        "incrementalLowerIncrease": "72033251727596309",
+        "incrementalUpperDecrease": "90400345782797916"
+      },
+      {
+        "j": 7,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 541,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s7.json",
+        "sha256": "afc37ef82531d5f6ce70bae089afb103031bb7ddb322c0c60b4d88d11bd412d1",
+        "input_sha256": "7e9f02b877eba5d3f534871aeb017b11e4f80c76672b4b9474caea49b03859bc",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s7.json",
+        "prior_chord_sha256": "d0ef9048b2237064dace6c2bd7565139a85c7197fe432494aaec1289143b2364",
+        "prior_chord_support_sha256": "2e728512b7c2599c2fb39611407acb28415695a2d0e2177246b82f22d99c4a6d",
+        "prior_chord_support_count": 2726,
+        "incrementalLowerIncrease": "172331224701761794",
+        "incrementalUpperDecrease": "238809157570022002"
+      },
+      {
+        "j": 7,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 497,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s7.json",
+        "sha256": "381be3cdb5c996a95a20f16db6aeebd6363764abb12347056dd156b77460fe1c",
+        "input_sha256": "7e9f02b877eba5d3f534871aeb017b11e4f80c76672b4b9474caea49b03859bc",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s7.json",
+        "prior_chord_sha256": "738d533d6851437f239e15f18753f4655c9a91fc8412239fe134ee5e6c4e77a4",
+        "prior_chord_support_sha256": "921e0320e62d0ed080503211b2982a5fd5b30db616e42158e6e94f758319c96f",
+        "prior_chord_support_count": 2780,
+        "incrementalLowerIncrease": "118969756118551557",
+        "incrementalUpperDecrease": "161683935462382408"
+      },
+      {
+        "j": 7,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 545,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s7.json",
+        "sha256": "073709003a2c372532ddfaefb8d570cd1bbfc3cd21e0e479038966ee7cf08cdb",
+        "input_sha256": "7e9f02b877eba5d3f534871aeb017b11e4f80c76672b4b9474caea49b03859bc",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s7.json",
+        "prior_chord_sha256": "738d533d6851437f239e15f18753f4655c9a91fc8412239fe134ee5e6c4e77a4",
+        "prior_chord_support_sha256": "921e0320e62d0ed080503211b2982a5fd5b30db616e42158e6e94f758319c96f",
+        "prior_chord_support_count": 2780,
+        "incrementalLowerIncrease": "91260880096413739",
+        "incrementalUpperDecrease": "123078213846569813"
+      },
+      {
+        "j": 7,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 607,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s7.json",
+        "sha256": "f08151f0ae0692f00f3bf612ed92cc6dffb0434c43b275f10346581c87608820",
+        "input_sha256": "7e9f02b877eba5d3f534871aeb017b11e4f80c76672b4b9474caea49b03859bc",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s7.json",
+        "prior_chord_sha256": "738d533d6851437f239e15f18753f4655c9a91fc8412239fe134ee5e6c4e77a4",
+        "prior_chord_support_sha256": "921e0320e62d0ed080503211b2982a5fd5b30db616e42158e6e94f758319c96f",
+        "prior_chord_support_count": 2780,
+        "incrementalLowerIncrease": "85758256277828172",
+        "incrementalUpperDecrease": "108492095005263310"
+      },
+      {
+        "j": 8,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 526,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s8.json",
+        "sha256": "63b8c310342dd383c9db529dc5b8877d25ed84b5efefc4333d3dcb52e28d3a71",
+        "input_sha256": "fdd32944c2cef101de492a5841979bedf3c0637857a84e7b81d5512029d44cca",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s8.json",
+        "prior_chord_sha256": "1659b46d6e2049d2b2e56cc7b82e8b11cff5074cc83e6c3a4533a0c29ac9c9e8",
+        "prior_chord_support_sha256": "7fd32ae144cf3543fb62483ff6901add21b5200e0b6809e4895b9966e4b3bb0b",
+        "prior_chord_support_count": 2902,
+        "incrementalLowerIncrease": "134601156229625996",
+        "incrementalUpperDecrease": "184808770297277458"
+      },
+      {
+        "j": 8,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 493,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s8.json",
+        "sha256": "08c79c5c2bbeb87926149198a30719d4d56f6edf92e8fda7adf7396933ced8d5",
+        "input_sha256": "fdd32944c2cef101de492a5841979bedf3c0637857a84e7b81d5512029d44cca",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s8.json",
+        "prior_chord_sha256": "9033e3dddbfe9172ebea7edda6d62e20f00d24b55fe9aed26ffca022652dfb4d",
+        "prior_chord_support_sha256": "24c19c7f7530f2145426da34b5618e767d496489ea93f8d6689672721af01518",
+        "prior_chord_support_count": 3094,
+        "incrementalLowerIncrease": "72808171539825155",
+        "incrementalUpperDecrease": "98513888537254249"
+      },
+      {
+        "j": 8,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 602,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s8.json",
+        "sha256": "9aa2249dfd51b98e0c7929d95f3bb157b00f3f48ae55110793b19cc54b627b81",
+        "input_sha256": "fdd32944c2cef101de492a5841979bedf3c0637857a84e7b81d5512029d44cca",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s8.json",
+        "prior_chord_sha256": "9033e3dddbfe9172ebea7edda6d62e20f00d24b55fe9aed26ffca022652dfb4d",
+        "prior_chord_support_sha256": "24c19c7f7530f2145426da34b5618e767d496489ea93f8d6689672721af01518",
+        "prior_chord_support_count": 3094,
+        "incrementalLowerIncrease": "69266494011764763",
+        "incrementalUpperDecrease": "91652718510094379"
+      },
+      {
+        "j": 8,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 707,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s8.json",
+        "sha256": "094f54761c0fb2a744321eeac73fdf1803f6cc5d9bda6f1d2f968da4948f9aa8",
+        "input_sha256": "fdd32944c2cef101de492a5841979bedf3c0637857a84e7b81d5512029d44cca",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s8.json",
+        "prior_chord_sha256": "9033e3dddbfe9172ebea7edda6d62e20f00d24b55fe9aed26ffca022652dfb4d",
+        "prior_chord_support_sha256": "24c19c7f7530f2145426da34b5618e767d496489ea93f8d6689672721af01518",
+        "prior_chord_support_count": 3094,
+        "incrementalLowerIncrease": "104882520631166048",
+        "incrementalUpperDecrease": "103952624735297456"
+      },
+      {
+        "j": 9,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 527,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s9.json",
+        "sha256": "068bcf8a7562211c4a800c7d37cf30edc64ba5d8977438ce1ec0f7db091e14f0",
+        "input_sha256": "503393d7dc778f13091ad666f3910e448a293d2f118309990521a46c7234db12",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s9.json",
+        "prior_chord_sha256": "7c207fa5059f63875a8451111473e43a8e0e36cf88d52fd54e06ba88e9180fa8",
+        "prior_chord_support_sha256": "6874f3d4ec7bdf8f8b96041196c6a6da85ce0c7c26f1d340e511086bd85dfa6b",
+        "prior_chord_support_count": 2808,
+        "incrementalLowerIncrease": "187851412517339058",
+        "incrementalUpperDecrease": "266070356918113935"
+      },
+      {
+        "j": 9,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 523,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s9.json",
+        "sha256": "a95fb3d7fc57fb939c18e85696f311740c57e2df1680fb4534237050ad1981a1",
+        "input_sha256": "503393d7dc778f13091ad666f3910e448a293d2f118309990521a46c7234db12",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s9.json",
+        "prior_chord_sha256": "45da2b422023d5d4a422f25d99d2f8e4a6bad995e4bde4d2d82be9ac1b864caa",
+        "prior_chord_support_sha256": "1b4c55067213a9f31b6f8ca0e980ed48541078fdd964439d46c259167b2796a9",
+        "prior_chord_support_count": 2790,
+        "incrementalLowerIncrease": "109092930151574349",
+        "incrementalUpperDecrease": "150007288901586906"
+      },
+      {
+        "j": 9,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 562,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s9.json",
+        "sha256": "bff006e4d1551483864bc4357caf91d6312358da1e640e38b6b72c8240d77342",
+        "input_sha256": "503393d7dc778f13091ad666f3910e448a293d2f118309990521a46c7234db12",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s9.json",
+        "prior_chord_sha256": "45da2b422023d5d4a422f25d99d2f8e4a6bad995e4bde4d2d82be9ac1b864caa",
+        "prior_chord_support_sha256": "1b4c55067213a9f31b6f8ca0e980ed48541078fdd964439d46c259167b2796a9",
+        "prior_chord_support_count": 2790,
+        "incrementalLowerIncrease": "83508467661875350",
+        "incrementalUpperDecrease": "110782683143041489"
+      },
+      {
+        "j": 9,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 548,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s9.json",
+        "sha256": "6d98ece3dc73008ddd20543116f4374ebfc8f7b5a25b6e54529ddcf077a356fb",
+        "input_sha256": "503393d7dc778f13091ad666f3910e448a293d2f118309990521a46c7234db12",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s9.json",
+        "prior_chord_sha256": "45da2b422023d5d4a422f25d99d2f8e4a6bad995e4bde4d2d82be9ac1b864caa",
+        "prior_chord_support_sha256": "1b4c55067213a9f31b6f8ca0e980ed48541078fdd964439d46c259167b2796a9",
+        "prior_chord_support_count": 2790,
+        "incrementalLowerIncrease": "74518728001624369",
+        "incrementalUpperDecrease": "99567387356629624"
+      },
+      {
+        "j": 10,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 541,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s10.json",
+        "sha256": "b1fa066f4e4baa6dc29cb0e8102c0e0c35fecda7f6ee8e7e15dfc5f39e4f44e5",
+        "input_sha256": "27c142cf5fa382febc90fced22de4fcb4ee4da3ab72f09608d42d329cff1914f",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s10.json",
+        "prior_chord_sha256": "f92dc2f46a3d77cda075808b50ac09d27570459b00aad866eb8e17a4c247e4f3",
+        "prior_chord_support_sha256": "a5323401030b61255feaec891c03c27ef2e2474ab361f88d8e7e027bbf594c37",
+        "prior_chord_support_count": 2901,
+        "incrementalLowerIncrease": "163919823126436092",
+        "incrementalUpperDecrease": "228717510325669201"
+      },
+      {
+        "j": 10,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 559,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s10.json",
+        "sha256": "d89ea464ffe94a93c04da7646a16a1b9655ca1e33b1a11d5b4d7983f0379af50",
+        "input_sha256": "27c142cf5fa382febc90fced22de4fcb4ee4da3ab72f09608d42d329cff1914f",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s10.json",
+        "prior_chord_sha256": "731004bdc3b71c087e780e3c7dae0b81e1fb33b50a0772d7820296536070d564",
+        "prior_chord_support_sha256": "aaef4e86301834f6a46095956d9f82ec95d38358e1d4d7e5ad95e49bbd2e2a30",
+        "prior_chord_support_count": 2939,
+        "incrementalLowerIncrease": "92337126988443436",
+        "incrementalUpperDecrease": "121374103146002422"
+      },
+      {
+        "j": 10,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 531,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s10.json",
+        "sha256": "6895216140f4b58293c398ec287b3880a1d20d41f7f60fc86d62d211b633bf5d",
+        "input_sha256": "27c142cf5fa382febc90fced22de4fcb4ee4da3ab72f09608d42d329cff1914f",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s10.json",
+        "prior_chord_sha256": "731004bdc3b71c087e780e3c7dae0b81e1fb33b50a0772d7820296536070d564",
+        "prior_chord_support_sha256": "aaef4e86301834f6a46095956d9f82ec95d38358e1d4d7e5ad95e49bbd2e2a30",
+        "prior_chord_support_count": 2939,
+        "incrementalLowerIncrease": "65538117019896381",
+        "incrementalUpperDecrease": "88357966010216709"
+      },
+      {
+        "j": 10,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 648,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s10.json",
+        "sha256": "0d2712fdb8e2fcffbbbcfdec6a82d7861e78ae8d1a36b296797b083c1c64e76d",
+        "input_sha256": "27c142cf5fa382febc90fced22de4fcb4ee4da3ab72f09608d42d329cff1914f",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s10.json",
+        "prior_chord_sha256": "731004bdc3b71c087e780e3c7dae0b81e1fb33b50a0772d7820296536070d564",
+        "prior_chord_support_sha256": "aaef4e86301834f6a46095956d9f82ec95d38358e1d4d7e5ad95e49bbd2e2a30",
+        "prior_chord_support_count": 2939,
+        "incrementalLowerIncrease": "94079906782652821",
+        "incrementalUpperDecrease": "105092137794802685"
+      },
+      {
+        "j": 11,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 548,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s11.json",
+        "sha256": "c67e2f56514b1f6754d9e272e868b3a2396da723deda01f08ca9f852b15f1248",
+        "input_sha256": "cf928ec8a8c4bb9acde7d615e1738ee7f709749a17497ca4f12822bafca1f23a",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s11.json",
+        "prior_chord_sha256": "7f2c43ec0769ab84be83ecc4b2ff6c25fdbab3064d78fd730b685b737e189b3a",
+        "prior_chord_support_sha256": "7d300f244a1848de10ecceb668fa54e8421b17028b7ee9ca86114172912a6d7e",
+        "prior_chord_support_count": 2811,
+        "incrementalLowerIncrease": "182565215013349438",
+        "incrementalUpperDecrease": "259194836657861726"
+      },
+      {
+        "j": 11,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 506,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s11.json",
+        "sha256": "bf0b9c0005b9706a7ec077bba396de1f9b61ba129fde72b1d8ad442b4b27d690",
+        "input_sha256": "cf928ec8a8c4bb9acde7d615e1738ee7f709749a17497ca4f12822bafca1f23a",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s11.json",
+        "prior_chord_sha256": "dc9b5ef9f6935528a54f16731b6cbb922cd294737a460dba4274e87f8e38cf45",
+        "prior_chord_support_sha256": "addcf2087a4a59d90c9eabd8e1d1856302ea0296142d4caa9c3ac7da9a52be51",
+        "prior_chord_support_count": 2736,
+        "incrementalLowerIncrease": "109622196145176140",
+        "incrementalUpperDecrease": "141308849917075319"
+      },
+      {
+        "j": 11,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 573,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s11.json",
+        "sha256": "aee923111c2fb9dd3d62442b56d8a08089a4e56d0ccc4e18217691d9fba1b2fb",
+        "input_sha256": "cf928ec8a8c4bb9acde7d615e1738ee7f709749a17497ca4f12822bafca1f23a",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s11.json",
+        "prior_chord_sha256": "dc9b5ef9f6935528a54f16731b6cbb922cd294737a460dba4274e87f8e38cf45",
+        "prior_chord_support_sha256": "addcf2087a4a59d90c9eabd8e1d1856302ea0296142d4caa9c3ac7da9a52be51",
+        "prior_chord_support_count": 2736,
+        "incrementalLowerIncrease": "79360514303555234",
+        "incrementalUpperDecrease": "110210385126508042"
+      },
+      {
+        "j": 11,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 539,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s11.json",
+        "sha256": "1f37bc3c9a65b8357536eac39f49ca1fdb5b6dd06fb415528cfc269a1eb1379b",
+        "input_sha256": "cf928ec8a8c4bb9acde7d615e1738ee7f709749a17497ca4f12822bafca1f23a",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s11.json",
+        "prior_chord_sha256": "dc9b5ef9f6935528a54f16731b6cbb922cd294737a460dba4274e87f8e38cf45",
+        "prior_chord_support_sha256": "addcf2087a4a59d90c9eabd8e1d1856302ea0296142d4caa9c3ac7da9a52be51",
+        "prior_chord_support_count": 2736,
+        "incrementalLowerIncrease": "74374684361946982",
+        "incrementalUpperDecrease": "97038405570564308"
+      },
+      {
+        "j": 12,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 565,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s12.json",
+        "sha256": "2f3c003e5bddf0099f8690b0ef7fccaf220a14f2400aba38ca46d246be87bed1",
+        "input_sha256": "70b34a8674e99c2d8e3d6dd0f3cd38e8d57981dc762cc634fbce488ebf30e71d",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r73-s12.json",
+        "prior_chord_sha256": "9f4f8f331e97292e464ec2b1fc1e6245732550d174ca07a2f27595c662a5c3bd",
+        "prior_chord_support_sha256": "2e91563d13ddd8399c6e3d3cf7da98b883204fd702891f98c9476b1e59163059",
+        "prior_chord_support_count": 2957,
+        "incrementalLowerIncrease": "151514374606222769",
+        "incrementalUpperDecrease": "206430413302851672"
+      },
+      {
+        "j": 12,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 566,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s12.json",
+        "sha256": "597f6de206664810de72c2f6ba75c44acea661cf4d6a5150743f88bcb76caad5",
+        "input_sha256": "70b34a8674e99c2d8e3d6dd0f3cd38e8d57981dc762cc634fbce488ebf30e71d",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s12.json",
+        "prior_chord_sha256": "1eb99bd0f0d99769c6585f82687d2dff45b5fd537a2f651c410fc73e7b758d2d",
+        "prior_chord_support_sha256": "6e091e788df309d085b9cbeb62d209c63cdaaeccd5114d002d9ce6da36e5d38e",
+        "prior_chord_support_count": 2992,
+        "incrementalLowerIncrease": "85343126089864037",
+        "incrementalUpperDecrease": "115389311752471460"
+      },
+      {
+        "j": 12,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 540,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s12.json",
+        "sha256": "f30b89591e501becd2633e6ae785de99a6caf14661c159e943b28017f43f4f3d",
+        "input_sha256": "70b34a8674e99c2d8e3d6dd0f3cd38e8d57981dc762cc634fbce488ebf30e71d",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s12.json",
+        "prior_chord_sha256": "1eb99bd0f0d99769c6585f82687d2dff45b5fd537a2f651c410fc73e7b758d2d",
+        "prior_chord_support_sha256": "6e091e788df309d085b9cbeb62d209c63cdaaeccd5114d002d9ce6da36e5d38e",
+        "prior_chord_support_count": 2992,
+        "incrementalLowerIncrease": "71859769796607998",
+        "incrementalUpperDecrease": "95228035617487639"
+      },
+      {
+        "j": 12,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 660,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s12.json",
+        "sha256": "c2c519d1ef3be81613ed4f0fec462d6be0fd7d3bf23d49ef90fa3ad33db25582",
+        "input_sha256": "70b34a8674e99c2d8e3d6dd0f3cd38e8d57981dc762cc634fbce488ebf30e71d",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s12.json",
+        "prior_chord_sha256": "1eb99bd0f0d99769c6585f82687d2dff45b5fd537a2f651c410fc73e7b758d2d",
+        "prior_chord_support_sha256": "6e091e788df309d085b9cbeb62d209c63cdaaeccd5114d002d9ce6da36e5d38e",
+        "prior_chord_support_count": 2992,
+        "incrementalLowerIncrease": "100958139420355845",
+        "incrementalUpperDecrease": "103836654272543349"
+      },
+      {
+        "j": 13,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 538,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s13.json",
+        "sha256": "e0aa1094b312b7fef82c0c1b6e04577eaa8ae4ddaf51fa0d3b00c7a9ea004544",
+        "input_sha256": "e71710bc79db34ce36e92d8458696a156ce00675b47b35d6d32efa4ab67cb12a",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s13.json",
+        "prior_chord_sha256": "95a7946b623c489a296633feda1dfa7886e77d145c05a72c2f6328e34c6aabe2",
+        "prior_chord_support_sha256": "747b8e3223f5e9b5ea31d4b218fe3c0d1ccb642ad091eb3cb7b497f55a2af744",
+        "prior_chord_support_count": 2788,
+        "incrementalLowerIncrease": "197671576946269604",
+        "incrementalUpperDecrease": "274852907321540862"
+      },
+      {
+        "j": 13,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 477,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s13.json",
+        "sha256": "f4f080d71da9d0137694fcd4bf4866b92a174376785299912cdcf41381d8c52a",
+        "input_sha256": "e71710bc79db34ce36e92d8458696a156ce00675b47b35d6d32efa4ab67cb12a",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s13.json",
+        "prior_chord_sha256": "25264f2b41a66fadb46f9ba3ad3b0561b649b5a27a2c01d9ce192466db38c35f",
+        "prior_chord_support_sha256": "f0fa755b5cd793156dc9f28360186955071ec0252b68556e0d0d4ced45d1d684",
+        "prior_chord_support_count": 2734,
+        "incrementalLowerIncrease": "123114811437472106",
+        "incrementalUpperDecrease": "165854036462319774"
+      },
+      {
+        "j": 13,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 529,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s13.json",
+        "sha256": "33f77fb31ed226e394341de5611695ec549a38a19e453067d28828957ff0db7d",
+        "input_sha256": "e71710bc79db34ce36e92d8458696a156ce00675b47b35d6d32efa4ab67cb12a",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s13.json",
+        "prior_chord_sha256": "25264f2b41a66fadb46f9ba3ad3b0561b649b5a27a2c01d9ce192466db38c35f",
+        "prior_chord_support_sha256": "f0fa755b5cd793156dc9f28360186955071ec0252b68556e0d0d4ced45d1d684",
+        "prior_chord_support_count": 2734,
+        "incrementalLowerIncrease": "92569006729275079",
+        "incrementalUpperDecrease": "121694551281398149"
+      },
+      {
+        "j": 13,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 552,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s13.json",
+        "sha256": "dd593fbe6e5798672a21ff7297dd2b903dca5bef6fc65d1cae9917cd0897bcf6",
+        "input_sha256": "e71710bc79db34ce36e92d8458696a156ce00675b47b35d6d32efa4ab67cb12a",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r73-s13.json",
+        "prior_chord_sha256": "25264f2b41a66fadb46f9ba3ad3b0561b649b5a27a2c01d9ce192466db38c35f",
+        "prior_chord_support_sha256": "f0fa755b5cd793156dc9f28360186955071ec0252b68556e0d0d4ced45d1d684",
+        "prior_chord_support_count": 2734,
+        "incrementalLowerIncrease": "83157797559489531",
+        "incrementalUpperDecrease": "108441701814338040"
+      },
+      {
+        "j": 14,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 536,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s14.json",
+        "sha256": "5e736557245171cfa3b1fe34071b7a5133a99ff661bb77794a9542245f1ce637",
+        "input_sha256": "212a156de3ab60f1f76b99e206673a337ab47e0d4cb781c3ec3bbc20d1ae7748",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s14.json",
+        "prior_chord_sha256": "4e82ed86c4a8d722c835ae8de5d4359c66ac163a1fc8ca551ffe466b3c9762e5",
+        "prior_chord_support_sha256": "008fa0a6b9ecac99212d7c7890b06316baa8b2da6828662d8f57b137bd6bb339",
+        "prior_chord_support_count": 2918,
+        "incrementalLowerIncrease": "141335086123078756",
+        "incrementalUpperDecrease": "200598227451741117"
+      },
+      {
+        "j": 14,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 552,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s14.json",
+        "sha256": "67b359d871ba85a61417172efccb902c265f0292256dd3a7307c5aee58a345c2",
+        "input_sha256": "212a156de3ab60f1f76b99e206673a337ab47e0d4cb781c3ec3bbc20d1ae7748",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s14.json",
+        "prior_chord_sha256": "8e42e377a1640b5d65df9fb0a8ab01424e3d80fda1bbea66b4d0091a84b864f1",
+        "prior_chord_support_sha256": "2dd67b0fde966159ac9e4af6f13b056792800660218f2a110f09f6187d7b1fd4",
+        "prior_chord_support_count": 2903,
+        "incrementalLowerIncrease": "85200820655690773",
+        "incrementalUpperDecrease": "117152904496863065"
+      },
+      {
+        "j": 14,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 511,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s14.json",
+        "sha256": "777505455228297239812239d221bf1d73bbe66615f3e8c6f0cd7f18e85eb465",
+        "input_sha256": "212a156de3ab60f1f76b99e206673a337ab47e0d4cb781c3ec3bbc20d1ae7748",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s14.json",
+        "prior_chord_sha256": "8e42e377a1640b5d65df9fb0a8ab01424e3d80fda1bbea66b4d0091a84b864f1",
+        "prior_chord_support_sha256": "2dd67b0fde966159ac9e4af6f13b056792800660218f2a110f09f6187d7b1fd4",
+        "prior_chord_support_count": 2903,
+        "incrementalLowerIncrease": "71403309812033556",
+        "incrementalUpperDecrease": "98311918709081877"
+      },
+      {
+        "j": 14,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 608,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s14.json",
+        "sha256": "cf2ebb88ee7f396e78bf4b7d1070325628c5e76d0bcfbe6d241a8ec4436a7c62",
+        "input_sha256": "212a156de3ab60f1f76b99e206673a337ab47e0d4cb781c3ec3bbc20d1ae7748",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s14.json",
+        "prior_chord_sha256": "8e42e377a1640b5d65df9fb0a8ab01424e3d80fda1bbea66b4d0091a84b864f1",
+        "prior_chord_support_sha256": "2dd67b0fde966159ac9e4af6f13b056792800660218f2a110f09f6187d7b1fd4",
+        "prior_chord_support_count": 2903,
+        "incrementalLowerIncrease": "80258278182997090",
+        "incrementalUpperDecrease": "91225037768620509"
+      },
+      {
+        "j": 15,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          14800,
+          15800
+        ],
+        "limit": 1000,
+        "rows": 526,
+        "path": "r109-numeric/marksplit6-o14800-n1000-r109-s15.json",
+        "sha256": "f89b41ba83005750ddc1a076c2d8083ceffd72c3d1215ceecd9e942fc55e81e3",
+        "input_sha256": "8e801dc4869d81211624147a6e591c7930030c5d1c16231864305ced634cdb2c",
+        "prior_chord_path": "shards1000/chord6-tail5000-o10800-r70-s15.json",
+        "prior_chord_sha256": "fa61d551bef9075d87717ac9e5c79ad157bd5d29e7386f748222bd5bda09d22b",
+        "prior_chord_support_sha256": "052132ac8485e40cbfda8416bdc8459670906f65220ce499a384a9cca606b7c8",
+        "prior_chord_support_count": 2835,
+        "incrementalLowerIncrease": "183774158780319066",
+        "incrementalUpperDecrease": "255781582882967743"
+      },
+      {
+        "j": 15,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          17800,
+          18800
+        ],
+        "limit": 1000,
+        "rows": 510,
+        "path": "r112-numeric/marksplit6-o17800-n1000-r112-s15.json",
+        "sha256": "05c314311b19d136b25ba18466857c27e3783104b3f1ecf73b614421ba6ec0f2",
+        "input_sha256": "8e801dc4869d81211624147a6e591c7930030c5d1c16231864305ced634cdb2c",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s15.json",
+        "prior_chord_sha256": "4d3597187dafb2559cb591a973f606f60b2295e9c399c23d9cf34b364db81c37",
+        "prior_chord_support_sha256": "357e12604353f5e238cd9bbcb61fd4a7de48dccb8af610181a9337bbc7c7f41c",
+        "prior_chord_support_count": 2812,
+        "incrementalLowerIncrease": "112390323118916080",
+        "incrementalUpperDecrease": "156819135217659619"
+      },
+      {
+        "j": 15,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          18800,
+          19800
+        ],
+        "limit": 1000,
+        "rows": 589,
+        "path": "r112-numeric/marksplit6-o18800-n1000-r112-s15.json",
+        "sha256": "28f1552a50dcefa13be00a8df40cc4e917a1de7bc94ab52253bcf7c2855fb5df",
+        "input_sha256": "8e801dc4869d81211624147a6e591c7930030c5d1c16231864305ced634cdb2c",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s15.json",
+        "prior_chord_sha256": "4d3597187dafb2559cb591a973f606f60b2295e9c399c23d9cf34b364db81c37",
+        "prior_chord_support_sha256": "357e12604353f5e238cd9bbcb61fd4a7de48dccb8af610181a9337bbc7c7f41c",
+        "prior_chord_support_count": 2812,
+        "incrementalLowerIncrease": "86813614094151905",
+        "incrementalUpperDecrease": "117280638903529360"
+      },
+      {
+        "j": 15,
+        "scope": [
+          1000,
+          1112,
+          16
+        ],
+        "sortedRowInterval": [
+          19800,
+          20800
+        ],
+        "limit": 1000,
+        "rows": 570,
+        "path": "r112-numeric/marksplit6-o19800-n1000-r112-s15.json",
+        "sha256": "a97189d587753fc59ce0e506b29922200acbfcf01a5f8e30da647b5841b66a8a",
+        "input_sha256": "8e801dc4869d81211624147a6e591c7930030c5d1c16231864305ced634cdb2c",
+        "prior_chord_path": "shards1000/chord6-tail5000-o15800-r76-s15.json",
+        "prior_chord_sha256": "4d3597187dafb2559cb591a973f606f60b2295e9c399c23d9cf34b364db81c37",
+        "prior_chord_support_sha256": "357e12604353f5e238cd9bbcb61fd4a7de48dccb8af610181a9337bbc7c7f41c",
+        "prior_chord_support_count": 2812,
+        "incrementalLowerIncrease": "82522255646542747",
+        "incrementalUpperDecrease": "105085991222607069"
+      }
+    ]
+  }
+}
