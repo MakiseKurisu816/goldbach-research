@@ -45,3 +45,7 @@ The sum of s^-3 w^-5 z^-7 u^-9 over s w² z³ u⁴>=X is O((1+log X)^3 X^-2) for
 For the d>H case, use exactly the R85 inherited divisor-selection or large-prime elimination already invoked by R91. Thus the unrestricted conditional triple-mask bound is
    N^o H^8 / min(D0,sqrt(H))^(9/5).
 It improves R91 exponent 7/4 to 9/5 and the strict off-kernel threshold 11/672 to 55/3456, provided H=N^t with t>0.06. This is only a genuine triple-mask result, not a generic trace estimate or an unconditional proof. The all-target signed spectral gap 11/1536 and unconditional reserve remain open/unchanged.
+
+## 6. Independent base-strata audit
+
+Exhaustive enumeration over all eight-slot base solutions at p=3,5,7,11 checked every rank assertion, the two independent affine-coordinate directions when rank=1 and ∇F≠0 unless one tuple is zero, the exceptional zero-tuple classification, the homogeneous linear form when ∇F=0 and rank=1, and nonzero G factors on nonzero rank-zero bases. Rank counts (0,1,2,3) respectively: p=3 (33,328,136,384); p=5 (113,2960,1856,7936); p=7 (241,11832,10584,46656); p=11 (641,73640,81000,512000). All assertions passed, covering 750,340 base solutions total. This merely audits the rank stratification and is not an enumeration modulo p^4.
