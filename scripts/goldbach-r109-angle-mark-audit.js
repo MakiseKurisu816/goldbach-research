@@ -1,0 +1,11 @@
+// R109 angle-mark detector exact integer subset score replay.
+function* parts(D,k,min=1,p=[]){if(k===1){if(D>=min)yield [...p,D];return;}for(let a=min;a*k<=D;a++)yield*parts(D-a,k-1,a,[...p,a]);}
+function choose(n,k){let a=1n;for(let j=1n;j<=BigInt(k);j++)a=a*BigInt(n+1-Number(j))/j;return a;}
+function evals(x,D,A,B,h,m,ampN,ampD){let sharp=0n,pl=0n,den=BigInt(D*(B-2*A)),denpow=den**BigInt(m),mark=false,DD=BigInt(D);for(let mask=0;mask<1<<x.length;mask++){let u=0,k=0,vals=[];for(let j=0;j<x.length;j++)if(mask>>j&1){u+=x[j];k++;vals.push(BigInt(x[j]));}if(2*u>=D)continue;let e3=0n;for(let i=0;i<vals.length;i++)for(let j=i+1;j<vals.length;j++)for(let l=j+1;l<vals.length;l++)e3+=vals[i]*vals[j]*vals[l];let v=BigInt(ampD)*(DD**3n-2n*BigInt(u)*DD**2n)+BigInt(ampN)*e3,sgn=k%2?-1n:1n;sharp+=sgn*v;let c=0n;if(u*B<=A*D)c=denpow;else{mark=true;let y=BigInt((D-2*u)*B);for(let j=h;j<=m;j++)c+=choose(m,j)*y**BigInt(j)*(den-y)**BigInt(m-j);}pl+=sgn*v*c;}return {sharp,pl,mark};}
+let tests=0,bad=0,adverse=0,unmarkedBad=0,unmarked=0,giant=0,giantBad=0;
+const settings=[[2,5,1440,13],[9,20,74880,727]];
+for(const [A,B,ampN,ampD] of settings)for(let D of [21,31,41])for(let r of [3,4,5])for(const x of parts(D,r)){let v=evals(x,D,A,B,9,25,ampN,ampD);tests++;if(v.sharp>0n)bad++;if(v.pl>0n)adverse++;if(!v.mark){unmarked++;if(v.pl>0n)unmarkedBad++;}}
+for(let r=6;r<=10;r++){let D=101,x=Array(r-1).fill(1).concat(101-r+1);for(const [A,B,ampN,ampD] of settings){let v=evals(x,D,A,B,9,25,ampN,ampD);giant++;if(v.sharp!==0n||v.pl!==0n)giantBad++;}}
+let moments=0;for(const [A,B,ampN,ampD] of settings){let en=BigInt(B-2*A),ed=BigInt(2*B),h=9n,m=25n;let num=ed**2n*(m+1n)*(m+2n)-4n*en*ed*h*(m+2n)+4n*en**2n*h*(h+1n),den=4n*ed**2n*(m+1n)*(m+2n);if(BigInt(ampN)*num!==24n*BigInt(ampD)*den)throw Error("exact beta calibration");moments++;}
+if(tests!==5638||bad||adverse!==229||unmarked!==1517||unmarkedBad||giant!==10||giantBad||moments!==2)throw Error("audit mismatch");
+console.log(JSON.stringify({tests,bad,adverse,unmarked,unmarkedBad,giant,giantBad,moments}));
