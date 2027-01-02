@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('fs'),src=fs.readFileSync('goldbach-r79-rank6-exact-cubic-chord-worker.js','utf8');
+const get=n=>JSON.parse(src.match(new RegExp('\\b'+n+'=("(?:(?:\\\\.)|[^"\\\\])*")'))[1]);
+const receipt=JSON.parse(fs.readFileSync('goldbach-r97-cubic-half-price.json'));
+const keys=new Set(receipt.receipts.map(x=>x.hex+','+x.g+','+x.v));
+const hex=new Set(receipt.receipts.map(x=>x.hex)),rows=JSON.parse(fs.readFileSync('shards1000/merged-s0.json')).rows.filter(x=>hex.has(x[0]));
+let chord=get('chord').replace('gaps++;if(E.length<=CUT)','if(!keys.has(hex+","+g+","+v)){a=j;continue;}gaps++;if(E.length<=CUT)');
+if(chord===get('chord'))throw Error('injection');
+const r=new Function('rows','BASE','END','WANT7','scoreCode','volumeCode','CUT','keys',chord)(rows,1000,1112,true,get('score'),get('vol'),6,keys);
+console.log(JSON.stringify(r));
