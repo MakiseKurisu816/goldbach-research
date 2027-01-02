@@ -1,0 +1,389 @@
+{
+  "scope": [
+    1000,
+    1112,
+    16
+  ],
+  "originalSha256": "35b1fa5d4fb31431791c080ea0216da63a3846a3d8545e727af2b449bc48b5ac",
+  "originalGzipSha256": "62e49ddea97941a411aaa5bb778c42c801c16caeb845b72aabd109df6e4edfb0",
+  "new": [
+    {
+      "path": "shards1000/chord6-tail5000-o20800-r79-s8.json",
+      "sha256": "f4aaf9909a49ffaacb620a29f678ca9dfa8b26c840ee47b7dbd35f146009955a",
+      "receipt": {
+        "mode": "rank6",
+        "j": 8,
+        "limit": 5000,
+        "offset": 20800,
+        "cut": 6,
+        "rows": 5000,
+        "gaps": 5098,
+        "maxE": 6,
+        "counts": [
+          4334,
+          0,
+          0,
+          0
+        ],
+        "six": [
+          "-27047553379808093957",
+          "16839445537499968013"
+        ],
+        "newSix": [
+          "-6920728468978554766",
+          "3416789995969543669"
+        ],
+        "exactEvaluated": 4334,
+        "exactUsed": 4334,
+        "tightened": 4334,
+        "lowerIncrease": "20126824910829539191",
+        "upperDecrease": "13422655541530424344",
+        "seven": [
+          "0",
+          "0"
+        ],
+        "eight": [
+          "0",
+          "0"
+        ],
+        "nine": [
+          "0",
+          "0"
+        ]
+      },
+      "predicate": "chord-E<=6",
+      "sorted_row_interval": [
+        20800,
+        25800
+      ],
+      "support_sha256": "c6dfd8f2976284dd957fa8fe3f3d4b4873a1f9229b60e963b7cee6e1788d3db7",
+      "input_sha256": "fdd32944c2cef101de492a5841979bedf3c0637857a84e7b81d5512029d44cca",
+      "incrementalLowerIncrease": "20126824910829539191",
+      "incrementalUpperDecrease": "13422655541530424344"
+    },
+    {
+      "path": "shards1000/chord6-tail5000-o20800-r79-s10.json",
+      "sha256": "7720f056ab5d424f267363b0ae6a73edd98b36afb9e881dbad2d1616d21ac39a",
+      "receipt": {
+        "mode": "rank6",
+        "j": 10,
+        "limit": 5000,
+        "offset": 20800,
+        "cut": 6,
+        "rows": 5000,
+        "gaps": 5114,
+        "maxE": 6,
+        "counts": [
+          4251,
+          0,
+          0,
+          0
+        ],
+        "six": [
+          "-24216048671357132226",
+          "16269046368231546368"
+        ],
+        "newSix": [
+          "-6114643410320271758",
+          "3420640234115804708"
+        ],
+        "exactEvaluated": 4251,
+        "exactUsed": 4251,
+        "tightened": 4251,
+        "lowerIncrease": "18101405261036860468",
+        "upperDecrease": "12848406134115741660",
+        "seven": [
+          "0",
+          "0"
+        ],
+        "eight": [
+          "0",
+          "0"
+        ],
+        "nine": [
+          "0",
+          "0"
+        ]
+      },
+      "predicate": "chord-E<=6",
+      "sorted_row_interval": [
+        20800,
+        25800
+      ],
+      "support_sha256": "43bbbec5b506b66c75e96b2e444760630d51c3e2041c88752965b189eca8728f",
+      "input_sha256": "27c142cf5fa382febc90fced22de4fcb4ee4da3ab72f09608d42d329cff1914f",
+      "incrementalLowerIncrease": "18101405261036860468",
+      "incrementalUpperDecrease": "12848406134115741660"
+    },
+    {
+      "path": "shards1000/chord6-tail5000-o20800-r79-s11.json",
+      "sha256": "af4058a1835932c6a7279a22e60c1fef88deeaaecf91cd92a180f770fef21e0d",
+      "receipt": {
+        "mode": "rank6",
+        "j": 11,
+        "limit": 5000,
+        "offset": 20800,
+        "cut": 6,
+        "rows": 5000,
+        "gaps": 5213,
+        "maxE": 6,
+        "counts": [
+          3627,
+          0,
+          0,
+          0
+        ],
+        "six": [
+          "-16845687775167367536",
+          "13420648734366863855"
+        ],
+        "newSix": [
+          "-4252469180141419395",
+          "3086805128807339715"
+        ],
+        "exactEvaluated": 3627,
+        "exactUsed": 3627,
+        "tightened": 3627,
+        "lowerIncrease": "12593218595025948141",
+        "upperDecrease": "10333843605559524140",
+        "seven": [
+          "0",
+          "0"
+        ],
+        "eight": [
+          "0",
+          "0"
+        ],
+        "nine": [
+          "0",
+          "0"
+        ]
+      },
+      "predicate": "chord-E<=6",
+      "sorted_row_interval": [
+        20800,
+        25800
+      ],
+      "support_sha256": "f672dc09df2459fd94d5684e7fa76315a393d26363aa95038f0619d26f6ab0a3",
+      "input_sha256": "cf928ec8a8c4bb9acde7d615e1738ee7f709749a17497ca4f12822bafca1f23a",
+      "incrementalLowerIncrease": "12593218595025948141",
+      "incrementalUpperDecrease": "10333843605559524140"
+    },
+    {
+      "path": "shards1000/chord6-tail5000-o20800-r79-s12.json",
+      "sha256": "9f281bbad441b083b11916f5a98f894b39b51b5730cffa96536a38947a1ae97b",
+      "receipt": {
+        "mode": "rank6",
+        "j": 12,
+        "limit": 5000,
+        "offset": 20800,
+        "cut": 6,
+        "rows": 5000,
+        "gaps": 5119,
+        "maxE": 6,
+        "counts": [
+          4334,
+          0,
+          0,
+          0
+        ],
+        "six": [
+          "-27168835150764281908",
+          "17076423032684484918"
+        ],
+        "newSix": [
+          "-6922933881666740516",
+          "3468886330296710427"
+        ],
+        "exactEvaluated": 4334,
+        "exactUsed": 4334,
+        "tightened": 4334,
+        "lowerIncrease": "20245901269097541392",
+        "upperDecrease": "13607536702387774491",
+        "seven": [
+          "0",
+          "0"
+        ],
+        "eight": [
+          "0",
+          "0"
+        ],
+        "nine": [
+          "0",
+          "0"
+        ]
+      },
+      "predicate": "chord-E<=6",
+      "sorted_row_interval": [
+        20800,
+        25800
+      ],
+      "support_sha256": "aaf6464a33489545f93696c599cc0e9ba167641bf8044b654bb04efe5bbea173",
+      "input_sha256": "70b34a8674e99c2d8e3d6dd0f3cd38e8d57981dc762cc634fbce488ebf30e71d",
+      "incrementalLowerIncrease": "20245901269097541392",
+      "incrementalUpperDecrease": "13607536702387774491"
+    },
+    {
+      "path": "shards1000/chord6-tail5000-o20800-r79-s13.json",
+      "sha256": "62ee9f17a543ea4dfed3f128439f4218101954ef67d98768d19d2679ce6aa9ea",
+      "receipt": {
+        "mode": "rank6",
+        "j": 13,
+        "limit": 5000,
+        "offset": 20800,
+        "cut": 6,
+        "rows": 5000,
+        "gaps": 5269,
+        "maxE": 6,
+        "counts": [
+          3575,
+          0,
+          0,
+          0
+        ],
+        "six": [
+          "-16007922966920802402",
+          "13573529370194597163"
+        ],
+        "newSix": [
+          "-3972005559717922847",
+          "3166646708128737067"
+        ],
+        "exactEvaluated": 3575,
+        "exactUsed": 3575,
+        "tightened": 3575,
+        "lowerIncrease": "12035917407202879555",
+        "upperDecrease": "10406882662065860096",
+        "seven": [
+          "0",
+          "0"
+        ],
+        "eight": [
+          "0",
+          "0"
+        ],
+        "nine": [
+          "0",
+          "0"
+        ]
+      },
+      "predicate": "chord-E<=6",
+      "sorted_row_interval": [
+        20800,
+        25800
+      ],
+      "support_sha256": "3d0d1a7035d833692f5b01a9919fed4d0b319bacbf0c1e980d0b8b62d78f6b31",
+      "input_sha256": "e71710bc79db34ce36e92d8458696a156ce00675b47b35d6d32efa4ab67cb12a",
+      "incrementalLowerIncrease": "12035917407202879555",
+      "incrementalUpperDecrease": "10406882662065860096"
+    },
+    {
+      "path": "shards1000/chord6-tail5000-o20800-r79-s14.json",
+      "sha256": "2944729f8c4c043d8038efe1b222de65676550b11de6e7cf5ccad9dae1972005",
+      "receipt": {
+        "mode": "rank6",
+        "j": 14,
+        "limit": 5000,
+        "offset": 20800,
+        "cut": 6,
+        "rows": 5000,
+        "gaps": 5101,
+        "maxE": 6,
+        "counts": [
+          4229,
+          0,
+          0,
+          0
+        ],
+        "six": [
+          "-24242136144736870930",
+          "16228791101455394591"
+        ],
+        "newSix": [
+          "-6137881121924240061",
+          "3412784619608964223"
+        ],
+        "exactEvaluated": 4229,
+        "exactUsed": 4229,
+        "tightened": 4229,
+        "lowerIncrease": "18104255022812630869",
+        "upperDecrease": "12816006481846430368",
+        "seven": [
+          "0",
+          "0"
+        ],
+        "eight": [
+          "0",
+          "0"
+        ],
+        "nine": [
+          "0",
+          "0"
+        ]
+      },
+      "predicate": "chord-E<=6",
+      "sorted_row_interval": [
+        20800,
+        25800
+      ],
+      "support_sha256": "a08bf626eb17501779df18989e85521b8dded688b9c5b5a66aea444b78f0ac15",
+      "input_sha256": "212a156de3ab60f1f76b99e206673a337ab47e0d4cb781c3ec3bbc20d1ae7748",
+      "incrementalLowerIncrease": "18104255022812630869",
+      "incrementalUpperDecrease": "12816006481846430368"
+    },
+    {
+      "path": "shards1000/chord6-tail5000-o20800-r79-s15.json",
+      "sha256": "725887f579fd185a25852a1463ec8e2c64e6c50db7619d9beab0eca5501bbcc7",
+      "receipt": {
+        "mode": "rank6",
+        "j": 15,
+        "limit": 5000,
+        "offset": 20800,
+        "cut": 6,
+        "rows": 5000,
+        "gaps": 5234,
+        "maxE": 6,
+        "counts": [
+          3657,
+          0,
+          0,
+          0
+        ],
+        "six": [
+          "-16834926558159327197",
+          "13830172782819468368"
+        ],
+        "newSix": [
+          "-4220754600676496673",
+          "3195856035939580728"
+        ],
+        "exactEvaluated": 3657,
+        "exactUsed": 3657,
+        "tightened": 3657,
+        "lowerIncrease": "12614171957482830524",
+        "upperDecrease": "10634316746879887640",
+        "seven": [
+          "0",
+          "0"
+        ],
+        "eight": [
+          "0",
+          "0"
+        ],
+        "nine": [
+          "0",
+          "0"
+        ]
+      },
+      "predicate": "chord-E<=6",
+      "sorted_row_interval": [
+        20800,
+        25800
+      ],
+      "support_sha256": "930b7fc6b88017b41d39fef23a8cafbec2ed81a7bee81bcdd833d97e15d52c40",
+      "input_sha256": "8e801dc4869d81211624147a6e591c7930030c5d1c16231864305ced634cdb2c",
+      "incrementalLowerIncrease": "12614171957482830524",
+      "incrementalUpperDecrease": "10634316746879887640"
+    }
+  ]
+}
